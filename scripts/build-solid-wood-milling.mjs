@@ -173,7 +173,7 @@ for (const [index, chapter] of chapters.entries()) {
       <a href="#bench-note">Bench exercise</a><a href="${base}#planner">Board Yield Planner ↗</a>
     </nav><article>
       ${chapter.sections.map(([heading, content], i) => `<section id="step-${i + 1}"><p class="milling-kicker">${number(index)}.${i + 1}</p><h2>${escape(heading)}</h2><p>${escape(content)}</p></section>`).join("")}
-      <section id="bench-note" class="milling-bench"><p class="milling-kicker">Side-table bench exercise</p><h2>Put it into practice</h2><p>${escape(chapter.exercise)}</p><a href="${chapter.link}">${escape(chapter.action)} →</a></section>
+      <section id="bench-note" class="milling-bench"><p class="milling-kicker">Side-table bench exercise</p><h2>Put it into practice</h2><p>${escape(chapter.exercise)}</p><a href="${chapter.link}">${escape(chapter.action)} →</a>${chapter.followUp ? `<p><a href="${chapter.followUp.url}">${escape(chapter.followUp.label)}</a></p>` : ""}</section>
       <p class="milling-source">Further reading on stock preparation · <a href="${source}">Dressing Stock, Woodcraft Magazine</a>.</p>
       <nav class="milling-pagination" aria-label="Chapter navigation">
         <a href="${previous ? chapterRoute(previous) : base + "#chapters"}">← ${previous ? escape(previous.title) : "All guides"}</a>

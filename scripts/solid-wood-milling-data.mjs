@@ -30,7 +30,8 @@ export const chapters = [
       ["Keep thickness on its own axis", "A 32 mm board with a 6 mm thickness removal budget leaves an estimated 26 mm. A target of 24 mm has 2 mm of modeled headroom. That headroom can disappear if a second cleanup becomes necessary, so compare the result with the trial and record the thinnest clean blank before setting the batch target."]
     ],
     exercise: "Enter a 420 × 65 × 24 mm apron and add 30 mm of length and 8 mm of width per blank. Confirm the rough footprint is 450 × 73 mm. Change the end reservation by 10 mm and verify that the footprint stays the same.",
-    link: "/kerf-calculator/", action: "Review blade kerf"
+    link: "/kerf-calculator/", action: "Review blade kerf",
+    followUp: { url: "/tabletop-build/size-the-glue-up-blank/", label: "Budget trim for an edge-glued tabletop" }
   },
   {
     slug: "board-yield-layout", phase: "Budget", title: "Estimate Repeated Blanks From One Board",

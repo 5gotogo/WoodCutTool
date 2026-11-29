@@ -1,6 +1,6 @@
 # WoodCutTool content-column roadmap, 2026–2027
 
-Updated: 2026-11-04
+Updated: 2026-11-29
 
 ## Objective
 
@@ -26,6 +26,7 @@ Build a durable woodworking knowledge system in which every search-shaped questi
 | Assembly Check | 1 interactive hub + 3 field guides | Two diagonal readings, bounded measurement uncertainty, separate physical checks and local CSV/JSON inspection snapshots |
 | Edge Banding Planner | 1 interactive hub + 3 field guides | Finished-to-saw dimensions, per-edge profiles, pre-milling, tape-width checks, roll allowances, CSV/JSON and sheet-layout handoff |
 | Wood Movement Planner | 1 interactive hub + 3 field guides | Source-linked cross-grain solid-wood width estimates, 6–14% MC scenarios, fixed-opening reserve and edge displacement, browser-local draft plus CSV/JSON exports |
+| Tabletop Build | 1 interactive hub + 4 field guides | Ordered measured board schedule, common usable length, independent width and length trim allowances, and printable review |
 | Offcut Planner | 1 interactive hub + 3 field guides | Browser-local inventory of measured usable rectangles, conservative single-part fit checks, and JSON/CSV exports |
 | Shelf Pin Studio | 1 interactive hub + 6 field guides | Paired cabinet side hole maps, measured grid phase, full-width hardware keep-outs, drill-tip reserve, local evidence and CSV/SVG/JSON exports |
 | Door Installation Studio | 1 interactive hub + 12 field guides | Multi-door finished-part schedule, back-face cup coordinates, full-circle keep-outs, tip reserve, measured reveals, local evidence and CSV/SVG/JSON records |
