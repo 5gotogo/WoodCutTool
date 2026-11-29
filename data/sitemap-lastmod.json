@@ -6,7 +6,7 @@
   },
   "/tools/": {
     "lastmod": "2026-11-29",
-    "hash": "90bdcb6e3a1bcafc3be585788887c57e9b7d858acbd099a2ba7825d61b930fcd",
+    "hash": "c4f54e664b4238184e2ff37c6b889ba0abf6722e44a6f8821651eaa79fcec5ee",
     "hashVersion": 2
   },
   "/tools/components/": {
@@ -6175,8 +6175,8 @@
     "hashVersion": 2
   },
   "/cabinet-refacing/veneer-ends-and-finish-samples/": {
-    "lastmod": "2026-11-19",
-    "hash": "fd12bd2e96ab51a6ba5f22d77143c78dad0fb0608060d824b2b0ffebbfb8dd63",
+    "lastmod": "2026-11-29",
+    "hash": "116f3d6d8d6d9e4c49dbfa7f777b688a773f7de43ebe585a32e8bb374752f38c",
     "hashVersion": 2
   },
   "/cabinet-refacing/worked-example-overlay-pair/": {
@@ -8721,22 +8721,22 @@
   },
   "/glue-up/": {
     "lastmod": "2026-11-29",
-    "hash": "68e56e0468ee62a97c680a91bf8ccff06b13c55f8eb67177ccbd7789de9f7215",
+    "hash": "362237aaf0276a6b7116f5a5070364f62ce852daa63a3d9bbcda05b31b56352f",
     "hashVersion": 2
   },
   "/glue-up/open-and-total-assembly-time/": {
     "lastmod": "2026-11-29",
-    "hash": "60d76adf7c7793b0c7ae13e9e009a5e7acf27bb6a07c5719f8966e5c9cfdce4f",
+    "hash": "da6373c00c27893008ba5dafef103d8f2b06e5df3b8eb11a6b7ed0c3b9253834",
     "hashVersion": 2
   },
   "/glue-up/rehearse-and-split-batches/": {
     "lastmod": "2026-11-29",
-    "hash": "dcb6a9d49f84def2f423ddaaa379118f35342f2146345c211763c1eb69efe5a4",
+    "hash": "f70ec701276007cac58eda4bcfc7787041c7a85b050bf0ae3a1a2f55f5848002",
     "hashVersion": 2
   },
   "/glue-up/release-and-record/": {
     "lastmod": "2026-11-29",
-    "hash": "35c1d517f05fc4bab96616d6db178cf4fcb08d91fb4bf11cf8f983b7bd6a9368",
+    "hash": "7743cc7c98e6e9902865396f3724b3804dfa076ed3c8d56b969950cb93bb7e81",
     "hashVersion": 2
   },
   "/guides/how-to-cut-plywood-efficiently/": {
@@ -11126,7 +11126,7 @@
   },
   "/tools/woodworking/": {
     "lastmod": "2026-11-29",
-    "hash": "59f47a7a253457c3b2c80890b9af8e095fbe09023eccca23991e710301382fe0",
+    "hash": "43598142e189fa5d40efd9a9de5172c4a95db54985537786508e6deeca7cfd10",
     "hashVersion": 2
   },
   "/troubleshooting/adjustable-shelves-are-not-level/": {
@@ -11647,6 +11647,41 @@
   "/urban-wood/urban-log-intake/": {
     "lastmod": "2026-11-28",
     "hash": "14e99dcc621e5fa97bd4fb1955411d56bb03faddfd1a6203b8553d1c1013ff51",
+    "hashVersion": 2
+  },
+  "/veneer-layout/": {
+    "lastmod": "2026-11-29",
+    "hash": "41b2bda9edc58bfc794fef41be45016b392c8e75fd094bce0760ee6c5daa1b12",
+    "hashVersion": 2
+  },
+  "/veneer-layout/approve-a-dry-layout/": {
+    "lastmod": "2026-11-29",
+    "hash": "e9e31f9c8fc482d6104b16a48ca0d11e47ea1f6f9c2fcf2d7577a6566062759e",
+    "hashVersion": 2
+  },
+  "/veneer-layout/book-match-or-slip-match/": {
+    "lastmod": "2026-11-29",
+    "hash": "47980422b7500cb7b00dd4cec77cf99e4e044429d5258d7a9e16188e20588b72",
+    "hashVersion": 2
+  },
+  "/veneer-layout/center-a-seam-and-budget-trim/": {
+    "lastmod": "2026-11-29",
+    "hash": "da89caee02af9aa0cb93955a68dc303071b9b899e77f8b3e5a624e73a3c9ecf9",
+    "hashVersion": 2
+  },
+  "/veneer-layout/inspect-and-trim-after-pressing/": {
+    "lastmod": "2026-11-29",
+    "hash": "a7806845d3c46bc244ef7efcb1e8d6940ce6fd4174885fa347899193c0880b80",
+    "hashVersion": 2
+  },
+  "/veneer-layout/measure-and-sequence-leaves/": {
+    "lastmod": "2026-11-29",
+    "hash": "6b3a9636e5294f7016fca935d33206d85753444f6e6731cdc0c692836b81de34",
+    "hashVersion": 2
+  },
+  "/veneer-layout/prepare-a-balanced-press-stack/": {
+    "lastmod": "2026-11-29",
+    "hash": "9ffb65f31f1eac6e9174fd9111bea1546d08fdd0a3341aed0827f8b9624660dc",
     "hashVersion": 2
   },
   "/wood-database/": {

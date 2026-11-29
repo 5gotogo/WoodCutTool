@@ -76,7 +76,7 @@ export const chapters = [
       ["Measure again after the face is established", "Take final measurements once the new edge position is confirmed. If the finished opening changes, replace the old measurement in the worksheet and check the door sweep again. Keep the dated sample or a record of its material stack so the installed layer sequence can be compared with what was approved."]
     ],
     check: "The surface sample, grain direction, seam layout and final edge build-up are approved before releasing affected front sizes.",
-    source: "veneer", related: ["Estimate the finish for prepared surfaces", "/finishing-planner/"]
+    source: "veneer", additional: ["Lay out raw veneer for a new flat end panel", "/veneer-layout/"], related: ["Estimate the finish for prepared surfaces", "/finishing-planner/"]
   },
   {
     slug: "first-door-mockup", phase: "Verify",

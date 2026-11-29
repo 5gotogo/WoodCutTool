@@ -1,0 +1,5 @@
+"position","leaf","face","units","usable_width","usable_length","visible_width","seam_from_finished_left","match","center_seam_after_position","finished_width","finished_length","min_side_trim_each","min_end_trim_each","left_reserve","right_reserve","reference_end_reserve","far_end_reserve","coverage"
+"1","W01","Reference face","mm","151","930","140","140","book","2","600","900","8","10","11","9","10","15","covered"
+"2","W02","Flip","mm","160","927","160","300","book","2","600","900","8","10","11","9","10","15","covered"
+"3","W03","Reference face","mm","160","932","160","460","book","2","600","900","8","10","11","9","10","15","covered"
+"4","W04","Flip","mm","149","925","140","","book","2","600","900","8","10","11","9","10","15","covered"

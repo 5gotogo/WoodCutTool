@@ -266,7 +266,8 @@
 @media print {
   body:has(.tb-planner) > :not(main),
   .tb-page:has(.tb-planner) > :not(#planner),
-  .tb-planner :is(.tb-editor, .tb-controls, .tabletop-board-actions) { display: none !important; }
+  .tb-planner :is(.tb-editor, .tb-controls, .tabletop-board-actions),
+  .tb-page [data-tabletop-sample] { display: none !important; }
   .tb-page, .tb-planner, .tb-section { display: block; margin: 0; padding: 0; max-width: none; }
   .tb-panel { background: #fff; padding: 10px 0; border: 0; }
   .tabletop-board-row, .tabletop-summary, .tabletop-sequence { break-inside: avoid; }

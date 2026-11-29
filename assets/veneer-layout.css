@@ -1,0 +1,179 @@
+.vl-page {
+  --vl-ink: #2d211c;
+  --vl-muted: #5f4f46;
+  --vl-border: #daccc3;
+  --vl-accent: #6e3926;
+  --vl-paper: #faf5ee;
+  max-width: 1200px;
+  margin-inline: auto;
+  padding: 12px clamp(16px, 4vw, 44px) 66px;
+  color: var(--vl-ink);
+  overflow-wrap: anywhere;
+}
+.vl-page :where(h1, h2, h3, p, figure) { margin: 0; }
+.vl-page :where(h1, h2) {
+  color: inherit;
+  font-family: Georgia, "Times New Roman", serif;
+  letter-spacing: -.03em;
+  line-height: 1.12;
+}
+.vl-page h2 { font-size: clamp(1.65rem, 3.4vw, 2.55rem); }
+.vl-page h3 { font-size: 1.12rem; line-height: 1.35; }
+.vl-page :where(a, button, input, select):focus-visible { outline: 3px solid #996741; outline-offset: 3px; }
+.vl-page [id] { scroll-margin-top: 88px; }
+.vl-page [hidden] { display: none !important; }
+.vl-crumb { display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 8px; margin-bottom: 12px; font-size: .875rem; }
+.vl-crumb a { display: inline-block; padding-block: 8px; }
+
+.vl-hero {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  border-radius: 16px;
+  overflow: hidden;
+  background: #332019;
+  color: #fff8ed;
+}
+.vl-hero > div { align-self: center; padding: clamp(25px, 5vw, 58px); }
+.vl-hero h1 { max-width: 10ch; font-size: clamp(2.9rem, 6.1vw, 5.3rem); line-height: .98; }
+.vl-hero p, .vl-article-head p { max-width: 54ch; margin-top: 16px; color: #f1e0d1; line-height: 1.6; }
+.vl-hero img { width: 100%; height: 100%; min-height: 320px; object-fit: cover; }
+.vl-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; margin-top: 14px; }
+.vl-hero .vl-actions { margin-top: 22px; }
+
+.vl-button, .vl-leaf-fields + .vl-actions button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 44px;
+  padding: 9px 12px;
+  border: 1px solid var(--vl-accent);
+  border-radius: 7px;
+  background: var(--vl-accent);
+  color: #fff;
+  font: 650 .9375rem/1.3 system-ui, sans-serif;
+  text-align: center;
+  cursor: pointer;
+}
+.vl-button:hover:not(:disabled) { background: #4f2a1c; color: #fff; text-decoration: none; }
+.vl-button.vl-secondary, .vl-leaf-fields + .vl-actions button {
+  background: #fff;
+  color: var(--vl-accent);
+  border-color: #b79783;
+}
+.vl-button.vl-secondary:hover:not(:disabled), .vl-leaf-fields + .vl-actions button:hover:not(:disabled) {
+  background: #f6e7db;
+  color: var(--vl-ink);
+}
+.vl-page button:disabled { opacity: .55; cursor: default; }
+.vl-hero .vl-button { background: #fae4cb; color: #332019; border-color: #fae4cb; }
+.vl-hero .vl-button.vl-secondary { background: transparent; color: #fff8ed; border-color: #af8065; }
+.vl-hero .vl-button:hover { background: #fff3e6; color: #332019; }
+
+.vl-section { margin-top: clamp(36px, 6vw, 68px); }
+.vl-section-head { max-width: 70ch; margin-bottom: 18px; }
+.vl-section-head p, .vl-note, .vl-tally { margin-top: 8px; color: var(--vl-muted); line-height: 1.55; }
+.vl-note, .vl-tally, .vl-figure figcaption { font-size: .9375rem; }
+.vl-planner-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1.1fr);
+  grid-template-areas: "settings review" "leaves review";
+  gap: 14px;
+  align-items: start;
+}
+.vl-panel {
+  min-width: 0;
+  padding: clamp(16px, 2.6vw, 24px);
+  border: 1px solid var(--vl-border);
+  border-radius: 11px;
+  background: #fff;
+  margin: 0;
+}
+.vl-panel.vl-section { margin-top: clamp(36px, 6vw, 68px); }
+[data-veneer-settings] { grid-area: settings; }
+.vl-leaf-panel { grid-area: leaves; }
+.vl-review { grid-area: review; background: var(--vl-paper); }
+.vl-fields, .vl-leaf-fields { display: grid; gap: 10px; grid-template-columns: repeat(2, minmax(0, 1fr)); }
+.vl-fields { margin-top: 12px; }
+.vl-full, .vl-leaf-fields label:first-child { grid-column: 1 / -1; }
+.vl-panel label { display: grid; gap: 5px; min-width: 0; font-size: .9375rem; font-weight: 650; }
+.vl-panel :where(input, select) {
+  width: 100%;
+  min-width: 0;
+  min-height: 44px;
+  padding: 8px 10px;
+  border: 1px solid #a89488;
+  border-radius: 6px;
+  color: var(--vl-ink);
+  background: #fff;
+  font: 400 1rem/1.4 system-ui, sans-serif;
+}
+.vl-panel select { padding-inline-end: 22px; }
+.vl-panel fieldset { min-width: 0; margin: 12px 0 0; padding: 10px; border: 1px solid var(--vl-border); border-radius: 8px; }
+.vl-panel legend { padding-inline: 5px; font-weight: 700; }
+.vl-leaf-fields + .vl-actions { margin-top: 8px; }
+
+.vl-verdict { margin-top: 12px !important; padding: 10px; border-radius: 6px; font-weight: 700; }
+.vl-verdict[data-state="covered"] { color: #1d503b; background: #dfeee4; }
+.vl-verdict[data-state="check"] { color: #713711; background: #fae6d4; }
+.vl-figure { margin-top: 12px; }
+.vl-figure figcaption { margin-top: 7px; color: var(--vl-muted); }
+.vl-diagram {
+  position: relative;
+  height: clamp(68px, 12vw, 120px);
+  overflow: hidden;
+  isolation: isolate;
+  border: 1px solid var(--vl-border);
+  border-radius: 8px;
+  background: #fff;
+}
+.vl-strip, .vl-finished { position: absolute; top: 0; bottom: 0; }
+.vl-strip {
+  display: grid;
+  place-items: center;
+  border-inline-end: 1px solid #e9c6a9;
+  background: linear-gradient(115deg, #6e3926, #89543b 50%, #663521);
+  color: #fff;
+  font-weight: 700;
+}
+.vl-flipped { background: linear-gradient(65deg, #82533a, #a06a4a 50%, #77482f); }
+.vl-finished { inset-block: 7px; border: 2px dashed #fff; outline: 1px solid #332019; z-index: 1; }
+.vl-margins { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; margin: 14px 0 20px; }
+.vl-margins div { background: #fff; padding: 9px; border: 1px solid var(--vl-border); border-radius: 7px; }
+.vl-margins dd { margin: 3px 0 0; }
+.vl-margins dd span { display: block; font-size: .875rem; color: var(--vl-muted); }
+.vl-schedule { margin: 10px 0 0; padding-inline-start: 24px; }
+.vl-schedule li { padding: 8px 0 8px 2px; border-top: 1px solid var(--vl-border); break-inside: avoid; }
+.vl-schedule li span { display: block; color: var(--vl-muted); font-size: .9375rem; }
+.vl-sample { margin-top: 13px !important; }
+
+.vl-guide-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 11px; margin-top: 14px; }
+.vl-guide-grid a { display: block; padding: 17px; border: 1px solid var(--vl-border); border-radius: 9px; color: var(--vl-ink); background: #fff; }
+.vl-guide-grid a:hover { background: var(--vl-paper); border-color: #b3917c; color: var(--vl-ink); text-decoration: none; }
+.vl-guide-grid h3 { text-decoration: underline; text-underline-offset: 3px; }
+.vl-guide-grid p { margin-top: 7px; color: var(--vl-muted); line-height: 1.5; }
+.vl-article-head { padding: clamp(24px, 5vw, 56px); border-radius: 14px; background: #332019; color: #fff8ed; }
+.vl-article-head h1 { max-width: 25ch; font-size: clamp(2rem, 5vw, 4rem); }
+.vl-byline { font-size: .875rem; }
+.vl-byline a { color: inherit; text-decoration: underline; }
+.vl-article-layout { display: grid; grid-template-columns: minmax(0, 1fr) minmax(235px, .34fr); gap: clamp(16px, 4vw, 45px); margin-top: 27px; align-items: start; }
+.vl-article-body { max-width: 72ch; }
+.vl-article-body h2, .vl-article-action h2 { font-size: clamp(1.25rem, 2.5vw, 1.75rem); }
+.vl-article-body > * + * { margin-top: 25px; }
+.vl-article-body p { margin-top: 8px; line-height: 1.7; }
+.vl-article-action { background: var(--vl-paper); }
+.vl-article-action a, .vl-article-action p { margin-top: 12px; }
+.vl-stop { padding: 16px; border-left: 4px solid var(--vl-accent); background: var(--vl-paper); }
+
+@media (max-width: 700px) {
+  .vl-hero, .vl-article-layout, .vl-guide-grid { grid-template-columns: minmax(0, 1fr); }
+  .vl-hero img { min-height: 0; height: auto; }
+  .vl-planner-grid { grid-template-columns: minmax(0, 1fr); grid-template-areas: "settings" "review" "leaves"; }
+}
+@media print {
+  body:has(.vl-page:not(.vl-guide)) :is([data-site-header], [data-site-footer], .skip-link, .vl-crumb, .vl-hero, [data-veneer-settings], .vl-leaf-panel, .vl-export, .vl-sample, #guides, [aria-labelledby=vl-related-title]) { display: none !important; }
+  .vl-page:has(#planner) { padding: 0; }
+  #planner { margin-top: 0; }
+  .vl-planner-grid { display: block; }
+  .vl-review { border: 0; padding: 0; background: #fff; }
+  .vl-diagram { print-color-adjust: exact; -webkit-print-color-adjust: exact; }
+}

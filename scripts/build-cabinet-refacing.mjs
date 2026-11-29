@@ -173,7 +173,7 @@ for (const [index, chapter] of chapters.entries()) {
       <aside class="cr-checkpoint" id="checkpoint"><h2>Before you proceed</h2><p>${escape(chapter.check)}</p></aside>
       ${chapter.source ? `<p class="cr-reference">Reference · ${link(sources[chapter.source])}</p>` : ""}
       <nav class="cr-related" aria-label="Put the guide into practice">
-        ${link(chapter.related)}
+        ${link(chapter.related)}${chapter.additional ? "\n        " + link(chapter.additional) : ""}
         ${index === chapters.length - 1 ? "" : link(["Open the replacement door worksheet", base + "#worksheet"])}
       </nav>
       <nav class="cr-pagination" aria-label="Chapter navigation">

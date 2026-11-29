@@ -504,6 +504,7 @@ function toolsHubGraph() {
   const referenceTools = [
     { path: "/joinery-lab/", name: "Joinery Lab" },
     { path: "/shelf-pin-layout/", name: "Shelf Pin Studio" },
+    { path: "/tabletop-build/", name: "Tabletop Build" },
     { path: "/glue-up/", name: "Glue-Up Planner" },
     { path: "/assembly-check/", name: "Assembly Check" },
     { path: "/cabinet-studio/", name: "Cabinet Studio" },
@@ -518,6 +519,7 @@ function toolsHubGraph() {
     { path: "/cabinet-refacing/", name: "Cabinet Refacing" },
     { path: "/picture-framing/", name: "Picture Framing" },
     { path: "/closet-layout/", name: "Closet Layout Planner" },
+    { path: "/veneer-layout/", name: "Veneer Layout Studio" },
   ];
   const itemListElement = [...browserTools, ...referenceTools].map((tool, index) => ({
     "@type": "ListItem",

@@ -58,6 +58,7 @@ const html = `<!doctype html>
       ${card("Picture Framing", "Calculate long-point, rabbet and sight dimensions for four mitered parts and export a moulding cut list.", "/picture-framing/", "Plan a mitered frame")}
       ${card("Joinery Lab", "Six interactive joint planners, eighteen bench guides, live diagrams and browser-local CSV/SVG/JSON records.", "/joinery-lab/", "Choose a joint")}
       ${card("Shelf Pin Studio", "Map paired cabinet sides, preserve a measured grid, skip hardware bands and export CSV/SVG hole references.", "/shelf-pin-layout/", "Lay out the holes")}
+      ${card("Veneer Layout Studio", "Arrange sequenced leaves, compare book and slip matches, and check trim at all four edges.", "/veneer-layout/", "Plan a veneer face")}
       ${card("Tabletop Build", "Arrange jointed boards and verify that the tabletop blank covers the finished dimensions and planned trim.", "/tabletop-build/", "Plan a tabletop blank")}
       ${card("Glue-Up Planner", "Rehearse independent batches, compare open and total assembly deadlines, and export a timing review.", "/glue-up/", "Plan the dry run")}
       ${card("Solid Wood Milling", "Survey rough lumber, budget milling losses and estimate same-size blanks from one board.", "/solid-wood-milling/", "Plan board yield")}
@@ -133,6 +134,7 @@ const woodworkingGroups = [
     { name: "Door Installation Studio", description: "Multi-door schedule, cup-circle checks, keep-outs, measured reveals and twelve installation field guides.", href: "/door-installation/" },
     { name: "Drawer Fit Studio", description: "Three-station slide-space checks, butt-joint box parts, equal fronts and ten field guides.", href: "/drawer-fit/" },
     { name: "Shelf Pin Studio", description: "Paired side-panel hole maps, row offsets, keep-outs, depth review and CSV/SVG exports.", href: "/shelf-pin-layout/" },
+    { name: "Veneer Layout Studio", description: "Measured leaf sequences, seam centering, four-edge coverage, and six field guides.", href: "/veneer-layout/" },
     { name: "Tabletop Build", description: "Ordered board schedules, blank-size and trim checks, and four guides from stock selection to attachment.", href: "/tabletop-build/" },
     { name: "Glue-Up Planner", description: "Serial glue-up rehearsals, two assembly deadlines, reserve margins and local CSV/JSON records.", href: "/glue-up/" },
     { name: "Solid Wood Milling", description: "Board yield planner and eight field guides for preparing rough stock.", href: "/solid-wood-milling/" },
