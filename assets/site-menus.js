@@ -136,11 +136,12 @@ function route() { return window.location.pathname || "/"; }
     };
 
     const learnMenu = {
-      href: "/learn/", label: "Learn", aliases: ["/timber-industry/", "/wood-mechanics/"], visual: "learn", featureTitle: "Learn the method behind the calculator", featureDescription: "Move from a search question to a measured workflow for plywood, cabinets, stairs, decks, fences, and roofing.", featureCta: "Browse learning guides ->",
+      href: "/learn/", label: "Learn", aliases: ["/timber-industry/", "/wood-mechanics/", "/wood-durability/"], visual: "learn", featureTitle: "Learn the method behind the calculator", featureDescription: "Move from a search question to a measured workflow for plywood, cabinets, stairs, decks, fences, and roofing.", featureCta: "Browse learning guides ->",
       columns: [
         { title: "Woodworking", links: [
           { href: "/timber-industry/", icon: "TI", title: "Timber Industry Guide", description: "Follow wood from sawlogs through drying, grading, products and purchase." },
           { href: "/wood-mechanics/", icon: "WM", title: "Wood Mechanics", description: "Explore bending, load paths, grain direction and creep." },
+          { href: "/wood-durability/", icon: "WD", title: "Wood Durability", description: "Understand weathering, decay, drainage and maintenance." },
           { href: "/learn/woodworking/", icon: "WW", title: "Woodworking hub", description: "Cut lists, cabinets, lumber, and shop planning." },
           { href: "/learn/plywood/", icon: "PW", title: "Plywood hub", description: "Sheet count, kerf, grain, layout, and waste." },
           { href: "/troubleshooting/", icon: "FX", title: "Troubleshooting", description: "Diagnose fit, cutting, cabinet, and material failures." },

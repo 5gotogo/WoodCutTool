@@ -2,6 +2,7 @@ import { mkdir, writeFile } from "node:fs/promises";
 import { resolve } from "node:path";
 import { articles, chapters, sources } from "../data/timber-industry-articles.mjs";
 import * as mechanics from "../data/wood-mechanics-articles.mjs";
+import * as durability from "../data/wood-durability-articles.mjs";
 import { categories } from "../data/timber-dictionary.mjs";
 import { SITE, breadcrumbJsonLd, ogTags } from "./seo-meta.mjs";
 
@@ -9,6 +10,8 @@ const root = resolve(import.meta.dirname, "..");
 const industry = "/timber-industry/";
 const mechanicsRoute = "/wood-mechanics/";
 const mechanicsName = "Wood Mechanics";
+const durabilityRoute = "/wood-durability/";
+const durabilityName = "Wood Durability";
 const dictionary = "/timber-dictionary/";
 const industryName = "Timber Industry Guide";
 const dictionaryName = "Timber Industry Dictionary";
@@ -128,7 +131,10 @@ const industryContent = `<header class="timber-hero timber-hero-photo">
     </aside>
     <section class="timber-chapter" aria-labelledby="wood-mechanics-heading">
       <h2 id="wood-mechanics-heading">How wood behaves in use</h2>
-      <div class="timber-card-group">${articleCard({ slug: "wood-mechanics", title: mechanicsName, summary: "Explore bending, grain direction, fasteners and the forces that move a cabinet." }, "/")}</div>
+      <div class="timber-card-group">
+        ${articleCard({ slug: "wood-mechanics", title: mechanicsName, summary: "Explore bending, grain direction, fasteners and the forces that move a cabinet." }, "/")}
+        ${articleCard({ slug: "wood-durability", title: durabilityName, summary: "See how outdoor exposure, material selection and drying details affect the life of wood." }, "/")}
+      </div>
     </section>`;
 
 function articleContent(article, { base, topics, collection, references }) {
@@ -260,6 +266,39 @@ const mechanicsContent = `<header class="timber-hero mechanics-hero">
       <a class="timber-button" href="${industry}">Explore the Timber Industry Guide</a>
     </aside>`;
 
+const durabilityDescription = "Learn how wood weathers and decays. Compare five moisture scenarios and explore guides to outdoor materials, drainage, inspection and maintenance.";
+const durabilityContent = `<header class="timber-hero durability-hero">
+      <div class="timber-hero-copy">
+        <h1>${durabilityName}</h1>
+        <p>Why does a bench turn gray on top and rot at the feet? Follow the water through real details to see how wood weathers, dries and deteriorates.</p>
+        <div class="timber-actions">
+          <a class="timber-button" href="#how-wood-deteriorates">Browse the guides</a>
+        </div>
+      </div>
+      <section class="durability-explorer" aria-labelledby="durability-explorer-title">
+        <h2 id="durability-explorer-title">Where does the water go?</h2>
+        <div class="durability-scenarios">
+          ${durability.scenarios.map(({ name, entry, drying, check, guide }, index) => `<details name="durability-scenario"${index === 0 ? " open" : ""}>
+            <summary>${escape(name)}</summary>
+            <dl>
+              <dt>Water entry</dt><dd>${escape(entry)}</dd>
+              <dt>Drying path</dt><dd>${escape(drying)}</dd>
+              <dt>What to check</dt><dd>${escape(check)}</dd>
+            </dl>
+            ${link(durabilityRoute + guide + "/", durability.articles.find(({ slug }) => slug === guide).title)}
+          </details>`).join("\n          ")}
+        </div>
+      </section>
+    </header>
+    ${chapterContent(durability.chapters, durability.articles, durabilityRoute, "Wood durability topics")}
+    <section class="timber-chapter" aria-labelledby="durability-related">
+      <h2 id="durability-related">More wood science</h2>
+      <div class="timber-card-group">
+        ${articleCard({ slug: "timber-industry", title: industryName, summary: "Follow lumber through the mill and learn to read the marks on treated wood and panels." }, "/")}
+        ${articleCard({ slug: "wood-mechanics", title: mechanicsName, summary: "Explore how wood, panels and joints carry load and change shape." }, "/")}
+      </div>
+    </section>`;
+
 await page({
   route: industry, title: industryName, description: industryDescription, content: industryContent, mode: "hub",
   schema: {
@@ -286,9 +325,18 @@ await page({
     hasPart: mechanics.articles.map(({ slug, title }) => ({ "@type": "WebPage", name: title, url: SITE + mechanicsRoute + slug + "/" })),
   },
 });
+await page({
+  route: durabilityRoute, title: durabilityName, description: durabilityDescription, content: durabilityContent, mode: "hub",
+  styles: "/assets/wood-durability.css",
+  schema: {
+    "@type": "CollectionPage", name: durabilityName, description: durabilityDescription,
+    hasPart: durability.articles.map(({ slug, title }) => ({ "@type": "WebPage", name: title, url: SITE + durabilityRoute + slug + "/" })),
+  },
+});
 for (const { base, title, collection, topics, references } of [
   { base: industry, title: industryName, collection: articles, topics: chapters, references: sources },
   { base: mechanicsRoute, title: mechanicsName, collection: mechanics.articles, topics: mechanics.chapters, references: mechanics.sources },
+  { base: durabilityRoute, title: durabilityName, collection: durability.articles, topics: durability.chapters, references: durability.sources },
 ]) {
   for (const article of collection) {
     await page({
@@ -302,4 +350,4 @@ for (const { base, title, collection, topics, references } of [
     });
   }
 }
-console.log(`Built ${articles.length} timber industry guides, ${mechanics.articles.length} wood mechanics guides, and a dictionary of ${terms.size} terms.`);
+console.log(`Built ${articles.length} timber industry guides, ${mechanics.articles.length} wood mechanics guides, ${durability.articles.length} wood durability guides, and a dictionary of ${terms.size} terms.`);

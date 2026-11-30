@@ -1,0 +1,69 @@
+.durability-hero {
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1.06fr);
+  background: #273a33;
+}
+
+.durability-explorer {
+  min-width: 0;
+  margin: clamp(.75rem, 2.5vw, 1.6rem);
+  margin-inline-start: 0;
+  padding: clamp(1rem, 3.4vw, 1.8rem);
+  border-radius: .65rem;
+  background: #faf5e9;
+  color: var(--timber-ink);
+}
+
+.durability-explorer h2 { font-size: clamp(1.38rem, 3vw, 1.85rem); }
+.durability-scenarios { margin-top: .85rem; }
+.durability-scenarios details { border-top: 1px solid #dbd3c2; }
+.durability-scenarios details:last-child { border-bottom: 1px solid #dbd3c2; }
+.durability-scenarios summary {
+  padding: .65rem .2rem;
+  min-height: 44px;
+  color: var(--timber-ink);
+  cursor: pointer;
+  font-size: .96rem;
+  font-weight: 700;
+}
+
+.durability-scenarios summary:hover, .durability-scenarios details[open] summary {
+  color: var(--timber-link);
+}
+
+.durability-scenarios dl {
+  display: grid;
+  grid-template-columns: minmax(6.4rem, auto) minmax(0, 1fr);
+  gap: .35rem .7rem;
+  margin: 0 0 .65rem;
+  font-size: .92rem;
+  line-height: 1.45;
+}
+
+.durability-scenarios dt { font-weight: 650; }
+.durability-scenarios dd { margin: 0; color: var(--timber-muted); }
+.durability-scenarios a {
+  display: inline-block;
+  margin-bottom: .7rem;
+  font-size: .9rem;
+  font-weight: 650;
+  text-decoration: underline;
+  text-underline-offset: .17em;
+}
+
+.durability-hero ~ .timber-chapter[id] .timber-card-group {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+@media (max-width: 760px) {
+  .durability-hero { grid-template-columns: minmax(0, 1fr); }
+  .durability-explorer { margin: 0 .75rem .75rem; }
+}
+
+@media (max-width: 510px) {
+  .durability-hero ~ .timber-chapter[id] .timber-card-group { grid-template-columns: minmax(0, 1fr); }
+}
+
+@media (max-width: 420px) {
+  .durability-scenarios dl { grid-template-columns: minmax(0, 1fr); gap: .1rem; }
+  .durability-scenarios dd + dt { margin-top: .35rem; }
+}
