@@ -132,7 +132,7 @@ function sitemapMeta(route) {
     return { changefreq: "weekly", priority: "0.92" };
   }
 
-  if (route === "/glossary/") {
+  if (["/glossary/", "/timber-industry/", "/timber-dictionary/"].includes(route)) {
     return { changefreq: "weekly", priority: "0.9" };
   }
 
@@ -255,6 +255,8 @@ function sortRoutes(routes) {
     "/checklists/",
     "/examples/",
     "/glossary/",
+    "/timber-industry/",
+    "/timber-dictionary/",
     "/apps/",
     "/apps/cutlist/",
     "/apps/quiltfit/",
@@ -370,13 +372,13 @@ function sitemapGroup(route) {
   if (["/veneer-layout/", "/tabletop-build/", "/built-in-scribe/", "/cabinet-refacing/", "/closet-layout/", "/picture-framing/", "/furniture-fit/", "/offcut-planner/", "/door-installation/", "/workshop-atlas/", "/estimating/"].some(prefix => route.startsWith(prefix))) return "tools";
   if (route.startsWith("/solid-wood-milling/") || route.startsWith("/drawer-fit/") || route.startsWith("/joinery-lab/") || route.startsWith("/shelf-pin-layout/") || explicitToolRoutes.has(route) || route.startsWith("/tools/") || route.startsWith("/glue-up/") || route.startsWith("/assembly-check/") || route.startsWith("/edge-banding/") || route.startsWith("/finishing-planner/") || route.startsWith("/wood-movement/")) return "tools";
   if (route.startsWith("/projects/") || route.startsWith("/one-sheet-projects/")) return "projects";
-  if (route.startsWith("/learn/") || route.startsWith("/guides/")) return "learn";
+  if (route.startsWith("/timber-industry/") || route.startsWith("/learn/") || route.startsWith("/guides/")) return "learn";
   if (route.startsWith("/templates/")) return "templates";
   if (route.startsWith("/worksheets/")) return "worksheets";
   if (route.startsWith("/blog/")) return "blog";
   if (route.startsWith("/apps/compare/")) return "app-comparisons";
   if (route.startsWith("/apps/")) return "apps";
-  if (route.startsWith("/compare/") || route.startsWith("/glossary/") || route.startsWith("/wood/") || route.startsWith("/urban-wood/") || route.startsWith("/research/") || route.startsWith("/examples/") || route.startsWith("/troubleshooting/") || route.startsWith("/checklists/")) return "resources";
+  if (route === "/timber-dictionary/" || route.startsWith("/compare/") || route.startsWith("/glossary/") || route.startsWith("/wood/") || route.startsWith("/urban-wood/") || route.startsWith("/research/") || route.startsWith("/examples/") || route.startsWith("/troubleshooting/") || route.startsWith("/checklists/")) return "resources";
   return "pages";
 }
 

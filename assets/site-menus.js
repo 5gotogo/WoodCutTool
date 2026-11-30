@@ -136,9 +136,10 @@ function route() { return window.location.pathname || "/"; }
     };
 
     const learnMenu = {
-      href: "/learn/", label: "Learn", visual: "learn", featureTitle: "Learn the method behind the calculator", featureDescription: "Move from a search question to a measured workflow for plywood, cabinets, stairs, decks, fences, and roofing.", featureCta: "Browse learning guides ->",
+      href: "/learn/", label: "Learn", aliases: ["/timber-industry/"], visual: "learn", featureTitle: "Learn the method behind the calculator", featureDescription: "Move from a search question to a measured workflow for plywood, cabinets, stairs, decks, fences, and roofing.", featureCta: "Browse learning guides ->",
       columns: [
         { title: "Woodworking", links: [
+          { href: "/timber-industry/", icon: "TI", title: "Timber Industry Guide", description: "Follow wood from sawlogs through drying, grading, products and purchase." },
           { href: "/learn/woodworking/", icon: "WW", title: "Woodworking hub", description: "Cut lists, cabinets, lumber, and shop planning." },
           { href: "/learn/plywood/", icon: "PW", title: "Plywood hub", description: "Sheet count, kerf, grain, layout, and waste." },
           { href: "/troubleshooting/", icon: "FX", title: "Troubleshooting", description: "Diagnose fit, cutting, cabinet, and material failures." },
@@ -290,7 +291,7 @@ function route() { return window.location.pathname || "/"; }
     const resourcesMenu = {
       href: "/research/",
       label: "Resources",
-      aliases: ["/compare/", "/blog/", "/glossary/", "/wood/", "/material-library/", "/urban-wood/"],
+      aliases: ["/compare/", "/blog/", "/glossary/", "/wood/", "/material-library/", "/urban-wood/", "/timber-dictionary/"],
       visual: "resources",
       featureTitle: "Check the evidence behind the next decision",
       featureDescription: "Use reproducible datasets, side-by-side comparisons, definitions, material references, and practical articles before choosing a method.",
@@ -308,6 +309,7 @@ function route() { return window.location.pathname || "/"; }
           { href: "/urban-wood/", icon: "UW", title: "Urban Wood Recovery", description: "Receive salvaged logs and reclaimed lumber, and keep each lot traceable." }
         ] },
         { title: "Reference", links: [
+          { href: "/timber-dictionary/", icon: "TD", title: "Timber Industry Dictionary", description: "Search timber trade abbreviations, grades, panel marks and mill terms." },
           { href: "/glossary/", icon: "GL", title: "Glossary", description: "Look up 200 cut-list, cabinet, joinery, and measurement terms." },
           { href: "/about/", icon: "ED", title: "Editorial process", description: "See how calculators, articles, and datasets are produced." },
           { href: "/sitemap.xml", icon: "SM", title: "Sitemap", description: "Open the complete machine-readable site directory." }

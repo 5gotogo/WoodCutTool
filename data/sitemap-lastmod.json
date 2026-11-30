@@ -25,8 +25,8 @@
     "hashVersion": 2
   },
   "/learn/": {
-    "lastmod": "2026-11-25",
-    "hash": "5d9ae3bc3172f9e5fe6accaed56cc8aed3e8522afa2ffbdbdda21da9a886cfe2",
+    "lastmod": "2026-11-30",
+    "hash": "c0b0d2a0b166f8153c2a09705be2c17d9c34096f357355252c9e1b4227505981",
     "hashVersion": 2
   },
   "/troubleshooting/": {
@@ -45,8 +45,18 @@
     "hashVersion": 2
   },
   "/glossary/": {
-    "lastmod": "2026-07-27",
-    "hash": "2aa1b4831bc0d5dc6a63ce9a3d5c2bcf7959dd5ba65f38066ff08e2a483e7488",
+    "lastmod": "2026-11-30",
+    "hash": "271a5ce677feeb1f8e7977dde52ed18e805af88ece65c6993ee34cb1960a3044",
+    "hashVersion": 2
+  },
+  "/timber-industry/": {
+    "lastmod": "2026-11-30",
+    "hash": "33a5ed3d3dd2ff068d97842c7d0a8647f33d8fad8e84599e6117f8f5d286c220",
+    "hashVersion": 2
+  },
+  "/timber-dictionary/": {
+    "lastmod": "2026-11-30",
+    "hash": "b09d2ee6016279e6dbc06c17258a4e006744ae579f5aa2ee517a274eb1497618",
     "hashVersion": 2
   },
   "/apps/": {
@@ -11037,6 +11047,66 @@
   "/templates/workbench-cut-list/": {
     "lastmod": "2026-07-23",
     "hash": "64b9c66559018618e17ccb3ff94443a244ca9425e77e6564ad4a5975a8a99e6d",
+    "hashVersion": 2
+  },
+  "/timber-industry/chain-of-custody-and-recovered-wood/": {
+    "lastmod": "2026-11-30",
+    "hash": "00714894b28824e4cef188c5c450c99fd001d03110ff08455c65baee872c42e0",
+    "hashVersion": 2
+  },
+  "/timber-industry/compare-lumber-quotes/": {
+    "lastmod": "2026-11-30",
+    "hash": "a88d1b17a82551b00902ce7c809c14dbd55bf2451c6cad8d09595024d60cbd4e",
+    "hashVersion": 2
+  },
+  "/timber-industry/drying-defects-and-lumber-inspection/": {
+    "lastmod": "2026-11-30",
+    "hash": "821a70b3837cacdbd13af8b042a46872489d5b833121628250b0bd130729ebc0",
+    "hashVersion": 2
+  },
+  "/timber-industry/engineered-wood-product-families/": {
+    "lastmod": "2026-11-30",
+    "hash": "d709f36fbfe0bcf43a621e1ba4cf117e8f89ba4f79fdda654b7c4939172f6a1d",
+    "hashVersion": 2
+  },
+  "/timber-industry/from-log-to-board/": {
+    "lastmod": "2026-11-30",
+    "hash": "3bd3a7c30bb052a9c4fa8dd9bbe6b0ef2bbd0b96c09e9c30c0b4d3a028f11d94",
+    "hashVersion": 2
+  },
+  "/timber-industry/growth-rings-and-sawing-patterns/": {
+    "lastmod": "2026-11-30",
+    "hash": "4e6f9eeb800da04e8e48c33b6858aceb1eb43e80020662268737aee8cb7af1af",
+    "hashVersion": 2
+  },
+  "/timber-industry/hardwood-grades-and-structural-stamps/": {
+    "lastmod": "2026-11-30",
+    "hash": "fcbc12c50f7623f3491f8d7026673507bc041e5cf41b9dda4c8376f18509d778",
+    "hashVersion": 2
+  },
+  "/timber-industry/moisture-from-kiln-to-room/": {
+    "lastmod": "2026-11-30",
+    "hash": "1cc5ad80332cd3c5bf01b76d5b8b185c825f41b24b9d9a886395225f1c7beb4e",
+    "hashVersion": 2
+  },
+  "/timber-industry/preservative-treatment-and-use-categories/": {
+    "lastmod": "2026-11-30",
+    "hash": "4788a4132978b366a60db347336e1bb614a24f8ac19b0d8147c30540dd865cb1",
+    "hashVersion": 2
+  },
+  "/timber-industry/read-a-plywood-panel-mark/": {
+    "lastmod": "2026-11-30",
+    "hash": "c88523b8398bde833606980c7e318b64e179dd8e3d19c0f7c147cac6bd45305b",
+    "hashVersion": 2
+  },
+  "/timber-industry/species-heartwood-and-sapwood/": {
+    "lastmod": "2026-11-30",
+    "hash": "c987732b3046d1ceb0549eaa77e4e2b74ebd783480f58fa3f6e8021fae59267e",
+    "hashVersion": 2
+  },
+  "/timber-industry/veneer-from-log-to-decorative-face/": {
+    "lastmod": "2026-11-30",
+    "hash": "e014c15c3419eead78cb2acb0ee2edc1fc16a5f750ab032058646db6ef1cbf80",
     "hashVersion": 2
   },
   "/tinnitus/": {

@@ -496,7 +496,7 @@ ${head({
       <p class="eyebrow">Woodworking glossary</p>
       <h1>Woodworking Glossary</h1>
       <p class="lead">Short definitions for 200 woodworking, cabinetmaking, cut list, plywood layout, joinery, lumber, measuring, finishing, and hardware terms. Each page links to focused neighboring terms while this index remains the complete directory.</p>
-      <div class="hero-actions"><a class="button" href="/tools/">Explore tools</a><a class="button secondary" href="/learn/">Read guides</a></div>
+      <div class="hero-actions"><a class="button" href="/tools/">Explore tools</a><a class="button secondary" href="/learn/">Read guides</a><a class="button secondary" href="/timber-dictionary/">Timber Industry Dictionary</a></div>
     </section>
     ${groupedTerms().map(([category, terms]) => `<section class="section">
       <div class="section-heading compact"><p class="eyebrow">${escapeHtml(category)}</p><h2>${escapeHtml(category)} terms</h2></div>
