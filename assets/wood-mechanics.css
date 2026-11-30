@@ -1,0 +1,87 @@
+.mechanics-hero {
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  background: #263a32;
+}
+
+.mechanics-model {
+  margin: clamp(.75rem, 2.5vw, 1.6rem);
+  margin-inline-start: 0;
+  padding: clamp(1rem, 3.4vw, 2rem);
+  border-radius: .65rem;
+  background: #f8f4e9;
+  color: var(--timber-ink);
+}
+
+.mechanics-model h2 { font-size: clamp(1.4rem, 3vw, 1.9rem); }
+.mechanics-model p {
+  max-width: none;
+  margin: .55rem 0;
+  color: var(--timber-muted);
+  font-size: .95rem;
+  line-height: 1.45;
+}
+
+.mechanics-controls {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: .55rem 1rem;
+  margin: 1rem 0;
+}
+
+.mechanics-controls label {
+  display: block;
+  align-self: center;
+  font-size: .9rem;
+  font-weight: 650;
+}
+
+.mechanics-controls label span {
+  float: inline-end;
+  color: var(--timber-link);
+  font-variant-numeric: tabular-nums;
+}
+
+.mechanics-controls input {
+  display: block;
+  width: 100%;
+  height: 28px;
+  margin: .2rem 0 0;
+  accent-color: var(--timber-link);
+}
+
+.mechanics-controls select {
+  min-width: 0;
+  min-height: 44px;
+  padding: .35rem .45rem;
+  border: 1px solid #a0aca2;
+  border-radius: .35rem;
+  background: white;
+  color: var(--timber-ink);
+  font: inherit;
+  font-size: .9rem;
+}
+
+.mechanics-bars { display: grid; gap: .55rem; margin: 1rem 0; }
+.mechanics-bars p {
+  display: flex;
+  justify-content: space-between;
+  gap: .5rem;
+  margin-block: 0 .3rem;
+}
+.mechanics-bars strong { color: var(--timber-ink); font-variant-numeric: tabular-nums; }
+.mechanics-track { height: .5rem; border-radius: .3rem; background: #e6e1d6; }
+.mechanics-track > div { height: 100%; border-radius: inherit; }
+.mechanics-reference-bar { width: 57.87%; background: #537465; }
+.mechanics-comparison-bar { width: 100%; background: #a25c31; }
+
+.mechanics-model .mechanics-model-note { font-size: .86rem; }
+.mechanics-model a { font-size: .9rem; font-weight: 650; text-decoration: underline; text-underline-offset: .17em; }
+
+@media (max-width: 760px) {
+  .mechanics-hero { grid-template-columns: minmax(0, 1fr); }
+  .mechanics-model { margin: 0 .75rem .75rem; }
+}
+
+@media (max-width: 470px) {
+  .mechanics-controls { grid-template-columns: minmax(0, 1fr); gap: .35rem; }
+}

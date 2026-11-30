@@ -26,7 +26,7 @@
   },
   "/learn/": {
     "lastmod": "2026-11-30",
-    "hash": "c0b0d2a0b166f8153c2a09705be2c17d9c34096f357355252c9e1b4227505981",
+    "hash": "c508ab77f5685a24eb1d592a27e9d4342fc7bea8d263e4719f894723ceefa049",
     "hashVersion": 2
   },
   "/troubleshooting/": {
@@ -51,7 +51,12 @@
   },
   "/timber-industry/": {
     "lastmod": "2026-11-30",
-    "hash": "33a5ed3d3dd2ff068d97842c7d0a8647f33d8fad8e84599e6117f8f5d286c220",
+    "hash": "5c1ca6409593109fdf8d44d88ac519769e55a8ddcdc748f1aa2758452efc1b66",
+    "hashVersion": 2
+  },
+  "/wood-mechanics/": {
+    "lastmod": "2026-11-30",
+    "hash": "8d18b14aa7f4c45a8212199acbd823e722a5f601cd2f0feb7e08369cbec3c244",
     "hashVersion": 2
   },
   "/timber-dictionary/": {
@@ -11757,6 +11762,66 @@
   "/wood-database/": {
     "lastmod": "2026-07-23",
     "hash": "e37c0c11ee40ebd93c05bdb6493058c42cdc01eaec0b0ba1aaad13fa7a210e40",
+    "hashVersion": 2
+  },
+  "/wood-mechanics/creep-under-sustained-load/": {
+    "lastmod": "2026-11-30",
+    "hash": "11c5f862ba0ba1874dbaae19c1e3160f65a09fd30b848281f874aae2cb111850",
+    "hashVersion": 2
+  },
+  "/wood-mechanics/diagnose-sag-bow-and-support-movement/": {
+    "lastmod": "2026-11-30",
+    "hash": "64aed6ca21dd4bb402a41f475a95363176493ec77946f7e18cfc78720616cfe7",
+    "hashVersion": 2
+  },
+  "/wood-mechanics/how-wood-screws-transfer-load/": {
+    "lastmod": "2026-11-30",
+    "hash": "021c8914f9bd9525326850e2f4888740dff84a98345eb44d0ca938b5748ad168",
+    "hashVersion": 2
+  },
+  "/wood-mechanics/moisture-and-restrained-movement/": {
+    "lastmod": "2026-11-30",
+    "hash": "52fa79037ad7ff5d8905775489f059c129b14226922fbc4517e6b19e44ddf531",
+    "hashVersion": 2
+  },
+  "/wood-mechanics/plywood-strength-axis/": {
+    "lastmod": "2026-11-30",
+    "hash": "022f27157d87895244d89476ecfcc2c20bb18f6a4c7a5590cf94a4cc8cc9aa98",
+    "hashVersion": 2
+  },
+  "/wood-mechanics/point-load-or-distributed-load/": {
+    "lastmod": "2026-11-30",
+    "hash": "15b4ba03653c07facb1d68a0ba8d103ab1511f770c7ef82605e92f94f047fb6e",
+    "hashVersion": 2
+  },
+  "/wood-mechanics/simple-fixed-and-cantilever-supports/": {
+    "lastmod": "2026-11-30",
+    "hash": "158654b3bd374bba4613ffb2e706f7bb022b03ade7c1e9e470f9679d8fd379a4",
+    "hashVersion": 2
+  },
+  "/wood-mechanics/stiffness-strength-and-hardness/": {
+    "lastmod": "2026-11-30",
+    "hash": "393b2ac6ec25d38978393c5467a90b74def9a407fad192188749256a9cb8b7dd",
+    "hashVersion": 2
+  },
+  "/wood-mechanics/what-a-glue-line-carries/": {
+    "lastmod": "2026-11-30",
+    "hash": "4458535ed6b47c161739fc1707b3378ea4b10b8eabf5c033b1ee04f67d1fae99",
+    "hashVersion": 2
+  },
+  "/wood-mechanics/why-cabinets-rack/": {
+    "lastmod": "2026-11-30",
+    "hash": "0561f3df4abd84dc03043b7afd579142c9bcb27d3df05a1ab34113c386498de7",
+    "hashVersion": 2
+  },
+  "/wood-mechanics/why-grain-direction-matters/": {
+    "lastmod": "2026-11-30",
+    "hash": "2eed6286c59691680a8ac5127abcf6b507476b6a553074f82cf8f350850f8dd9",
+    "hashVersion": 2
+  },
+  "/wood-mechanics/why-shelf-span-and-thickness-matter/": {
+    "lastmod": "2026-11-30",
+    "hash": "403e027231d48a79328c613497d06313a4f04a8c876afa4e849870f875c1b35f",
     "hashVersion": 2
   },
   "/wood-movement/": {

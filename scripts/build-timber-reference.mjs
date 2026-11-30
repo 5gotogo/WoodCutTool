@@ -1,11 +1,14 @@
 import { mkdir, writeFile } from "node:fs/promises";
 import { resolve } from "node:path";
 import { articles, chapters, sources } from "../data/timber-industry-articles.mjs";
+import * as mechanics from "../data/wood-mechanics-articles.mjs";
 import { categories } from "../data/timber-dictionary.mjs";
 import { SITE, breadcrumbJsonLd, ogTags } from "./seo-meta.mjs";
 
 const root = resolve(import.meta.dirname, "..");
 const industry = "/timber-industry/";
+const mechanicsRoute = "/wood-mechanics/";
+const mechanicsName = "Wood Mechanics";
 const dictionary = "/timber-dictionary/";
 const industryName = "Timber Industry Guide";
 const dictionaryName = "Timber Industry Dictionary";
@@ -27,9 +30,9 @@ function link(href, label) {
   return `<a href="${escape(href)}">${escape(label)}</a>`;
 }
 
-function sourceList(keys) {
+function sourceList(keys, references = sources) {
   return `<ul>${keys.map((key) => {
-    const [label, url] = sources[key];
+    const [label, url] = references[key];
     return `<li>${link(url, label)}</li>`;
   }).join("")}</ul>`;
 }
@@ -43,10 +46,11 @@ for (const article of articles) {
   for (const id of article.terms) referenceLinks.get(id).push(article);
 }
 
-async function page({ route, title, description, content, parent, schema, mode, lookup = false }) {
+async function page({ route, title, description, content, parent, schema, mode, script = "", styles = "" }) {
   const url = SITE + route;
   const name = title + " | WoodCutTool";
   const crumb = [["Home", "/"], ...(parent ? [parent] : []), [title, route]];
+  const extraStyles = styles ? `  <link rel="stylesheet" href="${styles}">\n` : "";
   const html = `<!doctype html>
 <html lang="en">
 <head>
@@ -60,7 +64,7 @@ async function page({ route, title, description, content, parent, schema, mode, 
   <meta name="theme-color" content="#25382f">
   <link rel="stylesheet" href="/assets/content.css">
   <link rel="stylesheet" href="/assets/timber-reference.css">
-  ${lookup ? '<script defer src="/assets/timber-dictionary.js"></script>' : ""}
+${extraStyles}  ${script ? `<script defer src="${script}"></script>` : ""}
   <script type="application/ld+json">${JSON.stringify({ "@context": "https://schema.org", url, ...schema }).replaceAll("<", "\\u003c")}</script>
   ${breadcrumbJsonLd(crumb)}
 </head>
@@ -83,11 +87,26 @@ async function page({ route, title, description, content, parent, schema, mode, 
   await writeFile(resolve(directory, "index.html"), html.replace(/[ \t]+$/gm, ""));
 }
 
-function articleCard(article) {
-  return `<a class="timber-card" href="${articleRoute(article.slug)}">
+function articleCard(article, base) {
+  return `<a class="timber-card" href="${base + article.slug + "/"}">
               <h3>${escape(article.title)}</h3>
               <p>${escape(article.summary)}</p>
             </a>`;
+}
+
+function chapterContent(chapters, articles, base, label) {
+  return `<nav class="timber-rail" aria-label="${escape(label)}">
+      ${chapters.map((chapter) => link("#" + chapter.id, chapter.title)).join("\n      ")}
+    </nav>
+    ${chapters.map((chapter) => `<section id="${chapter.id}" class="timber-chapter" aria-labelledby="${chapter.id}-title">
+      <div class="timber-chapter-intro">
+        <h2 id="${chapter.id}-title">${escape(chapter.title)}</h2>
+        <p>${escape(chapter.summary)}</p>
+      </div>
+      <div class="timber-card-group">
+        ${articles.filter((article) => article.chapter === chapter.id).map((article) => articleCard(article, base)).join("\n        ")}
+      </div>
+    </section>`).join("\n    ")}`;
 }
 
 const industryDescription = "Explore how wood becomes lumber, panels and engineered timber. Twelve practical guides cover sawmills, moisture, grades, purchasing and reuse.";
@@ -102,30 +121,22 @@ const industryContent = `<header class="timber-hero timber-hero-photo">
       </div>
       <img src="${photo}-480.webp" srcset="${photo}-480.webp 480w, ${photo}.webp 960w" sizes="(max-width: 720px) 94vw, (max-width: 1200px) 42vw, 500px" width="960" height="720" alt="Solid wood samples and layered plywood beside a caliper" fetchpriority="high">
     </header>
-    <nav class="timber-rail" aria-label="Industry topics">
-      ${chapters.map((chapter) => link("#" + chapter.id, chapter.title)).join("\n      ")}
-    </nav>
-    ${chapters.map((chapter) => `<section id="${chapter.id}" class="timber-chapter" aria-labelledby="${chapter.id}-title">
-      <div class="timber-chapter-intro">
-        <h2 id="${chapter.id}-title">${escape(chapter.title)}</h2>
-        <p>${escape(chapter.summary)}</p>
-      </div>
-      <div class="timber-card-group">
-        ${articles.filter((article) => article.chapter === chapter.id).map(articleCard).join("\n        ")}
-      </div>
-    </section>`).join("\n    ")}
+    ${chapterContent(chapters, articles, industry, "Industry topics")}
     <aside class="timber-lookup-callout" aria-labelledby="guide-dictionary">
       <div><h2 id="guide-dictionary">${dictionaryName}</h2><p>Look up a grade stamp, mill term or material abbreviation and see how it is used.</p></div>
       <a class="timber-button" href="${dictionary}">Search ${terms.size} terms</a>
-    </aside>`;
+    </aside>
+    <section class="timber-chapter" aria-labelledby="wood-mechanics-heading">
+      <h2 id="wood-mechanics-heading">How wood behaves in use</h2>
+      <div class="timber-card-group">${articleCard({ slug: "wood-mechanics", title: mechanicsName, summary: "Explore bending, grain direction, fasteners and the forces that move a cabinet." }, "/")}</div>
+    </section>`;
 
-function articleContent(article) {
-  const chapter = chapters.find(({ id }) => id === article.chapter);
-  const withinChapter = articles.filter(({ chapter }) => chapter === article.chapter);
-  const related = withinChapter.filter(({ slug }) => slug !== article.slug);
+function articleContent(article, { base, topics, collection, references }) {
+  const chapter = topics.find(({ id }) => id === article.chapter);
+  const related = collection.filter((item) => item.chapter === chapter.id && item.slug !== article.slug);
   const [exampleTitle, example] = article.example;
   return `<header class="timber-article-header">
-      <a class="timber-topic" href="${industry}#${chapter.id}">${escape(chapter.title)}</a>
+      <a class="timber-topic" href="${base}#${chapter.id}">${escape(chapter.title)}</a>
       <h1>${escape(article.title)}</h1>
       <p>${escape(article.summary)}</p>
       <p class="timber-byline">By <a href="/about/">WoodCutTool editorial team</a></p>
@@ -134,7 +145,7 @@ function articleContent(article) {
       <article class="timber-prose">
         ${article.sections.map(([heading, body], index) => `<section id="section-${index + 1}"><h2>${escape(heading)}</h2><p>${escape(body)}</p></section>`).join("\n        ")}
         <section class="timber-example" id="example"><h2>${escape(exampleTitle)}</h2><p>${escape(example)}</p></section>
-        <section id="sources" class="timber-sources"><h2>Sources</h2>${sourceList(article.refs)}</section>
+        <section id="sources" class="timber-sources"><h2>Sources</h2>${sourceList(article.refs, references)}</section>
       </article>
       <aside class="timber-article-aside" aria-label="Article references">
         <nav aria-label="In this guide">
@@ -145,13 +156,13 @@ function articleContent(article) {
             <li>${link("#sources", "Sources")}</li>
           </ul>
         </nav>
-        <div><h2>Dictionary entries</h2>${termLinks(article.terms)}</div>
+        ${article.terms ? `<div><h2>Dictionary entries</h2>${termLinks(article.terms)}</div>` : ""}
         <div><h2>Try it on a project</h2>${link(...article.tool)}</div>
       </aside>
     </div>
     <section class="timber-next" aria-labelledby="related-guides">
       <h2 id="related-guides">More in ${escape(chapter.title.toLowerCase())}</h2>
-      <div class="timber-card-group">${related.map(articleCard).join("")}</div>
+      <div class="timber-card-group">${related.map((item) => articleCard(item, base)).join("")}</div>
     </section>`;
 }
 
@@ -207,6 +218,48 @@ const dictionaryContent = `<header class="timber-dictionary-header">
     </div>
     <p class="timber-dictionary-note">For workshop tools, joinery and cut-list vocabulary, browse the <a href="/glossary/">Woodworking Glossary</a>.</p>`;
 
+const mechanicsDescription = "Learn how wood bends, splits and carries load. Twelve guides and an interactive bending comparison explain what you see in shelves, joints and cabinets.";
+const mechanicsContent = `<header class="timber-hero mechanics-hero">
+      <div class="timber-hero-copy">
+        <h1>${mechanicsName}</h1>
+        <p>Why does a longer shelf sag so much more? What keeps a cabinet square? Follow the grain and the load to see how wood, panels and joints behave in use.</p>
+        <div class="timber-actions">
+          <a class="timber-button" href="#material-behavior">Browse the guides</a>
+        </div>
+      </div>
+      <section class="mechanics-model" aria-labelledby="bending-model">
+        <h2 id="bending-model">Compare shelf bending</h2>
+        <p>Change the span and thickness of a shelf on two simple supports.</p>
+        <div class="mechanics-controls" data-bending-controls hidden>
+          <label>Span <span data-span-label aria-hidden="true">960 mm</span><input data-span type="range" min="600" max="1100" step="10" value="960" aria-valuetext="960 millimetres"></label>
+          <label>Thickness <span data-thickness-label aria-hidden="true">18 mm</span><input data-thickness type="range" min="15" max="30" step="1" value="18" aria-valuetext="18 millimetres"></label>
+          <label for="mechanics-load">Distributed load</label>
+          <select id="mechanics-load">
+            <option value="3">Same total load</option>
+            <option value="4">Same load per metre</option>
+          </select>
+        </div>
+        <div class="mechanics-bars" aria-label="Relative bending deflection">
+          <div>
+            <p><span>Reference · 800 × 18 mm</span><strong>1.00×</strong></p>
+            <div class="mechanics-track" aria-hidden="true"><div data-reference-bar class="mechanics-reference-bar"></div></div>
+          </div>
+          <div>
+            <p><span>Comparison</span><strong data-bending-ratio role="status">1.73×</strong></p>
+            <div class="mechanics-track" aria-hidden="true"><div data-comparison-bar class="mechanics-comparison-bar"></div></div>
+          </div>
+        </div>
+        <noscript><p>The comparison uses a 960 × 18 mm shelf carrying the same total load as the reference.</p></noscript>
+        <p class="mechanics-model-note">Relative, immediate bending under an idealised load. Material and depth stay fixed. Self-weight, support movement and creep are outside the model.</p>
+        ${link(mechanicsRoute + "why-shelf-span-and-thickness-matter/", "See the model and assumptions")}
+      </section>
+    </header>
+    ${chapterContent(mechanics.chapters, mechanics.articles, mechanicsRoute, "Wood mechanics topics")}
+    <aside class="timber-lookup-callout" aria-labelledby="mechanics-timber">
+      <div><h2 id="mechanics-timber">From log to shelf</h2><p>Follow the same materials upstream through sawing, drying, grading and purchasing.</p></div>
+      <a class="timber-button" href="${industry}">Explore the Timber Industry Guide</a>
+    </aside>`;
+
 await page({
   route: industry, title: industryName, description: industryDescription, content: industryContent, mode: "hub",
   schema: {
@@ -216,7 +269,7 @@ await page({
 });
 await page({
   route: dictionary, title: dictionaryName, description: dictionaryDescription,
-  content: dictionaryContent, mode: "dictionary", lookup: true,
+  content: dictionaryContent, mode: "dictionary", script: "/assets/timber-dictionary.js",
   schema: {
     "@type": "DefinedTermSet", name: dictionaryName, description: dictionaryDescription,
     hasDefinedTerm: termEntries.map(([slug, name, aliases, description]) => ({
@@ -225,15 +278,28 @@ await page({
     })),
   },
 });
-for (const article of articles) {
-  await page({
-    route: articleRoute(article.slug), title: article.title, description: article.summary,
-    content: articleContent(article), mode: "guide", parent: [industryName, industry],
-    schema: {
-      "@type": "Article", headline: article.title, description: article.summary, datePublished: date, dateModified: date,
-      author: { "@type": "Organization", name: "WoodCutTool editorial team", url: SITE + "/about/" },
-      citation: article.refs.map((key) => sources[key][1]),
-    },
-  });
+await page({
+  route: mechanicsRoute, title: mechanicsName, description: mechanicsDescription, content: mechanicsContent, mode: "hub",
+  script: "/assets/wood-mechanics.js", styles: "/assets/wood-mechanics.css",
+  schema: {
+    "@type": "CollectionPage", name: mechanicsName, description: mechanicsDescription,
+    hasPart: mechanics.articles.map(({ slug, title }) => ({ "@type": "WebPage", name: title, url: SITE + mechanicsRoute + slug + "/" })),
+  },
+});
+for (const { base, title, collection, topics, references } of [
+  { base: industry, title: industryName, collection: articles, topics: chapters, references: sources },
+  { base: mechanicsRoute, title: mechanicsName, collection: mechanics.articles, topics: mechanics.chapters, references: mechanics.sources },
+]) {
+  for (const article of collection) {
+    await page({
+      route: base + article.slug + "/", title: article.title, description: article.summary,
+      content: articleContent(article, { base, collection, topics, references }), mode: "guide", parent: [title, base],
+      schema: {
+        "@type": "Article", headline: article.title, description: article.summary, datePublished: date, dateModified: date,
+        author: { "@type": "Organization", name: "WoodCutTool editorial team", url: SITE + "/about/" },
+        citation: article.refs.map((key) => references[key][1]),
+      },
+    });
+  }
 }
-console.log(`Built ${articles.length} timber industry guides and a dictionary of ${terms.size} terms.`);
+console.log(`Built ${articles.length} timber industry guides, ${mechanics.articles.length} wood mechanics guides, and a dictionary of ${terms.size} terms.`);
