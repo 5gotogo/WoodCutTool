@@ -87,6 +87,7 @@
 .fa-card-copy p { font-size: .91rem; color: var(--fa-muted); }
 .fa-workbench { background: var(--fa-night); color: var(--fa-paper); scroll-margin-top: 68px; }
 .fa-workbench .fa-section-head p, .fa-workbench .fa-method { color: #e4dac6; }
+.fa-workbench .fa-field { color: var(--fa-paper); }
 .fa-modes { flex: none; display: flex; flex-wrap: wrap; gap: 5px; }
 .fa-modes button, .fa-parts button { font: inherit; font-size: .85rem; min-height: 42px; padding: 6px 11px; border-radius: 3px; border: 1px solid #a49b82; color: inherit; background: transparent; cursor: pointer; }
 .fa-modes button:hover, .fa-parts button:hover { background: #ffffff14; }
@@ -188,6 +189,24 @@
 .fa-model[data-mode="exploded"] .fa-piece-surface { transform: translate(-22px, -38px); }
 .fa-model[data-mode="exploded"] .fa-piece-deck { transform: translate(18px, -18px); }
 .fa-model[data-mode="exploded"] .fa-room-drawing .fa-piece-frame { transform: translate(0, 22px); }
+
+.fa-screens { --fa-green: #493641; --fa-night: #31242f; }
+.fa-screens .fa-model, .fa-screens .fa-side { background: #453541; }
+.fa-screens .fa-hero-photo { border-radius: 4px; }
+.fa-screens .fa-hero-photo img { aspect-ratio: 3 / 2; object-fit: cover; }
+.fa-model[data-mode="exploded"] .fa-piece-panels { transform: translate(-22px, -18px); }
+.fa-model[data-mode="exploded"] .fa-piece-joints { transform: translate(25px, 0); }
+.fa-model[data-mode="exploded"] .fa-screen-elevation .fa-piece-base { transform: translate(0, 26px); }
+.fa-screens .fa-model[data-mode="movement"] .fa-screen-elevation,
+.fa-screens .fa-model[data-mode="movement"] .fa-parts { display: none; }
+.fa-screens .fa-screen-plan { margin: 12px 0 13px; }
+.fa-screen-plan figcaption { margin-top: 4px; color: #f6deba; font-size: .84rem; }
+.fa-footprint-controls { display: none; margin-bottom: 23px; padding: 13px 16px; border: 1px solid #9f9189; border-radius: 4px; }
+.fa-workbench[data-mode="movement"] .fa-footprint-controls { display: grid; gap: 7px; }
+.fa-footprint-controls label { display: flex; flex-wrap: wrap; gap: 8px; justify-content: space-between; font-size: .92rem; }
+.fa-footprint-controls output { color: var(--fa-gold); }
+.fa-footprint-controls input { width: 100%; min-height: 28px; margin: 0; accent-color: var(--fa-gold); }
+.fa-footprint-controls p { font-size: .83rem; color: #efded1; }
 </style>
   <script defer src="/assets/furniture-anatomy.js"></script>
   <script type="application/ld+json">{"@context":"https://schema.org","url":"https://woodcuttool.com/furniture-anatomy/medieval-board-stool/","@type":"Article","headline":"Medieval board stool structure","description":"Broad end pieces replace the four separate legs of a joined frame.","image":"https://woodcuttool.com/assets/images/furniture-anatomy/medieval-board-stool-768.webp","datePublished":"2026-12-01","dateModified":"2026-12-01","author":{"@type":"Organization","name":"WoodCutTool","url":"https://woodcuttool.com/about/"},"publisher":{"@type":"Organization","name":"WoodCutTool","url":"https://woodcuttool.com/about/"},"inLanguage":"en","isPartOf":{"@id":"https://woodcuttool.com/furniture-anatomy/"},"citation":"https://www.metmuseum.org/art/collection/search/471302","mainEntityOfPage":"https://woodcuttool.com/furniture-anatomy/medieval-board-stool/"}</script>
@@ -243,6 +262,7 @@
       <a href="/furniture-anatomy/cabinets/">Cabinets and chests</a>
       <a href="/furniture-anatomy/beds/">Beds and daybeds</a>
       <a href="/furniture-anatomy/desks/">Desks and drawers</a>
+      <a href="/furniture-anatomy/screens/">Screens and partitions</a>
     </nav>
 
     <header class="fa-wrap fa-specimen-head">
@@ -274,6 +294,7 @@
     <button type="button" data-fa-mode="exploded" aria-pressed="false">Exploded</button>
     <button type="button" data-fa-mode="load" aria-pressed="false">Forces</button>
   </div></div>
+
         <div class="fa-study">
           <article class="fa-model" data-fa-model data-mode="assembled">
     <h3>Medieval board stool</h3>

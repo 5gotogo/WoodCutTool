@@ -87,6 +87,7 @@
 .fa-card-copy p { font-size: .91rem; color: var(--fa-muted); }
 .fa-workbench { background: var(--fa-night); color: var(--fa-paper); scroll-margin-top: 68px; }
 .fa-workbench .fa-section-head p, .fa-workbench .fa-method { color: #e4dac6; }
+.fa-workbench .fa-field { color: var(--fa-paper); }
 .fa-modes { flex: none; display: flex; flex-wrap: wrap; gap: 5px; }
 .fa-modes button, .fa-parts button { font: inherit; font-size: .85rem; min-height: 42px; padding: 6px 11px; border-radius: 3px; border: 1px solid #a49b82; color: inherit; background: transparent; cursor: pointer; }
 .fa-modes button:hover, .fa-parts button:hover { background: #ffffff14; }
@@ -188,6 +189,24 @@
 .fa-model[data-mode="exploded"] .fa-piece-surface { transform: translate(-22px, -38px); }
 .fa-model[data-mode="exploded"] .fa-piece-deck { transform: translate(18px, -18px); }
 .fa-model[data-mode="exploded"] .fa-room-drawing .fa-piece-frame { transform: translate(0, 22px); }
+
+.fa-screens { --fa-green: #493641; --fa-night: #31242f; }
+.fa-screens .fa-model, .fa-screens .fa-side { background: #453541; }
+.fa-screens .fa-hero-photo { border-radius: 4px; }
+.fa-screens .fa-hero-photo img { aspect-ratio: 3 / 2; object-fit: cover; }
+.fa-model[data-mode="exploded"] .fa-piece-panels { transform: translate(-22px, -18px); }
+.fa-model[data-mode="exploded"] .fa-piece-joints { transform: translate(25px, 0); }
+.fa-model[data-mode="exploded"] .fa-screen-elevation .fa-piece-base { transform: translate(0, 26px); }
+.fa-screens .fa-model[data-mode="movement"] .fa-screen-elevation,
+.fa-screens .fa-model[data-mode="movement"] .fa-parts { display: none; }
+.fa-screens .fa-screen-plan { margin: 12px 0 13px; }
+.fa-screen-plan figcaption { margin-top: 4px; color: #f6deba; font-size: .84rem; }
+.fa-footprint-controls { display: none; margin-bottom: 23px; padding: 13px 16px; border: 1px solid #9f9189; border-radius: 4px; }
+.fa-workbench[data-mode="movement"] .fa-footprint-controls { display: grid; gap: 7px; }
+.fa-footprint-controls label { display: flex; flex-wrap: wrap; gap: 8px; justify-content: space-between; font-size: .92rem; }
+.fa-footprint-controls output { color: var(--fa-gold); }
+.fa-footprint-controls input { width: 100%; min-height: 28px; margin: 0; accent-color: var(--fa-gold); }
+.fa-footprint-controls p { font-size: .83rem; color: #efded1; }
 </style>
   <script defer src="/assets/furniture-anatomy.js"></script>
   <script type="application/ld+json">{"@context":"https://schema.org","url":"https://woodcuttool.com/furniture-anatomy/cabinets/","@type":"CollectionPage","name":"Inside the Wooden Cabinet","description":"Explore eight historic wooden cabinets, chests and cupboards with museum photographs and interactive drawings of doors, lids, cases and supports.","inLanguage":"en","isPartOf":{"@type":"WebSite","name":"WoodCutTool","url":"https://woodcuttool.com"},"mainEntity":{"@type":"ItemList","itemListElement":[{"@type":"ListItem","position":1,"name":"Dutch marquetry cabinet on stand","url":"https://woodcuttool.com/furniture-anatomy/cabinets/dutch-marquetry-cabinet/"},{"@type":"ListItem","position":2,"name":"Oak and chestnut joined chest","url":"https://woodcuttool.com/furniture-anatomy/cabinets/oak-and-chestnut-chest/"},{"@type":"ListItem","position":3,"name":"Searle–Dennis shop tradition chest","url":"https://woodcuttool.com/furniture-anatomy/cabinets/searle-dennis-joined-chest/"},{"@type":"ListItem","position":4,"name":"Plymouth County cupboard","url":"https://woodcuttool.com/furniture-anatomy/cabinets/plymouth-county-cupboard/"},{"@type":"ListItem","position":5,"name":"Elizabethan livery cupboard","url":"https://woodcuttool.com/furniture-anatomy/cabinets/elizabethan-livery-cupboard/"},{"@type":"ListItem","position":6,"name":"Late medieval paneled cupboard","url":"https://woodcuttool.com/furniture-anatomy/cabinets/late-medieval-panel-cupboard/"},{"@type":"ListItem","position":7,"name":"Doomer-attributed ebony cabinet","url":"https://woodcuttool.com/furniture-anatomy/cabinets/doomer-ebony-cabinet/"},{"@type":"ListItem","position":8,"name":"Augsburg curiosity cabinet","url":"https://woodcuttool.com/furniture-anatomy/cabinets/augsburg-curiosity-cabinet/"}]}}</script>
@@ -243,6 +262,7 @@
       <a href="/furniture-anatomy/cabinets/" aria-current="page">Cabinets and chests</a>
       <a href="/furniture-anatomy/beds/">Beds and daybeds</a>
       <a href="/furniture-anatomy/desks/">Desks and drawers</a>
+      <a href="/furniture-anatomy/screens/">Screens and partitions</a>
     </nav>
 
     <section class="fa-hero">
@@ -321,6 +341,7 @@
     <button type="button" data-fa-mode="movement" aria-pressed="false">Access</button>
   </div>
         </div>
+
         <div class="fa-compare">
           <div class="fa-side"><div data-fa-controls hidden><label class="fa-field">Left specimen<select data-fa-picker="left"><option value="dutch-marquetry-cabinet" selected>Dutch marquetry cabinet on stand</option><option value="oak-and-chestnut-chest">Oak and chestnut joined chest</option><option value="searle-dennis-joined-chest">Searle–Dennis shop tradition chest</option><option value="plymouth-county-cupboard">Plymouth County cupboard</option><option value="elizabethan-livery-cupboard">Elizabethan livery cupboard</option><option value="late-medieval-panel-cupboard">Late medieval paneled cupboard</option><option value="doomer-ebony-cabinet">Doomer-attributed ebony cabinet</option><option value="augsburg-curiosity-cabinet">Augsburg curiosity cabinet</option></select></label></div><div data-fa-slot="left"><article class="fa-model" data-fa-model data-mode="assembled">
     <h3><a href="/furniture-anatomy/cabinets/dutch-marquetry-cabinet/">Dutch marquetry cabinet on stand</a></h3>

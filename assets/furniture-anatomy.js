@@ -73,6 +73,7 @@
       const modeButton = event.target.closest("[data-fa-mode]");
       if (modeButton) {
         mode = modeButton.dataset.faMode;
+        if (workbench.querySelector("[data-fa-angle]")) workbench.dataset.mode = mode;
         for (const button of workbench.querySelectorAll("[data-fa-mode]")) button.setAttribute("aria-pressed", String(button === modeButton));
         for (const button of workbench.querySelectorAll("[data-fa-part]")) button.setAttribute("aria-pressed", "false");
         workbench.querySelectorAll("[data-fa-model]").forEach(updateModel);

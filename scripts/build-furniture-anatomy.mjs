@@ -5,10 +5,13 @@ import { tables, tableFamilies } from "../data/furniture-anatomy-tables.mjs";
 import { cabinets, cabinetFamilies } from "../data/furniture-anatomy-cabinets.mjs";
 import { beds, bedFamilies } from "../data/furniture-anatomy-beds.mjs";
 import { desks, deskFamilies } from "../data/furniture-anatomy-desks.mjs";
+import { screens, screenFamilies } from "../data/furniture-anatomy-screens.mjs";
+import { defaultFoldAngle, maxFoldAngle } from "../assets/furniture-anatomy-screen-core.js";
 import { objects } from "../data/furniture-anatomy-objects.mjs";
 import { diagram } from "./furniture-anatomy-diagrams.mjs";
 import { tableDiagram } from "./furniture-anatomy-table-diagrams.mjs";
 import { cabinetDiagram, bedDiagram, deskDiagram } from "./furniture-anatomy-room-diagrams.mjs";
+import { screenDiagram } from "./furniture-anatomy-screen-diagrams.mjs";
 import { SITE, breadcrumbJsonLd, ogTags } from "./seo-meta.mjs";
 
 const root = resolve(import.meta.dirname, "..");
@@ -98,6 +101,22 @@ const volumes = [
       ["Read coupled motion separately", "A cylinder cover and its writing slide can clear different areas. Track each motion independently and look for how the parts share space within one case."],
     ],
   },
+  {
+    route: atlas + "screens/", label: "Screens and partitions", title: "Inside the Wooden Screen", heading: ["Inside the", "Wooden Screen"],
+    summary: "Explore eight museum screens, from a twelve-leaf palace screen to a turned lattice. See where they bear and how a fold changes the space they occupy.",
+    description: "Study eight folding screens, desk screens, hearth screens and architectural lattices with museum photographs, structure diagrams and an adjustable footprint comparison.",
+    specimens: screens, families: screenFamilies, draw: screenDiagram, theme: "screens", color: "#493641", hint: "Try lacquer or Cairo",
+    collection: "The screen collection", compare: "Compare two screen footprints",
+    compareIntro: "Switch to Footprint, then move the angle slider to compare spans and front-to-back depth.",
+    pair: ["japanese-hollyhocks-screen", "kangxi-palace-scene-screen"], reading: "Read a screen from its footprint",
+    movementLabel: "Footprint", footprint: true,
+    movement: "In plan, the gold line follows the panel and pale bars mark stand legs or feet. Folding diagrams use equal leaves, their centerlines and a common flat span for comparison. The ratios use each screen’s own flat width.",
+    lessons: [
+      ["Follow the folding line", "A fold changes the direction of a leaf without shortening that leaf. With more equal leaves dividing the same total flat width, the individual zigzags are shallower at the same angle."],
+      ["Trace the fixed supports", "A stand carries its panel through an upright or a pair of rails. Look for the contact pattern below the decoration, then compare it with the footprint of a folding chain.", "/wood-mechanics/", "Explore load paths"],
+      ["Separate sightline from span", "A turned lattice can preserve a visual boundary while leaving openings for light and air. A solid screen can close that view while still leaving an approach around its ends.", "/furniture-fit/", "Explore furniture fitting"],
+    ],
+  },
 ];
 
 const routeFor = (volume, specimen) => volume.route + specimen.slug + "/";
@@ -126,7 +145,7 @@ async function page({ volume, path, title, description, specimen, body, schema }
   <meta name="theme-color" content="${volume.color}">
   <link rel="stylesheet" href="/assets/content.css">
   <link rel="stylesheet" href="/assets/furniture-anatomy.css">
-  <script defer src="/assets/furniture-anatomy.js"></script>
+  <script defer src="/assets/furniture-anatomy.js"></script>${volume.footprint ? '\n  <script type="module" src="/assets/furniture-anatomy-screens.js"></script>' : ""}
   <script type="application/ld+json">${JSON.stringify({ "@context": "https://schema.org", url, ...schema }).replaceAll("<", "\\u003c")}</script>
   ${breadcrumbJsonLd(crumbs)}
 </head>
@@ -158,6 +177,15 @@ function modes(volume) {
     <button type="button" data-fa-mode="exploded" aria-pressed="false">Exploded</button>
     <button type="button" data-fa-mode="load" aria-pressed="false">Forces</button>${volume.movement ? `\n    <button type="button" data-fa-mode="movement" aria-pressed="false">${esc(volume.movementLabel || "Movement")}</button>` : ""}
   </div>`;
+}
+
+function footprintControl(volume, specimen) {
+  if (!volume.footprint || specimen?.model.panels === 1) return "";
+  return `<div class="fa-footprint-controls">
+      <label class="fa-field" for="fa-angle">Panel angle from straight <output for="fa-angle" data-fa-angle-value>${defaultFoldAngle}°</output></label>
+      <input id="fa-angle" type="range" min="0" max="${maxFoldAngle}" value="${defaultFoldAngle}" step="1" data-fa-angle>
+      <p data-fa-fixed-hint hidden>Choose a folding screen to change the angle.</p>
+    </div>`;
 }
 
 function diagramPanel(volume, specimen, withLink = true) {
@@ -225,6 +253,7 @@ function hub(volume, pair) {
           <div><h2 id="compare-title">${esc(volume.compare)}</h2><p>${esc(volume.compareIntro)}</p></div>
           ${modes(volume)}
         </div>
+        ${footprintControl(volume)}
         <div class="fa-compare">
           <div class="fa-side"><div data-fa-controls hidden>${picker(volume, "left", "Left specimen", pair[0])}</div><div data-fa-slot="left">${diagramPanel(volume, pair[0])}</div></div>
           <div class="fa-side"><div data-fa-controls hidden>${picker(volume, "right", "Right specimen", pair[1])}</div><div data-fa-slot="right">${diagramPanel(volume, pair[1])}</div></div>
@@ -271,6 +300,7 @@ function detail(volume, specimen) {
     <section class="fa-workbench" data-fa-workbench aria-labelledby="study-title">
       <div class="fa-wrap fa-section">
         <div class="fa-section-head"><h2 id="study-title">Study the structure</h2>${modes(volume)}</div>
+        ${footprintControl(volume, specimen)}
         <div class="fa-study">
           ${diagramPanel(volume, specimen, false)}
           <div class="fa-annotations">

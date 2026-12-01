@@ -5,6 +5,9 @@ import { tables, tableFamilies } from "../data/furniture-anatomy-tables.mjs";
 import { cabinets, cabinetFamilies } from "../data/furniture-anatomy-cabinets.mjs";
 import { beds, bedFamilies } from "../data/furniture-anatomy-beds.mjs";
 import { desks, deskFamilies } from "../data/furniture-anatomy-desks.mjs";
+import { screens, screenFamilies } from "../data/furniture-anatomy-screens.mjs";
+import { screenFootprint } from "../assets/furniture-anatomy-screen-core.js";
+import { screenDiagram } from "./furniture-anatomy-screen-diagrams.mjs";
 import { objects } from "../data/furniture-anatomy-objects.mjs";
 import { diagram } from "./furniture-anatomy-diagrams.mjs";
 import { tableDiagram } from "./furniture-anatomy-table-diagrams.mjs";
@@ -18,6 +21,7 @@ const volumes = [
   { base: root + "cabinets/", collection: cabinets, types: cabinetFamilies, render: cabinetDiagram, count: 8, mode: "Access", alternates: 8, movingPart: "opening" },
   { base: root + "beds/", collection: beds, types: bedFamilies, render: bedDiagram, count: 8, mode: "Foundation", alternates: 8, movingPart: "surface" },
   { base: root + "desks/", collection: desks, types: deskFamilies, render: deskDiagram, count: 8, mode: "Travel", alternates: 8, movingPart: "opening" },
+  { base: root + "screens/", collection: screens, types: screenFamilies, render: screenDiagram, count: 8, mode: "Footprint" },
 ];
 const all = volumes.flatMap(({ collection }) => collection);
 assert.equal(new Set(all.map(({ object }) => object)).size, all.length);
@@ -43,6 +47,10 @@ for (const { base, collection, types, render, count, mode, alternates = 0, movin
     assert.equal(article.includes('data-fa-mode="movement"'), Boolean(mode));
     if (mode) assert.ok(article.includes(`aria-pressed="false">${mode}</button>`));
     const drawing = render(specimen.model);
+    if (mode === "Footprint") {
+      assert.ok(drawing.includes("data-fa-screen-plan"), "Missing plan for " + specimen.slug);
+      assert.equal(article.includes("data-fa-angle>"), specimen.model.panels > 1);
+    }
     assert.doesNotMatch(drawing, /NaN|undefined/, "Invalid geometry for " + specimen.slug);
     assert.deepEqual(new Set([...drawing.matchAll(/data-fa-piece="([^"]+)"/g)].map(([, id]) => id)), new Set(Object.keys(specimen.parts)));
     if (drawing.includes("data-fa-alternate")) {
@@ -55,4 +63,16 @@ for (const { base, collection, types, render, count, mode, alternates = 0, movin
   }
   assert.equal(alternateCount, alternates);
 }
-console.log("All five Furniture Anatomy Atlas collections, credits and alternate diagram views passed.");
+const short = screens.find(({ model }) => model.panels === 2).model;
+const long = screens.find(({ model }) => model.panels === 12).model;
+assert.deepEqual([0, 30, 60].map((angle) => {
+  const { span, depth } = screenFootprint(short, angle);
+  return [span, depth];
+}), [[100, 0], [87, 25], [50, 43]]);
+assert.equal(screenFootprint(long, 30).depth, 4);
+assert.equal(screenFootprint(long, 30).points.length, 13);
+for (const { model } of screens.filter(({ model }) => model.panels === 1)) {
+  assert.deepEqual(screenFootprint(model, 0), screenFootprint(model, 60));
+  assert.equal(screenFootprint(model, 0).feet.length, model.style === "pole" ? 3 : model.baseDepth ? 2 : 0);
+}
+console.log("All six Furniture Anatomy Atlas collections, credits, alternate views and screen projections passed.");

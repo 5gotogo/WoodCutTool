@@ -87,6 +87,7 @@
 .fa-card-copy p { font-size: .91rem; color: var(--fa-muted); }
 .fa-workbench { background: var(--fa-night); color: var(--fa-paper); scroll-margin-top: 68px; }
 .fa-workbench .fa-section-head p, .fa-workbench .fa-method { color: #e4dac6; }
+.fa-workbench .fa-field { color: var(--fa-paper); }
 .fa-modes { flex: none; display: flex; flex-wrap: wrap; gap: 5px; }
 .fa-modes button, .fa-parts button { font: inherit; font-size: .85rem; min-height: 42px; padding: 6px 11px; border-radius: 3px; border: 1px solid #a49b82; color: inherit; background: transparent; cursor: pointer; }
 .fa-modes button:hover, .fa-parts button:hover { background: #ffffff14; }
@@ -188,6 +189,24 @@
 .fa-model[data-mode="exploded"] .fa-piece-surface { transform: translate(-22px, -38px); }
 .fa-model[data-mode="exploded"] .fa-piece-deck { transform: translate(18px, -18px); }
 .fa-model[data-mode="exploded"] .fa-room-drawing .fa-piece-frame { transform: translate(0, 22px); }
+
+.fa-screens { --fa-green: #493641; --fa-night: #31242f; }
+.fa-screens .fa-model, .fa-screens .fa-side { background: #453541; }
+.fa-screens .fa-hero-photo { border-radius: 4px; }
+.fa-screens .fa-hero-photo img { aspect-ratio: 3 / 2; object-fit: cover; }
+.fa-model[data-mode="exploded"] .fa-piece-panels { transform: translate(-22px, -18px); }
+.fa-model[data-mode="exploded"] .fa-piece-joints { transform: translate(25px, 0); }
+.fa-model[data-mode="exploded"] .fa-screen-elevation .fa-piece-base { transform: translate(0, 26px); }
+.fa-screens .fa-model[data-mode="movement"] .fa-screen-elevation,
+.fa-screens .fa-model[data-mode="movement"] .fa-parts { display: none; }
+.fa-screens .fa-screen-plan { margin: 12px 0 13px; }
+.fa-screen-plan figcaption { margin-top: 4px; color: #f6deba; font-size: .84rem; }
+.fa-footprint-controls { display: none; margin-bottom: 23px; padding: 13px 16px; border: 1px solid #9f9189; border-radius: 4px; }
+.fa-workbench[data-mode="movement"] .fa-footprint-controls { display: grid; gap: 7px; }
+.fa-footprint-controls label { display: flex; flex-wrap: wrap; gap: 8px; justify-content: space-between; font-size: .92rem; }
+.fa-footprint-controls output { color: var(--fa-gold); }
+.fa-footprint-controls input { width: 100%; min-height: 28px; margin: 0; accent-color: var(--fa-gold); }
+.fa-footprint-controls p { font-size: .83rem; color: #efded1; }
 </style>
   <script defer src="/assets/furniture-anatomy.js"></script>
   <script type="application/ld+json">{"@context":"https://schema.org","url":"https://woodcuttool.com/furniture-anatomy/","@type":"CollectionPage","name":"Furniture Anatomy Atlas","description":"Explore twelve museum chairs and stools with photographs, interactive exploded drawings and side-by-side comparisons of wooden furniture construction.","inLanguage":"en","isPartOf":{"@type":"WebSite","name":"WoodCutTool","url":"https://woodcuttool.com"},"mainEntity":{"@type":"ItemList","itemListElement":[{"@type":"ListItem","position":1,"name":"Gothic Windsor armchair","url":"https://woodcuttool.com/furniture-anatomy/windsor-armchair/"},{"@type":"ListItem","position":2,"name":"Shaker ladder-back chair","url":"https://woodcuttool.com/furniture-anatomy/shaker-ladderback/"},{"@type":"ListItem","position":3,"name":"Chinese splat-back armchair","url":"https://woodcuttool.com/furniture-anatomy/chinese-splat-back-armchair/"},{"@type":"ListItem","position":4,"name":"American bentwood side chair","url":"https://woodcuttool.com/furniture-anatomy/bentwood-side-chair/"},{"@type":"ListItem","position":5,"name":"New England slat-back armchair","url":"https://woodcuttool.com/furniture-anatomy/new-england-slat-back/"},{"@type":"ListItem","position":6,"name":"Boston klismos side chair","url":"https://woodcuttool.com/furniture-anatomy/boston-klismos-chair/"},{"@type":"ListItem","position":7,"name":"Oak joint stool","url":"https://woodcuttool.com/furniture-anatomy/oak-joint-stool/"},{"@type":"ListItem","position":8,"name":"Medieval board stool","url":"https://woodcuttool.com/furniture-anatomy/medieval-board-stool/"},{"@type":"ListItem","position":9,"name":"Egyptian folding stool","url":"https://woodcuttool.com/furniture-anatomy/egyptian-folding-stool/"},{"@type":"ListItem","position":10,"name":"Savonarola-type folding armchair","url":"https://woodcuttool.com/furniture-anatomy/savonarola-folding-chair/"},{"@type":"ListItem","position":11,"name":"Cane side chair","url":"https://woodcuttool.com/furniture-anatomy/cane-side-chair/"},{"@type":"ListItem","position":12,"name":"Shaker rocking chair","url":"https://woodcuttool.com/furniture-anatomy/shaker-rocking-chair/"}]}}</script>
@@ -237,6 +256,7 @@
       <a href="/furniture-anatomy/cabinets/">Cabinets and chests</a>
       <a href="/furniture-anatomy/beds/">Beds and daybeds</a>
       <a href="/furniture-anatomy/desks/">Desks and drawers</a>
+      <a href="/furniture-anatomy/screens/">Screens and partitions</a>
     </nav>
 
     <section class="fa-hero">
@@ -334,6 +354,7 @@
     <button type="button" data-fa-mode="load" aria-pressed="false">Forces</button>
   </div>
         </div>
+
         <div class="fa-compare">
           <div class="fa-side"><div data-fa-controls hidden><label class="fa-field">Left specimen<select data-fa-picker="left"><option value="windsor-armchair" selected>Gothic Windsor armchair</option><option value="shaker-ladderback">Shaker ladder-back chair</option><option value="chinese-splat-back-armchair">Chinese splat-back armchair</option><option value="bentwood-side-chair">American bentwood side chair</option><option value="new-england-slat-back">New England slat-back armchair</option><option value="boston-klismos-chair">Boston klismos side chair</option><option value="oak-joint-stool">Oak joint stool</option><option value="medieval-board-stool">Medieval board stool</option><option value="egyptian-folding-stool">Egyptian folding stool</option><option value="savonarola-folding-chair">Savonarola-type folding armchair</option><option value="cane-side-chair">Cane side chair</option><option value="shaker-rocking-chair">Shaker rocking chair</option></select></label></div><div data-fa-slot="left"><article class="fa-model" data-fa-model data-mode="assembled">
     <h3><a href="/furniture-anatomy/windsor-armchair/">Gothic Windsor armchair</a></h3>

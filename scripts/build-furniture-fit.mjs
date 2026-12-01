@@ -149,7 +149,7 @@ const hub = `
       <p class="ff-kicker">${group}</p><h3>${heading}</h3>
       ${chapters.filter(chapter => chapter.group === group).map(chapter => `<a href="${route(chapter)}"><strong>${escape(chapter.title)}</strong><span>${escape(chapter.summary)}</span></a>`).join("")}
     </section>`).join("")}</div>
-    <p>Compare how mattresses, frames and canopies occupy space in the <a href="/furniture-anatomy/beds/">Beds and Daybeds Atlas</a>.</p>
+    <p>Compare how mattresses, frames and canopies occupy space in the <a href="/furniture-anatomy/beds/">Beds and Daybeds Atlas</a>, or compare the space occupied by <a href="/furniture-anatomy/screens/">screens and partitions</a>.</p>
     ${byline}
   </section>`;
 

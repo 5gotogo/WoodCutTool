@@ -132,7 +132,7 @@ function sitemapMeta(route) {
     return { changefreq: "weekly", priority: "0.92" };
   }
 
-  if (["/glossary/", "/timber-industry/", "/wood-mechanics/", "/wood-durability/", "/wood-anatomy/", "/wood-drying/", "/wood-panel-atlas/", "/furniture-anatomy/", "/furniture-anatomy/tables/", "/furniture-anatomy/cabinets/", "/furniture-anatomy/beds/", "/furniture-anatomy/desks/", "/timber-dictionary/"].includes(route)) {
+  if (["/glossary/", "/timber-industry/", "/wood-mechanics/", "/wood-durability/", "/wood-anatomy/", "/wood-drying/", "/wood-panel-atlas/", "/furniture-anatomy/", "/furniture-anatomy/tables/", "/furniture-anatomy/cabinets/", "/furniture-anatomy/beds/", "/furniture-anatomy/desks/", "/furniture-anatomy/screens/", "/timber-dictionary/"].includes(route)) {
     return { changefreq: "weekly", priority: "0.9" };
   }
 
@@ -266,6 +266,7 @@ function sortRoutes(routes) {
     "/furniture-anatomy/cabinets/",
     "/furniture-anatomy/beds/",
     "/furniture-anatomy/desks/",
+    "/furniture-anatomy/screens/",
     "/timber-dictionary/",
     "/apps/",
     "/apps/cutlist/",

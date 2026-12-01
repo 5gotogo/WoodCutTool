@@ -413,5 +413,77 @@ export const objects = {
     "accession": "2015.500.2.45a–h",
     "license": "Public Domain",
     "sourcePhoto": "https://images.metmuseum.org/CRDImages/as/web-large/DP704257.jpg"
+  },
+  "61665": {
+    "title": "Palace Scene",
+    "date": "datable to 1689–1690",
+    "culture": "China",
+    "medium": "Twelve-panel folding screen; wood, painted, lacquered and with gilt",
+    "accession": "09.6a–l",
+    "license": "Public Domain",
+    "sourcePhoto": "https://images.metmuseum.org/CRDImages/as/web-large/DP263629.jpg"
+  },
+  "48925": {
+    "title": "Hollyhocks",
+    "date": "17th century",
+    "culture": "Japan",
+    "medium": "Two-panel folding screen; ink, color, and gold on paper",
+    "accession": "29.100.472, .473",
+    "license": "Public Domain",
+    "sourcePhoto": "https://images.metmuseum.org/CRDImages/as/web-large/DP263631.jpg"
+  },
+  "45744": {
+    "title": "Autumn Grasses",
+    "date": "first half 17th century",
+    "culture": "Japan",
+    "medium": "Pair of six-panel folding screens; ink and color on gilt paper",
+    "accession": "1972.180.1, .2",
+    "license": "Public Domain",
+    "sourcePhoto": "https://images.metmuseum.org/CRDImages/as/web-large/DT1591.jpg"
+  },
+  "205091": {
+    "title": "Four-leaf folding screen (Paravent)",
+    "date": "ca. 1780",
+    "culture": "French",
+    "medium": "Carved and gilded walnut and poplar; upholstered with 18th-century blue and silver silk lampas",
+    "accession": "69.9.1",
+    "license": "Public Domain",
+    "sourcePhoto": "https://images.metmuseum.org/CRDImages/es/web-large/190627.jpg"
+  },
+  "60972": {
+    "title": "Desk screen on stand",
+    "date": "early Ming dynasty (1368–1644)",
+    "culture": "China",
+    "medium": "Lacquer",
+    "accession": "54.25a, b",
+    "license": "Public Domain",
+    "sourcePhoto": "https://images.metmuseum.org/CRDImages/as/web-large/54_25_ab_156978.JPG"
+  },
+  "203856": {
+    "title": "Pole screen",
+    "date": "ca. 1765",
+    "culture": "British",
+    "medium": "Mahogany, needlework",
+    "accession": "64.101.1153",
+    "license": "Public Domain",
+    "sourcePhoto": "https://images.metmuseum.org/CRDImages/es/web-large/DP-14204-168.jpg"
+  },
+  "205421": {
+    "title": "Fire screen (écran)",
+    "date": "ca. 1786",
+    "culture": "French, Paris",
+    "medium": "Carved, gilded and silvered beech; 18th-century silk brocade (not original to frame)",
+    "accession": "1971.206.16",
+    "license": "Public Domain",
+    "sourcePhoto": "https://images.metmuseum.org/CRDImages/es/web-large/DP113113.jpg"
+  },
+  "456288": {
+    "title": "Mashrabiyya Screen with Two Gazelles",
+    "date": "18th or 19th century",
+    "culture": "Egypt",
+    "medium": "Wood; turned",
+    "accession": "11.86.3a",
+    "license": "Public Domain",
+    "sourcePhoto": "https://images.metmuseum.org/CRDImages/is/web-large/DP243838.jpg"
   }
 };
