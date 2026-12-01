@@ -80,8 +80,8 @@
     "hashVersion": 2
   },
   "/apps/": {
-    "lastmod": "2026-11-27",
-    "hash": "69e3f2c88f325e36267a3b1b39707fbe6151f2ac5040df5d9f9644aaafeca4da",
+    "lastmod": "2026-12-01",
+    "hash": "047c63eec537ce74997f161b99c57b93b0aa2d4f0dfa8299078335063b626f31",
     "hashVersion": 2
   },
   "/apps/cutlist/": {
@@ -9819,6 +9819,16 @@
     "hash": "d8816b493a14ca508d35c2e2a4fe75f327ad05bde624d50d5df1a879c5186d38",
     "hashVersion": 2
   },
+  "/legal/ColoristBook/privacy/": {
+    "lastmod": "2026-12-01",
+    "hash": "83352af5a1eec506315fd84676b6a8ffc7817071ac94af46e4b126e0d89c1079",
+    "hashVersion": 2
+  },
+  "/legal/ColoristBook/support/": {
+    "lastmod": "2026-12-01",
+    "hash": "4232f052b2d98b58b53db3ff9b2ce0bde3d357c094f379afe39abcb4ca099fc7",
+    "hashVersion": 2
+  },
   "/legal/CounterFit/privacy/": {
     "lastmod": "2026-10-10",
     "hash": "6d1beb63468b41fc783bff116ef38df46593d09716f33db2a2908289db2cfac0",
@@ -9827,6 +9837,16 @@
   "/legal/CounterFit/support/": {
     "lastmod": "2026-10-10",
     "hash": "45a03836372ca4c051736fbe4d14508535e9dd045b1663a68ba55ca89932f1be",
+    "hashVersion": 2
+  },
+  "/legal/CrawlSpaceFit/privacy/": {
+    "lastmod": "2026-12-01",
+    "hash": "8050ac3ad507e5497c6a8689bfe820a64faf83024990f59f87bf2ff19f94aab0",
+    "hashVersion": 2
+  },
+  "/legal/CrawlSpaceFit/support/": {
+    "lastmod": "2026-12-01",
+    "hash": "d2303c0024339a16b1a8e61b9390cca22b40c4e1e185c53bde760fab8ded7b70",
     "hashVersion": 2
   },
   "/legal/CushionCut/privacy/": {
@@ -9889,6 +9909,16 @@
     "hash": "1373a99db8534e5e50f21b9caaa6e180dc3cd91f615d3bfd1281961a5f5720f5",
     "hashVersion": 2
   },
+  "/legal/FlockManager/privacy/": {
+    "lastmod": "2026-12-01",
+    "hash": "3dad43f9eb35dcca7ef4b6ea4cd0dba80519ba2d11dfdd63ac356958435aaac3",
+    "hashVersion": 2
+  },
+  "/legal/FlockManager/support/": {
+    "lastmod": "2026-12-01",
+    "hash": "b2f2fd4657a3c17a332ef1a4dd122fbed2c2f8ab4385e7bec76edcbe5e9f1985",
+    "hashVersion": 2
+  },
   "/legal/FloorQuote/privacy/": {
     "lastmod": "2026-09-16",
     "hash": "9aabf3a4896ff2e0a7327f5e8710fe55cb10ff4f722bff3a960f192e26f80194",
@@ -9897,6 +9927,16 @@
   "/legal/FloorQuote/support/": {
     "lastmod": "2026-09-16",
     "hash": "8b61226267690adf75f894e96a9d39cebd6226d4558f44d898ea42c492277fc2",
+    "hashVersion": 2
+  },
+  "/legal/FrenchDrainFit/privacy/": {
+    "lastmod": "2026-12-01",
+    "hash": "4898be2214105f4ca35a34795e05f1c1efd73aac27215dd3d0bde92cb11f2944",
+    "hashVersion": 2
+  },
+  "/legal/FrenchDrainFit/support/": {
+    "lastmod": "2026-12-01",
+    "hash": "b858d0cbdb08a6d46d77f5d26f6410d6078ff6b0f395070e0caf9227be676836",
     "hashVersion": 2
   },
   "/legal/GlassRailFit/privacy/": {
@@ -9929,6 +9969,16 @@
     "hash": "6552d5afa67a80f4e7b70c6a06e9e9987dc51a500eb0fddd38d1355f4df1c3a8",
     "hashVersion": 2
   },
+  "/legal/LessonLoop/privacy/": {
+    "lastmod": "2026-12-01",
+    "hash": "ad8cacd170f45325baa1622c6970b69269b3f5860b0c905b12a2e5e6abc0dc5a",
+    "hashVersion": 2
+  },
+  "/legal/LessonLoop/support/": {
+    "lastmod": "2026-12-01",
+    "hash": "06ca0bcd4c5063d578d9523e05b0658a6b93f41265f9d549b8954fb00754e7c8",
+    "hashVersion": 2
+  },
   "/legal/MoodLoop/privacy/": {
     "lastmod": "2026-08-02",
     "hash": "7060d2ee13134558ba0294d547fbc07788c30a33b09c3c98b9eda27966ab83a4",
@@ -9937,6 +9987,16 @@
   "/legal/MoodLoop/support/": {
     "lastmod": "2026-08-02",
     "hash": "adceebf24098bbc3621c1e84d9c83b9e00edbc233f180f507accf27b2fa5d793",
+    "hashVersion": 2
+  },
+  "/legal/PaverFit/privacy/": {
+    "lastmod": "2026-12-01",
+    "hash": "4d1bf9227452ae9181c5002f02168e8b1ade3d571cbeff2825baf39dac01fc76",
+    "hashVersion": 2
+  },
+  "/legal/PaverFit/support/": {
+    "lastmod": "2026-12-01",
+    "hash": "bb4f0a18b0a7bd532dd838389cb471c1e09e4135db157b66a6f819496ad4addf",
     "hashVersion": 2
   },
   "/legal/PoolPilot/privacy/": {
@@ -9979,6 +10039,16 @@
     "hash": "76e5ae1c434561d5063434c6894d15f1142741350d1aeb5a9a749c1f0e951628",
     "hashVersion": 2
   },
+  "/legal/RoastLab/privacy/": {
+    "lastmod": "2026-12-01",
+    "hash": "f0a6825c73e35cd34e5b0d8bfa13930cb547585f1c9c860597f482be6ed4db9e",
+    "hashVersion": 2
+  },
+  "/legal/RoastLab/support/": {
+    "lastmod": "2026-12-01",
+    "hash": "1200b492e70caf220292fc654b4ba7cb0f508731c225bfba6e13f6ac49c3b4c7",
+    "hashVersion": 2
+  },
   "/legal/ShelfPlanner/privacy/": {
     "lastmod": "2026-09-03",
     "hash": "f36be6663aa4f174a84be09f54f518a893d8b4f3c2589dbc8f510518d3888809",
@@ -10007,6 +10077,16 @@
   "/legal/Spring/support/": {
     "lastmod": "2026-08-17",
     "hash": "0c8e5eae8f488484d9b6e20ef15acdc252b0155ea4324a427846a995906ecf2b",
+    "hashVersion": 2
+  },
+  "/legal/StoneVeneerFit/privacy/": {
+    "lastmod": "2026-12-01",
+    "hash": "c2889eb5b307d5becd85ac96e32451b3453f655c4573f59287b989b17dfa0e4d",
+    "hashVersion": 2
+  },
+  "/legal/StoneVeneerFit/support/": {
+    "lastmod": "2026-12-01",
+    "hash": "e6680cd2b61525111e2185abddeeecef37a6f1d6b819bd4d4ace41f5d045b260",
     "hashVersion": 2
   },
   "/legal/Stringer/privacy/": {
@@ -10047,6 +10127,16 @@
   "/legal/Tinnitus/support/": {
     "lastmod": "2026-07-23",
     "hash": "ef0d93bf634f5d9b832ede80c991e6438f61dfa9858f13d9af2624901c5076eb",
+    "hashVersion": 2
+  },
+  "/legal/WatchBench/privacy/": {
+    "lastmod": "2026-12-01",
+    "hash": "46d0caf8fae7190c88067719b0250b251d8e16a27440440f1782122264688e6f",
+    "hashVersion": 2
+  },
+  "/legal/WatchBench/support/": {
+    "lastmod": "2026-12-01",
+    "hash": "49cf0a902d408ee2fc69c4694f86aa752553ebe086229c67f624aa4efe817dea",
     "hashVersion": 2
   },
   "/legal/WoodCheck/privacy/": {
