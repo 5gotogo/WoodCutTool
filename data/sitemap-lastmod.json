@@ -26,7 +26,7 @@
   },
   "/learn/": {
     "lastmod": "2026-11-30",
-    "hash": "d38ad2c147cc01de30b364b3b3413a47eee2764f39daaea5e40fe95d1b1af532",
+    "hash": "a6b6126543e6402d126fdb0b5d99a7710fa84dd8624cae736aba006ea335d6bf",
     "hashVersion": 2
   },
   "/troubleshooting/": {
@@ -51,17 +51,22 @@
   },
   "/timber-industry/": {
     "lastmod": "2026-11-30",
-    "hash": "e3c82cfe4ff7a36fcdb5f7f296d2f2867a7aa5df5ca83371b2d87432fd123d57",
+    "hash": "d886d3be7a724bac16ae66b713095dd3aa279ea0905dc3f6955384498b099334",
     "hashVersion": 2
   },
   "/wood-mechanics/": {
     "lastmod": "2026-11-30",
-    "hash": "8d18b14aa7f4c45a8212199acbd823e722a5f601cd2f0feb7e08369cbec3c244",
+    "hash": "5d26ed31e06f252cdc9964bfaffe5d4fc15e28b34b298008b5ee403d9e553352",
     "hashVersion": 2
   },
   "/wood-durability/": {
     "lastmod": "2026-11-30",
-    "hash": "c24f6358820cb46948b0e45ca87d01cc9b69b9629447b5ebb681251a682546df",
+    "hash": "19434626fd84e9d77a0dd95dc257a42d4234da71d82afaf2975153c36da5cb9a",
+    "hashVersion": 2
+  },
+  "/wood-anatomy/": {
+    "lastmod": "2026-11-30",
+    "hash": "a087dc691fcee5932d9f61640fd601e6cf9287a96a0e08a445e5c3a2706d5b5d",
     "hashVersion": 2
   },
   "/timber-dictionary/": {
@@ -11762,6 +11767,26 @@
   "/veneer-layout/prepare-a-balanced-press-stack/": {
     "lastmod": "2026-11-29",
     "hash": "9ffb65f31f1eac6e9174fd9111bea1546d08fdd0a3341aed0827f8b9624660dc",
+    "hashVersion": 2
+  },
+  "/wood-anatomy/growth-rings-earlywood-latewood/": {
+    "lastmod": "2026-11-30",
+    "hash": "1e729c38bf5a8e2ef8cb9ba9f7d91597cd04cad7e476867f6b12b2f0bb6dedad",
+    "hashVersion": 2
+  },
+  "/wood-anatomy/ring-porous-and-diffuse-porous-wood/": {
+    "lastmod": "2026-11-30",
+    "hash": "319bea352caf34af9cb2c47d4a8284df03033e4cad6072a9104b489e8359daa0",
+    "hashVersion": 2
+  },
+  "/wood-anatomy/sapwood-and-heartwood/": {
+    "lastmod": "2026-11-30",
+    "hash": "085027410a7a843bd8d748a2dfa6fa3cca80d38007f47e3470f04aea90f4e483",
+    "hashVersion": 2
+  },
+  "/wood-anatomy/wood-rays-and-ray-fleck/": {
+    "lastmod": "2026-11-30",
+    "hash": "8043327c62201615af9191251a49b905b87773f7c8c5ee89e39d3e4ccf7784ea",
     "hashVersion": 2
   },
   "/wood-database/": {

@@ -1,0 +1,118 @@
+.anatomy-cover {
+  background: #293d32;
+}
+
+.anatomy-cover figure {
+  min-width: 0;
+  margin: 0;
+}
+
+.anatomy-cover img {
+  display: block;
+  min-width: 0;
+  aspect-ratio: 4 / 3;
+}
+
+.anatomy-guides {
+  padding: clamp(1.8rem, 4vw, 3.25rem) 0;
+}
+
+.anatomy-guides > p {
+  max-width: 66ch;
+  margin: .65rem 0 1.2rem;
+  color: var(--timber-muted);
+  line-height: 1.6;
+}
+
+.anatomy-guides .timber-card-group {
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 1rem;
+}
+
+.timber-page a.anatomy-card {
+  padding: 0;
+  overflow: hidden;
+}
+
+.anatomy-card img {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+  background: var(--timber-mist);
+}
+
+.anatomy-card > div {
+  padding: 1.05rem;
+}
+
+.anatomy-guides p.anatomy-image-note {
+  margin: 1rem 0 0;
+  font-size: .9rem;
+}
+
+.anatomy-feature {
+  display: grid;
+  grid-template-columns: minmax(0, 1.06fr) minmax(0, 1fr);
+  align-items: center;
+  gap: clamp(1.3rem, 4vw, 3rem);
+  padding-bottom: 1.4rem;
+  border-bottom: 1px solid var(--timber-line);
+}
+
+.anatomy-feature .timber-article-header {
+  padding: 0;
+  border: 0;
+}
+
+.anatomy-feature figure {
+  margin: 0;
+  border: 1px solid var(--timber-line);
+  border-radius: .85rem;
+  overflow: hidden;
+  background: var(--timber-paper);
+}
+
+.anatomy-feature img {
+  display: block;
+  width: 100%;
+  height: auto;
+  background: var(--timber-mist);
+}
+
+.anatomy-feature figcaption {
+  padding: .8rem 1rem;
+  color: var(--timber-muted);
+  font-size: .94rem;
+  line-height: 1.55;
+}
+
+.anatomy-feature figcaption span {
+  display: block;
+  margin-top: .3rem;
+  font-size: .82rem;
+}
+
+@media (max-width: 920px) {
+  .anatomy-guides .timber-card-group {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 720px) {
+  .anatomy-cover img {
+    height: auto;
+    min-height: 0;
+  }
+
+  .anatomy-feature {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 520px) {
+  .anatomy-guides .timber-card-group {
+    grid-template-columns: 1fr;
+  }
+}

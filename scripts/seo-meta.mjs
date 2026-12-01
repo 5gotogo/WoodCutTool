@@ -21,8 +21,10 @@ function esc(value) {
  * @param {string} o.canonical - absolute URL
  * @param {string} [o.type]   - og:type, default "website" ("article" for blog/learn)
  * @param {string} [o.image]  - absolute image URL, default site OG image
+ * @param {number} [o.imageWidth]  - image width in pixels
+ * @param {number} [o.imageHeight] - image height in pixels
  */
-export function ogTags({ title, description, canonical, type = "website", image = DEFAULT_OG_IMAGE }) {
+export function ogTags({ title, description, canonical, type = "website", image = DEFAULT_OG_IMAGE, imageWidth = 1200, imageHeight = 630 }) {
   return [
     `<meta property="og:type" content="${esc(type)}">`,
     `<meta property="og:site_name" content="${esc(SITE_NAME)}">`,
@@ -30,8 +32,8 @@ export function ogTags({ title, description, canonical, type = "website", image 
     `<meta property="og:description" content="${esc(description)}">`,
     `<meta property="og:url" content="${esc(canonical)}">`,
     `<meta property="og:image" content="${esc(image)}">`,
-    `<meta property="og:image:width" content="1200">`,
-    `<meta property="og:image:height" content="630">`,
+    `<meta property="og:image:width" content="${imageWidth}">`,
+    `<meta property="og:image:height" content="${imageHeight}">`,
     `<meta name="twitter:card" content="summary_large_image">`,
     `<meta name="twitter:title" content="${esc(title)}">`,
     `<meta name="twitter:description" content="${esc(description)}">`,

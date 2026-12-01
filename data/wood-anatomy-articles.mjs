@@ -1,0 +1,73 @@
+export const sources = {
+  handbook: ["USDA Forest Products Laboratory · Wood Handbook, Chapter 3", "https://research.fs.usda.gov/download/treesearch/62242.pdf"],
+  identification: ["Virginia Cooperative Extension · Wood Identification for Species Native to Virginia", "https://www.vt.edu/content/pubs_ext_vt_edu/en/ANR/ANR-64/ANR-64.html"],
+  fpl: ["USDA Forest Products Laboratory · Wood Identification Public Service", "https://research.fs.usda.gov/fpl/identification"],
+};
+
+export const articles = [
+  {
+    slug: "growth-rings-earlywood-latewood",
+    image: "growth-rings",
+    title: "How to Read Wood Growth Rings",
+    summary: "Find the boundary of a growth ring and see how earlywood and latewood record changes in cell structure across a growing season.",
+    alt: "Pale and dark curved bands on the end grain of a pine-like wood block",
+    caption: "Follow one pale band into the darker band beyond it. In many pines this pair makes up one growth ring.",
+    sections: [
+      ["Start with the end grain", "The end grain is the surface across the trunk or board, roughly perpendicular to the wood fibers. Ring boundaries often look like arcs on this surface. The arcs are slices through successive layers of wood laid down as the stem grew. A board can show only a small part of those layers, especially when it comes from far from the pith."],
+      ["Trace earlywood into latewood", "Earlywood forms first within a growth increment and lies nearer the pith than the latewood in that same increment. In many conifers the earlywood has larger cell cavities and thinner walls. Later cells tend to have smaller cavities and thicker walls. This can leave a broad pale band followed by a darker band, with a sharp jump back to pale earlywood at the next boundary. Some woods make the transition gradually."],
+      ["Count complete increments", "In many temperate trees one growing season makes one increment. Short interruptions to growth can produce extra-looking boundaries, and locally missing or very faint rings can make a count ambiguous. A board end may also omit the pith, outer rings or both. A count across that surface describes the visible sample and is only a partial record of the tree."],
+    ],
+    example: ["Trace a ring across a scrap", "Pick a pine offcut with a clean end. Start on the concave side of the arcs, nearer the pith, then move across them toward the bark side. Follow a dark-to-pale boundary sideways through the sample. This helps you distinguish a continuous boundary from a local color streak."],
+    refs: ["handbook", "identification"],
+    next: ["/wood-movement/", "See how ring orientation affects movement"],
+  },
+  {
+    slug: "ring-porous-and-diffuse-porous-wood",
+    image: "wood-pores",
+    title: "What Wood Pores Reveal",
+    summary: "Compare ring-porous, diffuse-porous and intermediate patterns, and learn which part of the end grain to inspect with a hand lens.",
+    alt: "Two end-grain blocks with rows of large openings on the left and finer, evenly spread openings on the right",
+    caption: "The sample on the left illustrates ring porosity, with rows of large openings. The sample on the right illustrates diffuse porosity, with finer openings distributed across the ring.",
+    sections: [
+      ["A pore is the opening of a vessel", "A pore is what a vessel looks like when you see its opening in cross section. Vessels carry water along the stem in most hardwoods. Typical softwoods conduct water through narrower cells called tracheids. A resin canal in a pine can look like an opening under a lens, so a hole by itself gives limited evidence."],
+      ["Compare the pores across one ring", "In ring-porous wood such as northern red oak, a band of large earlywood vessels is followed by much smaller latewood vessels. In diffuse-porous wood such as maple, vessel size is more similar through the ring or changes gradually. Semi-ring-porous wood, such as black walnut, falls between these patterns. Look at more than one ring so a single damaged or unusually narrow band has less influence."],
+      ["Record the pattern before naming the wood", "On a clean transverse surface, note where the largest pores sit, how they are grouped and whether you can see rays crossing the rings. Compare that set of observations with a known specimen or an identification key. The same pore category can include many woods, and formal identification may require features visible only under a microscope."],
+    ],
+    example: ["Compare two samples with known labels", "Place a known red oak scrap and a known maple scrap next to each other with the ends facing up. Find the largest openings in each sample. In the oak, check whether large pores repeat in bands. In the maple, look for smaller pores distributed through the ring. Compare both under the same light and magnification."],
+    refs: ["handbook", "identification", "fpl"],
+    next: ["/wood/", "Compare wood species in the species library"],
+  },
+  {
+    slug: "wood-rays-and-ray-fleck",
+    image: "wood-rays",
+    title: "Why Quartersawn Oak Shows Ray Fleck",
+    summary: "Follow rays from the end grain onto the board face and see why the same log can produce boards with visibly different figures.",
+    alt: "Radial face of European oak with broad lighter patches crossing the lengthwise grain",
+    caption: "On this radial face of European oak, broad lighter patches cross the fine, lengthwise grain. These patches are exposed ray tissue.",
+    imageCredit: ["Beentree · European oak radial section", "https://commons.wikimedia.org/wiki/File:Quercus_robur_wood_ray_section_1_beentree.jpg"],
+    sections: [
+      ["Find rays crossing the rings", "Rays are groups of cells oriented radially. In a living tree they help move materials sideways and store substances. On the end grain of an oak board, conspicuous rays can resemble fine lines pointing toward the pith and crossing the curved ring boundaries. Look for those radial lines alongside the lengthwise pore pattern."],
+      ["Follow the ray into the board face", "A radial face runs lengthwise through the tree in the pith-to-bark direction. A cut near that plane can expose a broad patch of ray tissue, which appears as fleck in oak. A tangential face cuts across the rays and tends to expose narrower traces. The exact look depends on how closely the face follows the ray plane and on the size of the rays."],
+      ["Use the end and face together", "On a quartersawn board, growth rings typically meet the broad face at a steep angle. This orientation can also give straighter-looking lengthwise grain. Two boards sold under the same sawing description may show different amounts of fleck. If the appearance matters, look at the actual show face and check it under the light the piece will receive."],
+    ],
+    example: ["Match a pair of cabinet door stiles", "Set two oak blanks face up with the planned top ends aligned. Tilt them together under side light and compare where the flecks sit. Swap or rotate a blank before marking the final face if you want the two doors to read consistently from across the room."],
+    refs: ["handbook", "identification"],
+    next: ["/timber-industry/growth-rings-and-sawing-patterns/", "Compare common sawing patterns"],
+  },
+  {
+    slug: "sapwood-and-heartwood",
+    image: "sapwood-heartwood",
+    title: "Sapwood and Heartwood on the Same Board",
+    summary: "Read the color transition in a walnut-like board and learn why the tree’s outer and inner wood can look different on the finished piece.",
+    alt: "Dark walnut-like board with a continuous pale strip along one edge",
+    caption: "In some woods the pale outer zone contrasts strongly with the darker inner wood. The transition can run through a single board.",
+    sections: [
+      ["Locate the outer and inner wood", "Sapwood lies toward the outside of the stem, just inside the cambium. It includes living storage cells and serves in water transport. As older sapwood transitions to heartwood, its remaining living cells die and that region stops participating in the tree’s water transport. A board can cross the transition where the saw passes through both zones."],
+      ["Read color as one clue", "Heartwood can contain accumulated compounds called extractives. These can contribute to a darker or otherwise distinctive color, as in black walnut. Other woods show a weak color difference or a boundary that is hard to see. A stain, finish or storage mark can also change what a surface looks like. Read the color alongside the ring orientation and any known information about the stock."],
+      ["Check the properties the project needs", "Heartwood extractives can influence natural decay resistance, and the effect varies by species. Color alone does not establish resistance or suitability for outdoor exposure. For indoor work, compare faces under the intended lighting and test the intended finish on a scrap that includes both zones."],
+    ],
+    example: ["Plan the walnut strip before cutting", "Lay the parts out on the board and mark where the pale edge crosses the finished dimensions. If you want a continuous pale stripe across drawer fronts, align and label them before separating the blanks. For a uniform dark face, compare usable width on both ends of each blank before ordering the next board."],
+    refs: ["handbook", "identification"],
+    next: ["/wood-durability/natural-durability-heartwood-and-sapwood/", "See what heartwood means for decay resistance"],
+  },
+];
