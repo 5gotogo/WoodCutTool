@@ -1,11 +1,13 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
-  <url><loc>https://woodcuttool.com/learn/</loc><lastmod>2026-11-30</lastmod><changefreq>weekly</changefreq><priority>0.93</priority></url>
-  <url><loc>https://woodcuttool.com/timber-industry/</loc><lastmod>2026-11-30</lastmod><changefreq>weekly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://woodcuttool.com/learn/</loc><lastmod>2026-12-01</lastmod><changefreq>weekly</changefreq><priority>0.93</priority></url>
+  <url><loc>https://woodcuttool.com/timber-industry/</loc><lastmod>2026-12-01</lastmod><changefreq>weekly</changefreq><priority>0.9</priority></url>
   <url><loc>https://woodcuttool.com/wood-mechanics/</loc><lastmod>2026-11-30</lastmod><changefreq>weekly</changefreq><priority>0.9</priority></url>
-  <url><loc>https://woodcuttool.com/wood-durability/</loc><lastmod>2026-11-30</lastmod><changefreq>weekly</changefreq><priority>0.9</priority></url>
-  <url><loc>https://woodcuttool.com/wood-anatomy/</loc><lastmod>2026-11-30</lastmod><changefreq>weekly</changefreq><priority>0.9</priority>
+  <url><loc>https://woodcuttool.com/wood-durability/</loc><lastmod>2026-12-01</lastmod><changefreq>weekly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://woodcuttool.com/wood-anatomy/</loc><lastmod>2026-12-01</lastmod><changefreq>weekly</changefreq><priority>0.9</priority>
     <image:image><image:loc>https://woodcuttool.com/assets/images/wood-anatomy/cover-960.webp</image:loc></image:image></url>
+  <url><loc>https://woodcuttool.com/wood-drying/</loc><lastmod>2026-12-01</lastmod><changefreq>weekly</changefreq><priority>0.9</priority>
+    <image:image><image:loc>https://woodcuttool.com/assets/images/wood-drying/cover-960.webp</image:loc></image:image></url>
   <url><loc>https://woodcuttool.com/guides/how-to-cut-plywood-efficiently/</loc><lastmod>2026-07-23</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
   <url><loc>https://woodcuttool.com/learn/actual-lumber-size-vs-nominal-size/</loc><lastmod>2026-09-08</lastmod><changefreq>monthly</changefreq><priority>0.82</priority>
     <image:image><image:loc>https://woodcuttool.com/assets/images/woodworking/wood-12-site-measurement.webp</image:loc></image:image>
@@ -501,6 +503,14 @@
     <image:image><image:loc>https://woodcuttool.com/assets/images/wood-anatomy/sapwood-heartwood-960.webp</image:loc></image:image></url>
   <url><loc>https://woodcuttool.com/wood-anatomy/wood-rays-and-ray-fleck/</loc><lastmod>2026-11-30</lastmod><changefreq>monthly</changefreq><priority>0.7</priority>
     <image:image><image:loc>https://woodcuttool.com/assets/images/wood-anatomy/wood-rays-960.webp</image:loc></image:image></url>
+  <url><loc>https://woodcuttool.com/wood-drying/acclimating-lumber-before-milling/</loc><lastmod>2026-12-01</lastmod><changefreq>monthly</changefreq><priority>0.7</priority>
+    <image:image><image:loc>https://woodcuttool.com/assets/images/wood-drying/shop-conditioning-960.webp</image:loc></image:image></url>
+  <url><loc>https://woodcuttool.com/wood-drying/how-to-stack-lumber-for-air-drying/</loc><lastmod>2026-12-01</lastmod><changefreq>monthly</changefreq><priority>0.7</priority>
+    <image:image><image:loc>https://woodcuttool.com/assets/images/wood-drying/stickers-960.webp</image:loc></image:image></url>
+  <url><loc>https://woodcuttool.com/wood-drying/reading-drying-checks/</loc><lastmod>2026-12-01</lastmod><changefreq>monthly</changefreq><priority>0.7</priority>
+    <image:image><image:loc>https://woodcuttool.com/assets/images/wood-drying/drying-checks-960.webp</image:loc></image:image></url>
+  <url><loc>https://woodcuttool.com/wood-drying/why-wood-dries-from-the-outside-in/</loc><lastmod>2026-12-01</lastmod><changefreq>monthly</changefreq><priority>0.7</priority>
+    <image:image><image:loc>https://woodcuttool.com/assets/images/wood-drying/moisture-gradient-960.webp</image:loc></image:image></url>
   <url><loc>https://woodcuttool.com/wood-durability/above-ground-and-ground-contact/</loc><lastmod>2026-11-30</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
   <url><loc>https://woodcuttool.com/wood-durability/brown-white-and-soft-rot/</loc><lastmod>2026-11-30</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
   <url><loc>https://woodcuttool.com/wood-durability/drainage-gaps-and-drying/</loc><lastmod>2026-11-30</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>

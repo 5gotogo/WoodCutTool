@@ -4,6 +4,7 @@ import { articles, chapters, sources } from "../data/timber-industry-articles.mj
 import * as mechanics from "../data/wood-mechanics-articles.mjs";
 import * as durability from "../data/wood-durability-articles.mjs";
 import * as anatomy from "../data/wood-anatomy-articles.mjs";
+import * as drying from "../data/wood-drying-articles.mjs";
 import { categories } from "../data/timber-dictionary.mjs";
 import { SITE, breadcrumbJsonLd, ogTags } from "./seo-meta.mjs";
 
@@ -15,7 +16,9 @@ const durabilityRoute = "/wood-durability/";
 const durabilityName = "Wood Durability";
 const anatomyRoute = "/wood-anatomy/";
 const anatomyName = "Wood Anatomy";
-const anatomyStyles = "/assets/wood-anatomy.css";
+const dryingRoute = "/wood-drying/";
+const dryingName = "Wood Drying";
+const illustratedStyles = "/assets/wood-anatomy.css";
 const dictionary = "/timber-dictionary/";
 const industryName = "Timber Industry Guide";
 const dictionaryName = "Timber Industry Dictionary";
@@ -116,27 +119,26 @@ function chapterContent(chapters, articles, base, label) {
     </section>`).join("\n    ")}`;
 }
 
-const anatomyImageRoot = "/assets/images/wood-anatomy/";
-const anatomyImageSizes = "(max-width: 720px) 94vw, (max-width: 1255px) 45vw, 560px";
-const anatomyCardSizes = "(max-width: 520px) 94vw, (max-width: 920px) 46vw, (max-width: 1255px) 23vw, 285px";
+const featureImageSizes = "(max-width: 720px) 94vw, (max-width: 1255px) 45vw, 560px";
+const cardImageSizes = "(max-width: 520px) 94vw, (max-width: 920px) 46vw, (max-width: 1255px) 23vw, 285px";
 
-function anatomyImage(name, alt, sizes, primary = false) {
-  const image = anatomyImageRoot + name;
+function illustratedImage(base, name, alt, sizes, primary = false) {
+  const image = "/assets/images" + base + name;
   return `<img src="${image}-960.webp" srcset="${image}-480.webp 480w, ${image}-960.webp 960w" sizes="${sizes}" width="960" height="720" alt="${escape(alt)}" ${primary ? 'fetchpriority="high"' : 'loading="lazy"'} decoding="async">`;
 }
 
-function anatomySocialImage(name) {
-  return { image: SITE + anatomyImageRoot + name + "-960.webp", imageWidth: 960, imageHeight: 720 };
+function illustratedSocialImage(base, name) {
+  return { image: SITE + "/assets/images" + base + name + "-960.webp", imageWidth: 960, imageHeight: 720 };
 }
 
-function anatomyCard(article) {
-  return `<a class="timber-card anatomy-card" href="${anatomyRoute + article.slug}/">
-        ${anatomyImage(article.image, "", anatomyCardSizes)}
+function illustratedCard(article, base) {
+  return `<a class="timber-card anatomy-card" href="${base + article.slug}/">
+        ${illustratedImage(base, article.image, "", cardImageSizes)}
         <div><h3>${escape(article.title)}</h3><p>${escape(article.summary)}</p></div>
       </a>`;
 }
 
-function anatomyCredit(article) {
+function illustrationCredit(article) {
   return article.imageCredit
     ? `${link(article.imageCredit[1], article.imageCredit[0])} · ${link("https://creativecommons.org/licenses/by-sa/4.0/", "CC BY-SA 4.0")} · resized.`
     : "AI-generated illustration.";
@@ -165,14 +167,15 @@ const industryContent = `<header class="timber-hero timber-hero-photo">
         ${articleCard({ slug: "wood-mechanics", title: mechanicsName, summary: "Explore bending, grain direction, fasteners and the forces that move a cabinet." }, "/")}
         ${articleCard({ slug: "wood-durability", title: durabilityName, summary: "See how outdoor exposure, material selection and drying details affect the life of wood." }, "/")}
         ${articleCard({ slug: "wood-anatomy", title: anatomyName, summary: "Read the rings, pores, rays and color changes that show how a board grew." }, "/")}
+        ${articleCard({ slug: "wood-drying", title: dryingName, summary: "Follow moisture through a board, from the air-drying stack to final milling." }, "/")}
       </div>
     </section>`;
 
-function articleContent(article, { base, topics, collection, references }) {
+function articleContent(article, { base, title, topics, collection, references }) {
   const chapter = topics?.find(({ id }) => id === article.chapter);
   const related = collection.filter((item) => item.chapter === article.chapter && item.slug !== article.slug);
   const [exampleTitle, example] = article.example;
-  const topic = chapter ? [base + "#" + chapter.id, chapter.title] : [base, anatomyName];
+  const topic = chapter ? [base + "#" + chapter.id, chapter.title] : [base, title];
   const header = `<header class="timber-article-header">
       <a class="timber-topic" href="${topic[0]}">${escape(topic[1])}</a>
       <h1>${escape(article.title)}</h1>
@@ -182,8 +185,8 @@ function articleContent(article, { base, topics, collection, references }) {
   const intro = article.image ? `<div class="anatomy-feature">
       ${header}
       <figure>
-        ${anatomyImage(article.image, article.alt, anatomyImageSizes, true)}
-        <figcaption>${escape(article.caption)} <span>${anatomyCredit(article)}</span></figcaption>
+        ${illustratedImage(base, article.image, article.alt, featureImageSizes, true)}
+        <figcaption>${escape(article.caption)} <span>${illustrationCredit(article)}</span></figcaption>
       </figure>
     </div>` : header;
   return `${intro}
@@ -208,7 +211,7 @@ function articleContent(article, { base, topics, collection, references }) {
     </div>
     <section class="timber-next" aria-labelledby="related-guides">
       <h2 id="related-guides">More in ${escape(topic[1].toLowerCase())}</h2>
-      <div class="timber-card-group">${related.map((item) => item.image ? anatomyCard(item) : articleCard(item, base)).join("")}</div>
+      <div class="timber-card-group">${related.map((item) => item.image ? illustratedCard(item, base) : articleCard(item, base)).join("")}</div>
     </section>`;
 }
 
@@ -337,6 +340,7 @@ const durabilityContent = `<header class="timber-hero durability-hero">
         ${articleCard({ slug: "timber-industry", title: industryName, summary: "Follow lumber through the mill and learn to read the marks on treated wood and panels." }, "/")}
         ${articleCard({ slug: "wood-mechanics", title: mechanicsName, summary: "Explore how wood, panels and joints carry load and change shape." }, "/")}
         ${articleCard({ slug: "wood-anatomy", title: anatomyName, summary: "See what the rings, pores, rays and color bands on a board can tell you." }, "/")}
+        ${articleCard({ slug: "wood-drying", title: dryingName, summary: "See how rough lumber loses moisture and why its surface can dry ahead of its core." }, "/")}
       </div>
     </section>`;
 
@@ -347,15 +351,15 @@ const anatomyContent = `<header class="timber-hero timber-hero-photo anatomy-cov
         <p>Pick up a scrap of solid wood and look at the end. The rings, tiny openings and fine lines help explain how the tree grew and why the face looks the way it does.</p>
         <div class="timber-actions"><a class="timber-button" href="#anatomy-guides">Browse the illustrated guides</a></div>
       </div>
-      <figure>${anatomyImage("cover", "Wood samples showing curved growth rings, oak-like grain and a pale edge on a dark board, beside a hand lens", anatomyImageSizes, true)}</figure>
+      <figure>${illustratedImage(anatomyRoute, "cover", "Wood samples showing curved growth rings, oak-like grain and a pale edge on a dark board, beside a hand lens", featureImageSizes, true)}</figure>
     </header>
     <section id="anatomy-guides" class="anatomy-guides" aria-labelledby="anatomy-guides-title">
       <h2 id="anatomy-guides-title">What to look for on a board</h2>
       <p>Start with a clean end grain surface in good light. Compare the end and the broad face to see how the same wood looks from different angles.</p>
       <div class="timber-card-group">
-        ${anatomy.articles.map(anatomyCard).join("\n        ")}
+        ${anatomy.articles.map((article) => illustratedCard(article, anatomyRoute)).join("\n        ")}
       </div>
-      <p class="anatomy-image-note">The cover and selected guide images are AI-generated illustrations. ${anatomy.articles.filter(({ imageCredit }) => imageCredit).map(anatomyCredit).join(" ")}</p>
+      <p class="anatomy-image-note">The cover and selected guide images are AI-generated illustrations. ${anatomy.articles.filter(({ imageCredit }) => imageCredit).map(illustrationCredit).join(" ")}</p>
     </section>
     <section class="timber-chapter" aria-labelledby="anatomy-related">
       <h2 id="anatomy-related">More wood science</h2>
@@ -363,6 +367,33 @@ const anatomyContent = `<header class="timber-hero timber-hero-photo anatomy-cov
         ${articleCard({ slug: "timber-industry", title: industryName, summary: "Follow a log from the mill to the lumber rack." }, "/")}
         ${articleCard({ slug: "wood-mechanics", title: mechanicsName, summary: "See how grain direction and wood structure affect bending and joints." }, "/")}
         ${articleCard({ slug: "wood-durability", title: durabilityName, summary: "Learn how moisture and exposure affect wood in service." }, "/")}
+        ${articleCard({ slug: "wood-drying", title: dryingName, summary: "Follow water as it leaves freshly sawn wood and changes the shape of a board." }, "/")}
+      </div>
+    </section>`;
+
+const dryingDescription = "Four illustrated guides to drying lumber. Follow moisture through a board, stack lumber for airflow, read drying checks and test stock before milling.";
+const dryingContent = `<header class="timber-hero timber-hero-photo anatomy-cover">
+      <div class="timber-hero-copy">
+        <h1>${dryingName}</h1>
+        <p>A board can feel dry while its core is still losing water. Follow rough lumber from the drying stack to the workbench and learn what to check before milling.</p>
+        <div class="timber-actions"><a class="timber-button" href="#drying-guides">Browse the illustrated guides</a></div>
+      </div>
+      <figure>${illustratedImage(dryingRoute, "cover", "Rough hardwood boards separated by aligned spacing sticks on a raised base in a roofed, open-sided shed", featureImageSizes, true)}</figure>
+    </header>
+    <section id="drying-guides" class="anatomy-guides" aria-labelledby="drying-guides-title">
+      <h2 id="drying-guides-title">From green board to workable stock</h2>
+      <p>Start inside a drying board, then look at how the stack is built. Use the last two guides to inspect cracks and decide which blanks are ready for final sizing.</p>
+      <div class="timber-card-group">
+        ${drying.articles.map((article) => illustratedCard(article, dryingRoute)).join("\n        ")}
+      </div>
+      <p class="anatomy-image-note">The cover and guide images are AI-generated illustrations.</p>
+    </section>
+    <section class="timber-chapter" aria-labelledby="drying-related">
+      <h2 id="drying-related">Keep following the board</h2>
+      <div class="timber-card-group">
+        ${articleCard({ slug: "timber-industry/moisture-from-kiln-to-room", title: "Moisture From Kiln to Room", summary: "Read a kiln-dried label and follow what happens during delivery and storage." }, "/")}
+        ${articleCard({ slug: "wood-anatomy", title: anatomyName, summary: "Look at the rings, pores and rays visible in a board's end grain." }, "/")}
+        ${articleCard({ slug: "wood-movement", title: "Wood Movement Planner", summary: "Estimate how a solid wood part changes width as its moisture content changes in service." }, "/")}
       </div>
     </section>`;
 
@@ -402,26 +433,35 @@ await page({
 });
 await page({
   route: anatomyRoute, title: anatomyName, description: anatomyDescription, content: anatomyContent, mode: "anatomy",
-  styles: anatomyStyles, image: anatomySocialImage("cover"), parent: ["Learn", "/learn/"],
+  styles: illustratedStyles, image: illustratedSocialImage(anatomyRoute, "cover"), parent: ["Learn", "/learn/"],
   schema: {
-    "@type": "CollectionPage", name: anatomyName, description: anatomyDescription, image: anatomySocialImage("cover").image,
+    "@type": "CollectionPage", name: anatomyName, description: anatomyDescription, image: illustratedSocialImage(anatomyRoute, "cover").image,
     hasPart: anatomy.articles.map(({ slug, title }) => ({ "@type": "WebPage", name: title, url: SITE + anatomyRoute + slug + "/" })),
   },
 });
-for (const { base, title, collection, topics, references } of [
+await page({
+  route: dryingRoute, title: dryingName, description: dryingDescription, content: dryingContent, mode: "hub",
+  styles: illustratedStyles, image: illustratedSocialImage(dryingRoute, "cover"), parent: ["Learn", "/learn/"],
+  schema: {
+    "@type": "CollectionPage", name: dryingName, description: dryingDescription, image: illustratedSocialImage(dryingRoute, "cover").image,
+    hasPart: drying.articles.map(({ slug, title }) => ({ "@type": "WebPage", name: title, url: SITE + dryingRoute + slug + "/" })),
+  },
+});
+for (const { base, title, collection, topics, references, published = date } of [
   { base: industry, title: industryName, collection: articles, topics: chapters, references: sources },
   { base: mechanicsRoute, title: mechanicsName, collection: mechanics.articles, topics: mechanics.chapters, references: mechanics.sources },
   { base: durabilityRoute, title: durabilityName, collection: durability.articles, topics: durability.chapters, references: durability.sources },
   { base: anatomyRoute, title: anatomyName, collection: anatomy.articles, references: anatomy.sources },
+  { base: dryingRoute, title: dryingName, collection: drying.articles, references: drying.sources, published: drying.published },
 ]) {
   for (const article of collection) {
-    const image = article.image ? anatomySocialImage(article.image) : undefined;
+    const image = article.image ? illustratedSocialImage(base, article.image) : undefined;
     await page({
       route: base + article.slug + "/", title: article.title, description: article.summary,
-      content: articleContent(article, { base, collection, topics, references }), mode: "guide", parent: [title, base],
-      styles: image ? anatomyStyles : "", image,
+      content: articleContent(article, { base, title, collection, topics, references }), mode: "guide", parent: [title, base],
+      styles: image ? illustratedStyles : "", image,
       schema: {
-        "@type": "Article", headline: article.title, description: article.summary, datePublished: date, dateModified: date,
+        "@type": "Article", headline: article.title, description: article.summary, datePublished: published, dateModified: published,
         author: { "@type": "Organization", name: "WoodCutTool editorial team", url: SITE + "/about/" },
         citation: article.refs.map((key) => references[key][1]),
         ...(image ? { image: image.image } : {}),
@@ -429,4 +469,4 @@ for (const { base, title, collection, topics, references } of [
     });
   }
 }
-console.log(`Built ${articles.length} timber industry guides, ${mechanics.articles.length} wood mechanics guides, ${durability.articles.length} wood durability guides, ${anatomy.articles.length} wood anatomy guides, and a dictionary of ${terms.size} terms.`);
+console.log(`Built ${articles.length} timber industry guides, ${mechanics.articles.length} wood mechanics guides, ${durability.articles.length} wood durability guides, ${anatomy.articles.length} wood anatomy guides, ${drying.articles.length} wood drying guides, and a dictionary of ${terms.size} terms.`);
