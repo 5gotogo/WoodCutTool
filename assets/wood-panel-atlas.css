@@ -1,0 +1,310 @@
+.panel-atlas-cover {
+  background: #293b32;
+}
+
+.panel-atlas-cover figure,
+.panel-atlas-chapter-photo {
+  margin: 0;
+  min-width: 0;
+}
+
+.panel-atlas-cover img,
+.panel-atlas-chapter-photo img {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+}
+
+.panel-atlas-cover figure {
+  position: relative;
+  min-height: 350px;
+}
+
+.panel-atlas-cover img {
+  position: absolute;
+  inset: 0;
+  height: 100%;
+}
+
+.panel-atlas-search {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  gap: .5rem .75rem;
+  max-width: 38rem;
+  margin: 0 0 1.25rem;
+}
+
+.panel-atlas-search label,
+.panel-atlas-search p {
+  grid-column: 1 / -1;
+}
+
+.panel-atlas-search label {
+  font-weight: 700;
+}
+
+.panel-atlas-search input,
+.panel-atlas-search button {
+  box-sizing: border-box;
+  min-width: 0;
+  min-height: 44px;
+  border: 1px solid #7d8b80;
+  border-radius: .5rem;
+  padding: .5rem .75rem;
+  background: var(--timber-paper);
+  color: var(--timber-ink);
+  font: inherit;
+}
+
+.panel-atlas-search button {
+  background: #e8ede6;
+  cursor: pointer;
+}
+
+.panel-atlas-search :focus-visible {
+  outline: 2px solid #2e5942;
+  outline-offset: 2px;
+}
+
+.timber-page .panel-atlas-search p,
+.timber-page .panel-atlas-credit {
+  margin: .15rem 0 0;
+  color: var(--timber-muted);
+  font-size: .9rem;
+}
+
+.panel-atlas-search-wrap {
+  margin-top: 1.75rem;
+}
+
+.panel-atlas-chapter {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 2.15fr);
+  gap: clamp(1rem, 3vw, 2rem);
+  align-items: start;
+  padding: 1.7rem 0;
+  border-top: 1px solid var(--timber-line);
+  scroll-margin-top: 5rem;
+}
+
+.panel-atlas-chapter-photo {
+  margin-top: 1rem;
+}
+
+.panel-atlas-chapter-photo img {
+  border-radius: .75rem;
+}
+
+.panel-atlas-chapter .timber-card-group {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+.panel-atlas-chapter .timber-card {
+  min-width: 0;
+}
+
+.panel-atlas-feature {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1.05fr);
+  gap: clamp(1.2rem, 4vw, 3rem);
+  align-items: center;
+  padding-bottom: 1.4rem;
+  border-bottom: 1px solid var(--timber-line);
+}
+
+.panel-atlas-feature .timber-article-header {
+  padding: 0;
+  border: 0;
+}
+
+.panel-atlas-figure {
+  min-width: 0;
+  margin: 0;
+  padding: clamp(1rem, 3vw, 1.5rem);
+  border: 1px solid #d5c7af;
+  border-radius: .9rem;
+  background: #f7efe0;
+  color: #3f3528;
+}
+
+.panel-atlas-figure figcaption {
+  margin-top: 1rem;
+  border-top: 1px solid #d5c7af;
+  padding-top: .75rem;
+  font-size: .9rem;
+  line-height: 1.5;
+}
+
+.timber-page .panel-atlas-samples {
+  display: grid;
+  gap: .9rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.panel-atlas-sample {
+  min-width: 0;
+  padding: .85rem;
+  border-radius: .55rem;
+  background: #fffaf0;
+}
+
+.timber-page .panel-atlas-sample p {
+  margin: .3rem 0 0;
+  font-size: .88rem;
+  line-height: 1.5;
+}
+
+.panel-atlas-cross-section {
+  position: relative;
+  margin-top: .6rem;
+}
+
+.panel-atlas-measure {
+  padding-right: 1.55rem;
+}
+
+.panel-atlas-measure::after {
+  position: absolute;
+  inset: 0 0 0 auto;
+  width: 1rem;
+  border-block: 1px solid #68513a;
+  background: linear-gradient(#68513a, #68513a) center / 1px 100% no-repeat;
+  content: "";
+}
+
+.panel-atlas-layers {
+  display: flex;
+  min-height: 3.5rem;
+  flex-direction: column;
+  overflow: hidden;
+  border: 1px solid #9d795a;
+  border-radius: .13rem;
+  box-shadow: 0 3px 0 #ddcbb1;
+}
+
+.panel-atlas-layer {
+  min-height: .42rem;
+  flex: 1;
+  background: #bb8754;
+}
+
+.panel-atlas-layer + .panel-atlas-layer {
+  border-top: 1px solid #78563a;
+}
+
+.panel-atlas-layer.ply-long {
+  background: repeating-linear-gradient(1deg, #dbb47d 0 4px, #c19966 5px, #e5c291 6px 9px);
+}
+
+.panel-atlas-layer.ply-cross {
+  background: repeating-linear-gradient(95deg, #b27b48 0 6px, #d6ae74 7px 12px);
+}
+
+.panel-atlas-layer.strands-long,
+.panel-atlas-layer.strands-cross {
+  background-color: #bc8e59;
+  background-image:
+    repeating-linear-gradient(var(--strand-edge), transparent 0 24px, #805425 25px, transparent 27px 35px),
+    repeating-linear-gradient(var(--strand-axis), #bd8b58 0 7px, #e1bd8b 8px 14px, #a9723d 15px 19px);
+}
+
+.panel-atlas-layer.strands-long { --strand-axis: 8deg; --strand-edge: 103deg; }
+.panel-atlas-layer.strands-cross { --strand-axis: 98deg; --strand-edge: 13deg; }
+
+.panel-atlas-layer.fiber {
+  flex: 7;
+  background: repeating-linear-gradient(172deg, #bd945f 0 2px, #c09a68 2px 3px);
+}
+
+.panel-atlas-layer.fiber-face {
+  background: #9e7049;
+}
+
+.panel-atlas-layer.particles {
+  flex: 6;
+  background:
+    radial-gradient(ellipse at 7px 4px, #e3b87b 0 2px, transparent 3px) 0 0 / 13px 8px,
+    radial-gradient(ellipse at 4px 5px, #815331 0 2px, transparent 3px) 1px 3px / 11px 9px,
+    #b98250;
+}
+
+.panel-atlas-layer.fine-particles {
+  background: radial-gradient(ellipse, #a47345 0 1px, transparent 1.5px) 0 0 / 4px 3px #d2a66d;
+}
+
+.panel-atlas-layer.hardboard { background: #81533a; }
+
+.panel-atlas-layer.screen {
+  background:
+    repeating-linear-gradient(30deg, #684431 0 1px, transparent 1px 4px),
+    repeating-linear-gradient(120deg, #a37455 0 1px, #81543b 1px 4px);
+}
+
+.panel-atlas-layer.wood-face {
+  background: repeating-linear-gradient(2deg, #a16940 0 3px, #d89b62 4px 6px);
+}
+
+.panel-atlas-layer.decor { background: #546d52; }
+.panel-atlas-layer.kraft { background: #593c2b; }
+.panel-atlas-layer.overlay { background: #694838; }
+.panel-atlas-layer.bond { min-height: .16rem; flex: 0; background: #e0b373; }
+
+.panel-atlas-fields {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: .6rem;
+  margin: 0;
+}
+
+.panel-atlas-samples + .panel-atlas-fields {
+  margin-top: .9rem;
+}
+
+.panel-atlas-fields div {
+  padding: .7rem .75rem;
+  border-radius: .5rem;
+  background: #fffaf0;
+}
+
+.panel-atlas-fields dt {
+  margin-bottom: .15rem;
+  font-size: .8rem;
+}
+
+.panel-atlas-fields dd {
+  margin: 0;
+  font-weight: 700;
+}
+
+@media (max-width: 750px) {
+  .panel-atlas-feature,
+  .panel-atlas-chapter {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .panel-atlas-chapter-photo {
+    max-width: 26rem;
+  }
+}
+
+@media (max-width: 720px) {
+  .panel-atlas-cover figure {
+    min-height: 0;
+  }
+
+  .panel-atlas-cover img {
+    position: static;
+    min-height: 0;
+    height: auto;
+  }
+}
+
+@media (max-width: 480px) {
+  .panel-atlas-chapter .timber-card-group {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}

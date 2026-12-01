@@ -132,7 +132,7 @@ function sitemapMeta(route) {
     return { changefreq: "weekly", priority: "0.92" };
   }
 
-  if (["/glossary/", "/timber-industry/", "/wood-mechanics/", "/wood-durability/", "/wood-anatomy/", "/wood-drying/", "/timber-dictionary/"].includes(route)) {
+  if (["/glossary/", "/timber-industry/", "/wood-mechanics/", "/wood-durability/", "/wood-anatomy/", "/wood-drying/", "/wood-panel-atlas/", "/timber-dictionary/"].includes(route)) {
     return { changefreq: "weekly", priority: "0.9" };
   }
 
@@ -260,6 +260,7 @@ function sortRoutes(routes) {
     "/wood-durability/",
     "/wood-anatomy/",
     "/wood-drying/",
+    "/wood-panel-atlas/",
     "/timber-dictionary/",
     "/apps/",
     "/apps/cutlist/",
@@ -376,7 +377,7 @@ function sitemapGroup(route) {
   if (["/veneer-layout/", "/tabletop-build/", "/built-in-scribe/", "/cabinet-refacing/", "/closet-layout/", "/picture-framing/", "/furniture-fit/", "/offcut-planner/", "/door-installation/", "/workshop-atlas/", "/estimating/"].some(prefix => route.startsWith(prefix))) return "tools";
   if (route.startsWith("/solid-wood-milling/") || route.startsWith("/drawer-fit/") || route.startsWith("/joinery-lab/") || route.startsWith("/shelf-pin-layout/") || explicitToolRoutes.has(route) || route.startsWith("/tools/") || route.startsWith("/glue-up/") || route.startsWith("/assembly-check/") || route.startsWith("/edge-banding/") || route.startsWith("/finishing-planner/") || route.startsWith("/wood-movement/")) return "tools";
   if (route.startsWith("/projects/") || route.startsWith("/one-sheet-projects/")) return "projects";
-  if (["/timber-industry/", "/wood-mechanics/", "/wood-durability/", "/wood-anatomy/", "/wood-drying/", "/learn/", "/guides/"].some((prefix) => route.startsWith(prefix))) return "learn";
+  if (["/timber-industry/", "/wood-mechanics/", "/wood-durability/", "/wood-anatomy/", "/wood-drying/", "/wood-panel-atlas/", "/learn/", "/guides/"].some((prefix) => route.startsWith(prefix))) return "learn";
   if (route.startsWith("/templates/")) return "templates";
   if (route.startsWith("/worksheets/")) return "worksheets";
   if (route.startsWith("/blog/")) return "blog";

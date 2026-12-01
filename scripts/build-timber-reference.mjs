@@ -5,6 +5,7 @@ import * as mechanics from "../data/wood-mechanics-articles.mjs";
 import * as durability from "../data/wood-durability-articles.mjs";
 import * as anatomy from "../data/wood-anatomy-articles.mjs";
 import * as drying from "../data/wood-drying-articles.mjs";
+import * as panels from "../data/wood-panel-articles.mjs";
 import { categories } from "../data/timber-dictionary.mjs";
 import { SITE, breadcrumbJsonLd, ogTags } from "./seo-meta.mjs";
 
@@ -18,6 +19,9 @@ const anatomyRoute = "/wood-anatomy/";
 const anatomyName = "Wood Anatomy";
 const dryingRoute = "/wood-drying/";
 const dryingName = "Wood Drying";
+const panelRoute = "/wood-panel-atlas/";
+const panelName = "Wood Panel Atlas";
+const panelStyles = "/assets/wood-panel-atlas.css";
 const illustratedStyles = "/assets/wood-anatomy.css";
 const dictionary = "/timber-dictionary/";
 const industryName = "Timber Industry Guide";
@@ -98,7 +102,8 @@ ${extraStyles}  ${script ? `<script defer src="${script}"></script>` : ""}
 }
 
 function articleCard(article, base) {
-  return `<a class="timber-card" href="${base + article.slug + "/"}">
+  const searchIndex = base === panelRoute ? ` data-atlas-card="${escape(article.aliases)}"` : "";
+  return `<a class="timber-card" href="${base + article.slug + "/"}"${searchIndex}>
               <h3>${escape(article.title)}</h3>
               <p>${escape(article.summary)}</p>
             </a>`;
@@ -138,6 +143,22 @@ function illustratedCard(article, base) {
       </a>`;
 }
 
+function panelFigure({ samples, fields, caption, measure }) {
+  return `<figure class="panel-atlas-figure" aria-label="Panel diagram">
+        ${samples ? `<ul class="panel-atlas-samples" role="list">
+          ${samples.map(([name, layers, note]) => `<li class="panel-atlas-sample">
+            <strong>${escape(name)}</strong>
+            <div class="panel-atlas-cross-section${measure ? " panel-atlas-measure" : ""}" aria-hidden="true"><div class="panel-atlas-layers">${layers.map((layer) =>
+              `<span class="panel-atlas-layer ${escape(layer)}"></span>`).join("")}</div></div>
+            <p>${escape(note)}</p>
+          </li>`).join("\n          ")}
+        </ul>` : ""}
+        ${fields ? `<dl class="panel-atlas-fields">${fields.map(([name, value]) =>
+          `<div><dt>${escape(name)}</dt><dd>${escape(value)}</dd></div>`).join("")}</dl>` : ""}
+        <figcaption>${escape(caption)}</figcaption>
+      </figure>`;
+}
+
 function illustrationCredit(article) {
   return article.imageCredit
     ? `${link(article.imageCredit[1], article.imageCredit[0])} · ${link("https://creativecommons.org/licenses/by-sa/4.0/", "CC BY-SA 4.0")} · resized.`
@@ -168,6 +189,7 @@ const industryContent = `<header class="timber-hero timber-hero-photo">
         ${articleCard({ slug: "wood-durability", title: durabilityName, summary: "See how outdoor exposure, material selection and drying details affect the life of wood." }, "/")}
         ${articleCard({ slug: "wood-anatomy", title: anatomyName, summary: "Read the rings, pores, rays and color changes that show how a board grew." }, "/")}
         ${articleCard({ slug: "wood-drying", title: dryingName, summary: "Follow moisture through a board, from the air-drying stack to final milling." }, "/")}
+        ${articleCard({ slug: "wood-panel-atlas", title: panelName, summary: "Compare panel cores, faces and specification marks in an illustrated reference." }, "/")}
       </div>
     </section>`;
 
@@ -188,6 +210,9 @@ function articleContent(article, { base, title, topics, collection, references }
         ${illustratedImage(base, article.image, article.alt, featureImageSizes, true)}
         <figcaption>${escape(article.caption)} <span>${illustrationCredit(article)}</span></figcaption>
       </figure>
+    </div>` : article.figure ? `<div class="panel-atlas-feature">
+      ${header}
+      ${panelFigure(article.figure)}
     </div>` : header;
   return `${intro}
     <div class="timber-article-grid">
@@ -397,6 +422,52 @@ const dryingContent = `<header class="timber-hero timber-hero-photo anatomy-cove
       </div>
     </section>`;
 
+const panelDescription = "An illustrated reference to wood panel cores, decorative faces and structural marks. Compare plywood, OSB, MDF, particleboard, hardboard and overlays.";
+const panelPhotos = {
+  "panel-cores": ["cores", "Four sample edges showing veneer plies, coarse strands, fine fibers and wood particles"],
+  "panel-surfaces": ["surfaces", "Wood, white, sage green and brown faces on sample panels with exposed cores"],
+  "panel-specifications": ["specs", "A caliper beside plywood samples and blank workshop tags"],
+};
+const panelContent = `<header class="timber-hero timber-hero-photo panel-atlas-cover">
+      <div class="timber-hero-copy">
+        <h1>${panelName}</h1>
+        <p>A clean edge tells you what a sheet is made of. Compare the layers, strands and fibers in common wood panels, then use the label to check how the sheet can be used.</p>
+        <div class="timber-actions"><a class="timber-button" href="#atlas-guides">Explore the atlas</a></div>
+      </div>
+      <figure>${illustratedImage(panelRoute, "cover", "Four wood panel samples fanned out with their cut edges exposed", featureImageSizes, true)}</figure>
+    </header>
+    <nav class="timber-rail" aria-label="Jump to a panel topic" data-atlas-topics>
+      ${panels.chapters.map(({ id, title }) => link("#" + id, title)).join("\n      ")}
+    </nav>
+    <div id="atlas-guides" class="panel-atlas-search-wrap">
+      <form class="panel-atlas-search" role="search" aria-label="Search panel guides" data-atlas-search hidden>
+        <label for="atlas-query">Find a panel or term</label>
+        <input id="atlas-query" type="search" placeholder="Try MDF, HPL or span rating" autocomplete="off" maxlength="100">
+        <button type="reset">Clear</button>
+        <p role="status" data-atlas-status></p>
+      </form>
+      <p data-atlas-empty hidden>Try a material name, abbreviation or shorter phrase.</p>
+      ${panels.chapters.map(({ id, title, summary }) => {
+        const [photoName, alt] = panelPhotos[id];
+        return `<section id="${id}" class="panel-atlas-chapter" data-atlas-chapter aria-labelledby="${id}-title">
+        <div class="timber-chapter-intro">
+          <h2 id="${id}-title">${escape(title)}</h2>
+          <p>${escape(summary)}</p>
+          <figure class="panel-atlas-chapter-photo">${illustratedImage(panelRoute, photoName, alt, "(max-width: 750px) 94vw, 380px")}</figure>
+        </div>
+        <div class="timber-card-group">
+          ${panels.articles.filter(({ chapter }) => chapter === id).map((article) =>
+            articleCard(article, panelRoute)).join("\n          ")}
+        </div>
+      </section>`;
+      }).join("\n      ")}
+      <p class="panel-atlas-credit">The photographs are AI-generated illustrations. The guide diagrams show simplified example constructions.</p>
+    </div>
+    <aside class="timber-lookup-callout" aria-labelledby="panel-timber">
+      <div><h2 id="panel-timber">Look up the wording on a quote</h2><p>Find definitions for grade stamps, trade abbreviations and other timber products in the dictionary.</p></div>
+      <a class="timber-button" href="${dictionary}">Open the Timber Industry Dictionary</a>
+    </aside>`;
+
 await page({
   route: industry, title: industryName, description: industryDescription, content: industryContent, mode: "hub",
   schema: {
@@ -447,19 +518,30 @@ await page({
     hasPart: drying.articles.map(({ slug, title }) => ({ "@type": "WebPage", name: title, url: SITE + dryingRoute + slug + "/" })),
   },
 });
+await page({
+  route: panelRoute, title: panelName, description: panelDescription, content: panelContent, mode: "hub",
+  styles: panelStyles, image: illustratedSocialImage(panelRoute, "cover"), parent: ["Learn", "/learn/"],
+  script: "/assets/wood-panel-atlas.js",
+  schema: {
+    "@type": "CollectionPage", name: panelName, description: panelDescription, image: illustratedSocialImage(panelRoute, "cover").image,
+    hasPart: panels.articles.map(({ slug, title }) => ({ "@type": "WebPage", name: title, url: SITE + panelRoute + slug + "/" })),
+  },
+});
 for (const { base, title, collection, topics, references, published = date } of [
   { base: industry, title: industryName, collection: articles, topics: chapters, references: sources },
   { base: mechanicsRoute, title: mechanicsName, collection: mechanics.articles, topics: mechanics.chapters, references: mechanics.sources },
   { base: durabilityRoute, title: durabilityName, collection: durability.articles, topics: durability.chapters, references: durability.sources },
   { base: anatomyRoute, title: anatomyName, collection: anatomy.articles, references: anatomy.sources },
   { base: dryingRoute, title: dryingName, collection: drying.articles, references: drying.sources, published: drying.published },
+  { base: panelRoute, title: panelName, collection: panels.articles, topics: panels.chapters, references: panels.sources, published: panels.published },
 ]) {
   for (const article of collection) {
-    const image = article.image ? illustratedSocialImage(base, article.image) : undefined;
+    const image = article.image ? illustratedSocialImage(base, article.image)
+      : base === panelRoute ? illustratedSocialImage(base, panelPhotos[article.chapter][0]) : undefined;
     await page({
       route: base + article.slug + "/", title: article.title, description: article.summary,
       content: articleContent(article, { base, title, collection, topics, references }), mode: "guide", parent: [title, base],
-      styles: image ? illustratedStyles : "", image,
+      styles: base === panelRoute ? panelStyles : image ? illustratedStyles : "", image,
       schema: {
         "@type": "Article", headline: article.title, description: article.summary, datePublished: published, dateModified: published,
         author: { "@type": "Organization", name: "WoodCutTool editorial team", url: SITE + "/about/" },
@@ -469,4 +551,4 @@ for (const { base, title, collection, topics, references, published = date } of 
     });
   }
 }
-console.log(`Built ${articles.length} timber industry guides, ${mechanics.articles.length} wood mechanics guides, ${durability.articles.length} wood durability guides, ${anatomy.articles.length} wood anatomy guides, ${drying.articles.length} wood drying guides, and a dictionary of ${terms.size} terms.`);
+console.log(`Built ${articles.length} timber industry guides, ${mechanics.articles.length} wood mechanics guides, ${durability.articles.length} wood durability guides, ${anatomy.articles.length} wood anatomy guides, ${drying.articles.length} wood drying guides, ${panels.articles.length} wood panel guides, and a dictionary of ${terms.size} terms.`);

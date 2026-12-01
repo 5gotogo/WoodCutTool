@@ -26,7 +26,7 @@
   },
   "/learn/": {
     "lastmod": "2026-12-01",
-    "hash": "462b61c7bbbd4052b2a0c6fb0f044e4cdaa53fab0ea980bf64316614a72593bd",
+    "hash": "08ba2d3e7b600ad3ce7e7fc509f33ef1b0cf3e6d44e83f514ff6d107b038f40b",
     "hashVersion": 2
   },
   "/troubleshooting/": {
@@ -51,7 +51,7 @@
   },
   "/timber-industry/": {
     "lastmod": "2026-12-01",
-    "hash": "803685a14083da9472bf8c15a6f941c28946b09268a530fa095f8083fcdb861e",
+    "hash": "c831d971f2a86b4872b5eebbb7c1fbad507d18d7bf464a47607f743f551039c4",
     "hashVersion": 2
   },
   "/wood-mechanics/": {
@@ -72,6 +72,11 @@
   "/wood-drying/": {
     "lastmod": "2026-12-01",
     "hash": "f5b7d397fbd4bae388c3c0d65870fa29d69e24a1c00a667b81ccde38a08cb259",
+    "hashVersion": 2
+  },
+  "/wood-panel-atlas/": {
+    "lastmod": "2026-12-01",
+    "hash": "3ce74e59e2de147524bfd530c4bfcb95c2903536242ab630df94345a7ecf8333",
     "hashVersion": 2
   },
   "/timber-dictionary/": {
@@ -12067,6 +12072,61 @@
   "/wood-movement/read-grain-and-coefficients/": {
     "lastmod": "2026-10-11",
     "hash": "caee16cf4d2f6137ba37bf0b44cb11dba2651a96a9c72f3bdc749ea31d04a9d8",
+    "hashVersion": 2
+  },
+  "/wood-panel-atlas/decorative-wood-veneer/": {
+    "lastmod": "2026-12-01",
+    "hash": "271e8dce63af6d91d5a19f44af3d6cd42979927468f275c4497292f26bcb080f",
+    "hashVersion": 2
+  },
+  "/wood-panel-atlas/exposure-1-versus-exterior/": {
+    "lastmod": "2026-12-01",
+    "hash": "c8376e6482dfb8769541bd72f945f47d3fd5eff356c70258fa90bf44bd1ba9b6",
+    "hashVersion": 2
+  },
+  "/wood-panel-atlas/hardboard/": {
+    "lastmod": "2026-12-01",
+    "hash": "6f21a396c4ca0531b267a585d389c8accbc4c7cb2f736ceebf3c3d357cec0dc6",
+    "hashVersion": 2
+  },
+  "/wood-panel-atlas/mdo-and-hdo-plywood/": {
+    "lastmod": "2026-12-01",
+    "hash": "afa55d1d753d289029b7ad7c62d4d965ad2709672c02e24576b673ef41601599",
+    "hashVersion": 2
+  },
+  "/wood-panel-atlas/measure-panel-thickness/": {
+    "lastmod": "2026-12-01",
+    "hash": "70f33c26443019dc2e839db1ad96f0c257f0291f0be396e2eebde27769ce2964",
+    "hashVersion": 2
+  },
+  "/wood-panel-atlas/medium-density-fiberboard/": {
+    "lastmod": "2026-12-01",
+    "hash": "adb0dd83ccd28001d42724ee559f916d650eb613e2e6e7139a3665d367377b73",
+    "hashVersion": 2
+  },
+  "/wood-panel-atlas/oriented-strand-board/": {
+    "lastmod": "2026-12-01",
+    "hash": "df86d76e32f953c9d3a9cbd5e41eb824290b944467aedf3634bdde2909dd1a27",
+    "hashVersion": 2
+  },
+  "/wood-panel-atlas/particleboard/": {
+    "lastmod": "2026-12-01",
+    "hash": "a68de494a2ca98c49874933b021217f437c743464b87b7ac9e55ad8856e8e155",
+    "hashVersion": 2
+  },
+  "/wood-panel-atlas/read-a-structural-panel-stamp/": {
+    "lastmod": "2026-12-01",
+    "hash": "d914da33cb3706fac582d858c609386f7c34d4c92a6732e623c4d82eff04f7a8",
+    "hashVersion": 2
+  },
+  "/wood-panel-atlas/tfl-versus-hpl/": {
+    "lastmod": "2026-12-01",
+    "hash": "21ca443e912b74a8c86df40aa11ffc7baf21b406aff700c31d8ecdcdf6d1d86c",
+    "hashVersion": 2
+  },
+  "/wood-panel-atlas/veneer-core-plywood/": {
+    "lastmod": "2026-12-01",
+    "hash": "02b599000b70c2296abe2aa2023e5b5a9c70efd3ec118aec9c2db6f63df3a3d0",
     "hashVersion": 2
   },
   "/wood-weight-calculator/": {
