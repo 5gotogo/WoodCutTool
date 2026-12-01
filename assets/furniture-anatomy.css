@@ -130,3 +130,19 @@
 @media (prefers-reduced-motion: reduce) {
   .fa-piece { transition: none; }
 }
+
+.fa-volumes { display: flex; flex-wrap: wrap; gap: 5px 18px; padding-block: 3px 12px; }
+.fa-volumes a { display: inline-flex; align-items: center; min-height: 35px; border-bottom: 2px solid transparent; color: var(--fa-muted); font-size: .88rem; font-weight: 700; text-decoration: none; }
+.fa-volumes a:hover { text-decoration: underline; }
+.fa-volumes a[aria-current] { color: var(--fa-green); border-bottom-color: currentColor; }
+.fa-tables { --fa-green: #254655; --fa-night: #162e39; }
+.fa-tables .fa-hero-photo { border-radius: 4px; }
+.fa-tables .fa-hero-photo img { aspect-ratio: 4 / 3; object-fit: cover; }
+.fa-tables .fa-table-drawing { width: min(100%, 480px); }
+.fa-tables .fa-side, .fa-tables .fa-model { background: #203e4b; }
+.fa-tables .fa-modes { flex: 0 0 auto; max-width: 100%; }
+.fa-tables .fa-model[data-mode="exploded"] .fa-piece-top { transform: translate(0, -30px); }
+.fa-tables .fa-model[data-mode="exploded"] .fa-piece-frame { transform: translate(-21px, 0); }
+.fa-tables .fa-model[data-mode="exploded"] .fa-piece-base { transform: translate(11px, 27px); }
+.fa-motion-only, .fa-model[data-mode="movement"] .fa-table-rest { display: none; }
+.fa-model[data-mode="movement"] .fa-motion-only { display: block; }

@@ -35,7 +35,7 @@
       const note = model.querySelector("[data-fa-note]");
       if (!summaryText.has(model)) summaryText.set(model, note.textContent);
       const selected = model.querySelector('[data-fa-part][aria-pressed="true"]')?.dataset.faPart;
-      const noteKey = selected || (mode === "load" ? "load" : "");
+      const noteKey = selected || (mode === "load" || mode === "movement" ? mode : "");
       for (const piece of model.querySelectorAll("[data-fa-piece]")) {
         piece.classList.toggle("fa-dimmed", Boolean(selected) && piece.dataset.faPiece !== selected);
       }
@@ -58,7 +58,7 @@
       const [left, right] = pickers;
       if ([...left.options].some((option) => option.value === requested)) {
         left.value = requested;
-        if (right.value === requested) right.selectedIndex = 0;
+        if (right.value === requested) right.selectedIndex = [...right.options].findIndex((option) => option.value !== requested);
       }
     }
     for (const picker of pickers) {

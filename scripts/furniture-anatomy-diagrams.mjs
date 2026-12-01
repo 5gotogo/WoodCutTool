@@ -3,11 +3,11 @@ const colors = { seat: "#d9a36c", back: "#b17752", base: "#a17a59" };
 const view = { width: 350, height: 320 };
 
 const project = ([x, y, z]) => [175 + (x - y) * 0.9, 246 + (x + y) * 0.27 - z];
-const point = (xyz) => project(xyz).map((value) => +value.toFixed(1)).join(" ");
-const line = (a, b, width = 7) => `<path d="M ${point(a)} L ${point(b)}" fill="none" stroke="currentColor" stroke-width="${width}" stroke-linecap="round"/>`;
-const shape = (points, opacity = 1) => `<polygon points="${points.map(point).join(" ")}" fill="currentColor" fill-opacity="${opacity}" stroke="#392b25" stroke-width="1.5" stroke-linejoin="round"/>`;
-const curve = (start, c1, c2, end, width) => `<path d="M ${point(start)} C ${point(c1)} ${point(c2)} ${point(end)}" fill="none" stroke="currentColor" stroke-width="${width}" stroke-linecap="round"/>`;
-const joint = (xyz) => `<circle cx="${project(xyz)[0]}" cy="${project(xyz)[1]}" r="5" fill="#fae6bf" stroke="#3b2b25" stroke-width="2"/>`;
+export const point = (xyz) => project(xyz).map((value) => +value.toFixed(1)).join(" ");
+export const line = (a, b, width = 7) => `<path d="M ${point(a)} L ${point(b)}" fill="none" stroke="currentColor" stroke-width="${width}" stroke-linecap="round"/>`;
+export const shape = (points, opacity = 1) => `<polygon points="${points.map(point).join(" ")}" fill="currentColor" fill-opacity="${opacity}" stroke="#392b25" stroke-width="1.5" stroke-linejoin="round"/>`;
+export const curve = (start, c1, c2, end, width) => `<path d="M ${point(start)} C ${point(c1)} ${point(c2)} ${point(end)}" fill="none" stroke="currentColor" stroke-width="${width}" stroke-linecap="round"/>`;
+export const joint = (xyz) => `<circle cx="${project(xyz)[0]}" cy="${project(xyz)[1]}" r="5" fill="#fae6bf" stroke="#3b2b25" stroke-width="2"/>`;
 
 function seatGeometry(width, depth, profile) {
   const rim = [[-width, -depth, 82], [width, -depth, 82], [width, depth, 82], [-width, depth, 82]];
@@ -106,14 +106,15 @@ function baseGeometry(w, d, model) {
   return feet + rails + stretchers + rockers;
 }
 
+export function pathArrow(from, to) {
+  const [x1, y1] = project(from);
+  const [x2, y2] = project(to);
+  const angle = Math.atan2(y2 - y1, x2 - x1);
+  const head = [angle - 0.53, angle + 0.53].map((a) => [x2 - 10 * Math.cos(a), y2 - 10 * Math.sin(a)]);
+  return `<path d="M ${x1} ${y1} L ${x2} ${y2} M ${head[0].join(" ")} L ${x2} ${y2} L ${head[1].join(" ")}"/>`;
+}
+
 function arrows(model) {
-  const pathArrow = (from, to) => {
-    const [x1, y1] = project(from);
-    const [x2, y2] = project(to);
-    const angle = Math.atan2(y2 - y1, x2 - x1);
-    const head = [angle - 0.53, angle + 0.53].map((a) => [x2 - 10 * Math.cos(a), y2 - 10 * Math.sin(a)]);
-    return `<path d="M ${x1} ${y1} L ${x2} ${y2} M ${head[0].join(" ")} L ${x2} ${y2} L ${head[1].join(" ")}"/>`;
-  };
   return pathArrow([0, 1, 126], [0, 1, 90])
     + (model.back ? pathArrow([0, -model.depth + 34, model.height - 22], [0, -model.depth - 4, model.height - 22]) : "");
 }

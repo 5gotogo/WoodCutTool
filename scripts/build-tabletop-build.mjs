@@ -184,6 +184,7 @@ const hub = `<header class="tb-hero">
       ["Estimate rough-stock yield with Solid Wood Milling", "/solid-wood-milling/"],
       ["Rehearse clamp and adhesive timing with Glue-Up Planner", "/glue-up/"],
       ["Estimate cross-grain travel with Wood Movement Planner", "/wood-movement/"],
+      ["Compare how historic tables support their tops", "/furniture-anatomy/tables/"],
     ])}
   </section>`;
 
