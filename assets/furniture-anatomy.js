@@ -1,4 +1,12 @@
 (() => {
+  const collectionNav = document.querySelector(".fa-volumes");
+  const currentCollection = collectionNav?.querySelector("[aria-current]");
+  if (currentCollection && collectionNav.scrollWidth > collectionNav.clientWidth) {
+    const bounds = collectionNav.getBoundingClientRect();
+    const active = currentCollection.getBoundingClientRect();
+    collectionNav.scrollLeft += active.left - bounds.left - (bounds.width - active.width) / 2;
+  }
+
   const filters = document.querySelector("[data-fa-filters]");
   if (filters) {
     const search = filters.querySelector("[data-fa-search]");

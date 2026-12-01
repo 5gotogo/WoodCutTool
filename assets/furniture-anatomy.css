@@ -181,3 +181,19 @@
 .fa-footprint-controls output { color: var(--fa-gold); }
 .fa-footprint-controls input { width: 100%; min-height: 28px; margin: 0; accent-color: var(--fa-gold); }
 .fa-footprint-controls p { font-size: .83rem; color: #efded1; }
+
+.fa-benches { --fa-green: #483c2a; --fa-night: #312a20; --fa-workbench-card: #443728; }
+.fa-shelves { --fa-green: #374a51; --fa-night: #24343b; --fa-workbench-card: #344650; }
+.fa-mirrors { --fa-green: #59443f; --fa-night: #3b2c2b; --fa-workbench-card: #503d39; }
+.fa-stands { --fa-green: #3d4b38; --fa-night: #293429; --fa-workbench-card: #384636; }
+:is(.fa-benches, .fa-shelves, .fa-mirrors, .fa-stands) :is(.fa-model, .fa-side) { background: var(--fa-workbench-card); }
+:is(.fa-benches, .fa-shelves, .fa-mirrors, .fa-stands) .fa-hero-photo { border-radius: 4px; }
+.fa-benches .fa-hero-photo img { aspect-ratio: 3 / 2; object-fit: cover; }
+.fa-model[data-mode="exploded"] .fa-support-drawing .fa-piece-frame { transform: translate(0, 24px); }
+.fa-model[data-mode="exploded"] .fa-support-drawing .fa-piece-bearing { transform: translate(24px, -6px); }
+
+@media (max-width: 740px) {
+  .fa-volumes { flex-wrap: nowrap; overflow-x: auto; scrollbar-width: thin; }
+  .fa-volumes a { flex: none; white-space: nowrap; }
+  .fa-volumes a:focus-visible { outline-offset: -2px; }
+}

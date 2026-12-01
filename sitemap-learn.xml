@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
-  <url><loc>https://woodcuttool.com/learn/</loc><lastmod>2026-12-01</lastmod><changefreq>weekly</changefreq><priority>0.93</priority></url>
+  <url><loc>https://woodcuttool.com/learn/</loc><lastmod>2026-12-02</lastmod><changefreq>weekly</changefreq><priority>0.93</priority></url>
   <url><loc>https://woodcuttool.com/timber-industry/</loc><lastmod>2026-12-01</lastmod><changefreq>weekly</changefreq><priority>0.9</priority></url>
   <url><loc>https://woodcuttool.com/wood-mechanics/</loc><lastmod>2026-11-30</lastmod><changefreq>weekly</changefreq><priority>0.9</priority></url>
   <url><loc>https://woodcuttool.com/wood-durability/</loc><lastmod>2026-12-01</lastmod><changefreq>weekly</changefreq><priority>0.9</priority></url>
@@ -13,125 +13,197 @@
     <image:image><image:loc>https://woodcuttool.com/assets/images/wood-panel-atlas/cores-960.webp</image:loc></image:image>
     <image:image><image:loc>https://woodcuttool.com/assets/images/wood-panel-atlas/surfaces-960.webp</image:loc></image:image>
     <image:image><image:loc>https://woodcuttool.com/assets/images/wood-panel-atlas/specs-960.webp</image:loc></image:image></url>
-  <url><loc>https://woodcuttool.com/furniture-anatomy/</loc><lastmod>2026-12-01</lastmod><changefreq>weekly</changefreq><priority>0.9</priority>
+  <url><loc>https://woodcuttool.com/furniture-anatomy/</loc><lastmod>2026-12-02</lastmod><changefreq>weekly</changefreq><priority>0.9</priority>
     <image:image><image:loc>https://woodcuttool.com/assets/images/furniture-anatomy/windsor-armchair-768.webp</image:loc></image:image></url>
-  <url><loc>https://woodcuttool.com/furniture-anatomy/tables/</loc><lastmod>2026-12-01</lastmod><changefreq>weekly</changefreq><priority>0.9</priority>
+  <url><loc>https://woodcuttool.com/furniture-anatomy/tables/</loc><lastmod>2026-12-02</lastmod><changefreq>weekly</changefreq><priority>0.9</priority>
     <image:image><image:loc>https://woodcuttool.com/assets/images/furniture-anatomy/huanghuali-painting-table-768.webp</image:loc></image:image></url>
-  <url><loc>https://woodcuttool.com/furniture-anatomy/cabinets/</loc><lastmod>2026-12-01</lastmod><changefreq>weekly</changefreq><priority>0.9</priority>
+  <url><loc>https://woodcuttool.com/furniture-anatomy/cabinets/</loc><lastmod>2026-12-02</lastmod><changefreq>weekly</changefreq><priority>0.9</priority>
     <image:image><image:loc>https://woodcuttool.com/assets/images/furniture-anatomy/dutch-marquetry-cabinet-768.webp</image:loc></image:image></url>
-  <url><loc>https://woodcuttool.com/furniture-anatomy/beds/</loc><lastmod>2026-12-01</lastmod><changefreq>weekly</changefreq><priority>0.9</priority>
+  <url><loc>https://woodcuttool.com/furniture-anatomy/beds/</loc><lastmod>2026-12-02</lastmod><changefreq>weekly</changefreq><priority>0.9</priority>
     <image:image><image:loc>https://woodcuttool.com/assets/images/furniture-anatomy/lannuier-sleigh-bedstead-768.webp</image:loc></image:image></url>
-  <url><loc>https://woodcuttool.com/furniture-anatomy/desks/</loc><lastmod>2026-12-01</lastmod><changefreq>weekly</changefreq><priority>0.9</priority>
+  <url><loc>https://woodcuttool.com/furniture-anatomy/desks/</loc><lastmod>2026-12-02</lastmod><changefreq>weekly</changefreq><priority>0.9</priority>
     <image:image><image:loc>https://woodcuttool.com/assets/images/furniture-anatomy/roentgen-cylinder-desk-768.webp</image:loc></image:image></url>
-  <url><loc>https://woodcuttool.com/furniture-anatomy/screens/</loc><lastmod>2026-12-01</lastmod><changefreq>weekly</changefreq><priority>0.9</priority>
+  <url><loc>https://woodcuttool.com/furniture-anatomy/screens/</loc><lastmod>2026-12-02</lastmod><changefreq>weekly</changefreq><priority>0.9</priority>
     <image:image><image:loc>https://woodcuttool.com/assets/images/furniture-anatomy/kangxi-palace-scene-screen-768.webp</image:loc></image:image></url>
-  <url><loc>https://woodcuttool.com/furniture-anatomy/beds/chinese-rattan-couch/</loc><lastmod>2026-12-01</lastmod><changefreq>monthly</changefreq><priority>0.7</priority>
+  <url><loc>https://woodcuttool.com/furniture-anatomy/benches/</loc><lastmod>2026-12-02</lastmod><changefreq>weekly</changefreq><priority>0.9</priority>
+    <image:image><image:loc>https://woodcuttool.com/assets/images/furniture-anatomy/shaker-meeting-bench-768.webp</image:loc></image:image></url>
+  <url><loc>https://woodcuttool.com/furniture-anatomy/shelves/</loc><lastmod>2026-12-02</lastmod><changefreq>weekly</changefreq><priority>0.9</priority>
+    <image:image><image:loc>https://woodcuttool.com/assets/images/furniture-anatomy/linnell-standing-shelf-768.webp</image:loc></image:image></url>
+  <url><loc>https://woodcuttool.com/furniture-anatomy/mirrors/</loc><lastmod>2026-12-02</lastmod><changefreq>weekly</changefreq><priority>0.9</priority>
+    <image:image><image:loc>https://woodcuttool.com/assets/images/furniture-anatomy/american-mahogany-cheval-glass-768.webp</image:loc></image:image></url>
+  <url><loc>https://woodcuttool.com/furniture-anatomy/stands/</loc><lastmod>2026-12-02</lastmod><changefreq>weekly</changefreq><priority>0.9</priority>
+    <image:image><image:loc>https://woodcuttool.com/assets/images/furniture-anatomy/carlin-multifunction-reading-table-768.webp</image:loc></image:image></url>
+  <url><loc>https://woodcuttool.com/furniture-anatomy/beds/chinese-rattan-couch/</loc><lastmod>2026-12-02</lastmod><changefreq>monthly</changefreq><priority>0.7</priority>
     <image:image><image:loc>https://woodcuttool.com/assets/images/furniture-anatomy/chinese-rattan-couch-768.webp</image:loc></image:image></url>
-  <url><loc>https://woodcuttool.com/furniture-anatomy/beds/davanzati-dais-bed/</loc><lastmod>2026-12-01</lastmod><changefreq>monthly</changefreq><priority>0.7</priority>
+  <url><loc>https://woodcuttool.com/furniture-anatomy/beds/davanzati-dais-bed/</loc><lastmod>2026-12-02</lastmod><changefreq>monthly</changefreq><priority>0.7</priority>
     <image:image><image:loc>https://woodcuttool.com/assets/images/furniture-anatomy/davanzati-dais-bed-768.webp</image:loc></image:image></url>
-  <url><loc>https://woodcuttool.com/furniture-anatomy/beds/egyptian-embalmers-bed/</loc><lastmod>2026-12-01</lastmod><changefreq>monthly</changefreq><priority>0.7</priority>
+  <url><loc>https://woodcuttool.com/furniture-anatomy/beds/egyptian-embalmers-bed/</loc><lastmod>2026-12-02</lastmod><changefreq>monthly</changefreq><priority>0.7</priority>
     <image:image><image:loc>https://woodcuttool.com/assets/images/furniture-anatomy/egyptian-embalmers-bed-768.webp</image:loc></image:image></url>
-  <url><loc>https://woodcuttool.com/furniture-anatomy/beds/georges-jacob-tester-bed/</loc><lastmod>2026-12-01</lastmod><changefreq>monthly</changefreq><priority>0.7</priority>
+  <url><loc>https://woodcuttool.com/furniture-anatomy/beds/georges-jacob-tester-bed/</loc><lastmod>2026-12-02</lastmod><changefreq>monthly</changefreq><priority>0.7</priority>
     <image:image><image:loc>https://woodcuttool.com/assets/images/furniture-anatomy/georges-jacob-tester-bed-768.webp</image:loc></image:image></url>
-  <url><loc>https://woodcuttool.com/furniture-anatomy/beds/german-walnut-rocking-cradle/</loc><lastmod>2026-12-01</lastmod><changefreq>monthly</changefreq><priority>0.7</priority>
+  <url><loc>https://woodcuttool.com/furniture-anatomy/beds/german-walnut-rocking-cradle/</loc><lastmod>2026-12-02</lastmod><changefreq>monthly</changefreq><priority>0.7</priority>
     <image:image><image:loc>https://woodcuttool.com/assets/images/furniture-anatomy/german-walnut-rocking-cradle-768.webp</image:loc></image:image></url>
-  <url><loc>https://woodcuttool.com/furniture-anatomy/beds/herter-canopied-bedstead/</loc><lastmod>2026-12-01</lastmod><changefreq>monthly</changefreq><priority>0.7</priority>
+  <url><loc>https://woodcuttool.com/furniture-anatomy/beds/herter-canopied-bedstead/</loc><lastmod>2026-12-02</lastmod><changefreq>monthly</changefreq><priority>0.7</priority>
     <image:image><image:loc>https://woodcuttool.com/assets/images/furniture-anatomy/herter-canopied-bedstead-768.webp</image:loc></image:image></url>
-  <url><loc>https://woodcuttool.com/furniture-anatomy/beds/lannuier-sleigh-bedstead/</loc><lastmod>2026-12-01</lastmod><changefreq>monthly</changefreq><priority>0.7</priority>
+  <url><loc>https://woodcuttool.com/furniture-anatomy/beds/lannuier-sleigh-bedstead/</loc><lastmod>2026-12-02</lastmod><changefreq>monthly</changefreq><priority>0.7</priority>
     <image:image><image:loc>https://woodcuttool.com/assets/images/furniture-anatomy/lannuier-sleigh-bedstead-768.webp</image:loc></image:image></url>
-  <url><loc>https://woodcuttool.com/furniture-anatomy/beds/turned-maple-daybed/</loc><lastmod>2026-12-01</lastmod><changefreq>monthly</changefreq><priority>0.7</priority>
+  <url><loc>https://woodcuttool.com/furniture-anatomy/beds/turned-maple-daybed/</loc><lastmod>2026-12-02</lastmod><changefreq>monthly</changefreq><priority>0.7</priority>
     <image:image><image:loc>https://woodcuttool.com/assets/images/furniture-anatomy/turned-maple-daybed-768.webp</image:loc></image:image></url>
-  <url><loc>https://woodcuttool.com/furniture-anatomy/bentwood-side-chair/</loc><lastmod>2026-12-01</lastmod><changefreq>monthly</changefreq><priority>0.7</priority>
+  <url><loc>https://woodcuttool.com/furniture-anatomy/benches/american-three-back-settee/</loc><lastmod>2026-12-02</lastmod><changefreq>monthly</changefreq><priority>0.7</priority>
+    <image:image><image:loc>https://woodcuttool.com/assets/images/furniture-anatomy/american-three-back-settee-768.webp</image:loc></image:image></url>
+  <url><loc>https://woodcuttool.com/furniture-anatomy/benches/british-mahogany-settee/</loc><lastmod>2026-12-02</lastmod><changefreq>monthly</changefreq><priority>0.7</priority>
+    <image:image><image:loc>https://woodcuttool.com/assets/images/furniture-anatomy/british-mahogany-settee-768.webp</image:loc></image:image></url>
+  <url><loc>https://woodcuttool.com/furniture-anatomy/benches/british-scroll-end-window-seat/</loc><lastmod>2026-12-02</lastmod><changefreq>monthly</changefreq><priority>0.7</priority>
+    <image:image><image:loc>https://woodcuttool.com/assets/images/furniture-anatomy/british-scroll-end-window-seat-768.webp</image:loc></image:image></url>
+  <url><loc>https://woodcuttool.com/furniture-anatomy/benches/florentine-cassapanca-bench/</loc><lastmod>2026-12-02</lastmod><changefreq>monthly</changefreq><priority>0.7</priority>
+    <image:image><image:loc>https://woodcuttool.com/assets/images/furniture-anatomy/florentine-cassapanca-bench-768.webp</image:loc></image:image></url>
+  <url><loc>https://woodcuttool.com/furniture-anatomy/benches/philadelphia-leather-settle/</loc><lastmod>2026-12-02</lastmod><changefreq>monthly</changefreq><priority>0.7</priority>
+    <image:image><image:loc>https://woodcuttool.com/assets/images/furniture-anatomy/philadelphia-leather-settle-768.webp</image:loc></image:image></url>
+  <url><loc>https://woodcuttool.com/furniture-anatomy/benches/shaker-butterfly-braced-bench/</loc><lastmod>2026-12-02</lastmod><changefreq>monthly</changefreq><priority>0.7</priority>
+    <image:image><image:loc>https://woodcuttool.com/assets/images/furniture-anatomy/shaker-butterfly-braced-bench-768.webp</image:loc></image:image></url>
+  <url><loc>https://woodcuttool.com/furniture-anatomy/benches/shaker-meeting-bench/</loc><lastmod>2026-12-02</lastmod><changefreq>monthly</changefreq><priority>0.7</priority>
+    <image:image><image:loc>https://woodcuttool.com/assets/images/furniture-anatomy/shaker-meeting-bench-768.webp</image:loc></image:image></url>
+  <url><loc>https://woodcuttool.com/furniture-anatomy/benches/yellow-pine-trestle-bench/</loc><lastmod>2026-12-02</lastmod><changefreq>monthly</changefreq><priority>0.7</priority>
+    <image:image><image:loc>https://woodcuttool.com/assets/images/furniture-anatomy/yellow-pine-trestle-bench-768.webp</image:loc></image:image></url>
+  <url><loc>https://woodcuttool.com/furniture-anatomy/bentwood-side-chair/</loc><lastmod>2026-12-02</lastmod><changefreq>monthly</changefreq><priority>0.7</priority>
     <image:image><image:loc>https://woodcuttool.com/assets/images/furniture-anatomy/bentwood-side-chair-768.webp</image:loc></image:image></url>
-  <url><loc>https://woodcuttool.com/furniture-anatomy/boston-klismos-chair/</loc><lastmod>2026-12-01</lastmod><changefreq>monthly</changefreq><priority>0.7</priority>
+  <url><loc>https://woodcuttool.com/furniture-anatomy/boston-klismos-chair/</loc><lastmod>2026-12-02</lastmod><changefreq>monthly</changefreq><priority>0.7</priority>
     <image:image><image:loc>https://woodcuttool.com/assets/images/furniture-anatomy/boston-klismos-chair-768.webp</image:loc></image:image></url>
-  <url><loc>https://woodcuttool.com/furniture-anatomy/cabinets/augsburg-curiosity-cabinet/</loc><lastmod>2026-12-01</lastmod><changefreq>monthly</changefreq><priority>0.7</priority>
+  <url><loc>https://woodcuttool.com/furniture-anatomy/cabinets/augsburg-curiosity-cabinet/</loc><lastmod>2026-12-02</lastmod><changefreq>monthly</changefreq><priority>0.7</priority>
     <image:image><image:loc>https://woodcuttool.com/assets/images/furniture-anatomy/augsburg-curiosity-cabinet-768.webp</image:loc></image:image></url>
-  <url><loc>https://woodcuttool.com/furniture-anatomy/cabinets/doomer-ebony-cabinet/</loc><lastmod>2026-12-01</lastmod><changefreq>monthly</changefreq><priority>0.7</priority>
+  <url><loc>https://woodcuttool.com/furniture-anatomy/cabinets/doomer-ebony-cabinet/</loc><lastmod>2026-12-02</lastmod><changefreq>monthly</changefreq><priority>0.7</priority>
     <image:image><image:loc>https://woodcuttool.com/assets/images/furniture-anatomy/doomer-ebony-cabinet-768.webp</image:loc></image:image></url>
-  <url><loc>https://woodcuttool.com/furniture-anatomy/cabinets/dutch-marquetry-cabinet/</loc><lastmod>2026-12-01</lastmod><changefreq>monthly</changefreq><priority>0.7</priority>
+  <url><loc>https://woodcuttool.com/furniture-anatomy/cabinets/dutch-marquetry-cabinet/</loc><lastmod>2026-12-02</lastmod><changefreq>monthly</changefreq><priority>0.7</priority>
     <image:image><image:loc>https://woodcuttool.com/assets/images/furniture-anatomy/dutch-marquetry-cabinet-768.webp</image:loc></image:image></url>
-  <url><loc>https://woodcuttool.com/furniture-anatomy/cabinets/elizabethan-livery-cupboard/</loc><lastmod>2026-12-01</lastmod><changefreq>monthly</changefreq><priority>0.7</priority>
+  <url><loc>https://woodcuttool.com/furniture-anatomy/cabinets/elizabethan-livery-cupboard/</loc><lastmod>2026-12-02</lastmod><changefreq>monthly</changefreq><priority>0.7</priority>
     <image:image><image:loc>https://woodcuttool.com/assets/images/furniture-anatomy/elizabethan-livery-cupboard-768.webp</image:loc></image:image></url>
-  <url><loc>https://woodcuttool.com/furniture-anatomy/cabinets/late-medieval-panel-cupboard/</loc><lastmod>2026-12-01</lastmod><changefreq>monthly</changefreq><priority>0.7</priority>
+  <url><loc>https://woodcuttool.com/furniture-anatomy/cabinets/late-medieval-panel-cupboard/</loc><lastmod>2026-12-02</lastmod><changefreq>monthly</changefreq><priority>0.7</priority>
     <image:image><image:loc>https://woodcuttool.com/assets/images/furniture-anatomy/late-medieval-panel-cupboard-768.webp</image:loc></image:image></url>
-  <url><loc>https://woodcuttool.com/furniture-anatomy/cabinets/oak-and-chestnut-chest/</loc><lastmod>2026-12-01</lastmod><changefreq>monthly</changefreq><priority>0.7</priority>
+  <url><loc>https://woodcuttool.com/furniture-anatomy/cabinets/oak-and-chestnut-chest/</loc><lastmod>2026-12-02</lastmod><changefreq>monthly</changefreq><priority>0.7</priority>
     <image:image><image:loc>https://woodcuttool.com/assets/images/furniture-anatomy/oak-and-chestnut-chest-768.webp</image:loc></image:image></url>
-  <url><loc>https://woodcuttool.com/furniture-anatomy/cabinets/plymouth-county-cupboard/</loc><lastmod>2026-12-01</lastmod><changefreq>monthly</changefreq><priority>0.7</priority>
+  <url><loc>https://woodcuttool.com/furniture-anatomy/cabinets/plymouth-county-cupboard/</loc><lastmod>2026-12-02</lastmod><changefreq>monthly</changefreq><priority>0.7</priority>
     <image:image><image:loc>https://woodcuttool.com/assets/images/furniture-anatomy/plymouth-county-cupboard-768.webp</image:loc></image:image></url>
-  <url><loc>https://woodcuttool.com/furniture-anatomy/cabinets/searle-dennis-joined-chest/</loc><lastmod>2026-12-01</lastmod><changefreq>monthly</changefreq><priority>0.7</priority>
+  <url><loc>https://woodcuttool.com/furniture-anatomy/cabinets/searle-dennis-joined-chest/</loc><lastmod>2026-12-02</lastmod><changefreq>monthly</changefreq><priority>0.7</priority>
     <image:image><image:loc>https://woodcuttool.com/assets/images/furniture-anatomy/searle-dennis-joined-chest-768.webp</image:loc></image:image></url>
-  <url><loc>https://woodcuttool.com/furniture-anatomy/cane-side-chair/</loc><lastmod>2026-12-01</lastmod><changefreq>monthly</changefreq><priority>0.7</priority>
+  <url><loc>https://woodcuttool.com/furniture-anatomy/cane-side-chair/</loc><lastmod>2026-12-02</lastmod><changefreq>monthly</changefreq><priority>0.7</priority>
     <image:image><image:loc>https://woodcuttool.com/assets/images/furniture-anatomy/cane-side-chair-768.webp</image:loc></image:image></url>
-  <url><loc>https://woodcuttool.com/furniture-anatomy/chinese-splat-back-armchair/</loc><lastmod>2026-12-01</lastmod><changefreq>monthly</changefreq><priority>0.7</priority>
+  <url><loc>https://woodcuttool.com/furniture-anatomy/chinese-splat-back-armchair/</loc><lastmod>2026-12-02</lastmod><changefreq>monthly</changefreq><priority>0.7</priority>
     <image:image><image:loc>https://woodcuttool.com/assets/images/furniture-anatomy/chinese-splat-back-armchair-768.webp</image:loc></image:image></url>
-  <url><loc>https://woodcuttool.com/furniture-anatomy/desks/baumhauer-writing-table/</loc><lastmod>2026-12-01</lastmod><changefreq>monthly</changefreq><priority>0.7</priority>
+  <url><loc>https://woodcuttool.com/furniture-anatomy/desks/baumhauer-writing-table/</loc><lastmod>2026-12-02</lastmod><changefreq>monthly</changefreq><priority>0.7</priority>
     <image:image><image:loc>https://woodcuttool.com/assets/images/furniture-anatomy/baumhauer-writing-table-768.webp</image:loc></image:image></url>
-  <url><loc>https://woodcuttool.com/furniture-anatomy/desks/boston-slant-front-desk/</loc><lastmod>2026-12-01</lastmod><changefreq>monthly</changefreq><priority>0.7</priority>
+  <url><loc>https://woodcuttool.com/furniture-anatomy/desks/boston-slant-front-desk/</loc><lastmod>2026-12-02</lastmod><changefreq>monthly</changefreq><priority>0.7</priority>
     <image:image><image:loc>https://woodcuttool.com/assets/images/furniture-anatomy/boston-slant-front-desk-768.webp</image:loc></image:image></url>
-  <url><loc>https://woodcuttool.com/furniture-anatomy/desks/herter-fall-front-secretary/</loc><lastmod>2026-12-01</lastmod><changefreq>monthly</changefreq><priority>0.7</priority>
+  <url><loc>https://woodcuttool.com/furniture-anatomy/desks/herter-fall-front-secretary/</loc><lastmod>2026-12-02</lastmod><changefreq>monthly</changefreq><priority>0.7</priority>
     <image:image><image:loc>https://woodcuttool.com/assets/images/furniture-anatomy/herter-fall-front-secretary-768.webp</image:loc></image:image></url>
-  <url><loc>https://woodcuttool.com/furniture-anatomy/desks/japanese-nanban-drawer-cabinet/</loc><lastmod>2026-12-01</lastmod><changefreq>monthly</changefreq><priority>0.7</priority>
+  <url><loc>https://woodcuttool.com/furniture-anatomy/desks/japanese-nanban-drawer-cabinet/</loc><lastmod>2026-12-02</lastmod><changefreq>monthly</changefreq><priority>0.7</priority>
     <image:image><image:loc>https://woodcuttool.com/assets/images/furniture-anatomy/japanese-nanban-drawer-cabinet-768.webp</image:loc></image:image></url>
-  <url><loc>https://woodcuttool.com/furniture-anatomy/desks/painted-applied-ornament-drawer-chest/</loc><lastmod>2026-12-01</lastmod><changefreq>monthly</changefreq><priority>0.7</priority>
+  <url><loc>https://woodcuttool.com/furniture-anatomy/desks/painted-applied-ornament-drawer-chest/</loc><lastmod>2026-12-02</lastmod><changefreq>monthly</changefreq><priority>0.7</priority>
     <image:image><image:loc>https://woodcuttool.com/assets/images/furniture-anatomy/painted-applied-ornament-drawer-chest-768.webp</image:loc></image:image></url>
-  <url><loc>https://woodcuttool.com/furniture-anatomy/desks/roentgen-cylinder-desk/</loc><lastmod>2026-12-01</lastmod><changefreq>monthly</changefreq><priority>0.7</priority>
+  <url><loc>https://woodcuttool.com/furniture-anatomy/desks/roentgen-cylinder-desk/</loc><lastmod>2026-12-02</lastmod><changefreq>monthly</changefreq><priority>0.7</priority>
     <image:image><image:loc>https://woodcuttool.com/assets/images/furniture-anatomy/roentgen-cylinder-desk-768.webp</image:loc></image:image></url>
-  <url><loc>https://woodcuttool.com/furniture-anatomy/desks/walnut-high-chest-of-drawers/</loc><lastmod>2026-12-01</lastmod><changefreq>monthly</changefreq><priority>0.7</priority>
+  <url><loc>https://woodcuttool.com/furniture-anatomy/desks/walnut-high-chest-of-drawers/</loc><lastmod>2026-12-02</lastmod><changefreq>monthly</changefreq><priority>0.7</priority>
     <image:image><image:loc>https://woodcuttool.com/assets/images/furniture-anatomy/walnut-high-chest-of-drawers-768.webp</image:loc></image:image></url>
-  <url><loc>https://woodcuttool.com/furniture-anatomy/desks/weisweiler-drop-front-secretary/</loc><lastmod>2026-12-01</lastmod><changefreq>monthly</changefreq><priority>0.7</priority>
+  <url><loc>https://woodcuttool.com/furniture-anatomy/desks/weisweiler-drop-front-secretary/</loc><lastmod>2026-12-02</lastmod><changefreq>monthly</changefreq><priority>0.7</priority>
     <image:image><image:loc>https://woodcuttool.com/assets/images/furniture-anatomy/weisweiler-drop-front-secretary-768.webp</image:loc></image:image></url>
-  <url><loc>https://woodcuttool.com/furniture-anatomy/egyptian-folding-stool/</loc><lastmod>2026-12-01</lastmod><changefreq>monthly</changefreq><priority>0.7</priority>
+  <url><loc>https://woodcuttool.com/furniture-anatomy/egyptian-folding-stool/</loc><lastmod>2026-12-02</lastmod><changefreq>monthly</changefreq><priority>0.7</priority>
     <image:image><image:loc>https://woodcuttool.com/assets/images/furniture-anatomy/egyptian-folding-stool-768.webp</image:loc></image:image></url>
-  <url><loc>https://woodcuttool.com/furniture-anatomy/medieval-board-stool/</loc><lastmod>2026-12-01</lastmod><changefreq>monthly</changefreq><priority>0.7</priority>
+  <url><loc>https://woodcuttool.com/furniture-anatomy/medieval-board-stool/</loc><lastmod>2026-12-02</lastmod><changefreq>monthly</changefreq><priority>0.7</priority>
     <image:image><image:loc>https://woodcuttool.com/assets/images/furniture-anatomy/medieval-board-stool-768.webp</image:loc></image:image></url>
-  <url><loc>https://woodcuttool.com/furniture-anatomy/new-england-slat-back/</loc><lastmod>2026-12-01</lastmod><changefreq>monthly</changefreq><priority>0.7</priority>
+  <url><loc>https://woodcuttool.com/furniture-anatomy/mirrors/american-mahogany-cheval-glass/</loc><lastmod>2026-12-02</lastmod><changefreq>monthly</changefreq><priority>0.7</priority>
+    <image:image><image:loc>https://woodcuttool.com/assets/images/furniture-anatomy/american-mahogany-cheval-glass-768.webp</image:loc></image:image></url>
+  <url><loc>https://woodcuttool.com/furniture-anatomy/mirrors/american-pier-mirror/</loc><lastmod>2026-12-02</lastmod><changefreq>monthly</changefreq><priority>0.7</priority>
+    <image:image><image:loc>https://woodcuttool.com/assets/images/furniture-anatomy/american-pier-mirror-768.webp</image:loc></image:image></url>
+  <url><loc>https://woodcuttool.com/furniture-anatomy/mirrors/british-arched-walnut-mirror/</loc><lastmod>2026-12-02</lastmod><changefreq>monthly</changefreq><priority>0.7</priority>
+    <image:image><image:loc>https://woodcuttool.com/assets/images/furniture-anatomy/british-arched-walnut-mirror-768.webp</image:loc></image:image></url>
+  <url><loc>https://woodcuttool.com/furniture-anatomy/mirrors/empire-psyche-mirror/</loc><lastmod>2026-12-02</lastmod><changefreq>monthly</changefreq><priority>0.7</priority>
+    <image:image><image:loc>https://woodcuttool.com/assets/images/furniture-anatomy/empire-psyche-mirror-768.webp</image:loc></image:image></url>
+  <url><loc>https://woodcuttool.com/furniture-anatomy/mirrors/french-dressing-table-mirror/</loc><lastmod>2026-12-02</lastmod><changefreq>monthly</changefreq><priority>0.7</priority>
+    <image:image><image:loc>https://woodcuttool.com/assets/images/furniture-anatomy/french-dressing-table-mirror-768.webp</image:loc></image:image></url>
+  <url><loc>https://woodcuttool.com/furniture-anatomy/mirrors/french-oval-cheval-mirror/</loc><lastmod>2026-12-02</lastmod><changefreq>monthly</changefreq><priority>0.7</priority>
+    <image:image><image:loc>https://woodcuttool.com/assets/images/furniture-anatomy/french-oval-cheval-mirror-768.webp</image:loc></image:image></url>
+  <url><loc>https://woodcuttool.com/furniture-anatomy/mirrors/southern-italian-poplar-picture-frame/</loc><lastmod>2026-12-02</lastmod><changefreq>monthly</changefreq><priority>0.7</priority>
+    <image:image><image:loc>https://woodcuttool.com/assets/images/furniture-anatomy/southern-italian-poplar-picture-frame-768.webp</image:loc></image:image></url>
+  <url><loc>https://woodcuttool.com/furniture-anatomy/mirrors/walnut-dressing-glass-and-box/</loc><lastmod>2026-12-02</lastmod><changefreq>monthly</changefreq><priority>0.7</priority>
+    <image:image><image:loc>https://woodcuttool.com/assets/images/furniture-anatomy/walnut-dressing-glass-and-box-768.webp</image:loc></image:image></url>
+  <url><loc>https://woodcuttool.com/furniture-anatomy/new-england-slat-back/</loc><lastmod>2026-12-02</lastmod><changefreq>monthly</changefreq><priority>0.7</priority>
     <image:image><image:loc>https://woodcuttool.com/assets/images/furniture-anatomy/new-england-slat-back-768.webp</image:loc></image:image></url>
-  <url><loc>https://woodcuttool.com/furniture-anatomy/oak-joint-stool/</loc><lastmod>2026-12-01</lastmod><changefreq>monthly</changefreq><priority>0.7</priority>
+  <url><loc>https://woodcuttool.com/furniture-anatomy/oak-joint-stool/</loc><lastmod>2026-12-02</lastmod><changefreq>monthly</changefreq><priority>0.7</priority>
     <image:image><image:loc>https://woodcuttool.com/assets/images/furniture-anatomy/oak-joint-stool-768.webp</image:loc></image:image></url>
-  <url><loc>https://woodcuttool.com/furniture-anatomy/savonarola-folding-chair/</loc><lastmod>2026-12-01</lastmod><changefreq>monthly</changefreq><priority>0.7</priority>
+  <url><loc>https://woodcuttool.com/furniture-anatomy/savonarola-folding-chair/</loc><lastmod>2026-12-02</lastmod><changefreq>monthly</changefreq><priority>0.7</priority>
     <image:image><image:loc>https://woodcuttool.com/assets/images/furniture-anatomy/savonarola-folding-chair-768.webp</image:loc></image:image></url>
-  <url><loc>https://woodcuttool.com/furniture-anatomy/screens/british-mahogany-pole-screen/</loc><lastmod>2026-12-01</lastmod><changefreq>monthly</changefreq><priority>0.7</priority>
+  <url><loc>https://woodcuttool.com/furniture-anatomy/screens/british-mahogany-pole-screen/</loc><lastmod>2026-12-02</lastmod><changefreq>monthly</changefreq><priority>0.7</priority>
     <image:image><image:loc>https://woodcuttool.com/assets/images/furniture-anatomy/british-mahogany-pole-screen-768.webp</image:loc></image:image></url>
-  <url><loc>https://woodcuttool.com/furniture-anatomy/screens/cairo-gazelles-mashrabiyya/</loc><lastmod>2026-12-01</lastmod><changefreq>monthly</changefreq><priority>0.7</priority>
+  <url><loc>https://woodcuttool.com/furniture-anatomy/screens/cairo-gazelles-mashrabiyya/</loc><lastmod>2026-12-02</lastmod><changefreq>monthly</changefreq><priority>0.7</priority>
     <image:image><image:loc>https://woodcuttool.com/assets/images/furniture-anatomy/cairo-gazelles-mashrabiyya-768.webp</image:loc></image:image></url>
-  <url><loc>https://woodcuttool.com/furniture-anatomy/screens/french-four-leaf-paravent/</loc><lastmod>2026-12-01</lastmod><changefreq>monthly</changefreq><priority>0.7</priority>
+  <url><loc>https://woodcuttool.com/furniture-anatomy/screens/french-four-leaf-paravent/</loc><lastmod>2026-12-02</lastmod><changefreq>monthly</changefreq><priority>0.7</priority>
     <image:image><image:loc>https://woodcuttool.com/assets/images/furniture-anatomy/french-four-leaf-paravent-768.webp</image:loc></image:image></url>
-  <url><loc>https://woodcuttool.com/furniture-anatomy/screens/georges-jacob-hearth-screen/</loc><lastmod>2026-12-01</lastmod><changefreq>monthly</changefreq><priority>0.7</priority>
+  <url><loc>https://woodcuttool.com/furniture-anatomy/screens/georges-jacob-hearth-screen/</loc><lastmod>2026-12-02</lastmod><changefreq>monthly</changefreq><priority>0.7</priority>
     <image:image><image:loc>https://woodcuttool.com/assets/images/furniture-anatomy/georges-jacob-hearth-screen-768.webp</image:loc></image:image></url>
-  <url><loc>https://woodcuttool.com/furniture-anatomy/screens/japanese-autumn-grasses-screen/</loc><lastmod>2026-12-01</lastmod><changefreq>monthly</changefreq><priority>0.7</priority>
+  <url><loc>https://woodcuttool.com/furniture-anatomy/screens/japanese-autumn-grasses-screen/</loc><lastmod>2026-12-02</lastmod><changefreq>monthly</changefreq><priority>0.7</priority>
     <image:image><image:loc>https://woodcuttool.com/assets/images/furniture-anatomy/japanese-autumn-grasses-screen-768.webp</image:loc></image:image></url>
-  <url><loc>https://woodcuttool.com/furniture-anatomy/screens/japanese-hollyhocks-screen/</loc><lastmod>2026-12-01</lastmod><changefreq>monthly</changefreq><priority>0.7</priority>
+  <url><loc>https://woodcuttool.com/furniture-anatomy/screens/japanese-hollyhocks-screen/</loc><lastmod>2026-12-02</lastmod><changefreq>monthly</changefreq><priority>0.7</priority>
     <image:image><image:loc>https://woodcuttool.com/assets/images/furniture-anatomy/japanese-hollyhocks-screen-768.webp</image:loc></image:image></url>
-  <url><loc>https://woodcuttool.com/furniture-anatomy/screens/kangxi-palace-scene-screen/</loc><lastmod>2026-12-01</lastmod><changefreq>monthly</changefreq><priority>0.7</priority>
+  <url><loc>https://woodcuttool.com/furniture-anatomy/screens/kangxi-palace-scene-screen/</loc><lastmod>2026-12-02</lastmod><changefreq>monthly</changefreq><priority>0.7</priority>
     <image:image><image:loc>https://woodcuttool.com/assets/images/furniture-anatomy/kangxi-palace-scene-screen-768.webp</image:loc></image:image></url>
-  <url><loc>https://woodcuttool.com/furniture-anatomy/screens/ming-lacquer-desk-screen/</loc><lastmod>2026-12-01</lastmod><changefreq>monthly</changefreq><priority>0.7</priority>
+  <url><loc>https://woodcuttool.com/furniture-anatomy/screens/ming-lacquer-desk-screen/</loc><lastmod>2026-12-02</lastmod><changefreq>monthly</changefreq><priority>0.7</priority>
     <image:image><image:loc>https://woodcuttool.com/assets/images/furniture-anatomy/ming-lacquer-desk-screen-768.webp</image:loc></image:image></url>
-  <url><loc>https://woodcuttool.com/furniture-anatomy/shaker-ladderback/</loc><lastmod>2026-12-01</lastmod><changefreq>monthly</changefreq><priority>0.7</priority>
+  <url><loc>https://woodcuttool.com/furniture-anatomy/shaker-ladderback/</loc><lastmod>2026-12-02</lastmod><changefreq>monthly</changefreq><priority>0.7</priority>
     <image:image><image:loc>https://woodcuttool.com/assets/images/furniture-anatomy/shaker-ladderback-768.webp</image:loc></image:image></url>
-  <url><loc>https://woodcuttool.com/furniture-anatomy/shaker-rocking-chair/</loc><lastmod>2026-12-01</lastmod><changefreq>monthly</changefreq><priority>0.7</priority>
+  <url><loc>https://woodcuttool.com/furniture-anatomy/shaker-rocking-chair/</loc><lastmod>2026-12-02</lastmod><changefreq>monthly</changefreq><priority>0.7</priority>
     <image:image><image:loc>https://woodcuttool.com/assets/images/furniture-anatomy/shaker-rocking-chair-768.webp</image:loc></image:image></url>
-  <url><loc>https://woodcuttool.com/furniture-anatomy/tables/bayreuth-console-table/</loc><lastmod>2026-12-01</lastmod><changefreq>monthly</changefreq><priority>0.7</priority>
+  <url><loc>https://woodcuttool.com/furniture-anatomy/shelves/american-mahogany-bookcase/</loc><lastmod>2026-12-02</lastmod><changefreq>monthly</changefreq><priority>0.7</priority>
+    <image:image><image:loc>https://woodcuttool.com/assets/images/furniture-anatomy/american-mahogany-bookcase-768.webp</image:loc></image:image></url>
+  <url><loc>https://woodcuttool.com/furniture-anatomy/shelves/american-oak-pine-bookcase/</loc><lastmod>2026-12-02</lastmod><changefreq>monthly</changefreq><priority>0.7</priority>
+    <image:image><image:loc>https://woodcuttool.com/assets/images/furniture-anatomy/american-oak-pine-bookcase-768.webp</image:loc></image:image></url>
+  <url><loc>https://woodcuttool.com/furniture-anatomy/shelves/american-poplar-corner-shelves/</loc><lastmod>2026-12-02</lastmod><changefreq>monthly</changefreq><priority>0.7</priority>
+    <image:image><image:loc>https://woodcuttool.com/assets/images/furniture-anatomy/american-poplar-corner-shelves-768.webp</image:loc></image:image></url>
+  <url><loc>https://woodcuttool.com/furniture-anatomy/shelves/british-divided-bookcase/</loc><lastmod>2026-12-02</lastmod><changefreq>monthly</changefreq><priority>0.7</priority>
+    <image:image><image:loc>https://woodcuttool.com/assets/images/furniture-anatomy/british-divided-bookcase-768.webp</image:loc></image:image></url>
+  <url><loc>https://woodcuttool.com/furniture-anatomy/shelves/british-tiered-etagere/</loc><lastmod>2026-12-02</lastmod><changefreq>monthly</changefreq><priority>0.7</priority>
+    <image:image><image:loc>https://woodcuttool.com/assets/images/furniture-anatomy/british-tiered-etagere-768.webp</image:loc></image:image></url>
+  <url><loc>https://woodcuttool.com/furniture-anatomy/shelves/linnell-standing-shelf/</loc><lastmod>2026-12-02</lastmod><changefreq>monthly</changefreq><priority>0.7</priority>
+    <image:image><image:loc>https://woodcuttool.com/assets/images/furniture-anatomy/linnell-standing-shelf-768.webp</image:loc></image:image></url>
+  <url><loc>https://woodcuttool.com/furniture-anatomy/shelves/roux-etagere-shelves/</loc><lastmod>2026-12-02</lastmod><changefreq>monthly</changefreq><priority>0.7</priority>
+    <image:image><image:loc>https://woodcuttool.com/assets/images/furniture-anatomy/roux-etagere-shelves-768.webp</image:loc></image:image></url>
+  <url><loc>https://woodcuttool.com/furniture-anatomy/shelves/wurzburg-wall-brackets/</loc><lastmod>2026-12-02</lastmod><changefreq>monthly</changefreq><priority>0.7</priority>
+    <image:image><image:loc>https://woodcuttool.com/assets/images/furniture-anatomy/wurzburg-wall-brackets-768.webp</image:loc></image:image></url>
+  <url><loc>https://woodcuttool.com/furniture-anatomy/stands/carlin-adjustable-reading-stand/</loc><lastmod>2026-12-02</lastmod><changefreq>monthly</changefreq><priority>0.7</priority>
+    <image:image><image:loc>https://woodcuttool.com/assets/images/furniture-anatomy/carlin-adjustable-reading-stand-768.webp</image:loc></image:image></url>
+  <url><loc>https://woodcuttool.com/furniture-anatomy/stands/carlin-multifunction-reading-table/</loc><lastmod>2026-12-02</lastmod><changefreq>monthly</changefreq><priority>0.7</priority>
+    <image:image><image:loc>https://woodcuttool.com/assets/images/furniture-anatomy/carlin-multifunction-reading-table-768.webp</image:loc></image:image></url>
+  <url><loc>https://woodcuttool.com/furniture-anatomy/stands/french-oak-scripture-lectern/</loc><lastmod>2026-12-02</lastmod><changefreq>monthly</changefreq><priority>0.7</priority>
+    <image:image><image:loc>https://woodcuttool.com/assets/images/furniture-anatomy/french-oak-scripture-lectern-768.webp</image:loc></image:image></url>
+  <url><loc>https://woodcuttool.com/furniture-anatomy/stands/isfahani-quran-manuscript-stand/</loc><lastmod>2026-12-02</lastmod><changefreq>monthly</changefreq><priority>0.7</priority>
+    <image:image><image:loc>https://woodcuttool.com/assets/images/furniture-anatomy/isfahani-quran-manuscript-stand-768.webp</image:loc></image:image></url>
+  <url><loc>https://woodcuttool.com/furniture-anatomy/stands/italian-walnut-floor-lectern/</loc><lastmod>2026-12-02</lastmod><changefreq>monthly</changefreq><priority>0.7</priority>
+    <image:image><image:loc>https://woodcuttool.com/assets/images/furniture-anatomy/italian-walnut-floor-lectern-768.webp</image:loc></image:image></url>
+  <url><loc>https://woodcuttool.com/furniture-anatomy/stands/japanese-maki-e-reading-stand/</loc><lastmod>2026-12-02</lastmod><changefreq>monthly</changefreq><priority>0.7</priority>
+    <image:image><image:loc>https://woodcuttool.com/assets/images/furniture-anatomy/japanese-maki-e-reading-stand-768.webp</image:loc></image:image></url>
+  <url><loc>https://woodcuttool.com/furniture-anatomy/stands/neo-grec-maple-music-stand/</loc><lastmod>2026-12-02</lastmod><changefreq>monthly</changefreq><priority>0.7</priority>
+    <image:image><image:loc>https://woodcuttool.com/assets/images/furniture-anatomy/neo-grec-maple-music-stand-768.webp</image:loc></image:image></url>
+  <url><loc>https://woodcuttool.com/furniture-anatomy/stands/spanish-folding-walnut-lectern/</loc><lastmod>2026-12-02</lastmod><changefreq>monthly</changefreq><priority>0.7</priority>
+    <image:image><image:loc>https://woodcuttool.com/assets/images/furniture-anatomy/spanish-folding-walnut-lectern-768.webp</image:loc></image:image></url>
+  <url><loc>https://woodcuttool.com/furniture-anatomy/tables/bayreuth-console-table/</loc><lastmod>2026-12-02</lastmod><changefreq>monthly</changefreq><priority>0.7</priority>
     <image:image><image:loc>https://woodcuttool.com/assets/images/furniture-anatomy/bayreuth-console-table-768.webp</image:loc></image:image></url>
-  <url><loc>https://woodcuttool.com/furniture-anatomy/tables/diagonal-folding-card-table/</loc><lastmod>2026-12-01</lastmod><changefreq>monthly</changefreq><priority>0.7</priority>
+  <url><loc>https://woodcuttool.com/furniture-anatomy/tables/diagonal-folding-card-table/</loc><lastmod>2026-12-02</lastmod><changefreq>monthly</changefreq><priority>0.7</priority>
     <image:image><image:loc>https://woodcuttool.com/assets/images/furniture-anatomy/diagonal-folding-card-table-768.webp</image:loc></image:image></url>
-  <url><loc>https://woodcuttool.com/furniture-anatomy/tables/french-traveling-table/</loc><lastmod>2026-12-01</lastmod><changefreq>monthly</changefreq><priority>0.7</priority>
+  <url><loc>https://woodcuttool.com/furniture-anatomy/tables/french-traveling-table/</loc><lastmod>2026-12-02</lastmod><changefreq>monthly</changefreq><priority>0.7</priority>
     <image:image><image:loc>https://woodcuttool.com/assets/images/furniture-anatomy/french-traveling-table-768.webp</image:loc></image:image></url>
-  <url><loc>https://woodcuttool.com/furniture-anatomy/tables/huanghuali-painting-table/</loc><lastmod>2026-12-01</lastmod><changefreq>monthly</changefreq><priority>0.7</priority>
+  <url><loc>https://woodcuttool.com/furniture-anatomy/tables/huanghuali-painting-table/</loc><lastmod>2026-12-02</lastmod><changefreq>monthly</changefreq><priority>0.7</priority>
     <image:image><image:loc>https://woodcuttool.com/assets/images/furniture-anatomy/huanghuali-painting-table-768.webp</image:loc></image:image></url>
-  <url><loc>https://woodcuttool.com/furniture-anatomy/tables/joined-drawer-table/</loc><lastmod>2026-12-01</lastmod><changefreq>monthly</changefreq><priority>0.7</priority>
+  <url><loc>https://woodcuttool.com/furniture-anatomy/tables/joined-drawer-table/</loc><lastmod>2026-12-02</lastmod><changefreq>monthly</changefreq><priority>0.7</priority>
     <image:image><image:loc>https://woodcuttool.com/assets/images/furniture-anatomy/joined-drawer-table-768.webp</image:loc></image:image></url>
-  <url><loc>https://woodcuttool.com/furniture-anatomy/tables/medieval-small-table/</loc><lastmod>2026-12-01</lastmod><changefreq>monthly</changefreq><priority>0.7</priority>
+  <url><loc>https://woodcuttool.com/furniture-anatomy/tables/medieval-small-table/</loc><lastmod>2026-12-02</lastmod><changefreq>monthly</changefreq><priority>0.7</priority>
     <image:image><image:loc>https://woodcuttool.com/assets/images/furniture-anatomy/medieval-small-table-768.webp</image:loc></image:image></url>
-  <url><loc>https://woodcuttool.com/furniture-anatomy/tables/pembroke-drop-leaf-table/</loc><lastmod>2026-12-01</lastmod><changefreq>monthly</changefreq><priority>0.7</priority>
+  <url><loc>https://woodcuttool.com/furniture-anatomy/tables/pembroke-drop-leaf-table/</loc><lastmod>2026-12-02</lastmod><changefreq>monthly</changefreq><priority>0.7</priority>
     <image:image><image:loc>https://woodcuttool.com/assets/images/furniture-anatomy/pembroke-drop-leaf-table-768.webp</image:loc></image:image></url>
-  <url><loc>https://woodcuttool.com/furniture-anatomy/tables/roentgen-tilt-top-table/</loc><lastmod>2026-12-01</lastmod><changefreq>monthly</changefreq><priority>0.7</priority>
+  <url><loc>https://woodcuttool.com/furniture-anatomy/tables/roentgen-tilt-top-table/</loc><lastmod>2026-12-02</lastmod><changefreq>monthly</changefreq><priority>0.7</priority>
     <image:image><image:loc>https://woodcuttool.com/assets/images/furniture-anatomy/roentgen-tilt-top-table-768.webp</image:loc></image:image></url>
-  <url><loc>https://woodcuttool.com/furniture-anatomy/tables/three-trestle-table/</loc><lastmod>2026-12-01</lastmod><changefreq>monthly</changefreq><priority>0.7</priority>
+  <url><loc>https://woodcuttool.com/furniture-anatomy/tables/three-trestle-table/</loc><lastmod>2026-12-02</lastmod><changefreq>monthly</changefreq><priority>0.7</priority>
     <image:image><image:loc>https://woodcuttool.com/assets/images/furniture-anatomy/three-trestle-table-768.webp</image:loc></image:image></url>
-  <url><loc>https://woodcuttool.com/furniture-anatomy/tables/walnut-gateleg-table/</loc><lastmod>2026-12-01</lastmod><changefreq>monthly</changefreq><priority>0.7</priority>
+  <url><loc>https://woodcuttool.com/furniture-anatomy/tables/walnut-gateleg-table/</loc><lastmod>2026-12-02</lastmod><changefreq>monthly</changefreq><priority>0.7</priority>
     <image:image><image:loc>https://woodcuttool.com/assets/images/furniture-anatomy/walnut-gateleg-table-768.webp</image:loc></image:image></url>
-  <url><loc>https://woodcuttool.com/furniture-anatomy/windsor-armchair/</loc><lastmod>2026-12-01</lastmod><changefreq>monthly</changefreq><priority>0.7</priority>
+  <url><loc>https://woodcuttool.com/furniture-anatomy/windsor-armchair/</loc><lastmod>2026-12-02</lastmod><changefreq>monthly</changefreq><priority>0.7</priority>
     <image:image><image:loc>https://woodcuttool.com/assets/images/furniture-anatomy/windsor-armchair-768.webp</image:loc></image:image></url>
   <url><loc>https://woodcuttool.com/guides/how-to-cut-plywood-efficiently/</loc><lastmod>2026-07-23</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
   <url><loc>https://woodcuttool.com/learn/actual-lumber-size-vs-nominal-size/</loc><lastmod>2026-09-08</lastmod><changefreq>monthly</changefreq><priority>0.82</priority>

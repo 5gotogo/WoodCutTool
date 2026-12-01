@@ -12,6 +12,7 @@ import { diagram } from "./furniture-anatomy-diagrams.mjs";
 import { tableDiagram } from "./furniture-anatomy-table-diagrams.mjs";
 import { cabinetDiagram, bedDiagram, deskDiagram } from "./furniture-anatomy-room-diagrams.mjs";
 import { screenDiagram } from "./furniture-anatomy-screen-diagrams.mjs";
+import { supportVolumes } from "./furniture-anatomy-support-volumes.mjs";
 import { SITE, breadcrumbJsonLd, ogTags } from "./seo-meta.mjs";
 
 const root = resolve(import.meta.dirname, "..");
@@ -117,6 +118,7 @@ const volumes = [
       ["Separate sightline from span", "A turned lattice can preserve a visual boundary while leaving openings for light and air. A solid screen can close that view while still leaving an approach around its ends.", "/furniture-fit/", "Explore furniture fitting"],
     ],
   },
+  ...supportVolumes,
 ];
 
 const routeFor = (volume, specimen) => volume.route + specimen.slug + "/";
@@ -340,7 +342,7 @@ for (const volume of volumes) {
     const path = routeFor(volume, specimen);
     await page({ volume, path, title: specimen.title + " structure", description: specimen.summary, specimen,
       body: detail(volume, specimen),
-      schema: { "@type": "Article", headline: specimen.title + " structure", description: specimen.summary, image: SITE + photoFor(specimen), datePublished: published, dateModified: published, author: editor, publisher: editor, inLanguage: "en", isPartOf: { "@id": SITE + volume.route }, citation: met + specimen.object, mainEntityOfPage: SITE + path },
+      schema: { "@type": "Article", headline: specimen.title + " structure", description: specimen.summary, image: SITE + photoFor(specimen), datePublished: volume.published || published, dateModified: volume.published || published, author: editor, publisher: editor, inLanguage: "en", isPartOf: { "@id": SITE + volume.route }, citation: met + specimen.object, mainEntityOfPage: SITE + path },
     });
   }
 }

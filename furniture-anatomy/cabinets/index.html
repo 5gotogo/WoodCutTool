@@ -207,6 +207,22 @@
 .fa-footprint-controls output { color: var(--fa-gold); }
 .fa-footprint-controls input { width: 100%; min-height: 28px; margin: 0; accent-color: var(--fa-gold); }
 .fa-footprint-controls p { font-size: .83rem; color: #efded1; }
+
+.fa-benches { --fa-green: #483c2a; --fa-night: #312a20; --fa-workbench-card: #443728; }
+.fa-shelves { --fa-green: #374a51; --fa-night: #24343b; --fa-workbench-card: #344650; }
+.fa-mirrors { --fa-green: #59443f; --fa-night: #3b2c2b; --fa-workbench-card: #503d39; }
+.fa-stands { --fa-green: #3d4b38; --fa-night: #293429; --fa-workbench-card: #384636; }
+:is(.fa-benches, .fa-shelves, .fa-mirrors, .fa-stands) :is(.fa-model, .fa-side) { background: var(--fa-workbench-card); }
+:is(.fa-benches, .fa-shelves, .fa-mirrors, .fa-stands) .fa-hero-photo { border-radius: 4px; }
+.fa-benches .fa-hero-photo img { aspect-ratio: 3 / 2; object-fit: cover; }
+.fa-model[data-mode="exploded"] .fa-support-drawing .fa-piece-frame { transform: translate(0, 24px); }
+.fa-model[data-mode="exploded"] .fa-support-drawing .fa-piece-bearing { transform: translate(24px, -6px); }
+
+@media (max-width: 740px) {
+  .fa-volumes { flex-wrap: nowrap; overflow-x: auto; scrollbar-width: thin; }
+  .fa-volumes a { flex: none; white-space: nowrap; }
+  .fa-volumes a:focus-visible { outline-offset: -2px; }
+}
 </style>
   <script defer src="/assets/furniture-anatomy.js"></script>
   <script type="application/ld+json">{"@context":"https://schema.org","url":"https://woodcuttool.com/furniture-anatomy/cabinets/","@type":"CollectionPage","name":"Inside the Wooden Cabinet","description":"Explore eight historic wooden cabinets, chests and cupboards with museum photographs and interactive drawings of doors, lids, cases and supports.","inLanguage":"en","isPartOf":{"@type":"WebSite","name":"WoodCutTool","url":"https://woodcuttool.com"},"mainEntity":{"@type":"ItemList","itemListElement":[{"@type":"ListItem","position":1,"name":"Dutch marquetry cabinet on stand","url":"https://woodcuttool.com/furniture-anatomy/cabinets/dutch-marquetry-cabinet/"},{"@type":"ListItem","position":2,"name":"Oak and chestnut joined chest","url":"https://woodcuttool.com/furniture-anatomy/cabinets/oak-and-chestnut-chest/"},{"@type":"ListItem","position":3,"name":"Searle–Dennis shop tradition chest","url":"https://woodcuttool.com/furniture-anatomy/cabinets/searle-dennis-joined-chest/"},{"@type":"ListItem","position":4,"name":"Plymouth County cupboard","url":"https://woodcuttool.com/furniture-anatomy/cabinets/plymouth-county-cupboard/"},{"@type":"ListItem","position":5,"name":"Elizabethan livery cupboard","url":"https://woodcuttool.com/furniture-anatomy/cabinets/elizabethan-livery-cupboard/"},{"@type":"ListItem","position":6,"name":"Late medieval paneled cupboard","url":"https://woodcuttool.com/furniture-anatomy/cabinets/late-medieval-panel-cupboard/"},{"@type":"ListItem","position":7,"name":"Doomer-attributed ebony cabinet","url":"https://woodcuttool.com/furniture-anatomy/cabinets/doomer-ebony-cabinet/"},{"@type":"ListItem","position":8,"name":"Augsburg curiosity cabinet","url":"https://woodcuttool.com/furniture-anatomy/cabinets/augsburg-curiosity-cabinet/"}]}}</script>
@@ -263,6 +279,10 @@
       <a href="/furniture-anatomy/beds/">Beds and daybeds</a>
       <a href="/furniture-anatomy/desks/">Desks and drawers</a>
       <a href="/furniture-anatomy/screens/">Screens and partitions</a>
+      <a href="/furniture-anatomy/benches/">Benches and settees</a>
+      <a href="/furniture-anatomy/shelves/">Shelves and brackets</a>
+      <a href="/furniture-anatomy/mirrors/">Mirrors and frames</a>
+      <a href="/furniture-anatomy/stands/">Reading and music stands</a>
     </nav>
 
     <section class="fa-hero">

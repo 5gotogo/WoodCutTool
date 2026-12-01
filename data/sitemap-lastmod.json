@@ -25,8 +25,8 @@
     "hashVersion": 2
   },
   "/learn/": {
-    "lastmod": "2026-12-01",
-    "hash": "a6e07bf711fbe8efe8fb839b9774cd38e1ae88664ef56f24c6c94697c30c405c",
+    "lastmod": "2026-12-02",
+    "hash": "7204deff143895d22c5faaad5d8cef2d7aa7a99f64c9769da6b6a8295eb33147",
     "hashVersion": 2
   },
   "/troubleshooting/": {
@@ -80,33 +80,53 @@
     "hashVersion": 2
   },
   "/furniture-anatomy/": {
-    "lastmod": "2026-12-01",
-    "hash": "5fb75bd71d0ad9f6ccccaa692a7d248b6de15154e7087c26628299928597b844",
+    "lastmod": "2026-12-02",
+    "hash": "06dab940e78130bd0e516a273a8c1c3a03af915e0f14da81fa17a8429e966a66",
     "hashVersion": 2
   },
   "/furniture-anatomy/tables/": {
-    "lastmod": "2026-12-01",
-    "hash": "8b4fb7d1966ad70258736be1cd51a6df56aac866794104ac97d0fbeb7d3138a7",
+    "lastmod": "2026-12-02",
+    "hash": "7ff969c9a49dab59f90360f7477dd1bd6a36c694a23efafa59a06f12f2136a19",
     "hashVersion": 2
   },
   "/furniture-anatomy/cabinets/": {
-    "lastmod": "2026-12-01",
-    "hash": "85d2c49bb8c4b37a55a661307b9b94df2049c070346743f09fdee633cc099f1a",
+    "lastmod": "2026-12-02",
+    "hash": "ca5d1410707c35134cbb05648835f99953b9acf58d3c4634821309a2aab3e765",
     "hashVersion": 2
   },
   "/furniture-anatomy/beds/": {
-    "lastmod": "2026-12-01",
-    "hash": "b46d2b5a06ad7d6a10ea6538766c42cba5cfecb41145a203f38a8d0526b63487",
+    "lastmod": "2026-12-02",
+    "hash": "46db446fe9965977477310f045431fae0aea1d765a5c618c10b8c5f6b4182ffe",
     "hashVersion": 2
   },
   "/furniture-anatomy/desks/": {
-    "lastmod": "2026-12-01",
-    "hash": "dc6dc0762361b96f8323d4414646f02712b4098b64c24780b7152919daba46c3",
+    "lastmod": "2026-12-02",
+    "hash": "27472c0af9a69946a28e6ac15a575131d0d99f7ee18e1e706c101789805dc450",
     "hashVersion": 2
   },
   "/furniture-anatomy/screens/": {
-    "lastmod": "2026-12-01",
-    "hash": "88586c79bda6720fa6ed235491481ee489634ab737e9ebd1c27c96f3312a7e3f",
+    "lastmod": "2026-12-02",
+    "hash": "2cc2106d6559f95799a26930e0613470dca3ea3417486dacdbe2a7984bc8217c",
+    "hashVersion": 2
+  },
+  "/furniture-anatomy/benches/": {
+    "lastmod": "2026-12-02",
+    "hash": "4ff85753f800ec4a71ef1f1a7735ac8c6c8a9135b4aa069548ec269d09bc858a",
+    "hashVersion": 2
+  },
+  "/furniture-anatomy/shelves/": {
+    "lastmod": "2026-12-02",
+    "hash": "3a1be90611c025bda3af13f87b686ea4f752101a336dac4946222860e59d8d6e",
+    "hashVersion": 2
+  },
+  "/furniture-anatomy/mirrors/": {
+    "lastmod": "2026-12-02",
+    "hash": "d43cd5200ddc0292817e543d118facedf6462eaef6749f4ba39d59cf13bd7c7a",
+    "hashVersion": 2
+  },
+  "/furniture-anatomy/stands/": {
+    "lastmod": "2026-12-02",
+    "hash": "4e30b09641409750522f6e2a0b26d0d75388547c8b709e849bfaa8056c2281da",
     "hashVersion": 2
   },
   "/timber-dictionary/": {
@@ -7730,273 +7750,433 @@
     "hashVersion": 2
   },
   "/furniture-anatomy/beds/chinese-rattan-couch/": {
-    "lastmod": "2026-12-01",
-    "hash": "861b7cd9200e661555c858885d3701f45b3a1c46b4fcf468ddef19a203a4b5eb",
+    "lastmod": "2026-12-02",
+    "hash": "527e7f45452eb0a249b12e1e0ae70231726f35b91036b178e7fcceb76821c984",
     "hashVersion": 2
   },
   "/furniture-anatomy/beds/davanzati-dais-bed/": {
-    "lastmod": "2026-12-01",
-    "hash": "98b4e984300439cfdee202b1fee6aa93ee42bb8c7e58c2b0ddde299ef1dca04e",
+    "lastmod": "2026-12-02",
+    "hash": "9de6add2f9c4e8333f5f43350625c26a1d499a8cb9a1c567c2ea856853026578",
     "hashVersion": 2
   },
   "/furniture-anatomy/beds/egyptian-embalmers-bed/": {
-    "lastmod": "2026-12-01",
-    "hash": "354bf2b3e993841b4bbc59d3c31a8dd4ca95b629d2efc313edaf2de070d5563a",
+    "lastmod": "2026-12-02",
+    "hash": "918e16c18639e49818ad32c26a0d729a7d3bcda71c8b84645c91286359e77d0c",
     "hashVersion": 2
   },
   "/furniture-anatomy/beds/georges-jacob-tester-bed/": {
-    "lastmod": "2026-12-01",
-    "hash": "a76b40d826ce79560f03c995416af695b813f080bec971eaec047743f8379973",
+    "lastmod": "2026-12-02",
+    "hash": "5036d5dda4c4311e27ac425d98b2aa303161b3f1bdc2e1a1030bd133944a6d94",
     "hashVersion": 2
   },
   "/furniture-anatomy/beds/german-walnut-rocking-cradle/": {
-    "lastmod": "2026-12-01",
-    "hash": "f4eafb9cc5ccb1f9b35b26a69883f6fdb4edfd72dc6df695100f68afd4d97533",
+    "lastmod": "2026-12-02",
+    "hash": "8ae03e460aa1b41be98490546414b11698be27a35aa820e7012b35e6da2f7fad",
     "hashVersion": 2
   },
   "/furniture-anatomy/beds/herter-canopied-bedstead/": {
-    "lastmod": "2026-12-01",
-    "hash": "932a4489e1499c976874661ab75ca3c9c69365b98d29c5e52ce2e0a89ac065b0",
+    "lastmod": "2026-12-02",
+    "hash": "c20f9258a17b5c3cd479311d556fc1aa7f7742ee5a86542de3db20ff64d125a4",
     "hashVersion": 2
   },
   "/furniture-anatomy/beds/lannuier-sleigh-bedstead/": {
-    "lastmod": "2026-12-01",
-    "hash": "d32a35d9a730be1242987e5d5822566498ebdc3a8c3164d8e0e730dc059a6510",
+    "lastmod": "2026-12-02",
+    "hash": "d4cd3f151a947181cd6c0be2365c06ec7ff6b92c66111b37daf8c52cd6346cfa",
     "hashVersion": 2
   },
   "/furniture-anatomy/beds/turned-maple-daybed/": {
-    "lastmod": "2026-12-01",
-    "hash": "4b580155e90c57b8ce6ce54c610b1d35f8347a9efad83ada703c6a8aa1a7d11a",
+    "lastmod": "2026-12-02",
+    "hash": "4252e84bf3a1b06283dd2cc22cc43d76f6e455ed26e1f6505e192641c4e43ecb",
+    "hashVersion": 2
+  },
+  "/furniture-anatomy/benches/american-three-back-settee/": {
+    "lastmod": "2026-12-02",
+    "hash": "133d46ba66982e6a38f0e0d2b840294f9fdcd5d35bb060c1ba813eb1f6e408d4",
+    "hashVersion": 2
+  },
+  "/furniture-anatomy/benches/british-mahogany-settee/": {
+    "lastmod": "2026-12-02",
+    "hash": "74598d319fcb35f764bfabcf592fd13cbc1a354ad805ac42a7671d08e8344e2e",
+    "hashVersion": 2
+  },
+  "/furniture-anatomy/benches/british-scroll-end-window-seat/": {
+    "lastmod": "2026-12-02",
+    "hash": "5a893a6a3726b00c1eac11c59fac1aae3cc1aad19955c1547c2aa7e9b0807fbc",
+    "hashVersion": 2
+  },
+  "/furniture-anatomy/benches/florentine-cassapanca-bench/": {
+    "lastmod": "2026-12-02",
+    "hash": "451acb8ec584395aee8c57b8039f1c07a8ca6f483ce3fb59a9755cd7ae3377c4",
+    "hashVersion": 2
+  },
+  "/furniture-anatomy/benches/philadelphia-leather-settle/": {
+    "lastmod": "2026-12-02",
+    "hash": "aa6d011bc8dfb6e8cd020c464e3469747f74d38574b2206f171004fca3c6c3cd",
+    "hashVersion": 2
+  },
+  "/furniture-anatomy/benches/shaker-butterfly-braced-bench/": {
+    "lastmod": "2026-12-02",
+    "hash": "def52e06db6ed82b5ccacaa952451bad9bc5358988589e818b0071e6cf4eab6d",
+    "hashVersion": 2
+  },
+  "/furniture-anatomy/benches/shaker-meeting-bench/": {
+    "lastmod": "2026-12-02",
+    "hash": "7e5bc5f28dd3a9103419579c0365e16e1d0e2fb147d3233ea489b216e015c4b4",
+    "hashVersion": 2
+  },
+  "/furniture-anatomy/benches/yellow-pine-trestle-bench/": {
+    "lastmod": "2026-12-02",
+    "hash": "a4b3ffcea0e1a284f9c5cd271ccd7e2a38fb24de29e23a3c41e9364e93bcdaa8",
     "hashVersion": 2
   },
   "/furniture-anatomy/bentwood-side-chair/": {
-    "lastmod": "2026-12-01",
-    "hash": "73ca22bfded0f9a742327847a191470f4095b8d87a1a061ea5667c5fa9ea87c7",
+    "lastmod": "2026-12-02",
+    "hash": "bf8f08ad674eb90132eb65231f9869fecfe97c68a12095704a5d792c6b279c61",
     "hashVersion": 2
   },
   "/furniture-anatomy/boston-klismos-chair/": {
-    "lastmod": "2026-12-01",
-    "hash": "da136a05ad902b6cf17b8a98a6257719bc13f32b53c18dfaa6ab9e8e551bded5",
+    "lastmod": "2026-12-02",
+    "hash": "9138e1a4d9217e109ce89f6ba29605cb1ee6df9f2b873988f77b808e96e4b568",
     "hashVersion": 2
   },
   "/furniture-anatomy/cabinets/augsburg-curiosity-cabinet/": {
-    "lastmod": "2026-12-01",
-    "hash": "a32b02f806271d243e17973f9c0f4a00cf84c1bbec1992a0e42bac8cdab58651",
+    "lastmod": "2026-12-02",
+    "hash": "528792131afdaf138f30c7cf31d1f0a523e87382078cd0f704eb722fefa4dbe0",
     "hashVersion": 2
   },
   "/furniture-anatomy/cabinets/doomer-ebony-cabinet/": {
-    "lastmod": "2026-12-01",
-    "hash": "e1f7a670f9388ef98a381174895a20d33f90005f32f9d81195f8849e880d3f81",
+    "lastmod": "2026-12-02",
+    "hash": "4b8de79cd4d147557ebf1c54daf7c784d641693e720b5f46c6f790d2adec7d63",
     "hashVersion": 2
   },
   "/furniture-anatomy/cabinets/dutch-marquetry-cabinet/": {
-    "lastmod": "2026-12-01",
-    "hash": "6c52bb755b4d5b5f9158be0486c80333e7bdda42210356253ce7d15c7b60eb76",
+    "lastmod": "2026-12-02",
+    "hash": "6ed2f037d97493f06d52274337194ddc0b6081bfa1a8307173cb0184e6b2f850",
     "hashVersion": 2
   },
   "/furniture-anatomy/cabinets/elizabethan-livery-cupboard/": {
-    "lastmod": "2026-12-01",
-    "hash": "dfb2a88d542a1236c3240b2dd44be67f1f1d54c5f2dfbd66fa7df69175c46385",
+    "lastmod": "2026-12-02",
+    "hash": "8e88522e89f7bd3c70bebc30b3e0df1e0d580d291246375dba0eb36497eddebb",
     "hashVersion": 2
   },
   "/furniture-anatomy/cabinets/late-medieval-panel-cupboard/": {
-    "lastmod": "2026-12-01",
-    "hash": "8e6b6834b76f9a2535efd0ac1010f87b2bce11adf597f135756dae5ce3b4e32c",
+    "lastmod": "2026-12-02",
+    "hash": "f349eddfc42ef573739393f065dbd0ec0241dc76796dcb045e7c489c8a8f968d",
     "hashVersion": 2
   },
   "/furniture-anatomy/cabinets/oak-and-chestnut-chest/": {
-    "lastmod": "2026-12-01",
-    "hash": "d99a48e224a39f7af7f7eaa7f77f0cc491525f0b842c9eba542fa2123db1cfc1",
+    "lastmod": "2026-12-02",
+    "hash": "58bf92f33a080b53aeb477ef785a06141280f4b608bb143b9d42867a3eb3c99f",
     "hashVersion": 2
   },
   "/furniture-anatomy/cabinets/plymouth-county-cupboard/": {
-    "lastmod": "2026-12-01",
-    "hash": "b019df05d73a25057bd11f668e00a41d2cc682507753731d68a569545324db73",
+    "lastmod": "2026-12-02",
+    "hash": "462669c1249bf444e3dbba40e2a9fd64eea3a3f7c90c65b48f7423c006e3aeec",
     "hashVersion": 2
   },
   "/furniture-anatomy/cabinets/searle-dennis-joined-chest/": {
-    "lastmod": "2026-12-01",
-    "hash": "0a70187bc7fe305775845f782c6940b8adda999012a4ff1fee095e3c4f357e46",
+    "lastmod": "2026-12-02",
+    "hash": "830bbe1900e37cc09bc2f2bd38f7711bf60a9d49eaf4b6646609d405af6356c3",
     "hashVersion": 2
   },
   "/furniture-anatomy/cane-side-chair/": {
-    "lastmod": "2026-12-01",
-    "hash": "601e08668b2dc00c976ba08646bffd7be8f0744ce67ae4bb8863dae103725324",
+    "lastmod": "2026-12-02",
+    "hash": "15e8ab1c28c771e73569c6408bc7bf56d533f33fc67cd263bd848e69b8acddeb",
     "hashVersion": 2
   },
   "/furniture-anatomy/chinese-splat-back-armchair/": {
-    "lastmod": "2026-12-01",
-    "hash": "6ff6751c4a8a5ed660e03412863480bd86a482f5e4cfc679291b338781043349",
+    "lastmod": "2026-12-02",
+    "hash": "d92d6a497e4a6e5b3e904f410340c5dfbcab9c08072c7cf5df366215f6dc9db4",
     "hashVersion": 2
   },
   "/furniture-anatomy/desks/baumhauer-writing-table/": {
-    "lastmod": "2026-12-01",
-    "hash": "1efb24d17acf8bb654eff9147755ee839a75f775d075a1eaa8f5560fb4852f32",
+    "lastmod": "2026-12-02",
+    "hash": "3c2298a722d8ef3061e1be8f8d8a6111237f2715bf32ee2e2f739d7982d2b235",
     "hashVersion": 2
   },
   "/furniture-anatomy/desks/boston-slant-front-desk/": {
-    "lastmod": "2026-12-01",
-    "hash": "b4aacd35b97b2502cb208d8677aecd42666272e6f98f056e13a9f5b7ab3e0da1",
+    "lastmod": "2026-12-02",
+    "hash": "0a80435bdfd9b933a4c54afc09d0651def0bb2dfa99be45638c28e1102f687f7",
     "hashVersion": 2
   },
   "/furniture-anatomy/desks/herter-fall-front-secretary/": {
-    "lastmod": "2026-12-01",
-    "hash": "9aa86634c826d7c230031e47156a66d154a1f0ea3ba03918ec6c4ec8a3b4c8ff",
+    "lastmod": "2026-12-02",
+    "hash": "0c7c2806d2bbf01a00bef6883967fa1cbfe6f4c5986380df49b6df0df1cae6b7",
     "hashVersion": 2
   },
   "/furniture-anatomy/desks/japanese-nanban-drawer-cabinet/": {
-    "lastmod": "2026-12-01",
-    "hash": "54410c5f00e0dd345e1bd37820f59a34daf17d9394c552229a8155975884163b",
+    "lastmod": "2026-12-02",
+    "hash": "2310a9724c5086c01506051c0bfaa43aecb2c3994a23e9e0dbe4ea4fa00a99f3",
     "hashVersion": 2
   },
   "/furniture-anatomy/desks/painted-applied-ornament-drawer-chest/": {
-    "lastmod": "2026-12-01",
-    "hash": "cd0759911556e71a8437eb25c5ed9385721723fdf75d778dff4ebdd2481bbdfe",
+    "lastmod": "2026-12-02",
+    "hash": "992ae564526ded01d2dbf7f7d765f10a04c4e66bbf45e546063a6840747aec7e",
     "hashVersion": 2
   },
   "/furniture-anatomy/desks/roentgen-cylinder-desk/": {
-    "lastmod": "2026-12-01",
-    "hash": "4683665d43d2e51f08aefa994578cbf7661b645e76385c79b1e0c606ccea06d5",
+    "lastmod": "2026-12-02",
+    "hash": "3a9c6ce7612a41ff06da8716fc5aa9f39b2016909c7be456821b8527e7ab111e",
     "hashVersion": 2
   },
   "/furniture-anatomy/desks/walnut-high-chest-of-drawers/": {
-    "lastmod": "2026-12-01",
-    "hash": "9cc6a4aabde2dcca276e014351da293a4a38d88104804274e0f6de47eb476c99",
+    "lastmod": "2026-12-02",
+    "hash": "c2fc1f8097dda2282f9459e4f18384ddd1ef8ea95a584b3145bea909f752d02c",
     "hashVersion": 2
   },
   "/furniture-anatomy/desks/weisweiler-drop-front-secretary/": {
-    "lastmod": "2026-12-01",
-    "hash": "7254f2fa5312aa75edb89d154e8d6a41fdfc212aca07c2fc5147712fc531cf0a",
+    "lastmod": "2026-12-02",
+    "hash": "28e9c9457425d03ca3b400f866ee47c1dc42a02fa49f45b517bb3d28c6abd939",
     "hashVersion": 2
   },
   "/furniture-anatomy/egyptian-folding-stool/": {
-    "lastmod": "2026-12-01",
-    "hash": "764e2a44e36205246c1fb86c808aa6a620f10da38adaf01fbad7f57b869c784b",
+    "lastmod": "2026-12-02",
+    "hash": "f4737e7f511949f2b804c536c2eec8bc2b1e5ace8c24b538c3a0ed4e2ab5f16e",
     "hashVersion": 2
   },
   "/furniture-anatomy/medieval-board-stool/": {
-    "lastmod": "2026-12-01",
-    "hash": "33fc4e77e01401441b155ae14706d328cbc1b9e12c417d79b2fedb52b88b679e",
+    "lastmod": "2026-12-02",
+    "hash": "5a06b887de6d7ef809fb1e85fd49ed554ef276732120a1a7b8af42e65114fc73",
+    "hashVersion": 2
+  },
+  "/furniture-anatomy/mirrors/american-mahogany-cheval-glass/": {
+    "lastmod": "2026-12-02",
+    "hash": "8cf16945f9c6c466acd17dbff3f4cbd15fa9a8cbef3fd8837cbc5ddbda659f16",
+    "hashVersion": 2
+  },
+  "/furniture-anatomy/mirrors/american-pier-mirror/": {
+    "lastmod": "2026-12-02",
+    "hash": "388be8380e5bac39f16a487dbc2ce7a222e8bd734df9427a928639df5814948f",
+    "hashVersion": 2
+  },
+  "/furniture-anatomy/mirrors/british-arched-walnut-mirror/": {
+    "lastmod": "2026-12-02",
+    "hash": "f52577ce6cd0c258e4645050331ad8bd1202346a3718e9168d472941631da89b",
+    "hashVersion": 2
+  },
+  "/furniture-anatomy/mirrors/empire-psyche-mirror/": {
+    "lastmod": "2026-12-02",
+    "hash": "fa7a5cdff77cf41f61017c216acaca4571af89761815052e3a40458fb82c70ec",
+    "hashVersion": 2
+  },
+  "/furniture-anatomy/mirrors/french-dressing-table-mirror/": {
+    "lastmod": "2026-12-02",
+    "hash": "8910dc2820e1db79c28305848f6a1b163e997dfd53581e08b8e64d18e0e0d34a",
+    "hashVersion": 2
+  },
+  "/furniture-anatomy/mirrors/french-oval-cheval-mirror/": {
+    "lastmod": "2026-12-02",
+    "hash": "9d9a1e7b40f8daa8ebcb602f3e06803a491391b04b45ee9dc9e065cc084c8816",
+    "hashVersion": 2
+  },
+  "/furniture-anatomy/mirrors/southern-italian-poplar-picture-frame/": {
+    "lastmod": "2026-12-02",
+    "hash": "4829c85a2ef6ffee2fab5631996ca25e99d65c461d48d46e4221a7b357a56043",
+    "hashVersion": 2
+  },
+  "/furniture-anatomy/mirrors/walnut-dressing-glass-and-box/": {
+    "lastmod": "2026-12-02",
+    "hash": "dda0138cefa34e50daf71978796e7b54235117e825a3682894a0dd3511cf6d87",
     "hashVersion": 2
   },
   "/furniture-anatomy/new-england-slat-back/": {
-    "lastmod": "2026-12-01",
-    "hash": "11cb38975085fddc7808af96a0695bc47ff5f96beb00a49f6e99ce6870df92bc",
+    "lastmod": "2026-12-02",
+    "hash": "99d2dfcee97c6069265c1470a4882d525c9d917a6424729ed725f9574500e194",
     "hashVersion": 2
   },
   "/furniture-anatomy/oak-joint-stool/": {
-    "lastmod": "2026-12-01",
-    "hash": "c3851030e025306ea1ec00ab8425566d40725236030b628ecfe4cc162f0c6e0e",
+    "lastmod": "2026-12-02",
+    "hash": "f3b0dd0451583b5652b5673e9a4ac03254990f7628614feceb25bd2d5184e6f9",
     "hashVersion": 2
   },
   "/furniture-anatomy/savonarola-folding-chair/": {
-    "lastmod": "2026-12-01",
-    "hash": "0a7f59be4e688c770c0aa77deeb5c98769dbbb080e02c9816844626cb408b9dc",
+    "lastmod": "2026-12-02",
+    "hash": "cb3742ef01b14c0c9395f9051340ba487018b8e129b50ab53be2440376b3ea41",
     "hashVersion": 2
   },
   "/furniture-anatomy/screens/british-mahogany-pole-screen/": {
-    "lastmod": "2026-12-01",
-    "hash": "3fbfd31776fd11b13423c4ec7488584d46278cdd5391038046cc96e4a8a759a0",
+    "lastmod": "2026-12-02",
+    "hash": "610c48f09433f8b38e3c4b58c200a9c1f44df9c1e2c0fec6839d6e36fa1957f5",
     "hashVersion": 2
   },
   "/furniture-anatomy/screens/cairo-gazelles-mashrabiyya/": {
-    "lastmod": "2026-12-01",
-    "hash": "2edcee64265889f13342bb740f378700190e9db7acdf854974e72aa10706c0f8",
+    "lastmod": "2026-12-02",
+    "hash": "81d9c780556f42b39c5cc4c9352e8d75bfab5393d7aeb79c60653b6bff85c03c",
     "hashVersion": 2
   },
   "/furniture-anatomy/screens/french-four-leaf-paravent/": {
-    "lastmod": "2026-12-01",
-    "hash": "721442544f854b0059091195e4fb0cc720dced1734163697f7aef73b9233bbac",
+    "lastmod": "2026-12-02",
+    "hash": "c9966bcc1a640021aaefe143b58bd6ad474b74b700ae494ce42c9bf16d420049",
     "hashVersion": 2
   },
   "/furniture-anatomy/screens/georges-jacob-hearth-screen/": {
-    "lastmod": "2026-12-01",
-    "hash": "6785126039d78e586f54ae1685cb1f2832ace7214aef770cd5fdf2c6fcf52c5b",
+    "lastmod": "2026-12-02",
+    "hash": "ebf9a8c9942072454308e49bedbcd75ea5f8286a4dfc4c9f5cf7eb029d3432a3",
     "hashVersion": 2
   },
   "/furniture-anatomy/screens/japanese-autumn-grasses-screen/": {
-    "lastmod": "2026-12-01",
-    "hash": "dc8653b9df0b85d68c875f31e690334ced2c19c99707cdb0759766eb23082b73",
+    "lastmod": "2026-12-02",
+    "hash": "6f23ab56c1f54c232e50743429c04c3d79f6ca3810cddb600052d5c876e960ca",
     "hashVersion": 2
   },
   "/furniture-anatomy/screens/japanese-hollyhocks-screen/": {
-    "lastmod": "2026-12-01",
-    "hash": "2f8b982dbc3263669f65b40b0d3013d33b1dbf5b76a6b425ee5711aeb9263839",
+    "lastmod": "2026-12-02",
+    "hash": "370ac9c3256dbe83c6acc8b317a64c0b92953f037fc699bedf875290476833ca",
     "hashVersion": 2
   },
   "/furniture-anatomy/screens/kangxi-palace-scene-screen/": {
-    "lastmod": "2026-12-01",
-    "hash": "d6dfc9d13e1b59a4d56730b5ef4d60d3cebfe85a5bb39b77827d1819eb7b7d1e",
+    "lastmod": "2026-12-02",
+    "hash": "50aab520b6b8bd14e7495ce9b803bc0511793595afe50186fee5efc88deb34f1",
     "hashVersion": 2
   },
   "/furniture-anatomy/screens/ming-lacquer-desk-screen/": {
-    "lastmod": "2026-12-01",
-    "hash": "66a518c3bb43df0329b1ad1267171f844bc4d57c0357bf49dffc18d7db60a578",
+    "lastmod": "2026-12-02",
+    "hash": "cd752c58e32e80b8f1eb8a80c4796355ca4f58eddc7bc09ff5d6a90c60e72cb6",
     "hashVersion": 2
   },
   "/furniture-anatomy/shaker-ladderback/": {
-    "lastmod": "2026-12-01",
-    "hash": "4375704676f128030d6b8720882e33d7a972100ac577ad096e8eaf7a0d603518",
+    "lastmod": "2026-12-02",
+    "hash": "5f303a55bf9b6098f1dfb4daf4f4fdb191598274f814790d256a11cc3d067661",
     "hashVersion": 2
   },
   "/furniture-anatomy/shaker-rocking-chair/": {
-    "lastmod": "2026-12-01",
-    "hash": "db7f423f6796bfa8f669710890a7ed7ef8a588596f8c016236db80ebae6e5480",
+    "lastmod": "2026-12-02",
+    "hash": "25cc68f40eeb0693fb9b02a36586a9f80d362d2341549469b5a82b82a3f5666b",
+    "hashVersion": 2
+  },
+  "/furniture-anatomy/shelves/american-mahogany-bookcase/": {
+    "lastmod": "2026-12-02",
+    "hash": "d3c1262803f89d7ad29b814fcd21ef8d4254fb89729f605409d0422d91958fc9",
+    "hashVersion": 2
+  },
+  "/furniture-anatomy/shelves/american-oak-pine-bookcase/": {
+    "lastmod": "2026-12-02",
+    "hash": "f5962acd5816e9d68ba8ec1c382e9f0b10e13a20816837255f68b3aabf793f32",
+    "hashVersion": 2
+  },
+  "/furniture-anatomy/shelves/american-poplar-corner-shelves/": {
+    "lastmod": "2026-12-02",
+    "hash": "533ab285042d6c053d64bdbaf50da0a92039bd090976f9c7cd304b1943600e6f",
+    "hashVersion": 2
+  },
+  "/furniture-anatomy/shelves/british-divided-bookcase/": {
+    "lastmod": "2026-12-02",
+    "hash": "8e555ebe4e8c0c66a757cd90e4477f6a7fa1d4b0d76629822e02e2a6dececb8a",
+    "hashVersion": 2
+  },
+  "/furniture-anatomy/shelves/british-tiered-etagere/": {
+    "lastmod": "2026-12-02",
+    "hash": "97bf7a0950492ecc533ba22499c0de76ca089e097c63ca71a9568b29611fa728",
+    "hashVersion": 2
+  },
+  "/furniture-anatomy/shelves/linnell-standing-shelf/": {
+    "lastmod": "2026-12-02",
+    "hash": "f812412dd764dda3e2260632fa3edbbe68edce5c9ee7ae1e3aec9dd490e9061c",
+    "hashVersion": 2
+  },
+  "/furniture-anatomy/shelves/roux-etagere-shelves/": {
+    "lastmod": "2026-12-02",
+    "hash": "c536d18bfed73f5300e7103138137500ec78655e59cd2459d223a1ff77af35fc",
+    "hashVersion": 2
+  },
+  "/furniture-anatomy/shelves/wurzburg-wall-brackets/": {
+    "lastmod": "2026-12-02",
+    "hash": "94855e5e149774c06c6cebe32669bdc93a5506eeff0ee99ee41e7c039b7ddac7",
+    "hashVersion": 2
+  },
+  "/furniture-anatomy/stands/carlin-adjustable-reading-stand/": {
+    "lastmod": "2026-12-02",
+    "hash": "22b2e25f8fdf0cdd0a54781afbf7317376080b473695b8e93ba3471d7b2b6f0d",
+    "hashVersion": 2
+  },
+  "/furniture-anatomy/stands/carlin-multifunction-reading-table/": {
+    "lastmod": "2026-12-02",
+    "hash": "96b0a3459696d3c99568bff23751e341114984e949dd6fbc9011ca2f8874814e",
+    "hashVersion": 2
+  },
+  "/furniture-anatomy/stands/french-oak-scripture-lectern/": {
+    "lastmod": "2026-12-02",
+    "hash": "6a52d93e745761384e9f8b4f8cc42c24099268f878da496e0e8066771dbb844b",
+    "hashVersion": 2
+  },
+  "/furniture-anatomy/stands/isfahani-quran-manuscript-stand/": {
+    "lastmod": "2026-12-02",
+    "hash": "b97a0fa0e1bc7ea20586b9928c4ebc286e94be0fcd2af8d69beeec2af2f43fcc",
+    "hashVersion": 2
+  },
+  "/furniture-anatomy/stands/italian-walnut-floor-lectern/": {
+    "lastmod": "2026-12-02",
+    "hash": "ad0c740f19661096f088f6f60910633c2796d206c4e94666c0e924856b9a2520",
+    "hashVersion": 2
+  },
+  "/furniture-anatomy/stands/japanese-maki-e-reading-stand/": {
+    "lastmod": "2026-12-02",
+    "hash": "c648584538eb7ab7194b6b064fdc6f07d29787b99ae6af8c44fee6e14650f202",
+    "hashVersion": 2
+  },
+  "/furniture-anatomy/stands/neo-grec-maple-music-stand/": {
+    "lastmod": "2026-12-02",
+    "hash": "76483599ad8ed6c3d138309cb51281fd9b33f5099b4d0c796e429f5031df1c9c",
+    "hashVersion": 2
+  },
+  "/furniture-anatomy/stands/spanish-folding-walnut-lectern/": {
+    "lastmod": "2026-12-02",
+    "hash": "db10de8a9bfc62beb27d5ed1727691bcea34bc71309e5437c2b24aa8d1476aa9",
     "hashVersion": 2
   },
   "/furniture-anatomy/tables/bayreuth-console-table/": {
-    "lastmod": "2026-12-01",
-    "hash": "86c14fa090ee311d68d2e66bad5b5680bd5c9c502c071a0067809ef4f7bcccc5",
+    "lastmod": "2026-12-02",
+    "hash": "de7994fad86404fcb757b65447e3da3dbcee0cb549b501aff1f8fd17afc06240",
     "hashVersion": 2
   },
   "/furniture-anatomy/tables/diagonal-folding-card-table/": {
-    "lastmod": "2026-12-01",
-    "hash": "8cf0ea76057dd6c4686670a3aa3cea787600ec9075c0eb88fccb31edbe911fc4",
+    "lastmod": "2026-12-02",
+    "hash": "58ae04f04c19b494fec65958a932179f2701aa455c212c981c134e022b000533",
     "hashVersion": 2
   },
   "/furniture-anatomy/tables/french-traveling-table/": {
-    "lastmod": "2026-12-01",
-    "hash": "c0c34a49a4344463b7bd86ecac960a3fd1e84381190f45027cb20476673296d1",
+    "lastmod": "2026-12-02",
+    "hash": "f002a3f4a47a942dcc7e43e48da739a8109ed654b1545317090b39a44013a508",
     "hashVersion": 2
   },
   "/furniture-anatomy/tables/huanghuali-painting-table/": {
-    "lastmod": "2026-12-01",
-    "hash": "284085ac22c7d716193e011f23ea0f899b0d166f2fc3e45a47ff3762d6d4df73",
+    "lastmod": "2026-12-02",
+    "hash": "8d0e806d0e249e5a6697b4f50a7cc9fb612c250c74d391af81621481cb87735b",
     "hashVersion": 2
   },
   "/furniture-anatomy/tables/joined-drawer-table/": {
-    "lastmod": "2026-12-01",
-    "hash": "fe3d7fb384d6f41192469e2ed8e10945d77aa153da8e05e027fc70b67934dff6",
+    "lastmod": "2026-12-02",
+    "hash": "25a0373a272e47cbdd338a3583cf97b9dab4fd8f40a0fdf7161cc9d3425cc377",
     "hashVersion": 2
   },
   "/furniture-anatomy/tables/medieval-small-table/": {
-    "lastmod": "2026-12-01",
-    "hash": "1a5236b3a186a12a0b29a2d4417af5e875d6ffca58671d0f93b87d087ae8bd6f",
+    "lastmod": "2026-12-02",
+    "hash": "608f1bc6cdb27cc52ab11bd654018519f377800526bd37e524ecc3b3255696a8",
     "hashVersion": 2
   },
   "/furniture-anatomy/tables/pembroke-drop-leaf-table/": {
-    "lastmod": "2026-12-01",
-    "hash": "f955f13d3ff772aa985ac72e19bca6ccd8a8632d1f20ac560a5bec7b83c574bd",
+    "lastmod": "2026-12-02",
+    "hash": "d06cc65a7029a26324edb2db131e1c2eb2098a765f34362319014dd1a0f8a2ed",
     "hashVersion": 2
   },
   "/furniture-anatomy/tables/roentgen-tilt-top-table/": {
-    "lastmod": "2026-12-01",
-    "hash": "acf2ac4a2626c30a0e65313fc197afa6e2a914ee5fca0ec9cd57143dc1ec3976",
+    "lastmod": "2026-12-02",
+    "hash": "f7f0cfbdd08f655c55e8b9b977c38c2c919eee8b6cd59d31ec22f47a4fc16e7f",
     "hashVersion": 2
   },
   "/furniture-anatomy/tables/three-trestle-table/": {
-    "lastmod": "2026-12-01",
-    "hash": "a4f11644d3c348ec893b7142bcdab4d771b2762ab6db5e178ed8e9742524a8ff",
+    "lastmod": "2026-12-02",
+    "hash": "d2ade75453b58b71d92788e8b1f845c9427bf7e3dc996a5dd80902400ae8f23f",
     "hashVersion": 2
   },
   "/furniture-anatomy/tables/walnut-gateleg-table/": {
-    "lastmod": "2026-12-01",
-    "hash": "5e4e43c7eaa609e7e078f0add0e7893431352c708257c0781466dffc706ba148",
+    "lastmod": "2026-12-02",
+    "hash": "4a2c8bd0d0f81b47ee8b821c004f63737d54c4e561c65e0a398b077c59439058",
     "hashVersion": 2
   },
   "/furniture-anatomy/windsor-armchair/": {
-    "lastmod": "2026-12-01",
-    "hash": "b9663dc070bc33b14326df2d46708b6115617f1fce522e672541de2199befa56",
+    "lastmod": "2026-12-02",
+    "hash": "5cac5e1acf6616b2f523a3d77caa79577c99f818ea8c8a5b8117d8a5fb538ad3",
     "hashVersion": 2
   },
   "/furniture-fit/": {

@@ -12,6 +12,11 @@ import { objects } from "../data/furniture-anatomy-objects.mjs";
 import { diagram } from "./furniture-anatomy-diagrams.mjs";
 import { tableDiagram } from "./furniture-anatomy-table-diagrams.mjs";
 import { cabinetDiagram, bedDiagram, deskDiagram } from "./furniture-anatomy-room-diagrams.mjs";
+import { benches, benchFamilies } from "../data/furniture-anatomy-benches.mjs";
+import { shelves, shelfFamilies } from "../data/furniture-anatomy-shelves.mjs";
+import { mirrors, mirrorFamilies } from "../data/furniture-anatomy-mirrors.mjs";
+import { stands, standFamilies } from "../data/furniture-anatomy-stands.mjs";
+import { benchDiagram, shelfDiagram, mirrorDiagram, standDiagram } from "./furniture-anatomy-support-diagrams.mjs";
 
 const read = (path) => readFile(new URL(".." + path, import.meta.url), "utf8");
 const root = "/furniture-anatomy/";
@@ -22,6 +27,10 @@ const volumes = [
   { base: root + "beds/", collection: beds, types: bedFamilies, render: bedDiagram, count: 8, mode: "Foundation", alternates: 8, movingPart: "surface" },
   { base: root + "desks/", collection: desks, types: deskFamilies, render: deskDiagram, count: 8, mode: "Travel", alternates: 8, movingPart: "opening" },
   { base: root + "screens/", collection: screens, types: screenFamilies, render: screenDiagram, count: 8, mode: "Footprint" },
+  { base: root + "benches/", collection: benches, types: benchFamilies, render: benchDiagram, count: 8, mode: "Bearings", alternates: 8, movingPart: "surface" },
+  { base: root + "shelves/", collection: shelves, types: shelfFamilies, render: shelfDiagram, count: 8, mode: "Section", alternates: 8, movingPart: "surface" },
+  { base: root + "mirrors/", collection: mirrors, types: mirrorFamilies, render: mirrorDiagram, count: 8, mode: "Mounting", alternates: 8, movingPart: "surface" },
+  { base: root + "stands/", collection: stands, types: standFamilies, render: standDiagram, count: 8, mode: "Working view", alternates: 8, movingPart: "surface" },
 ];
 const all = volumes.flatMap(({ collection }) => collection);
 assert.equal(new Set(all.map(({ object }) => object)).size, all.length);
@@ -75,4 +84,4 @@ for (const { model } of screens.filter(({ model }) => model.panels === 1)) {
   assert.deepEqual(screenFootprint(model, 0), screenFootprint(model, 60));
   assert.equal(screenFootprint(model, 0).feet.length, model.style === "pole" ? 3 : model.baseDepth ? 2 : 0);
 }
-console.log("All six Furniture Anatomy Atlas collections, credits, alternate views and screen projections passed.");
+console.log("All ten Furniture Anatomy Atlas collections, credits, alternate views and screen projections passed.");
