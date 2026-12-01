@@ -190,6 +190,7 @@ const industryContent = `<header class="timber-hero timber-hero-photo">
         ${articleCard({ slug: "wood-anatomy", title: anatomyName, summary: "Read the rings, pores, rays and color changes that show how a board grew." }, "/")}
         ${articleCard({ slug: "wood-drying", title: dryingName, summary: "Follow moisture through a board, from the air-drying stack to final milling." }, "/")}
         ${articleCard({ slug: "wood-panel-atlas", title: panelName, summary: "Compare panel cores, faces and specification marks in an illustrated reference." }, "/")}
+        ${articleCard({ slug: "furniture-anatomy", title: "Furniture Anatomy Atlas", summary: "Follow the parts and forces inside chairs and stools from museum collections." }, "/")}
       </div>
     </section>`;
 
