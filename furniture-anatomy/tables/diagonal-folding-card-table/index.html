@@ -170,8 +170,24 @@
 .fa-tables .fa-model[data-mode="exploded"] .fa-piece-top { transform: translate(0, -30px); }
 .fa-tables .fa-model[data-mode="exploded"] .fa-piece-frame { transform: translate(-21px, 0); }
 .fa-tables .fa-model[data-mode="exploded"] .fa-piece-base { transform: translate(11px, 27px); }
-.fa-motion-only, .fa-model[data-mode="movement"] .fa-table-rest { display: none; }
+.fa-motion-only, .fa-model[data-mode="movement"] .fa-rest-position { display: none; }
 .fa-model[data-mode="movement"] .fa-motion-only { display: block; }
+
+.fa-cabinets { --fa-green: #55352b; --fa-night: #36231e; }
+.fa-beds { --fa-green: #3a445b; --fa-night: #253044; }
+.fa-desks { --fa-green: #314b45; --fa-night: #20342e; }
+.fa-cabinets .fa-model, .fa-cabinets .fa-side { background: #482f28; }
+.fa-beds .fa-model, .fa-beds .fa-side { background: #303e56; }
+.fa-desks .fa-model, .fa-desks .fa-side { background: #2d463d; }
+.fa-cabinets .fa-hero-photo, .fa-beds .fa-hero-photo, .fa-desks .fa-hero-photo { border-radius: 4px; }
+.fa-beds .fa-hero-photo img { aspect-ratio: 4 / 3; object-fit: cover; }
+.fa-room-drawing { width: min(100%, 460px); }
+.fa-model[data-mode="exploded"] .fa-piece-body { transform: translate(-19px, -15px); }
+.fa-model[data-mode="exploded"] .fa-piece-opening { transform: translate(26px, -17px); }
+.fa-model[data-mode="exploded"] .fa-piece-support { transform: translate(0, 23px); }
+.fa-model[data-mode="exploded"] .fa-piece-surface { transform: translate(-22px, -38px); }
+.fa-model[data-mode="exploded"] .fa-piece-deck { transform: translate(18px, -18px); }
+.fa-model[data-mode="exploded"] .fa-room-drawing .fa-piece-frame { transform: translate(0, 22px); }
 </style>
   <script defer src="/assets/furniture-anatomy.js"></script>
   <script type="application/ld+json">{"@context":"https://schema.org","url":"https://woodcuttool.com/furniture-anatomy/tables/diagonal-folding-card-table/","@type":"Article","headline":"Diagonal-folding card table structure","description":"A triangular top opens across its diagonal while a leg slides out underneath.","image":"https://woodcuttool.com/assets/images/furniture-anatomy/diagonal-folding-card-table-768.webp","datePublished":"2026-12-01","dateModified":"2026-12-01","author":{"@type":"Organization","name":"WoodCutTool","url":"https://woodcuttool.com/about/"},"publisher":{"@type":"Organization","name":"WoodCutTool","url":"https://woodcuttool.com/about/"},"inLanguage":"en","isPartOf":{"@id":"https://woodcuttool.com/furniture-anatomy/tables/"},"citation":"https://www.metmuseum.org/art/collection/search/207378","mainEntityOfPage":"https://woodcuttool.com/furniture-anatomy/tables/diagonal-folding-card-table/"}</script>
@@ -230,6 +246,9 @@
     <nav class="fa-wrap fa-volumes" aria-label="Atlas collections">
       <a href="/furniture-anatomy/">Chairs and stools</a>
       <a href="/furniture-anatomy/tables/" aria-current="location">Tables and stands</a>
+      <a href="/furniture-anatomy/cabinets/">Cabinets and chests</a>
+      <a href="/furniture-anatomy/beds/">Beds and daybeds</a>
+      <a href="/furniture-anatomy/desks/">Desks and drawers</a>
     </nav>
 
     <header class="fa-wrap fa-specimen-head">
@@ -267,7 +286,7 @@
     <h3>Diagonal-folding card table</h3>
     <svg class="fa-drawing fa-table-drawing" viewBox="22 34 306 281" width="306" height="281" aria-hidden="true">
     <ellipse cx="175" cy="250" rx="107" ry="26" fill="none" stroke="#a39479" stroke-opacity=".65" stroke-dasharray="3 5"/>
-    <g class="fa-table-rest"><g class="fa-piece fa-piece-base" data-fa-piece="base" color="#b38b63"><path d="M 112 107.2 C 102 124.3 120.8 196.7 115.1 221.1" fill="none" stroke="currentColor" stroke-width="7" stroke-linecap="round"/><path d="M 234.4 143.9 C 244 166.9 226.1 228.3 231.3 256" fill="none" stroke="currentColor" stroke-width="7" stroke-linecap="round"/><path d="M 139 135.8 C 134.7 157.1 144 221.3 139 248.8" fill="none" stroke="currentColor" stroke-width="7" stroke-linecap="round"/></g><g class="fa-piece fa-piece-frame" data-fa-piece="frame" color="#e0bd8b"><polygon points="113.8 103.6 236.2 140.4 236.2 152.4 113.8 115.6" fill="currentColor" fill-opacity="1" stroke="#392b25" stroke-width="1.5" stroke-linejoin="round"/><path d="M 173.2 131.5 L 139 141.8" fill="none" stroke="currentColor" stroke-width="9" stroke-linecap="round"/><circle cx="175" cy="117" r="5" fill="#fae6bf" stroke="#3b2b25" stroke-width="2"/></g><g class="fa-piece fa-piece-top" data-fa-piece="top" color="#d89058"><polygon points="106.6 94.5 243.4 135.5 134.5 127.1" fill="currentColor" fill-opacity="1" stroke="#392b25" stroke-width="1.5" stroke-linejoin="round"/></g></g>
+    <g class="fa-rest-position"><g class="fa-piece fa-piece-base" data-fa-piece="base" color="#b38b63"><path d="M 112 107.2 C 102 124.3 120.8 196.7 115.1 221.1" fill="none" stroke="currentColor" stroke-width="7" stroke-linecap="round"/><path d="M 234.4 143.9 C 244 166.9 226.1 228.3 231.3 256" fill="none" stroke="currentColor" stroke-width="7" stroke-linecap="round"/><path d="M 139 135.8 C 134.7 157.1 144 221.3 139 248.8" fill="none" stroke="currentColor" stroke-width="7" stroke-linecap="round"/></g><g class="fa-piece fa-piece-frame" data-fa-piece="frame" color="#e0bd8b"><polygon points="113.8 103.6 236.2 140.4 236.2 152.4 113.8 115.6" fill="currentColor" fill-opacity="1" stroke="#392b25" stroke-width="1.5" stroke-linejoin="round"/><path d="M 173.2 131.5 L 139 141.8" fill="none" stroke="currentColor" stroke-width="9" stroke-linecap="round"/><circle cx="175" cy="117" r="5" fill="#fae6bf" stroke="#3b2b25" stroke-width="2"/></g><g class="fa-piece fa-piece-top" data-fa-piece="top" color="#d89058"><polygon points="106.6 94.5 243.4 135.5 134.5 127.1" fill="currentColor" fill-opacity="1" stroke="#392b25" stroke-width="1.5" stroke-linejoin="round"/></g></g>
     <g class="fa-motion-only" data-fa-alternate><g class="fa-piece fa-piece-base" data-fa-piece="base" color="#b38b63"><path d="M 112 107.2 C 102 124.3 120.8 196.7 115.1 221.1" fill="none" stroke="currentColor" stroke-width="7" stroke-linecap="round"/><path d="M 234.4 143.9 C 244 166.9 226.1 228.3 231.3 256" fill="none" stroke="currentColor" stroke-width="7" stroke-linecap="round"/><path d="M 211 114.2 C 215.3 132.9 206 202.7 211 227.2" fill="none" stroke="currentColor" stroke-width="7" stroke-linecap="round"/></g><g class="fa-piece fa-piece-frame" data-fa-piece="frame" color="#e0bd8b"><polygon points="113.8 103.6 236.2 140.4 236.2 152.4 113.8 115.6" fill="currentColor" fill-opacity="1" stroke="#392b25" stroke-width="1.5" stroke-linejoin="round"/><path d="M 173.2 131.5 L 211 120.2" fill="none" stroke="currentColor" stroke-width="9" stroke-linecap="round"/><circle cx="175" cy="117" r="5" fill="#fae6bf" stroke="#3b2b25" stroke-width="2"/></g><g class="fa-piece fa-piece-top" data-fa-piece="top" color="#d89058"><polygon points="106.6 94.5 243.4 135.5 134.5 127.1" fill="currentColor" fill-opacity="1" stroke="#392b25" stroke-width="1.5" stroke-linejoin="round"/><polygon points="106.6 94.5 243.4 135.5 215.5 102.8" fill="currentColor" fill-opacity="0.77" stroke="#392b25" stroke-width="1.5" stroke-linejoin="round"/></g></g>
     <g class="fa-arrows" fill="none" stroke="#f9e3a5" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M 173.2 77.53999999999999 L 173.2 111.53999999999999 M 168.14466658795152 102.91192929485238 L 173.2 111.53999999999999 L 178.25533341204846 102.91192929485238"/><path d="M 191.88400000000001 90.8132 L 191.88400000000001 124.8132 M 186.82866658795155 116.18512929485239 L 191.88400000000001 124.8132 L 196.93933341204848 116.18512929485239"/></g>
   </svg>

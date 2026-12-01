@@ -143,7 +143,7 @@ export function tableDiagram(model) {
     : pathArrow([0, 0, h + 4], [0, -d * .8, h + 4]) + pathArrow([0, 0, h + 4], [0, d * .8, h + 4]);
   return `<svg class="fa-drawing fa-table-drawing" viewBox="22 34 306 281" width="306" height="281" aria-hidden="true">
     <ellipse cx="175" cy="250" rx="${Math.min(w + 31, 130)}" ry="26" fill="none" stroke="#a39479" stroke-opacity=".65" stroke-dasharray="3 5"/>
-    <g${configurable ? ' class="fa-table-rest"' : ""}>${layers(model)}</g>
+    <g${configurable ? ' class="fa-rest-position"' : ""}>${layers(model)}</g>
     ${configurable ? `<g class="fa-motion-only" data-fa-alternate>${layers(model, true)}</g>` : `<g class="fa-motion-only" fill="none" stroke="#a9e2d6" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">${bearing}</g>`}
     <g class="fa-arrows" fill="none" stroke="#f9e3a5" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">${forces}</g>
   </svg>`;

@@ -144,5 +144,21 @@
 .fa-tables .fa-model[data-mode="exploded"] .fa-piece-top { transform: translate(0, -30px); }
 .fa-tables .fa-model[data-mode="exploded"] .fa-piece-frame { transform: translate(-21px, 0); }
 .fa-tables .fa-model[data-mode="exploded"] .fa-piece-base { transform: translate(11px, 27px); }
-.fa-motion-only, .fa-model[data-mode="movement"] .fa-table-rest { display: none; }
+.fa-motion-only, .fa-model[data-mode="movement"] .fa-rest-position { display: none; }
 .fa-model[data-mode="movement"] .fa-motion-only { display: block; }
+
+.fa-cabinets { --fa-green: #55352b; --fa-night: #36231e; }
+.fa-beds { --fa-green: #3a445b; --fa-night: #253044; }
+.fa-desks { --fa-green: #314b45; --fa-night: #20342e; }
+.fa-cabinets .fa-model, .fa-cabinets .fa-side { background: #482f28; }
+.fa-beds .fa-model, .fa-beds .fa-side { background: #303e56; }
+.fa-desks .fa-model, .fa-desks .fa-side { background: #2d463d; }
+.fa-cabinets .fa-hero-photo, .fa-beds .fa-hero-photo, .fa-desks .fa-hero-photo { border-radius: 4px; }
+.fa-beds .fa-hero-photo img { aspect-ratio: 4 / 3; object-fit: cover; }
+.fa-room-drawing { width: min(100%, 460px); }
+.fa-model[data-mode="exploded"] .fa-piece-body { transform: translate(-19px, -15px); }
+.fa-model[data-mode="exploded"] .fa-piece-opening { transform: translate(26px, -17px); }
+.fa-model[data-mode="exploded"] .fa-piece-support { transform: translate(0, 23px); }
+.fa-model[data-mode="exploded"] .fa-piece-surface { transform: translate(-22px, -38px); }
+.fa-model[data-mode="exploded"] .fa-piece-deck { transform: translate(18px, -18px); }
+.fa-model[data-mode="exploded"] .fa-room-drawing .fa-piece-frame { transform: translate(0, 22px); }

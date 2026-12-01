@@ -2,9 +2,13 @@ import { access, mkdir, writeFile } from "node:fs/promises";
 import { resolve } from "node:path";
 import { chairs, families, published } from "../data/furniture-anatomy.mjs";
 import { tables, tableFamilies } from "../data/furniture-anatomy-tables.mjs";
+import { cabinets, cabinetFamilies } from "../data/furniture-anatomy-cabinets.mjs";
+import { beds, bedFamilies } from "../data/furniture-anatomy-beds.mjs";
+import { desks, deskFamilies } from "../data/furniture-anatomy-desks.mjs";
 import { objects } from "../data/furniture-anatomy-objects.mjs";
 import { diagram } from "./furniture-anatomy-diagrams.mjs";
 import { tableDiagram } from "./furniture-anatomy-table-diagrams.mjs";
+import { cabinetDiagram, bedDiagram, deskDiagram } from "./furniture-anatomy-room-diagrams.mjs";
 import { SITE, breadcrumbJsonLd, ogTags } from "./seo-meta.mjs";
 
 const root = resolve(import.meta.dirname, "..");
@@ -24,7 +28,7 @@ const volumes = [
     route: atlas, label: "Chairs and stools", title: "Inside the Wooden Chair", heading: ["Inside the", "Wooden Chair"],
     summary: "Take apart twelve chairs and stools. Follow the weight from the seat to the floor and see how different makers keep a frame steady.",
     description: "Explore twelve museum chairs and stools with photographs, interactive exploded drawings and side-by-side comparisons of wooden furniture construction.",
-    specimens: chairs, families, draw: diagram, theme: "chairs", hint: "Try oak or folding",
+    specimens: chairs, families, draw: diagram, theme: "chairs", color: "#153b34", hint: "Try oak or folding",
     collection: "The chair collection", compare: "Compare two chairs",
     compareIntro: "Switch views to see which parts meet and where a seated load enters each frame.",
     pair: ["windsor-armchair", "shaker-ladderback"], reading: "Read a chair from the floor up",
@@ -38,7 +42,7 @@ const volumes = [
     route: atlas + "tables/", label: "Tables and stands", title: "Inside the Wooden Table", heading: ["Inside the", "Wooden Table"],
     summary: "Look beneath ten museum tables. See how trestles carry a long top, where a leaf finds support, and what changes when a table folds, tilts or extends.",
     description: "Study ten historic tables and stands with museum photographs, exploded drawings, force paths, and interactive folding and extension views.",
-    specimens: tables, families: tableFamilies, draw: tableDiagram, theme: "tables", hint: "Try walnut or folding",
+    specimens: tables, families: tableFamilies, draw: tableDiagram, theme: "tables", color: "#254655", hint: "Try walnut or folding",
     collection: "The table collection", compare: "Compare two tables",
     compareIntro: "Compare bearing points and joints, then switch to Movement to see an alternate position or the movement the attachment needs to allow.",
     pair: ["walnut-gateleg-table", "pembroke-drop-leaf-table"], reading: "Read a table from the top down",
@@ -47,6 +51,51 @@ const volumes = [
       ["Find the bearing line", "Trace a load from the middle of the top and again from an overhang. Note which supports are close to the point of loading and which span the panel must bridge.", "/wood-mechanics/", "Read about bending and load paths"],
       ["Follow the attachment", "Where the top meets the base, look for the support surface and the connection that holds it down. On a lengthwise solid-wood top, width changes are a separate concern from keeping the top seated.", "/tabletop-build/", "Explore Tabletop Build"],
       ["Open the top and follow its support", "Watch whether a gate reaches the floor, a short bracket swings out, or a bar projects from the frame. The mechanism determines where a load at the newly opened edge can go."],
+    ],
+  },
+  {
+    route: atlas + "cabinets/", label: "Cabinets and chests", title: "Inside the Wooden Cabinet", heading: ["Inside the", "Wooden Cabinet"],
+    summary: "Open eight chests and cupboards from museum collections. Follow hinges, shelves and panels to see how a case holds its shape and carries its contents.",
+    description: "Explore eight historic wooden cabinets, chests and cupboards with museum photographs and interactive drawings of doors, lids, cases and supports.",
+    specimens: cabinets, families: cabinetFamilies, draw: cabinetDiagram, theme: "cabinets", color: "#55352b", hint: "Try oak or display",
+    collection: "The cabinet collection", compare: "Compare two cases",
+    compareIntro: "Open lids and doors, then compare their sweep, fixed storage and bearing points.",
+    pair: ["dutch-marquetry-cabinet", "oak-and-chestnut-chest"], reading: "Read a cabinet from the outside in",
+    movementLabel: "Access", movement: "Access illustrates opening axes and representative compartments. Check each object's notes for details visible in the collection record.",
+    lessons: [
+      ["Separate the case from the face", "Follow the side, back and bottom around a door opening. A loose door can sag while a distorted case can move several openings together.", "/cabinet-studio/", "Explore Cabinet Studio"],
+      ["Find the moving envelope", "A tall door sweeps sideways. A lid needs room above and behind the case. Follow the farthest moving edge, then compare it with the nearby walls and other furniture.", "/door-installation/", "Explore door fitting"],
+      ["Follow the shelves to the floor", "Stored objects load shelves and bottom panels first. The case transfers that load to the floor through continuous uprights, short feet or a separate open stand."],
+    ],
+  },
+  {
+    route: atlas + "beds/", label: "Beds and daybeds", title: "Inside the Wooden Bed", heading: ["Inside the", "Wooden Bed"],
+    summary: "Trace the support beneath eight beds, couches and cradles. Compare a woven surface, a rigid platform, a long rail and a canopy that never touches the frame.",
+    description: "Inspect eight historic beds and daybeds with museum photos and interactive views of mattress bays, woven surfaces, frames and supports.",
+    specimens: beds, families: bedFamilies, draw: bedDiagram, theme: "beds", color: "#3a445b", hint: "Try woven or canopy",
+    collection: "The bed collection", compare: "Compare two resting surfaces",
+    compareIntro: "Reveal the layer below the resting surface and follow it to the floor or its perimeter.",
+    pair: ["chinese-rattan-couch", "egyptian-embalmers-bed"], reading: "Read a bed from its supports",
+    movementLabel: "Foundation", movement: "Foundation traces the supporting layer or outlines its location when the museum view leaves the original construction unknown.",
+    lessons: [
+      ["Identify the deck", "A rigid board spans between supports. A flexible woven surface pulls on the perimeter. Follow the edge to see which members receive that force.", "/wood-mechanics/", "Explore bending and load paths"],
+      ["Count the supports", "An extra leg changes the span of a long rail. A rocker changes its contact line as it tilts. Begin at the floor and trace each point upward."],
+      ["Check the full footprint", "A headboard, storage dais or canopy may occupy different space from the mattress. Record each outline separately when planning where the piece fits.", "/furniture-fit/", "Explore furniture fitting"],
+    ],
+  },
+  {
+    route: atlas + "desks/", label: "Desks and drawers", title: "Inside the Wooden Desk", heading: ["Inside the", "Wooden Desk"],
+    summary: "Make eight historic desks and drawer cases move. Compare the travel of drawer boxes, hinged writing fronts and a cylinder cover that rolls into its own case.",
+    description: "See how eight museum desks and drawer cases work with photographs and interactive views of drawers, writing slides, rolltops, and drop fronts.",
+    specimens: desks, families: deskFamilies, draw: deskDiagram, theme: "desks", color: "#314b45", hint: "Try walnut or writing",
+    collection: "The desk and drawer collection", compare: "Compare two mechanisms",
+    compareIntro: "Switch to Travel and compare what projects forward, what stays fixed and where each moving part bears.",
+    pair: ["roentgen-cylinder-desk", "boston-slant-front-desk"], reading: "Follow the moving part",
+    movementLabel: "Travel", movement: "Travel shows one representative position for each moving member. Drawer boxes and slides move linearly, while writing fronts pivot around a hinge.",
+    lessons: [
+      ["Find the moving edge", "Trace the shadow line around a drawer or front until it meets a fixed rail. Decorative divisions may continue across parts that move independently."],
+      ["Follow the contact through travel", "A partly open drawer has less length bearing inside its case. A writing flap develops leverage outside its hinge. Check which surfaces carry the load in that position.", "/drawer-fit/", "Explore Drawer Fit Studio"],
+      ["Read coupled motion separately", "A cylinder cover and its writing slide can clear different areas. Track each motion independently and look for how the parts share space within one case."],
     ],
   },
 ];
@@ -74,7 +123,7 @@ async function page({ volume, path, title, description, specimen, body, schema }
   <link rel="canonical" href="${url}">
   ${ogTags({ title: pageTitle, description, canonical: url, type: specimen ? "article" : "website", image: SITE + photoFor(specimen || volume.specimens[0]), imageWidth: 768, imageHeight: 768 })}
   <link rel="icon" href="/favicon.ico">
-  <meta name="theme-color" content="${volume.theme === "tables" ? "#254655" : "#153b34"}">
+  <meta name="theme-color" content="${volume.color}">
   <link rel="stylesheet" href="/assets/content.css">
   <link rel="stylesheet" href="/assets/furniture-anatomy.css">
   <script defer src="/assets/furniture-anatomy.js"></script>
@@ -84,7 +133,7 @@ async function page({ volume, path, title, description, specimen, body, schema }
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
   <div data-site-header></div>
-  <main id="main" class="fa${volume.theme === "tables" ? " fa-tables" : ""}" tabindex="-1">
+  <main id="main" class="fa fa-${volume.theme}" tabindex="-1">
     <nav class="fa-wrap fa-crumb" aria-label="Breadcrumb">
       ${crumbs.slice(0, -1).map(([name, href]) => link(href, name)).join('<span aria-hidden="true">/</span>')}
       <span aria-hidden="true">/</span><span aria-current="page">${esc(crumbs.at(-1)[0])}</span>
@@ -107,7 +156,7 @@ function modes(volume) {
   return `<div class="fa-modes" data-fa-modes role="group" aria-label="Drawing view" hidden>
     <button type="button" data-fa-mode="assembled" aria-pressed="true">Assembled</button>
     <button type="button" data-fa-mode="exploded" aria-pressed="false">Exploded</button>
-    <button type="button" data-fa-mode="load" aria-pressed="false">Forces</button>${volume.movement ? '\n    <button type="button" data-fa-mode="movement" aria-pressed="false">Movement</button>' : ""}
+    <button type="button" data-fa-mode="load" aria-pressed="false">Forces</button>${volume.movement ? `\n    <button type="button" data-fa-mode="movement" aria-pressed="false">${esc(volume.movementLabel || "Movement")}</button>` : ""}
   </div>`;
 }
 
@@ -121,7 +170,7 @@ function diagramPanel(volume, specimen, withLink = true) {
     <p class="fa-model-note" data-fa-note aria-live="polite">${esc(specimen.summary)}</p>
     <dl class="fa-model-source">
       ${Object.entries(specimen.parts).map(([key, [label, detail]]) => `<dt>${esc(label)}</dt><dd data-note="${key}">${esc(detail)}</dd>`).join("")}
-      <dt>Force path</dt><dd data-note="load">${esc(specimen.load)}</dd>${specimen.movement ? `\n      <dt>Movement</dt><dd data-note="movement">${esc(specimen.movement)}</dd>` : ""}
+      <dt>Force path</dt><dd data-note="load">${esc(specimen.load)}</dd>${specimen.movement ? `\n      <dt>${esc(volume.movementLabel || "Movement")}</dt><dd data-note="movement">${esc(specimen.movement)}</dd>` : ""}
     </dl>
   </article>`;
 }
@@ -226,7 +275,7 @@ function detail(volume, specimen) {
           ${diagramPanel(volume, specimen, false)}
           <div class="fa-annotations">
             ${Object.values(specimen.parts).map(([label, description]) => `<h3>${esc(label)}</h3><p>${esc(description)}</p>`).join("")}
-            <h3>Follow the force</h3><p>${esc(specimen.load)}</p>${specimen.movement ? `\n            <h3>Read the movement</h3><p>${esc(specimen.movement)}</p>` : ""}
+            <h3>Follow the force</h3><p>${esc(specimen.load)}</p>${specimen.movement ? `\n            <h3>${esc(volume.movementLabel || "Read the movement")}</h3><p>${esc(specimen.movement)}</p>` : ""}
           </div>
         </div>
         <p class="fa-method">${note} The photograph and object details come from the museum. The diagram is an editorial interpretation of the construction type.</p>
