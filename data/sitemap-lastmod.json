@@ -6,7 +6,7 @@
   },
   "/tools/": {
     "lastmod": "2026-12-02",
-    "hash": "9465fecd8fe371927bdb75b1c4835a2ad0b315d0b876cc00281d14a74e64451a",
+    "hash": "8aec5395bfc1e31cf056b5247ecb7e2914a92f0c614711ec2dc1787222ce6787",
     "hashVersion": 2
   },
   "/tools/components/": {
@@ -4085,8 +4085,8 @@
     "hashVersion": 2
   },
   "/blog/plywood-defect-mapping-usable-rectangles/": {
-    "lastmod": "2026-10-27",
-    "hash": "da1a7f6373b783efeee8701e652762185fe1d16467473d10e95a7e33b121a572",
+    "lastmod": "2026-12-02",
+    "hash": "9d4b2ee843e9e310ce70fcee4e8be438ccd833047b92100a5cbf33d72c221237",
     "hashVersion": 2
   },
   "/blog/plywood-delamination-inspection/": {
@@ -11015,8 +11015,8 @@
     "hashVersion": 2
   },
   "/offcut-planner/": {
-    "lastmod": "2026-09-27",
-    "hash": "5b6b55f2e66f5996cd6d442d522efff328d2f5a6e5f890a0b37d294e33bdc0e3",
+    "lastmod": "2026-12-02",
+    "hash": "111e7661df575f3634b2cf4f5c66c386d7d803afaa35e6a5c4d16b76790f7e15",
     "hashVersion": 2
   },
   "/offcut-planner/fit-check-method/": {
@@ -11262,6 +11262,11 @@
   "/sheet-calculator/": {
     "lastmod": "2026-11-05",
     "hash": "c2ce685c6f301876376ad81191a1d122664af8fa72a878ad2fbd93c683da0cbc",
+    "hashVersion": 2
+  },
+  "/sheet-defect-mapper/": {
+    "lastmod": "2026-12-02",
+    "hash": "c7fae774474d8f62f60870010128c2f348857055d01eaa1d3c024e494f0308f7",
     "hashVersion": 2
   },
   "/shelf-pin-layout/": {
@@ -12156,7 +12161,7 @@
   },
   "/tools/woodworking/": {
     "lastmod": "2026-12-02",
-    "hash": "eee92f3113e3ef2fc063e31454832aa589a2a1a239a87b34fac1d9193295395e",
+    "hash": "c298230edf38e5d353dfef262bb7955bbec070f1b546d04d736e59ea3df1873c",
     "hashVersion": 2
   },
   "/troubleshooting/adjustable-shelves-are-not-level/": {

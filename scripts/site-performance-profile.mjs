@@ -69,7 +69,7 @@ export function performanceProfile(file, html) {
     return { stylesheet: "/assets/glossary.css", runtimes: ["/assets/content-page.js"] };
   }
 
-  if (/^(?:finishing-planner|edge-banding|cabinet-studio|cabinet-refacing|closet-layout|picture-framing|veneer-layout|tabletop-build|shop-drawing-lab|wood-movement|glue-up|shelf-pin-layout|joinery-lab|drawer-fit|door-installation)\//.test(file)) {
+  if (/^(?:finishing-planner|edge-banding|cabinet-studio|cabinet-refacing|closet-layout|picture-framing|veneer-layout|tabletop-build|sheet-defect-mapper|shop-drawing-lab|wood-movement|glue-up|shelf-pin-layout|joinery-lab|drawer-fit|door-installation)\//.test(file)) {
     return { stylesheet: "/assets/workflow-shell.css", runtimes: ["/assets/content-page.js"] };
   }
 

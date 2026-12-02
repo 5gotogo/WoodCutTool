@@ -111,6 +111,7 @@ export const defectMappingFeature = {
       ["Does the downloadable CSV import directly into Offcut Planner?", "No. It is a coordinate reference with stock, observation, exclusion, and zone record types. Enter only accepted clean rectangles into inventory, adding their actual material, thickness, and grain information."],
     ],
     sources: [
+      ["Open Sheet Defect Mapper", "/sheet-defect-mapper/", "Enter your own sheet and damaged areas, then check a single blank against the map."],
       ["Download the worked coordinate example (CSV)", `${assetRoute}worked-example.csv`, "Original teaching-v1 inputs and four disjoint clean rectangles. All dimensions are millimeters; no shop observations are claimed."],
       ["Open the scalable sheet map (SVG)", `${assetRoute}sheet-map.svg`, "Original diagram generated from the same coordinate fixture as the table and CSV."],
       ["[1] APA: Storage and Handling of APA Trademarked Panels", "https://www.apawood.org/guides-tools-training/technical-document-library/builder-tips/storage-and-handling-of-apa-trademarked-panels/", "Panel-care reference U450. Publication listing checked October 25, 2026; it does not supply this example's exclusion margin."],

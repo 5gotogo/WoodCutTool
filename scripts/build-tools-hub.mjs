@@ -56,6 +56,7 @@ const html = `<!doctype html>
     <section class="section">${visualHeading("Woodworking", "Cut lists, plywood, cabinets, lumber, and shop math.", "Start here when the material will be cut in the shop. Use the quick calculators for a first estimate, then move confirmed part dimensions into a sheet layout.", "/assets/images/tools/tools-cut-layout.webp", "Plywood sheets and cabinet parts organized around an efficient cutting layout")}<div class="grid tools">
       ${card("Closet Layout", "Size shared uprights and shelf blanks, arrange hanging and shelf bays, and check four worked layouts.", "/closet-layout/", "Plan a closet run")}
       ${card("Picture Framing", "Calculate long-point, rabbet and sight dimensions for four mitered parts and export a moulding cut list.", "/picture-framing/", "Plan a mitered frame")}
+      ${card("Sheet Defect Mapper", "Mark damage, compare clean placements for one blank and print the sheet coordinates.", "/sheet-defect-mapper/", "Map a sheet")}
       ${card("Shop Drawing Lab", "Read the drawing, trace a joint and check the cut length of a shelf, drawer bottom or frame rail.", "/shop-drawing-lab/", "Practice reading a drawing")}
       ${card("Joinery Lab", "Six interactive joint planners, eighteen bench guides, live diagrams and browser-local CSV/SVG/JSON records.", "/joinery-lab/", "Choose a joint")}
       ${card("Shelf Pin Studio", "Map paired cabinet sides, preserve a measured grid, skip hardware bands and export CSV/SVG hole references.", "/shelf-pin-layout/", "Lay out the holes")}
@@ -124,6 +125,7 @@ const woodworkingGroups = [
   { eyebrow: "Cut & Layout", title: "Cut and layout tools", description: "Turn stock and project dimensions into cut plans, sheet layouts, kerf checks, and waste estimates.", cards: [
     { name: "Plywood Cut Calculator", description: "Plan parts, kerf, sheet count, layout, and waste.", href: "/plywood-cut-calculator/" },
     { name: "Cut List Calculator", description: "Optimize linear board cuts and review waste.", href: "/cut-list-calculator/" },
+    { name: "Sheet Defect Mapper", description: "Mark damage and find clean rectangles for a required blank.", href: "/sheet-defect-mapper/" },
     { name: "Kerf Calculator", description: "Estimate saw-cut material loss and remaining stock.", href: "/kerf-calculator/" }
   ] },
   { eyebrow: "Cabinet & Furniture", title: "Cabinet and furniture tools", description: "Generate cabinet, drawer, door, shelf, molding, and furniture planning dimensions.", cards: [

@@ -2238,6 +2238,7 @@ export const conversionRoutes = new Set([
   "/roofing-calculator/",
   "/screw-size-finder/",
   "/sheet-calculator/",
+  "/sheet-defect-mapper/",
   "/shelf-pin-layout/",
   "/shelf-pin-layout/32mm-grid-and-setbacks/",
   "/shelf-pin-layout/drill-depth-and-test-coupon/",

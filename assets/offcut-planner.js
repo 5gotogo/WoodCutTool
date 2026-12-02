@@ -126,6 +126,25 @@ if (root) {
   renderProject();
   updateProject();
 
+  // The mapper passes one proposed rectangle. Inventory changes only on Save piece.
+  const incoming = new URLSearchParams(location.search);
+  if (incoming.get("source") === "sheet-defect-mapper") {
+    const [w, h, x, y] = ["width", "length", "x", "y"].map(key => {
+      const value = incoming.get(key);
+      return value && /^\d+$/.test(value) ? Number(value) : NaN;
+    });
+    if ([w, h, x, y].every(Number.isInteger) && w > 0 && h > 0 && x + w <= 30000 && y + h <= 30000) {
+      const fields = inventoryForm.elements;
+      fields.namedItem("length").value = h / 25.4;
+      fields.namedItem("width").value = w / 25.4;
+      fields.namedItem("thickness").value = "";
+      fields.namedItem("label").value = "Mapped plywood rectangle";
+      fields.namedItem("note").value = `Face A at X ${x}, Y ${y} mm. Mapped width × length: ${w} × ${h} mm.`;
+      root.querySelector("[data-inventory-form-title]").textContent = "Review mapped rectangle";
+      setStatus("Measure the extracted piece, enter its thickness and confirm grain before saving.");
+    }
+  }
+
   inventoryForm.addEventListener("submit", (event) => {
     event.preventDefault();
     const data = Object.fromEntries(new FormData(inventoryForm));

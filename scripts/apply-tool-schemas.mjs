@@ -521,6 +521,7 @@ function toolsHubGraph() {
     { path: "/closet-layout/", name: "Closet Layout Planner" },
     { path: "/veneer-layout/", name: "Veneer Layout Studio" },
     { path: "/shop-drawing-lab/", name: "Shop Drawing Lab" },
+    { path: "/sheet-defect-mapper/", name: "Sheet Defect Mapper" },
   ];
   const itemListElement = [...browserTools, ...referenceTools].map((tool, index) => ({
     "@type": "ListItem",
