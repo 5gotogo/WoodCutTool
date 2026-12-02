@@ -799,7 +799,7 @@ function detailBody(model, parts) {
     </section>
 
     <section>
-      <div class="section-heading compact"><p class="eyebrow">Related component models</p><h2>Continue the assembly without duplicating the same intent</h2></div>
+      ${model.slug === "fixed-shelf-cut-list-calculator" ? '<p><a href="/shop-drawing-lab/">Read a fixed shelf drawing</a> and trace both dadoes before entering your own measurements.</p>' : ""}<div class="section-heading compact"><p class="eyebrow">Related component models</p><h2>Continue the assembly without duplicating the same intent</h2></div>
       <div class="component-card-grid">${related.map(modelCard).join("")}</div>
     </section>
 

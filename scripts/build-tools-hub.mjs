@@ -56,6 +56,7 @@ const html = `<!doctype html>
     <section class="section">${visualHeading("Woodworking", "Cut lists, plywood, cabinets, lumber, and shop math.", "Start here when the material will be cut in the shop. Use the quick calculators for a first estimate, then move confirmed part dimensions into a sheet layout.", "/assets/images/tools/tools-cut-layout.webp", "Plywood sheets and cabinet parts organized around an efficient cutting layout")}<div class="grid tools">
       ${card("Closet Layout", "Size shared uprights and shelf blanks, arrange hanging and shelf bays, and check four worked layouts.", "/closet-layout/", "Plan a closet run")}
       ${card("Picture Framing", "Calculate long-point, rabbet and sight dimensions for four mitered parts and export a moulding cut list.", "/picture-framing/", "Plan a mitered frame")}
+      ${card("Shop Drawing Lab", "Read the drawing, trace a joint and check the cut length of a shelf, drawer bottom or frame rail.", "/shop-drawing-lab/", "Practice reading a drawing")}
       ${card("Joinery Lab", "Six interactive joint planners, eighteen bench guides, live diagrams and browser-local CSV/SVG/JSON records.", "/joinery-lab/", "Choose a joint")}
       ${card("Shelf Pin Studio", "Map paired cabinet sides, preserve a measured grid, skip hardware bands and export CSV/SVG hole references.", "/shelf-pin-layout/", "Lay out the holes")}
       ${card("Veneer Layout Studio", "Arrange sequenced leaves, compare book and slip matches, and check trim at all four edges.", "/veneer-layout/", "Plan a veneer face")}
@@ -134,6 +135,7 @@ const woodworkingGroups = [
     { name: "Door Installation Studio", description: "Multi-door schedule, cup-circle checks, keep-outs, measured reveals and twelve installation field guides.", href: "/door-installation/" },
     { name: "Drawer Fit Studio", description: "Three-station slide-space checks, butt-joint box parts, equal fronts and ten field guides.", href: "/drawer-fit/" },
     { name: "Shelf Pin Studio", description: "Paired side-panel hole maps, row offsets, keep-outs, depth review and CSV/SVG exports.", href: "/shelf-pin-layout/" },
+    { name: "Shop Drawing Lab", description: "Three interactive drawing lessons on shelves, drawer bottoms and mitered frames.", href: "/shop-drawing-lab/" },
     { name: "Veneer Layout Studio", description: "Measured leaf sequences, seam centering, four-edge coverage, and six field guides.", href: "/veneer-layout/" },
     { name: "Tabletop Build", description: "Ordered board schedules, blank-size and trim checks, and four guides from stock selection to attachment.", href: "/tabletop-build/" },
     { name: "Glue-Up Planner", description: "Serial glue-up rehearsals, two assembly deadlines, reserve margins and local CSV/JSON records.", href: "/glue-up/" },

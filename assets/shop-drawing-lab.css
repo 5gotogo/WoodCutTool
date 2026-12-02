@@ -1,0 +1,35 @@
+.drawing-lab {max-width:1160px;margin:auto;padding:32px clamp(16px,4vw,56px) 48px;color:#213e3f;font:1rem/1.55 system-ui,sans-serif}
+.drawing-lab [hidden]{display:none!important}
+.drawing-lab header{margin:2rem 0 1.4rem}
+.drawing-lab h1,.drawing-lab h2{font-family:Georgia,serif;line-height:1.12;color:#133d42}
+.drawing-lab h1{font-size:clamp(2.3rem,6vw,4.8rem);letter-spacing:-.045em;margin:0}
+.drawing-lab header p{max-width:66ch;font-size:1.12rem}
+.drawing-lab a{color:#15555c;text-underline-offset:3px}
+.lesson-nav,.switches{display:flex;flex-wrap:wrap;gap:.55rem}
+.lesson-nav{margin:1.3rem 0}
+.lesson-nav a,.switches button{border:1px solid #819a96;border-radius:4px;padding:.5rem .85rem;font:inherit;background:white;color:#21494b;text-decoration:none}
+.lesson-nav a[aria-current],.switches button[aria-pressed=true]{background:#21494b;color:white}
+.desk{display:grid;grid-template-columns:minmax(0,1.55fr) minmax(0,1fr);border:1px solid #a5b5ac;background:white;border-radius:8px;overflow:hidden}
+.plate,.exercise{min-width:0;padding:clamp(16px,3vw,32px)}
+.plate{background-color:#eef4ec;background-image:linear-gradient(#1948460a 1px,transparent 1px),linear-gradient(90deg,#1948460a 1px,transparent 1px);background-size:18px 18px}
+.desk h2{font-size:clamp(1.65rem,3vw,2.25rem);margin:0 0 1rem}
+.desk figure{margin:1rem 0}
+.desk svg{width:100%;height:auto;display:block}
+.desk svg .board{fill:#dec6a2;stroke:#725b44;stroke-width:2}
+.desk svg .target{fill:#76b5ac;stroke:#21494b;stroke-width:2}
+.desk [data-figure="0"] .target,.drawing-lab button,.drawing-lab summary{cursor:pointer}
+.desk svg text{font:17px system-ui,sans-serif;fill:#193f44;paint-order:stroke;stroke:#eef4ec;stroke-width:4px}
+.desk svg .dim path,.desk svg .leader{stroke:#385e61;fill:none;stroke-width:1.6}
+.desk svg .mark{fill:#60988f;stroke:#21494b}
+.desk svg .gap{stroke:#713f19;stroke-width:2}
+.trace svg .mark{fill:#efaa4e;stroke:#8a4e12;stroke-width:2.5}
+.exercise form{display:grid;gap:.65rem}
+.exercise input,.exercise button{font:inherit;padding:.65rem .9rem;border-radius:4px}
+.exercise input{width:100%;box-sizing:border-box;border:1px solid #6b8680}
+.exercise button{background:#20564e;color:white;border:0;font-weight:650}
+.exercise details{border-top:1px solid #ccd6cf;padding-top:.8rem}
+#feedback:empty{display:none}
+#feedback,#release{background:#f0f5ed;padding:.8rem 1rem}
+.drawing-lab footer{margin-top:1.3rem}
+@media(max-width:750px){.desk{grid-template-columns:1fr}.drawing-lab{padding-top:1rem}}
+@media print{.lesson-nav,.switches,.drawing-lab nav,.drawing-lab form,.drawing-lab button,body>header,body>footer{display:none!important}.desk{display:block}.drawing-lab{padding:0}.drawing-lab h1{font-size:2rem}}

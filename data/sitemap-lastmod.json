@@ -5,8 +5,8 @@
     "hashVersion": 2
   },
   "/tools/": {
-    "lastmod": "2026-11-29",
-    "hash": "c4f54e664b4238184e2ff37c6b889ba0abf6722e44a6f8821651eaa79fcec5ee",
+    "lastmod": "2026-12-02",
+    "hash": "9465fecd8fe371927bdb75b1c4835a2ad0b315d0b876cc00281d14a74e64451a",
     "hashVersion": 2
   },
   "/tools/components/": {
@@ -7415,8 +7415,8 @@
     "hashVersion": 2
   },
   "/examples/bookshelf-cut-list/": {
-    "lastmod": "2026-09-06",
-    "hash": "2acaaf613c88f97188c6074b00075c27a0c9ccf8f629ddd616cb1c429a5a989d",
+    "lastmod": "2026-12-02",
+    "hash": "64505c9f1f13b416cf2b6254dcd5c87ab62f64b6d9dbd3f7223fbcf41956ae7a",
     "hashVersion": 2
   },
   "/examples/clamp-rack-cut-list/": {
@@ -11309,6 +11309,21 @@
     "hash": "4aa18b3cf566221bfaa46ab8b75651056107dd4602958eacdfb08702516fa479",
     "hashVersion": 2
   },
+  "/shop-drawing-lab/": {
+    "lastmod": "2026-12-02",
+    "hash": "1ec709bfc175d36ee17df1e39c43c0b8d1398ab7258c72c6bd365a340b4ebcec",
+    "hashVersion": 2
+  },
+  "/shop-drawing-lab/drawer-bottom/": {
+    "lastmod": "2026-12-02",
+    "hash": "2c6ef50b8d4c6c75ca9c8b92bb006c392ff91d9901b2cb001eb0c7712067e343",
+    "hashVersion": 2
+  },
+  "/shop-drawing-lab/picture-frame/": {
+    "lastmod": "2026-12-02",
+    "hash": "808a0d3753fee3a66f875e11e73c84105dd25fa1841e978b751ce14df40c7624",
+    "hashVersion": 2
+  },
   "/solid-wood-milling/": {
     "lastmod": "2026-11-04",
     "hash": "789aea003de0fa73919f008cdf9b119f536041aa022ee3ab76080f0e50531cb4",
@@ -12110,8 +12125,8 @@
     "hashVersion": 2
   },
   "/tools/components/fixed-shelf-cut-list-calculator/": {
-    "lastmod": "2026-09-05",
-    "hash": "96c791850daeeb9faceac96b6fc25cd53b8a0b740fa2a9125c4044e66fa83251",
+    "lastmod": "2026-12-02",
+    "hash": "5c58e7ecf69a4848378ab8d9f1745e85621547c548b557d59739fd567ed5311b",
     "hashVersion": 2
   },
   "/tools/components/fronts-panels-installation/": {
@@ -12140,8 +12155,8 @@
     "hashVersion": 2
   },
   "/tools/woodworking/": {
-    "lastmod": "2026-11-29",
-    "hash": "43598142e189fa5d40efd9a9de5172c4a95db54985537786508e6deeca7cfd10",
+    "lastmod": "2026-12-02",
+    "hash": "eee92f3113e3ef2fc063e31454832aa589a2a1a239a87b34fac1d9193295395e",
     "hashVersion": 2
   },
   "/troubleshooting/adjustable-shelves-are-not-level/": {

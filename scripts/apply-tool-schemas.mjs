@@ -520,6 +520,7 @@ function toolsHubGraph() {
     { path: "/picture-framing/", name: "Picture Framing" },
     { path: "/closet-layout/", name: "Closet Layout Planner" },
     { path: "/veneer-layout/", name: "Veneer Layout Studio" },
+    { path: "/shop-drawing-lab/", name: "Shop Drawing Lab" },
   ];
   const itemListElement = [...browserTools, ...referenceTools].map((tool, index) => ({
     "@type": "ListItem",
