@@ -223,6 +223,17 @@
   .fa-volumes a { flex: none; white-space: nowrap; }
   .fa-volumes a:focus-visible { outline-offset: -2px; }
 }
+
+.fa-series { display: flex; flex-wrap: wrap; gap: 8px; padding-block: 4px 3px; }
+.fa-series a { border: 1px solid var(--fa-rule); padding: 5px 10px; border-radius: 4px; font-size: .8rem; font-weight: 700; text-decoration: none; }
+.fa-series a[aria-current] { background: var(--fa-green); color: var(--fa-paper); border-color: var(--fa-green); }
+.fa-series a:not([aria-current]):hover { text-decoration: underline; }
+.fa-tint-wood { --fa-green: #524038; --fa-night: #3c2f2a; --fa-workbench-card: #4a3930; }
+.fa-tint-built { --fa-green: #33474c; --fa-night: #253338; --fa-workbench-card: #34474d; }
+.fa-tint-craft { --fa-green: #3c4736; --fa-night: #2d3527; --fa-workbench-card: #3b4635; }
+.fa-object-collection :is(.fa-model, .fa-side) { background: var(--fa-workbench-card); }
+.fa-object-collection .fa-hero-photo { border-radius: 4px; }
+:is(.fa-boxes, .fa-gameboards, .fa-boat-models) .fa-hero-photo img { aspect-ratio: 3 / 2; object-fit: cover; }
 </style>
   <script defer src="/assets/furniture-anatomy.js"></script>
   <script type="application/ld+json">{"@context":"https://schema.org","url":"https://woodcuttool.com/furniture-anatomy/cabinets/","@type":"CollectionPage","name":"Inside the Wooden Cabinet","description":"Explore eight historic wooden cabinets, chests and cupboards with museum photographs and interactive drawings of doors, lids, cases and supports.","inLanguage":"en","isPartOf":{"@type":"WebSite","name":"WoodCutTool","url":"https://woodcuttool.com"},"mainEntity":{"@type":"ItemList","itemListElement":[{"@type":"ListItem","position":1,"name":"Dutch marquetry cabinet on stand","url":"https://woodcuttool.com/furniture-anatomy/cabinets/dutch-marquetry-cabinet/"},{"@type":"ListItem","position":2,"name":"Oak and chestnut joined chest","url":"https://woodcuttool.com/furniture-anatomy/cabinets/oak-and-chestnut-chest/"},{"@type":"ListItem","position":3,"name":"Searle–Dennis shop tradition chest","url":"https://woodcuttool.com/furniture-anatomy/cabinets/searle-dennis-joined-chest/"},{"@type":"ListItem","position":4,"name":"Plymouth County cupboard","url":"https://woodcuttool.com/furniture-anatomy/cabinets/plymouth-county-cupboard/"},{"@type":"ListItem","position":5,"name":"Elizabethan livery cupboard","url":"https://woodcuttool.com/furniture-anatomy/cabinets/elizabethan-livery-cupboard/"},{"@type":"ListItem","position":6,"name":"Late medieval paneled cupboard","url":"https://woodcuttool.com/furniture-anatomy/cabinets/late-medieval-panel-cupboard/"},{"@type":"ListItem","position":7,"name":"Doomer-attributed ebony cabinet","url":"https://woodcuttool.com/furniture-anatomy/cabinets/doomer-ebony-cabinet/"},{"@type":"ListItem","position":8,"name":"Augsburg curiosity cabinet","url":"https://woodcuttool.com/furniture-anatomy/cabinets/augsburg-curiosity-cabinet/"}]}}</script>
@@ -271,6 +282,10 @@
     <nav class="fa-wrap fa-crumb" aria-label="Breadcrumb">
       <a href="/">Home</a><span aria-hidden="true">/</span><a href="/learn/">Learn</a><span aria-hidden="true">/</span><a href="/furniture-anatomy/">Furniture Anatomy Atlas</a>
       <span aria-hidden="true">/</span><span aria-current="page">Cabinets and chests</span>
+    </nav>
+    <nav class="fa-wrap fa-series" aria-label="Atlas series">
+      <a href="/furniture-anatomy/" aria-current="location">Furniture</a>
+      <a href="/furniture-anatomy/boxes/">Wooden objects and structures</a>
     </nav>
     <nav class="fa-wrap fa-volumes" aria-label="Atlas collections">
       <a href="/furniture-anatomy/">Chairs and stools</a>

@@ -223,6 +223,17 @@
   .fa-volumes a { flex: none; white-space: nowrap; }
   .fa-volumes a:focus-visible { outline-offset: -2px; }
 }
+
+.fa-series { display: flex; flex-wrap: wrap; gap: 8px; padding-block: 4px 3px; }
+.fa-series a { border: 1px solid var(--fa-rule); padding: 5px 10px; border-radius: 4px; font-size: .8rem; font-weight: 700; text-decoration: none; }
+.fa-series a[aria-current] { background: var(--fa-green); color: var(--fa-paper); border-color: var(--fa-green); }
+.fa-series a:not([aria-current]):hover { text-decoration: underline; }
+.fa-tint-wood { --fa-green: #524038; --fa-night: #3c2f2a; --fa-workbench-card: #4a3930; }
+.fa-tint-built { --fa-green: #33474c; --fa-night: #253338; --fa-workbench-card: #34474d; }
+.fa-tint-craft { --fa-green: #3c4736; --fa-night: #2d3527; --fa-workbench-card: #3b4635; }
+.fa-object-collection :is(.fa-model, .fa-side) { background: var(--fa-workbench-card); }
+.fa-object-collection .fa-hero-photo { border-radius: 4px; }
+:is(.fa-boxes, .fa-gameboards, .fa-boat-models) .fa-hero-photo img { aspect-ratio: 3 / 2; object-fit: cover; }
 </style>
   <script defer src="/assets/furniture-anatomy.js"></script>
   <script type="application/ld+json">{"@context":"https://schema.org","url":"https://woodcuttool.com/furniture-anatomy/tables/medieval-small-table/","@type":"Article","headline":"Medieval small oak table structure","description":"A storage compartment forms a deep band between the top and the legs.","image":"https://woodcuttool.com/assets/images/furniture-anatomy/medieval-small-table-768.webp","datePublished":"2026-12-01","dateModified":"2026-12-01","author":{"@type":"Organization","name":"WoodCutTool","url":"https://woodcuttool.com/about/"},"publisher":{"@type":"Organization","name":"WoodCutTool","url":"https://woodcuttool.com/about/"},"inLanguage":"en","isPartOf":{"@id":"https://woodcuttool.com/furniture-anatomy/tables/"},"citation":"https://www.metmuseum.org/art/collection/search/471329","mainEntityOfPage":"https://woodcuttool.com/furniture-anatomy/tables/medieval-small-table/"}</script>
@@ -277,6 +288,10 @@
     <nav class="fa-wrap fa-crumb" aria-label="Breadcrumb">
       <a href="/">Home</a><span aria-hidden="true">/</span><a href="/learn/">Learn</a><span aria-hidden="true">/</span><a href="/furniture-anatomy/">Furniture Anatomy Atlas</a><span aria-hidden="true">/</span><a href="/furniture-anatomy/tables/">Tables and stands</a>
       <span aria-hidden="true">/</span><span aria-current="page">Medieval small oak table</span>
+    </nav>
+    <nav class="fa-wrap fa-series" aria-label="Atlas series">
+      <a href="/furniture-anatomy/" aria-current="location">Furniture</a>
+      <a href="/furniture-anatomy/boxes/">Wooden objects and structures</a>
     </nav>
     <nav class="fa-wrap fa-volumes" aria-label="Atlas collections">
       <a href="/furniture-anatomy/">Chairs and stools</a>

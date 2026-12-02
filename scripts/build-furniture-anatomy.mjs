@@ -13,6 +13,7 @@ import { tableDiagram } from "./furniture-anatomy-table-diagrams.mjs";
 import { cabinetDiagram, bedDiagram, deskDiagram } from "./furniture-anatomy-room-diagrams.mjs";
 import { screenDiagram } from "./furniture-anatomy-screen-diagrams.mjs";
 import { supportVolumes } from "./furniture-anatomy-support-volumes.mjs";
+import { objectVolumes } from "./furniture-anatomy-object-volumes.mjs";
 import { SITE, breadcrumbJsonLd, ogTags } from "./seo-meta.mjs";
 
 const root = resolve(import.meta.dirname, "..");
@@ -119,6 +120,7 @@ const volumes = [
     ],
   },
   ...supportVolumes,
+  ...objectVolumes,
 ];
 
 const routeFor = (volume, specimen) => volume.route + specimen.slug + "/";
@@ -131,6 +133,9 @@ function photo(specimen, { hero = false, decorative = false } = {}) {
 async function page({ volume, path, title, description, specimen, body, schema }) {
   const url = SITE + path;
   const pageTitle = title + " | WoodCutTool";
+  const series = volume.series || "furniture";
+  const seriesLinks = [["furniture", atlas, "Furniture"], ["objects", objectVolumes[0].route, "Wooden objects and structures"]];
+  const visibleVolumes = volumes.filter((entry) => (entry.series || "furniture") === series);
   const crumbs = [["Home", "/"], ["Learn", "/learn/"], [name, atlas]];
   if (volume.route !== atlas) crumbs.push([volume.label, volume.route]);
   if (specimen) crumbs.push([specimen.title, path]);
@@ -154,13 +159,16 @@ async function page({ volume, path, title, description, specimen, body, schema }
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
   <div data-site-header></div>
-  <main id="main" class="fa fa-${volume.theme}" tabindex="-1">
+  <main id="main" class="fa fa-${volume.theme}${volume.tint ? ` fa-object-collection fa-tint-${volume.tint}` : ""}" tabindex="-1">
     <nav class="fa-wrap fa-crumb" aria-label="Breadcrumb">
       ${crumbs.slice(0, -1).map(([name, href]) => link(href, name)).join('<span aria-hidden="true">/</span>')}
       <span aria-hidden="true">/</span><span aria-current="page">${esc(crumbs.at(-1)[0])}</span>
     </nav>
+    <nav class="fa-wrap fa-series" aria-label="Atlas series">
+      ${seriesLinks.map(([key, href, label]) => `<a href="${href}"${key === series ? ' aria-current="location"' : ""}>${label}</a>`).join("\n      ")}
+    </nav>
     <nav class="fa-wrap fa-volumes" aria-label="Atlas collections">
-      ${volumes.map((entry) => `<a href="${entry.route}"${entry === volume ? ` aria-current="${specimen ? "location" : "page"}"` : ""}>${esc(entry.label)}</a>`).join("\n      ")}
+      ${visibleVolumes.map((entry) => `<a href="${entry.route}"${entry === volume ? ` aria-current="${specimen ? "location" : "page"}"` : ""}>${esc(entry.label)}</a>`).join("\n      ")}
     </nav>
     ${body}
   </main>

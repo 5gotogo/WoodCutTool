@@ -132,7 +132,7 @@ function sitemapMeta(route) {
     return { changefreq: "weekly", priority: "0.92" };
   }
 
-  if (["/glossary/", "/timber-industry/", "/wood-mechanics/", "/wood-durability/", "/wood-anatomy/", "/wood-drying/", "/wood-panel-atlas/", "/furniture-anatomy/", "/furniture-anatomy/tables/", "/furniture-anatomy/cabinets/", "/furniture-anatomy/beds/", "/furniture-anatomy/desks/", "/furniture-anatomy/screens/", "/furniture-anatomy/benches/", "/furniture-anatomy/shelves/", "/furniture-anatomy/mirrors/", "/furniture-anatomy/stands/", "/timber-dictionary/"].includes(route)) {
+  if (["/glossary/", "/timber-industry/", "/wood-mechanics/", "/wood-durability/", "/wood-anatomy/", "/wood-drying/", "/wood-panel-atlas/", "/furniture-anatomy/", "/furniture-anatomy/tables/", "/furniture-anatomy/cabinets/", "/furniture-anatomy/beds/", "/furniture-anatomy/desks/", "/furniture-anatomy/screens/", "/furniture-anatomy/benches/", "/furniture-anatomy/shelves/", "/furniture-anatomy/mirrors/", "/furniture-anatomy/stands/", "/furniture-anatomy/boxes/", "/furniture-anatomy/vessels/", "/furniture-anatomy/doors/", "/furniture-anatomy/timber-details/", "/furniture-anatomy/stringed/", "/furniture-anatomy/sound/", "/furniture-anatomy/textile-tools/", "/furniture-anatomy/clocks/", "/furniture-anatomy/gameboards/", "/furniture-anatomy/boat-models/", "/timber-dictionary/"].includes(route)) {
     return { changefreq: "weekly", priority: "0.9" };
   }
 
@@ -271,6 +271,16 @@ function sortRoutes(routes) {
     "/furniture-anatomy/shelves/",
     "/furniture-anatomy/mirrors/",
     "/furniture-anatomy/stands/",
+    "/furniture-anatomy/boxes/",
+    "/furniture-anatomy/vessels/",
+    "/furniture-anatomy/doors/",
+    "/furniture-anatomy/timber-details/",
+    "/furniture-anatomy/stringed/",
+    "/furniture-anatomy/sound/",
+    "/furniture-anatomy/textile-tools/",
+    "/furniture-anatomy/clocks/",
+    "/furniture-anatomy/gameboards/",
+    "/furniture-anatomy/boat-models/",
     "/timber-dictionary/",
     "/apps/",
     "/apps/cutlist/",

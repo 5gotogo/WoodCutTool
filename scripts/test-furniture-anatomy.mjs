@@ -18,6 +18,8 @@ import { mirrors, mirrorFamilies } from "../data/furniture-anatomy-mirrors.mjs";
 import { stands, standFamilies } from "../data/furniture-anatomy-stands.mjs";
 import { benchDiagram, shelfDiagram, mirrorDiagram, standDiagram } from "./furniture-anatomy-support-diagrams.mjs";
 
+import { objectVolumes } from "./furniture-anatomy-object-volumes.mjs";
+
 const read = (path) => readFile(new URL(".." + path, import.meta.url), "utf8");
 const root = "/furniture-anatomy/";
 const volumes = [
@@ -31,15 +33,22 @@ const volumes = [
   { base: root + "shelves/", collection: shelves, types: shelfFamilies, render: shelfDiagram, count: 8, mode: "Section", alternates: 8, movingPart: "surface" },
   { base: root + "mirrors/", collection: mirrors, types: mirrorFamilies, render: mirrorDiagram, count: 8, mode: "Mounting", alternates: 8, movingPart: "surface" },
   { base: root + "stands/", collection: stands, types: standFamilies, render: standDiagram, count: 8, mode: "Working view", alternates: 8, movingPart: "surface" },
+  ...objectVolumes.map((volume) => ({
+    base: volume.route, collection: volume.specimens, types: volume.families, render: volume.draw,
+    count: 6, mode: volume.movementLabel, alternates: 6, movingPart: "surface", series: "objects",
+  })),
 ];
+assert.equal(volumes.length, 20);
 const all = volumes.flatMap(({ collection }) => collection);
 assert.equal(new Set(all.map(({ object }) => object)).size, all.length);
 assert.equal(new Set(all.map(({ slug }) => slug)).size, all.length);
 
-for (const { base, collection, types, render, count, mode, alternates = 0, movingPart } of volumes) {
+for (const { base, collection, types, render, count, mode, alternates = 0, movingPart, series } of volumes) {
   const index = await read(base + "index.html");
   assert.equal(collection.length, count);
-  for (const { base: other } of volumes) {
+  assert.ok(index.includes('href="/furniture-anatomy/"'));
+  assert.ok(index.includes('href="/furniture-anatomy/boxes/"'));
+  for (const { base: other } of volumes.filter((entry) => entry.series === series)) {
     assert.ok(index.includes(`href="${other}"`), "Missing atlas collection link for " + other);
   }
   assert.deepEqual(new Set(collection.map(({ family }) => family)), new Set(Object.keys(types)));
@@ -84,4 +93,4 @@ for (const { model } of screens.filter(({ model }) => model.panels === 1)) {
   assert.deepEqual(screenFootprint(model, 0), screenFootprint(model, 60));
   assert.equal(screenFootprint(model, 0).feet.length, model.style === "pole" ? 3 : model.baseDepth ? 2 : 0);
 }
-console.log("All ten Furniture Anatomy Atlas collections, credits, alternate views and screen projections passed.");
+console.log("All twenty Furniture Anatomy Atlas collections, credits, alternate views and screen projections passed.");

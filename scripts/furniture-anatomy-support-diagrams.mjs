@@ -17,7 +17,7 @@ function bands(points) {
   return points.map((p, index) => line(p, points[(index + 1) % points.length], 6)).join("");
 }
 
-function scene(rest, alternate, forces) {
+export function scene(rest, alternate, forces) {
   const pieces = (layers) => Object.entries(layers).map(([part, artwork]) =>
     `<g class="fa-piece fa-piece-${part}" data-fa-piece="${part}" color="${colors[part]}">${artwork}</g>`).join("");
   return `<svg class="fa-drawing fa-support-drawing" viewBox="8 4 334 316" width="334" height="316" aria-hidden="true">

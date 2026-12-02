@@ -83,7 +83,7 @@
           { href: "/learn/woodworking/", title: "Woodworking hub", description: "Plan cuts, cabinets and stock" },
           { href: "/learn/plywood/", title: "Plywood hub", description: "Plan sheets, grain and waste" },
           { href: "/wood-panel-atlas/", title: "Wood Panel Atlas", description: "Identify cores, faces and grades" },
-          { href: "/furniture-anatomy/", title: "Furniture Anatomy Atlas", description: "Explore parts, joints and loads" },
+          { href: "/furniture-anatomy/", title: "Furniture Anatomy Atlas", description: "Explore furniture and wooden objects" },
           { href: "/troubleshooting/", title: "Troubleshooting", description: "Diagnose cutting and fit issues" }
         ] },
         { title: "Construction", links: [
