@@ -10,9 +10,9 @@ function route() { return window.location.pathname || "/"; }
     });
   }
 
-  function menuLink({ href, title, aliases = [] }) {
+  function menuLink({ href, title, description, aliases = [] }) {
     const active = isActive(href, aliases) ? " active" : "";
-    return `<a class="mega-link${active}" href="${href}">${title}</a>`;
+    return `<a class="mega-link${active}" href="${href}"><span>${title}</span><span class="mega-link-description">${description}</span></a>`;
   }
 
   function megaMenu({ href, label, directory, columns }) {
@@ -36,59 +36,59 @@ function route() { return window.location.pathname || "/"; }
   }
 
   function navLinks() {
-    const cutListTool = { href: "/cutlist/", aliases: ["/cut-list-calculator/", "/plywood-cut-calculator/"], title: "CutList" };
-    const quiltTool = { href: "/quiltfit/", title: "QuiltFit" };
-    const tileTool = { href: "/tile-calculator/", title: "Tile calculator" };
-    const stairTool = { href: "/stringer/", aliases: ["/stair-stringer-calculator/"], title: "Stair stringer" };
-    const kerfTool = { href: "/kerf-calculator/", title: "Kerf calculator" };
-    const boardFootTool = { href: "/board-foot-calculator/", title: "Board foot" };
+    const cutListTool = { href: "/cutlist/", aliases: ["/cut-list-calculator/", "/plywood-cut-calculator/"], title: "CutList", description: "Optimize sheet cuts and reduce waste" };
+    const quiltTool = { href: "/quiltfit/", title: "QuiltFit", description: "Plan quilt blocks and fabric" };
+    const tileTool = { href: "/tile-calculator/", title: "Tile calculator", description: "Estimate tile, boxes and waste" };
+    const stairTool = { href: "/stringer/", aliases: ["/stair-stringer-calculator/"], title: "Stair stringer", description: "Calculate rise, run and cuts" };
+    const kerfTool = { href: "/kerf-calculator/", title: "Kerf calculator", description: "Allow for saw blade width" };
+    const boardFootTool = { href: "/board-foot-calculator/", title: "Board foot", description: "Calculate lumber volume" };
 
     const planningApps = [
-      { href: "/apps/cutlist/", aliases: ["/apps/cutlist-plywood-optimizer/"], title: "CutList app" },
-      { href: "/apps/quiltfit/", aliases: ["/apps/quiltfit-quilt-design-planner/"], title: "QuiltFit app" },
-      { href: "/apps/tilefit-tile-layout-planner/", title: "TileFit app" },
-      { href: "/apps/stringer/", aliases: ["/apps/stringer-stair-layout/"], title: "Stringer app" }
+      { href: "/apps/cutlist/", aliases: ["/apps/cutlist-plywood-optimizer/"], title: "CutList app", description: "Save cut lists and sheet layouts" },
+      { href: "/apps/quiltfit/", aliases: ["/apps/quiltfit-quilt-design-planner/"], title: "QuiltFit app", description: "Design quilts and plan fabric" },
+      { href: "/apps/tilefit-tile-layout-planner/", title: "TileFit app", description: "Lay out tile and export cut plans" },
+      { href: "/apps/stringer/", aliases: ["/apps/stringer-stair-layout/"], title: "Stringer app", description: "Save stair layouts and cut sheets" }
     ];
     const everydayApps = [
-      { href: "/apps/thumbtype-typing-speed-test/", title: "ThumbType" },
-      { href: "/apps/atomic-clock-precision-time/", title: "Atomic Clock" },
-      { href: "/apps/private-meeting-transcriber/", title: "Priviscribe" }
+      { href: "/apps/thumbtype-typing-speed-test/", title: "ThumbType", description: "Test typing speed and accuracy" },
+      { href: "/apps/atomic-clock-precision-time/", title: "Atomic Clock", description: "Compare device time with UTC" },
+      { href: "/apps/private-meeting-transcriber/", title: "Priviscribe", description: "Transcribe audio on your device" }
     ];
     const fabricationApps = [
-      { href: "/apps/ductlab-hvac-duct-layout/", title: "DuctLab" },
-      { href: "/apps/casework-cabinet-cut-lists/", title: "Casework" },
-      { href: "/apps/compare/", title: "App comparisons" }
+      { href: "/apps/ductlab-hvac-duct-layout/", title: "DuctLab", description: "Lay out HVAC duct fittings" },
+      { href: "/apps/casework-cabinet-cut-lists/", title: "Casework", description: "Plan cabinet parts and cuts" },
+      { href: "/apps/compare/", title: "App comparisons", description: "Compare features and workflows" }
     ];
 
     const learnMenu = {
       href: "/learn/", label: "Learn", aliases: ["/timber-industry/", "/wood-mechanics/", "/wood-durability/", "/wood-anatomy/", "/wood-drying/", "/wood-panel-atlas/", "/furniture-anatomy/"], directory: "All learning guides",
       columns: [
         { title: "Wood science", links: [
-          { href: "/timber-industry/", title: "Timber Industry Guide" },
-          { href: "/wood-anatomy/", title: "Wood Anatomy" },
-          { href: "/wood-drying/", title: "Wood Drying" },
-          { href: "/wood-mechanics/", title: "Wood Mechanics" },
-          { href: "/wood-durability/", title: "Wood Durability" }
+          { href: "/timber-industry/", title: "Timber Industry Guide", description: "From sawlogs to finished stock" },
+          { href: "/wood-anatomy/", title: "Wood Anatomy", description: "Read growth rings and grain" },
+          { href: "/wood-drying/", title: "Wood Drying", description: "Track moisture as lumber dries" },
+          { href: "/wood-mechanics/", title: "Wood Mechanics", description: "Understand stiffness and loads" },
+          { href: "/wood-durability/", title: "Wood Durability", description: "Manage weathering and decay" }
         ] },
         { title: "Woodworking", links: [
-          { href: "/learn/woodworking/", title: "Woodworking hub" },
-          { href: "/learn/plywood/", title: "Plywood hub" },
-          { href: "/wood-panel-atlas/", title: "Wood Panel Atlas" },
-          { href: "/furniture-anatomy/", title: "Furniture Anatomy Atlas" },
-          { href: "/troubleshooting/", title: "Troubleshooting" }
+          { href: "/learn/woodworking/", title: "Woodworking hub", description: "Plan cuts, cabinets and stock" },
+          { href: "/learn/plywood/", title: "Plywood hub", description: "Plan sheets, grain and waste" },
+          { href: "/wood-panel-atlas/", title: "Wood Panel Atlas", description: "Identify cores, faces and grades" },
+          { href: "/furniture-anatomy/", title: "Furniture Anatomy Atlas", description: "Explore parts, joints and loads" },
+          { href: "/troubleshooting/", title: "Troubleshooting", description: "Diagnose cutting and fit issues" }
         ] },
         { title: "Construction", links: [
-          { href: "/learn/stairs/", title: "Stairs" },
-          { href: "/learn/roofing/", title: "Roofing" },
-          { href: "/learn/tile-calculator-inputs-explained/", title: "Tile planning" },
-          { href: "/learn/material-estimation-for-carpentry/", title: "Material estimates" },
-          { href: "/checklists/", title: "Project checklists" }
+          { href: "/learn/stairs/", title: "Stairs", description: "Work out rise, run and treads" },
+          { href: "/learn/roofing/", title: "Roofing", description: "Plan pitch, rafters and shingles" },
+          { href: "/learn/tile-calculator-inputs-explained/", title: "Tile planning", description: "Measure layout, grout and waste" },
+          { href: "/learn/material-estimation-for-carpentry/", title: "Material estimates", description: "Estimate quantities and costs" },
+          { href: "/checklists/", title: "Project checklists", description: "Verify key steps before building" }
         ] },
         { title: "Outdoor", links: [
-          { href: "/learn/deck/", title: "Deck" },
-          { href: "/learn/fence/", title: "Fence" },
-          { href: "/learn/playhouse-plywood-material-guide/", title: "Playhouse projects" },
-          { href: "/examples/outdoor-storage-box-cut-list/", title: "Outdoor storage" }
+          { href: "/learn/deck/", title: "Deck", description: "Plan boards, stairs and finishes" },
+          { href: "/learn/fence/", title: "Fence", description: "Space posts and pickets" },
+          { href: "/learn/playhouse-plywood-material-guide/", title: "Playhouse projects", description: "Choose panels for outdoor builds" },
+          { href: "/examples/outdoor-storage-box-cut-list/", title: "Outdoor storage", description: "Plan box parts and drainage" }
         ] }
       ]
     };
@@ -100,22 +100,22 @@ function route() { return window.location.pathname || "/"; }
       directory: "All guided projects",
       columns: [
         { title: "Project planning", links: [
-          { href: "/workshop-atlas/", title: "Workshop Atlas" },
-          { href: "/one-sheet-projects/", title: "One-sheet project gallery" },
-          { href: "/offcut-planner/", title: "Offcut Planner" },
-          { href: "/cabinet-studio/", title: "Cabinet Studio" }
+          { href: "/workshop-atlas/", title: "Workshop Atlas", description: "Plan shop layout and workflow" },
+          { href: "/one-sheet-projects/", title: "One-sheet project gallery", description: "Build from one 4×8 sheet" },
+          { href: "/offcut-planner/", title: "Offcut Planner", description: "Track and reuse leftover stock" },
+          { href: "/cabinet-studio/", title: "Cabinet Studio", description: "Design cabinets and export cuts" }
         ] },
         { title: "Calculations & records", links: [
-          { href: "/tools/components/", title: "Component calculators" },
-          { href: "/estimating/", title: "Material & cost planning" },
-          { href: "/worksheets/", title: "Worksheets" },
-          { href: "/checklists/", title: "Checklists" }
+          { href: "/tools/components/", title: "Component calculators", description: "Size cabinet and drawer parts" },
+          { href: "/estimating/", title: "Material & cost planning", description: "Budget for materials and waste" },
+          { href: "/worksheets/", title: "Worksheets", description: "Record sizes and setups" },
+          { href: "/checklists/", title: "Checklists", description: "Verify key steps before building" }
         ] },
         { title: "Guides & references", links: [
-          { href: "/troubleshooting/", title: "Troubleshooting" },
-          { href: "/research/", title: "Open datasets" },
-          { href: "/learn/topics/cabinet-planning/", title: "Cabinet planning" },
-          { href: "/learn/topics/furniture-projects/", title: "Furniture projects" }
+          { href: "/troubleshooting/", title: "Troubleshooting", description: "Diagnose cutting and fit issues" },
+          { href: "/research/", title: "Open datasets", description: "Inspect methods and download CSVs" },
+          { href: "/learn/topics/cabinet-planning/", title: "Cabinet planning", description: "From site measures to final fit" },
+          { href: "/learn/topics/furniture-projects/", title: "Furniture projects", description: "Find templates and build guides" }
         ] }
       ]
     };
@@ -127,30 +127,30 @@ function route() { return window.location.pathname || "/"; }
       directory: "Research and datasets",
       columns: [
         { title: "Site resources", links: [
-          { href: "/examples/", title: "Examples" },
-          { href: "/blog/", title: "Blog" },
-          { href: "/about/", title: "Editorial process" },
-          { href: "/sitemap.xml", title: "Sitemap" }
+          { href: "/examples/", title: "Examples", description: "Inspect cut lists and layouts" },
+          { href: "/blog/", title: "Blog", description: "Read recent guides and tips" },
+          { href: "/about/", title: "Editorial process", description: "See how guides are produced" },
+          { href: "/sitemap.xml", title: "Sitemap", description: "Browse the site’s page index" }
         ] },
         { title: "Materials", links: [
-          { href: "/material-library/", title: "Material library" },
-          { href: "/wood/", title: "Wood species" },
-          { href: "/urban-wood/", title: "Urban Wood Recovery" }
+          { href: "/material-library/", title: "Material library", description: "Compare sheet sizes and costs" },
+          { href: "/wood/", title: "Wood species", description: "Look up density and hardness" },
+          { href: "/urban-wood/", title: "Urban Wood Recovery", description: "Track salvaged logs and lumber" }
         ] },
         { title: "Compare & look up", links: [
-          { href: "/compare/", title: "Comparisons" },
-          { href: "/timber-dictionary/", title: "Timber Industry Dictionary" },
-          { href: "/glossary/", title: "Glossary" }
+          { href: "/compare/", title: "Comparisons", description: "Weigh tools and materials" },
+          { href: "/timber-dictionary/", title: "Timber Industry Dictionary", description: "Look up grades and trade terms" },
+          { href: "/glossary/", title: "Glossary", description: "Define shop and layout terms" }
         ] }
       ]
     };
 
     // Keep newest additions first and limit the dropdown to four recent tools.
     const latestTools = [
-      { href: "/veneer-layout/", title: "Veneer Layout Studio" },
-      { href: "/tabletop-build/", title: "Tabletop Build" },
-      { href: "/closet-layout/", title: "Closet Layout" },
-      { href: "/picture-framing/", title: "Picture Framing" },
+      { href: "/veneer-layout/", title: "Veneer Layout Studio", description: "Match leaves and plan seams" },
+      { href: "/tabletop-build/", title: "Tabletop Build", description: "Arrange boards and check trim" },
+      { href: "/closet-layout/", title: "Closet Layout", description: "Size uprights and shelf bays" },
+      { href: "/picture-framing/", title: "Picture Framing", description: "Size miters and moulding" },
       { href: "/cabinet-refacing/", title: "Cabinet Refacing" },
       { href: "/built-in-scribe/", title: "Built-in Cabinet Scribing" },
       { href: "/furniture-fit/", title: "Furniture Fit & Delivery" },
@@ -166,11 +166,11 @@ function route() { return window.location.pathname || "/"; }
 
     const toolsMenu = megaMenu({ href: "/tools/", label: "Tools", directory: "All calculators and tools", columns: [
       { title: "Cut & materials", links: [
-        { href: "/tools/woodworking/", title: "Woodworking tools" },
+        { href: "/tools/woodworking/", title: "Woodworking tools", description: "Cut lists, cabinets and joinery" },
         cutListTool, kerfTool, boardFootTool
       ] },
       { title: "Layout & planning", links: [
-        { href: "/tools/construction/", title: "Construction tools" },
+        { href: "/tools/construction/", title: "Construction tools", description: "Stairs, decks, fences and roofs" },
         stairTool, tileTool, quiltTool
       ] },
       { title: "Latest tools", links: latestTools.slice(0, 4) }

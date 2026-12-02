@@ -269,6 +269,20 @@ canvas {
   overflow-wrap: anywhere;
 }
 
+.mega-link {
+  display: grid;
+  align-content: center;
+  gap: 2px;
+  padding-block: 5px;
+  line-height: 1.2;
+}
+
+.mega-link-description {
+  color: var(--muted);
+  font-size: 13px;
+  font-weight: 400;
+}
+
 .mega-link:hover,
 .mega-link.active,
 .mega-directory:hover {
@@ -11104,6 +11118,10 @@ tr:last-child td {
     min-height: 44px;
     padding-inline: 8px;
     background: #f7f8f5;
+  }
+
+  .mega-link-description {
+    font-size: 12px;
   }
 
   .mega-column-title {

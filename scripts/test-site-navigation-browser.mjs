@@ -51,12 +51,17 @@ async function assertMenuLayout(index, width, route) {
     const item = document.querySelectorAll('.nav-menu-item')[${index}];
     const panel = item.querySelector('.mega-menu');
     const groups = [...panel.querySelectorAll('.mega-column-links')];
+    const links = [...panel.querySelectorAll('.mega-link')];
     return {
       key: item.dataset.menuKey,
       groupSizes: groups.map(group => group.querySelectorAll('a').length),
       groupTracks: groups.map(group => getComputedStyle(group).gridTemplateColumns.split(' ').length),
       directory: panel.querySelector('.mega-directory')?.getAttribute('href'),
       destination: item.querySelector('.nav-trigger').getAttribute('href'),
+      hasVisibleDescriptions: links.every(link => {
+        const description = link.querySelector('.mega-link-description');
+        return description?.textContent.trim() && description.getBoundingClientRect().height > 0;
+      }),
       shortestLink: Math.min(...[...panel.querySelectorAll('a')].map(link => link.offsetHeight)),
       scrolls: panel.scrollHeight > panel.clientHeight,
       bottom: panel.getBoundingClientRect().bottom,
@@ -66,6 +71,7 @@ async function assertMenuLayout(index, width, route) {
   const label = `${route} ${width}px ${layout.key}`;
   assert(layout.groupSizes.length >= 3 && layout.groupSizes.every(size => size >= 3 && size <= 5), `${label}: topic groups should stay balanced`);
   assert.equal(layout.directory, layout.destination, `${label}: directory link should open the section hub`);
+  assert(layout.hasVisibleDescriptions, `${label}: each menu entry should display a description`);
   assert(layout.shortestLink >= 44, `${label}: menu targets should be at least 44px tall`);
   if (width < 980) {
     assert(layout.groupTracks.every(count => count === 2), `${label}: mobile groups should use two columns`);
