@@ -357,7 +357,9 @@ const chromeSource = readFileSync(join(root, "assets/site-chrome.js"), "utf8");
 for (const [file, expected] of [["site-navigation.js", siteNavigationSource()], ["site-menus.js", siteMenuSource()]]) {
   if (readFileSync(join(root, "assets", file), "utf8") !== expected) failures.push(`${file}: stale navigation build`);
 }
-if (gzipSync(siteNavigationSource()).length > gzipSync(chromeSource).length * 0.6) failures.push("Split navigation must remove at least 40% of the compressed first-load bundle");
+// Budget the bytes actually sent on first load, independently of lazy menu size.
+const navigationBytes = gzipSync(siteNavigationSource()).length;
+if (navigationBytes > 7_500) failures.push(`First-load navigation is ${navigationBytes} gzip bytes (limit 7500)`);
 for (const asset of ["site-navigation.js", "site-menus.js"]) {
   if (!readFileSync(join(root, "_headers"), "utf8").includes(`/assets/${asset}\n  Cache-Control: public, max-age=3600`)) failures.push(`${asset}: missing cache policy`);
 }

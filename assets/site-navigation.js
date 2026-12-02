@@ -10,20 +10,13 @@
     return ["Download CutList App", "/apps/cutlist/"];
   }
 
-  function isActive(href, aliases = [], exact = false) {
+  function isActive(href, aliases = []) {
     const current = route();
     const candidates = [href, ...aliases];
-    if (exact) {
-      return candidates.some((candidate) => current === candidate);
-    }
     return candidates.some((candidate) => {
       if (candidate === "/") return current === "/";
       return current === candidate || current.startsWith(candidate);
     });
-  }
-
-  function activeClass(href, aliases = [], exact = false) {
-    return isActive(href, aliases, exact) ? " active" : "";
   }
 
   function navLinks() {

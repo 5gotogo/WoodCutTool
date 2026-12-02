@@ -46,6 +46,33 @@ const snapshot = `(() => ({header:document.querySelector('.site-header').outerHT
 const requestCount = `performance.getEntriesByType('resource').filter(e=>new URL(e.name).pathname==='/assets/site-menus.js').length`;
 const clickMenu = index => `document.querySelectorAll('.nav-menu-toggle')[${index}].click()`;
 async function expand(index) { await evaluate(clickMenu(index)); await waitFor(`document.querySelectorAll('.nav-menu-item')[${index}].classList.contains('is-open') && !!document.querySelectorAll('.nav-menu-item')[${index}].querySelector('.mega-menu a')`); }
+async function assertMenuLayout(index, width, route) {
+  const layout = await evaluate(`(() => {
+    const item = document.querySelectorAll('.nav-menu-item')[${index}];
+    const panel = item.querySelector('.mega-menu');
+    const groups = [...panel.querySelectorAll('.mega-column-links')];
+    return {
+      key: item.dataset.menuKey,
+      groupSizes: groups.map(group => group.querySelectorAll('a').length),
+      groupTracks: groups.map(group => getComputedStyle(group).gridTemplateColumns.split(' ').length),
+      directory: panel.querySelector('.mega-directory')?.getAttribute('href'),
+      destination: item.querySelector('.nav-trigger').getAttribute('href'),
+      shortestLink: Math.min(...[...panel.querySelectorAll('a')].map(link => link.offsetHeight)),
+      scrolls: panel.scrollHeight > panel.clientHeight,
+      bottom: panel.getBoundingClientRect().bottom,
+      viewportHeight: innerHeight
+    };
+  })()`);
+  const label = `${route} ${width}px ${layout.key}`;
+  assert(layout.groupSizes.length >= 3 && layout.groupSizes.every(size => size >= 3 && size <= 5), `${label}: topic groups should stay balanced`);
+  assert.equal(layout.directory, layout.destination, `${label}: directory link should open the section hub`);
+  assert(layout.shortestLink >= 44, `${label}: menu targets should be at least 44px tall`);
+  if (width < 980) {
+    assert(layout.groupTracks.every(count => count === 2), `${label}: mobile groups should use two columns`);
+  } else {
+    assert(!layout.scrolls && layout.bottom <= layout.viewportHeight, `${label}: desktop menu should fully fit`);
+  }
+}
 async function release() { const requestId = paused; paused = null; await send("Fetch.continueRequest", { requestId }); }
 try {
   await send("Page.enable"); await send("Runtime.enable"); await send("Network.enable");
@@ -64,7 +91,11 @@ try {
         for (let index = 0; index < 5; index++) {
           await expand(index);
           const state = await evaluate(snapshot);
-          if (baseline) before.push(state); else assert.deepEqual(state, before[index], `${route} ${width}px menu ${index}: links, active states, labels, CTA or footer changed`);
+          if (baseline) before.push(state);
+          else {
+            assert.deepEqual(state, before[index], `${route} ${width}px menu ${index}: links, active states, labels, CTA or footer changed`);
+            await assertMenuLayout(index, width, route);
+          }
         }
       }
       assert.equal(await evaluate(requestCount), 1, "All five menus must share one module request");
