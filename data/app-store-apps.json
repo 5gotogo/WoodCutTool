@@ -1115,5 +1115,63 @@
     "averageUserRating": 0,
     "userRatingCount": 0,
     "sellerName": "家宝 戴"
+  },
+  {
+    "id": 6841396388,
+    "slug": "flockmanager-chicken-keeper",
+    "name": "FlockManager: Chicken Keeper",
+    "genre": "Lifestyle",
+    "genres": [
+      "Lifestyle"
+    ],
+    "url": "https://apps.apple.com/us/app/flockmanager-chicken-keeper/id6841396388",
+    "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/1f/c7/e0/1fc7e0dc-7e62-ab7a-70ba-6909d43e8411/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/512x512bb.jpg",
+    "screenshotUrls": [
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/b9/c7/50/b9c7506b-0b2d-e314-a2ef-d7082f48dcac/01-APP_IPHONE_67.png/1290x2796bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/27/b7/57/27b757a8-ee86-d6a9-9625-86fe58a0ea05/02-APP_IPHONE_67.png/1290x2796bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/39/ea/ab/39eaab16-5d43-a9c4-7c60-54d45c964249/03-APP_IPHONE_67.png/1290x2796bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/56/d3/62/56d362c2-cdec-99a4-4971-cfffe37485ce/04-APP_IPHONE_67.png/1290x2796bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/8e/5c/c0/8e5cc00e-2a05-6188-e965-e85e644b0e61/05-APP_IPHONE_67.png/1290x2796bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/af/01/3e/af013e05-94ef-2f35-b264-13c755b9e0dd/06-APP_IPHONE_67.png/1290x2796bb.jpg"
+    ],
+    "description": "FlockManager is a record book for backyard chicken keepers, small farms and breeders. Use it when you collect eggs, set a batch in the incubator, bring home a bag of feed or make a sale. Start with one flock and add more as needed. Individual bird records let you go into detail where it matters, while production and feed entries stay tied to the flock they belong to.\n\nStart with today's work\nOpen the dashboard to see today's egg total, the number of active birds and batches in incubation. Check which hatches are due soon or overdue and which feeds are at or below their restock threshold. After another collection, enter only the additional eggs on the dashboard and check the new daily total before saving. The overview gives you a starting point for your rounds and lets you return to the records behind the figures.\n\nKeep track of birds and their care\nCreate flocks for separate coops or breeding groups. Add a leg band number, breed, hatch date, sex and an optional name and notes to each bird. Find a bird by name, band or breed and update its status when it is sold or dies. Link recorded sires and dams to look up parents and offspring. Log weights over time and follow the history on a chart. Keep dated records of vaccinations, symptoms or illnesses and medications for an individual bird or the whole flock, with room for observations and follow-up notes.\n\nSee how egg production changes\nEnter one daily collection total per flock. Record zero on a day with no eggs and leave the date open when you haven't taken a count. To correct a count, open the existing entry in the egg history and edit its daily total. View one flock or all flocks and review the last 7, 30 or 90 days or the full history. Use totals, a trend chart and the average per recorded day to compare the periods you actually logged.\n\nFollow each hatch from set to outcome\nName the batch, choose its flock and record the set date and number of eggs. Adjust the suggested hatch date to fit your schedule. See how far the batch has progressed and check the due date before your next round. Enter fertile egg counts when known, then save the actual hatch date and the number of chicks. Review fertility, hatch rate from all eggs set and hatch rate from fertile eggs when the required counts are available. Keep completed and cancelled batches in the history for later comparison.\n\nKnow what is left in the feed bin\nCreate a feed item and set a low-stock threshold. Log purchases with weight and total price, then log the amount used against the flock that received it. Check current stock, inventory value and movement history. When feed is used, FlockManager applies the weighted average cost at the time of use and includes that expense in the receiving flock's figures. Feed and bird weights are recorded in pounds (lb), and financial entries use US dollars (USD).\n\nReview what the flock earns\nEnter income from eggs or birds and expenses such as bedding or equipment. Assign entries to a flock or keep shared costs at farm level. Choose a preset period or your own dates to see income, feed expense, other costs and the resulting profit or loss. Preview and share a PDF with the totals and underlying entries for the chosen dates and scope.\n\nWork offline and keep a copy\nYour records are saved on the device and you can work without an account or a connection. Export a JSON backup to a location you choose. To put those records back, select a FlockManager backup and confirm that it will replace the farm records currently on the device.\n\nPrivacy Policy:\nhttps://woodcuttool.com/legal/FlockManager/privacy/\nTerms of Use:\nhttps://www.apple.com/legal/internet-services/itunes/dev/stdeula/",
+    "version": "1.0",
+    "releaseDate": "2026-12-03T08:00:00Z",
+    "currentVersionReleaseDate": "2026-12-03T23:12:39Z",
+    "minimumOsVersion": "17.0",
+    "formattedPrice": "Free",
+    "trackContentRating": "4+",
+    "averageUserRating": 0,
+    "userRatingCount": 0,
+    "sellerName": "家宝 戴"
+  },
+  {
+    "id": 6835858328,
+    "slug": "ceilinggridfit-drop-ceiling",
+    "name": "CeilingGridFit: Drop Ceiling",
+    "genre": "Graphics & Design",
+    "genres": [
+      "Graphics & Design"
+    ],
+    "url": "https://apps.apple.com/us/app/ceilinggridfit-drop-ceiling/id6835858328",
+    "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/5e/2c/12/5e2c12a2-59ac-ae04-c8a1-c2d5db515d48/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/512x512bb.jpg",
+    "screenshotUrls": [
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/89/4e/f1/894ef12f-9d97-b801-fa17-75ef53dc1372/01-APP_IPHONE_67.png/1290x2796bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/0c/da/3e/0cda3e07-978b-f8af-9419-6b06782231d5/02-APP_IPHONE_67.png/1290x2796bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/0e/1b/bc/0e1bbcc0-4134-72d7-5c70-da1bb3c24663/03-APP_IPHONE_67.png/1290x2796bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/3e/56/a6/3e56a66d-a43f-3e8a-4a93-4f5b7cb54943/04-APP_IPHONE_67.png/1290x2796bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/f6/bb/30/f6bb3080-eec5-c812-e889-71dbae5223c5/05-APP_IPHONE_67.png/1290x2796bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/c5/5c/38/c55c3830-89b1-dd6d-e475-8ee1d0527ba6/06-APP_IPHONE_67.png/1290x2796bb.jpg"
+    ],
+    "description": "PLAN YOUR CEILING BEFORE YOU BUY\nCeilingGridFit turns room dimensions into a suspended ceiling plan, a material takeoff and a cost estimate. Keep the layout, purchasing assumptions and quote together on your iPhone or iPad. Use it to prepare a renovation, review an installation or explain a proposal to a client, even without an internet connection.\n\nSTART WITH THE ROOM\nCreate a named project and add an optional client. Choose a rectangle or an L-shaped room, enter width and length, then define the recess size and corner. Work in feet and inches, millimeters or meters. Imperial input accepts decimal feet and mixed fractions, so you can enter measurements in a familiar format.\n\nEXPLORE THE GRID\nChoose nominal 2 × 2 ft or 2 × 4 ft modules, or enter custom panel dimensions. Rotate the orientation, adjust the number of panel columns between main tees and compare a balanced layout with manual X and Y offsets. Balanced mode centers the outer room envelope and widens opposing borders where possible; an L-shaped recess can still produce narrow cuts.\n\nREAD THE PLAN IN DETAIL\nPinch to zoom, drag to pan and open the drawing full screen. Show or hide suspension members, dimensions and panel numbers. Tap a panel to see whether it is full or cut and inspect its dimensions. For a notched panel, review the local polygon vertices as well as its bounding box. The drawing helps you discuss edge details before field cutting.\n\nPLACE LIGHTS AND AIR DIFFUSERS\nAdd, move or remove 2 × 2 ft and 2 × 4 ft fixture modules in complete compatible cells. Occupied cells are excluded from ceiling panel quantities. Placement checks reject overlaps, edge cuts and incompatible modules. If a layout change leaves a fixture outside a valid position, move or remove it before exporting.\n\nTURN GEOMETRY INTO A PURCHASE LIST\nReview full panels, cut panels, main tees, cross tees, wall angles and reference hanger wire counts. Set waste allowance, stock lengths, pack sizes and hanger spacing. See geometric quantities separately from suggested purchases. Estimates allow one blank for each cut panel and round each member run or piece conservatively before adding waste and pack rounding. Offcuts are not pooled across runs; this is not an optimized cutting service.\n\nBUILD A CLEAR COST ESTIMATE\nEnter your own prices per purchased piece and select a currency. Add labor per square foot or square meter, or use a fixed amount. Apply markup to material and labor cost, then tax to the marked-up total. Review material cost, labor, markup, tax and quote price separately. Example prices are editable, not current market rates.\n\nSAVE, COMPARE AND SHARE\nChanges save automatically on this device. Duplicate a project to compare an alternative grid or price setup while retaining the original. Explore three example plans, set defaults for new projects and choose a light or dark appearance. Export a PDF with the plan, material information, edge-panel cut schedule and cost summary for review or sharing.\n\nLOCAL WORKSPACE, PRACTICAL LIMITS\nNo account, cloud sync, ads or in-app purchases. Projects stay on your device and you choose when to share exports. Dimensions describe nominal modules, not factory panel clearances. Check manufacturer details, site measurements, fixture supports and local requirements before ordering or cutting. Hanger counts are reference estimates. CeilingGridFit provides planning and quantities, not structural, seismic or engineering approval.\n\nPrivacy Policy:\nhttps://woodcuttool.com/legal/CeilingGridFit/privacy/\nTerms of Use:\nhttps://www.apple.com/legal/internet-services/itunes/dev/stdeula/",
+    "version": "1.0",
+    "releaseDate": "2026-11-30T08:00:00Z",
+    "currentVersionReleaseDate": "2026-12-01T01:32:02Z",
+    "minimumOsVersion": "17.0",
+    "formattedPrice": "Free",
+    "trackContentRating": "4+",
+    "averageUserRating": 0,
+    "userRatingCount": 0,
+    "sellerName": "家宝 戴"
   }
 ]

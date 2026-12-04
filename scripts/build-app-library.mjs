@@ -94,6 +94,14 @@ const generatedOverrideSlugs = new Set(["stringer-stair-layout"]);
 const handWrittenOverrideSlugs = new Set(["cutlist-plywood-optimizer", "quiltfit-quilt-design-planner"]);
 
 const legalLinksBySlug = {
+  "flockmanager-chicken-keeper": {
+    privacy: "/legal/FlockManager/privacy/",
+    support: "/legal/FlockManager/support/"
+  },
+  "ceilinggridfit-drop-ceiling": {
+    privacy: "/legal/CeilingGridFit/privacy/",
+    support: "/legal/CeilingGridFit/support/"
+  },
   "flashinglab-sheet-metal": {
     privacy: "/legal/FlashingLab/privacy/",
     support: "/legal/FlashingLab/support/"
@@ -203,6 +211,8 @@ const appSupportDirectory = [
 
 const featuredApps = [
   ["cutlist-plywood-optimizer", "Offline plywood cut list optimizer for woodworkers, cabinet makers, and DIY builders."],
+  ["ceilinggridfit-drop-ceiling", "Plan suspended ceiling grids, place fixtures, estimate materials and costs, and share PDF layouts and panel cut schedules."],
+  ["flockmanager-chicken-keeper", "Keep flock and bird records, track egg collections and hatches, manage feed stock, and export farm financial reports offline."],
   ["flashinglab-sheet-metal", "Design sheet-metal flashing profiles, calculate flat patterns and bend allowances, estimate costs, and export workshop PDFs offline."],
   ["casework-cabinet-cut-lists", "On-device cabinet planning for parts lists, sheet layouts, hardware estimates, cutting steps, and shop-ready exports."],
   ["shelf-planner-cabinet-shelves", "Offline cabinet shelf planner for equal spacing, 32mm hole references, sag estimates, saved projects, and workshop PDFs."],
@@ -225,8 +235,8 @@ const categorySections = [
   {
     id: "maker-calculator-apps",
     title: "Maker & Calculator Apps",
-    description: "Practical iPhone tools for people who plan, measure, cut, inspect, design, fabricate, or build physical projects. These apps focus on woodworking quality checks, cabinet planning, shelf spacing, plywood optimization, sheet-metal flashing and HVAC duct layout, tile estimation, flooring quotes, trim angles, stair stringer calculation, knitting charts, and fabric and foam cutting plans.",
-    slugs: ["cutlist-plywood-optimizer", "casework-cabinet-cut-lists", "woodcheck-carpentry-checklist", "tilefit-tile-layout-planner", "floorquote-flooring-quotes", "flashinglab-sheet-metal", "ductlab-hvac-duct-layout", "spring-miter-bevel", "shelf-planner-cabinet-shelves", "quiltfit-quilt-design-planner", "yarnfit-knit-crochet-charts", "fabricnest-fabric-planner", "cushioncut-fabric-foam", "stringer-stair-layout"]
+    description: "Practical iPhone tools for people who plan, measure, cut, inspect, design, fabricate, or build physical projects. These apps focus on woodworking quality checks, cabinet planning, shelf spacing, plywood optimization, sheet-metal flashing and HVAC duct layout, suspended ceiling layouts, tile estimation, flooring quotes, trim angles, stair stringer calculation, knitting charts, and fabric and foam cutting plans.",
+    slugs: ["cutlist-plywood-optimizer", "casework-cabinet-cut-lists", "woodcheck-carpentry-checklist", "tilefit-tile-layout-planner", "floorquote-flooring-quotes", "ceilinggridfit-drop-ceiling", "flashinglab-sheet-metal", "ductlab-hvac-duct-layout", "spring-miter-bevel", "shelf-planner-cabinet-shelves", "quiltfit-quilt-design-planner", "yarnfit-knit-crochet-charts", "fabricnest-fabric-planner", "cushioncut-fabric-foam", "stringer-stair-layout"]
   },
   {
     id: "small-business-apps",
@@ -243,8 +253,9 @@ const categorySections = [
   {
     id: "home-everyday-utility-apps",
     title: "Home & Everyday Utility Apps",
-    description: "Everyday iPhone utilities for private daily routines, home organization, pantry labels, QR codes, photo cleanup, storage, and simple tasks that should stay quick and local.",
-    slugs: ["moodloop-mood-tracker-journal", "fridgetrack-fridge-inventory", "pantry-label-maker-kitchen", "address-label-maker-and-envelope", "snapqr-qr-generator-app", "snapcleaner-clean-photos", "photosafe-private-photo-vault", "snaplabel-photo-text-label"]
+    description: "Everyday iPhone utilities for private daily routines, home organization, backyard flock records, pantry labels, QR codes, photo cleanup, storage, and simple tasks that should stay quick and local.",
+    slugs: ["moodloop-mood-tracker-journal", "fridgetrack-fridge-inventory", "flockmanager-chicken-keeper", "pantry-label-maker-kitchen", "address-label-maker-and-envelope", "snapqr-qr-generator-app", "snapcleaner-clean-photos", "photosafe-private-photo-vault", "snaplabel-photo-text-label"],
+    relatedAppLimit: 5
   },
   {
     id: "creative-media-apps",
@@ -267,6 +278,8 @@ const categorySections = [
 ];
 
 const appTags = {
+  "flockmanager-chicken-keeper": ["Flock records", "Eggs & hatches", "Feed inventory", "Offline"],
+  "ceilinggridfit-drop-ceiling": ["Ceiling layouts", "Material takeoff", "Cost estimates", "PDF export"],
   "flashinglab-sheet-metal": ["Sheet metal", "Flat patterns", "Bend allowance", "PDF export"],
   "moodloop-mood-tracker-journal": ["Mood journal", "Daily check-ins", "On device", "Private"],
   "cutlist-plywood-optimizer": ["Plywood", "Cut lists", "Offline", "PDF export"],
@@ -734,7 +747,7 @@ function relatedAppDetailsSection(app) {
 
   const relatedSlugs = category.id === "maker-calculator-apps"
     ? [...category.slugs.slice(category.slugs.indexOf(app.slug) + 1), ...category.slugs.slice(0, category.slugs.indexOf(app.slug))].slice(0, 5)
-    : category.slugs.filter((slug) => slug !== app.slug).slice(0, 4);
+    : category.slugs.filter((slug) => slug !== app.slug).slice(0, category.relatedAppLimit ?? 4);
   const related = relatedSlugs
     .map((slug) => appBySlug.get(slug))
     .filter(Boolean);
