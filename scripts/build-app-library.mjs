@@ -161,6 +161,7 @@ const legalLinksBySlug = {
 };
 
 const appSupportDirectory = [
+  ["CarpetSeamFit", "/legal/CarpetSeamFit/privacy/", "/legal/CarpetSeamFit/support/"],
   ["GlassRailFit", "/legal/GlassRailFit/privacy/", "/legal/GlassRailFit/support/"],
   ["FlashingLab", "/legal/FlashingLab/privacy/", "/legal/FlashingLab/support/"],
   ["CeilingGridFit", "/legal/CeilingGridFit/privacy/", "/legal/CeilingGridFit/support/"],

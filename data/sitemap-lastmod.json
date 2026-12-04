@@ -185,8 +185,8 @@
     "hashVersion": 2
   },
   "/apps/": {
-    "lastmod": "2026-12-01",
-    "hash": "047c63eec537ce74997f161b99c57b93b0aa2d4f0dfa8299078335063b626f31",
+    "lastmod": "2026-12-04",
+    "hash": "a5056e4c4f2742ce467696dd14990177f406ad009b84b8b19388803f2ec063ed",
     "hashVersion": 2
   },
   "/apps/cutlist/": {
@@ -10632,6 +10632,16 @@
   "/legal/CabinetRefit/support/": {
     "lastmod": "2026-11-19",
     "hash": "bef8c36516858512414977723517368dbf36dfde0ae73602fe6a5f1633740a07",
+    "hashVersion": 2
+  },
+  "/legal/CarpetSeamFit/privacy/": {
+    "lastmod": "2026-12-04",
+    "hash": "33822bb695aa82d036e9805398e61bd7b3db7ae397dd3b49a4ee92a573d0393f",
+    "hashVersion": 2
+  },
+  "/legal/CarpetSeamFit/support/": {
+    "lastmod": "2026-12-04",
+    "hash": "d170c1dc44125889a0bd1b24390fd49f74823c35d7fcaf9eabe4e77a3f0367f8",
     "hashVersion": 2
   },
   "/legal/Casework/privacy/": {

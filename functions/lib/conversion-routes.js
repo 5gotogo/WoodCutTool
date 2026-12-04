@@ -2107,6 +2107,8 @@ export const conversionRoutes = new Set([
   "/learn/workbench-material-planning-guide/",
   "/legal/CabinetRefit/privacy/",
   "/legal/CabinetRefit/support/",
+  "/legal/CarpetSeamFit/privacy/",
+  "/legal/CarpetSeamFit/support/",
   "/legal/Casework/privacy/",
   "/legal/Casework/support/",
   "/legal/CeilingGridFit/privacy/",
