@@ -1313,5 +1313,59 @@ export const objects = {
     "accession": "2011.154.6a–p",
     "license": "Public Domain",
     "sourcePhoto": "https://images.metmuseum.org/CRDImages/ad/web-large/DT258526.jpg"
+  },
+  "547562": {
+    "title": "Carpenter's Adze from a Foundation Deposit for Hatshepsut's Temple",
+    "date": "ca. 1473–1458 BCE",
+    "culture": "Egypt",
+    "medium": "Wood, bronze or copper alloy, leather",
+    "accession": "96.4.7",
+    "license": "Public Domain",
+    "sourcePhoto": "https://collectionapi.metmuseum.org/api/collection/v1/iiif/547562/1111077/main-image"
+  },
+  "548780": {
+    "title": "Chisel",
+    "date": "ca. 1473–1458 BCE",
+    "culture": "Egypt",
+    "medium": "Wood, bronze or copper alloy",
+    "accession": "25.3.124",
+    "license": "Public Domain",
+    "sourcePhoto": "https://collectionapi.metmuseum.org/api/collection/v1/iiif/548780/1210998/main-image"
+  },
+  "547588": {
+    "title": "Saw From a Foundation Deposit, Hatshepsut's Temple",
+    "date": "ca. 1473–1458 BCE",
+    "culture": "Egypt",
+    "medium": "Wood, bronze or copper alloy",
+    "accession": "25.3.120",
+    "license": "Public Domain",
+    "sourcePhoto": "https://collectionapi.metmuseum.org/api/collection/v1/iiif/547588/1208970/main-image"
+  },
+  "552479": {
+    "title": "Mallet",
+    "date": "ca. 1200–30 BCE",
+    "culture": "Egypt",
+    "medium": "Wood",
+    "accession": "13.180.30",
+    "license": "Public Domain",
+    "sourcePhoto": "https://collectionapi.metmuseum.org/api/collection/v1/iiif/552479/2170211/main-image"
+  },
+  "559637": {
+    "title": "Mallet",
+    "date": "ca. 1961–1917 B.C.",
+    "culture": "Egypt",
+    "medium": "Wood",
+    "accession": "24.1.76",
+    "license": "Public Domain",
+    "sourcePhoto": "https://collectionapi.metmuseum.org/api/collection/v1/iiif/559637/1319461/main-image"
+  },
+  "474916": {
+    "title": "Bow-Drill Fragment",
+    "date": "580–640",
+    "culture": "Coptic",
+    "medium": "Wood",
+    "accession": "14.1.240",
+    "license": "Public Domain",
+    "sourcePhoto": "https://collectionapi.metmuseum.org/api/collection/v1/iiif/474916/964256/main-image"
   }
 };

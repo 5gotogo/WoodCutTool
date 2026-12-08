@@ -8,6 +8,8 @@ import { textileTools, textileFamilies } from "../data/furniture-anatomy-textile
 import { clocks, clockFamilies } from "../data/furniture-anatomy-clocks.mjs";
 import { gameboards, gameFamilies } from "../data/furniture-anatomy-gameboards.mjs";
 import { boatModels, boatFamilies } from "../data/furniture-anatomy-boat-models.mjs";
+import { handTools, handToolFamilies } from "../data/furniture-anatomy-hand-tools.mjs";
+import { handToolDiagram } from "./furniture-anatomy-hand-tool-diagrams.mjs";
 import {
   boxDiagram, vesselDiagram, doorDiagram, timberDiagram, stringDiagram,
   soundDiagram, textileDiagram, clockDiagram, gameDiagram, boatDiagram,
@@ -164,11 +166,28 @@ export const objectVolumes = [
       ["Follow fittings to their contacts", "Accessories and fixtures occupy separate spaces above a hull. Trace where each one meets the carrying form.", "/wood-anatomy/", "Explore timber structure"],
     ],
   },
+  {
+    theme: "hand-tools", label: "Woodworking hand tools", heading: ["Woodworking", "Hand Tools"], tint: "craft",
+    summary: "Explore six tools from ancient and Byzantine Egypt. Compare wooden grips, the edges they carry and the surfaces that make contact.",
+    description: "Compare six historic woodworking hand tools from The Met with interactive diagrams of adzes, chisels, saws, mallets and a bow-drill fragment.",
+    specimens: handTools, families: handToolFamilies, draw: handToolDiagram, hint: "Try mallet or leather",
+    collection: "The hand tool collection", compare: "Compare two working ends",
+    compareIntro: "Open Working contact to compare where an edge, a mallet head or a drill bearing meets another surface.",
+    pair: ["hatshepsut-carpenters-adze", "hatshepsut-wood-handled-chisel"], reading: "Read a tool from grip to contact",
+    movementLabel: "Working contact",
+    movement: "The alternate views add reference surfaces or axes. The diagrams use representative proportions and treat foundation-deposit models and surviving fragments as museum evidence.",
+    lessons: [
+      ["Find how the tool meets the work", "The adze has a transverse edge, the chisel projects beyond its handle, and the saw spreads contact along an edge. A mallet uses the broad surface of its head."],
+      ["Follow the connection back to the hand", "Look at the bend of the adze, the shoulder of the chisel and the neck of the mallet. Each changes how the moving hand reaches the working end.", "/wood-mechanics/", "Explore force and bearing"],
+      ["Compare a fragment with a depiction", "The bow-drill fragment preserves recesses in wood. A museum facsimile from the tomb of Rekhmire shows a chair maker using a bow drill and provides context for the moving parts.", "https://www.metmuseum.org/art/collection/search/544640", "See the chair-making scene at The Met"],
+    ],
+    published: "2026-12-08",
+  },
 ].map((volume) => ({
+  published: "2026-12-02",
   ...volume,
   route: `/furniture-anatomy/${volume.theme}/`,
   title: volume.heading.join(" "),
   series: "objects",
   color: ({ wood: "#524038", built: "#33474c", craft: "#3c4736" })[volume.tint],
-  published: "2026-12-02",
 }));

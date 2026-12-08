@@ -25,8 +25,8 @@
     "hashVersion": 2
   },
   "/learn/": {
-    "lastmod": "2026-12-02",
-    "hash": "15e86a245e779c1122eb7fbfae489f26978e290504e79d8991c4deecfc4d3112",
+    "lastmod": "2026-12-08",
+    "hash": "2e9764dc6dc3a78a652345f1ae1972f1d1904047e5e9b664edcde2b2c2dfcd11",
     "hashVersion": 2
   },
   "/troubleshooting/": {
@@ -130,53 +130,58 @@
     "hashVersion": 2
   },
   "/furniture-anatomy/boxes/": {
-    "lastmod": "2026-12-02",
-    "hash": "f64617afd0fe8386a33da389942648a2dc06e08367a04501168aa1aed5bedd56",
+    "lastmod": "2026-12-08",
+    "hash": "72bc675cafe174f6e97a2f9e3bff0b6bed76a8cd113fa8e9c1b4638af19e3a65",
     "hashVersion": 2
   },
   "/furniture-anatomy/vessels/": {
-    "lastmod": "2026-12-02",
-    "hash": "3f0fb20b1f052d4da20516d2886945163b5d53777645707f86ec64fe60bf2a9f",
+    "lastmod": "2026-12-08",
+    "hash": "09b7ec47c5dee86e2819869a4ff2586c7ef41e3e9898f447c4696bdf72a56576",
     "hashVersion": 2
   },
   "/furniture-anatomy/doors/": {
-    "lastmod": "2026-12-02",
-    "hash": "8645e56fa525245caa62c39580fc462f0f8e5b3e30290d80c4bc65250e79595c",
+    "lastmod": "2026-12-08",
+    "hash": "19ac4e792ddcefdeab8d17a433f1861ab6a76acfd2c92b7535f9b576a9f77be5",
     "hashVersion": 2
   },
   "/furniture-anatomy/timber-details/": {
-    "lastmod": "2026-12-02",
-    "hash": "02350effab46b819463f0a7aa604222388b56175312ea157722c3961c65913b9",
+    "lastmod": "2026-12-08",
+    "hash": "b783ddb21102c9cc43e812012b8d17d2229b21c2a824a300613e844033f5e0bc",
     "hashVersion": 2
   },
   "/furniture-anatomy/stringed/": {
-    "lastmod": "2026-12-02",
-    "hash": "4b5031db847c6febddae58b6faa47abab950ec2384ecfe43a534e2d64611a904",
+    "lastmod": "2026-12-08",
+    "hash": "a4046d6f7829b732f230838e3d2f7d3ebbf5d6fb86a39386d1ef612c9ffec452",
     "hashVersion": 2
   },
   "/furniture-anatomy/sound/": {
-    "lastmod": "2026-12-02",
-    "hash": "4b0d9a637efa3bf82cc8bff09d639f427c83690cfb9c3f6ed2a19e9fdd22e069",
+    "lastmod": "2026-12-08",
+    "hash": "30b6a93a7ac8c96daa4f427a32c43cd96d7a12369a5b9229dd963e5323b155d9",
     "hashVersion": 2
   },
   "/furniture-anatomy/textile-tools/": {
-    "lastmod": "2026-12-02",
-    "hash": "7060de92b8d887967aa3432ae6cb6120445ad2f2a7c051b07080b8e6b215155d",
+    "lastmod": "2026-12-08",
+    "hash": "73d18e1b4040ced0e868c676fb11b68e2e6b112d41e0c11e3b2c49c86a416fe1",
     "hashVersion": 2
   },
   "/furniture-anatomy/clocks/": {
-    "lastmod": "2026-12-02",
-    "hash": "846f2401233f37fd478aac489534629608d70c39ccecc1b9ecff63dfb68bcfa7",
+    "lastmod": "2026-12-08",
+    "hash": "54655354eac610d68d359cacab48dba70d5bd62adac860914f77cfd3be606436",
     "hashVersion": 2
   },
   "/furniture-anatomy/gameboards/": {
-    "lastmod": "2026-12-02",
-    "hash": "904d3db25bf378aa3562c9b50fb021440d492f0f1c5fedc9c27f8ffb930e0eb8",
+    "lastmod": "2026-12-08",
+    "hash": "6f56f29f526ab5e97f55c9a4cedd2888d4888b1f78679c3cb692437391cc6266",
     "hashVersion": 2
   },
   "/furniture-anatomy/boat-models/": {
-    "lastmod": "2026-12-02",
-    "hash": "dd300859f9ffe156cbf9a9c312654cd727fcb3cb891de6d28c74749917a672ec",
+    "lastmod": "2026-12-08",
+    "hash": "df2312f746c1a4d9cd92e928aace612ec8bd8aa68046b879576a97fa1c9196ed",
+    "hashVersion": 2
+  },
+  "/furniture-anatomy/hand-tools/": {
+    "lastmod": "2026-12-08",
+    "hash": "9bad39f597987d1a010bbf17b00e7ce86a903369bda9f83c3880a41aafdaf7e4",
     "hashVersion": 2
   },
   "/timber-dictionary/": {
@@ -7895,33 +7900,33 @@
     "hashVersion": 2
   },
   "/furniture-anatomy/boat-models/egyptian-painted-sycomore-model-boat/": {
-    "lastmod": "2026-12-02",
-    "hash": "cc8ddea1e51a4e5e91ba23391f58aaf5af2803850a9070c5b02e56def6033236",
+    "lastmod": "2026-12-08",
+    "hash": "9487a3ff014ead726cbd4cfd72550ae99583235f4b948e42595d60fd427c4b11",
     "hashVersion": 2
   },
   "/furniture-anatomy/boat-models/imhotep-wooden-solar-boat-model/": {
-    "lastmod": "2026-12-02",
-    "hash": "e22af2a962bcc93a6475c25e94a56a944255a5c8f0a1c4b6dd9e74a47fda7b1a",
+    "lastmod": "2026-12-08",
+    "hash": "a6cc44c64d5f55c9cf3a6b15f747e57dbcf03591bb9ab83cc002b22724ae58cf",
     "hashVersion": 2
   },
   "/furniture-anatomy/boat-models/maliseet-birchbark-and-wood-canoe-model/": {
-    "lastmod": "2026-12-02",
-    "hash": "4d859627c5d340fd5ab56d429f7a5c919683b76f88400082716933a6f10e10a4",
+    "lastmod": "2026-12-08",
+    "hash": "8b831d90baa5f1390b55d1c35081e7da6edc89a4e544e63dc58f95f8d805923f",
     "hashVersion": 2
   },
   "/furniture-anatomy/boat-models/meketre-sporting-boat-model/": {
-    "lastmod": "2026-12-02",
-    "hash": "9ace24ef6b82f705b32d8fd86543c6cb8c6f79f3d986354744fa972fe59714bc",
+    "lastmod": "2026-12-08",
+    "hash": "89279fa9d80fcb639db8385b01d1935dc1a973a3ce58f88adeec51bc1b087ed4",
     "hashVersion": 2
   },
   "/furniture-anatomy/boat-models/quinault-wood-canoe-model/": {
-    "lastmod": "2026-12-02",
-    "hash": "3fa57e6f6569a779ad55c3978420a67c4085704a9e319e5180c4e668f5321f6d",
+    "lastmod": "2026-12-08",
+    "hash": "784d68704e52b207a8822f09fbc50baa02bb1acda17251aa6d3c81a353d39487",
     "hashVersion": 2
   },
   "/furniture-anatomy/boat-models/tlingit-wood-canoe-model/": {
-    "lastmod": "2026-12-02",
-    "hash": "a267645c196d0605c46b45735d0b9bfb0867d8d78e2a2f9ad503b8419fb6c054",
+    "lastmod": "2026-12-08",
+    "hash": "de90e8a386d0185076f9502568bc2add2b5629f5d1254be46ee0497dbf079266",
     "hashVersion": 2
   },
   "/furniture-anatomy/boston-klismos-chair/": {
@@ -7930,33 +7935,33 @@
     "hashVersion": 2
   },
   "/furniture-anatomy/boxes/german-poplar-casket/": {
-    "lastmod": "2026-12-02",
-    "hash": "971eeee916afb771ee505f4e7110be676b5f03aaa81d97ea3509cdc5578fc4fe",
+    "lastmod": "2026-12-08",
+    "hash": "7d5667d042918cb3fc4f69ac3575f60445d582297cd3ad99414072f77a4ba43e",
     "hashVersion": 2
   },
   "/furniture-anatomy/boxes/iranian-pearwood-box/": {
-    "lastmod": "2026-12-02",
-    "hash": "d304f4e4ad49e2a25919e69c569fc22b098e490586629f14344a5b9cb02ebbe6",
+    "lastmod": "2026-12-08",
+    "hash": "cfe2dbbaee9968beb5b7e007e6944cbfeb75edf270efa123970e337f960566e0",
     "hashVersion": 2
   },
   "/furniture-anatomy/boxes/iranian-wood-and-iron-casket/": {
-    "lastmod": "2026-12-02",
-    "hash": "e7072a1905a607f4c9fcdce59fcd7c68ac2bd18798ada46eb68548f0912d107c",
+    "lastmod": "2026-12-08",
+    "hash": "3bc3b0599e81fc90511a5c1bba8078fbc0f84e24af3a99670089b5869f7bd7d0",
     "hashVersion": 2
   },
   "/furniture-anatomy/boxes/oak-and-pine-board-box/": {
-    "lastmod": "2026-12-02",
-    "hash": "87ff75a3abadb1f8adc7b0ebe5b7e64ad885849d634d8f167106a0a4e9ca6921",
+    "lastmod": "2026-12-08",
+    "hash": "2142575340de89de502df0f24b3f93602b5ecbae8fc9918cfb0d4e8141a87684",
     "hashVersion": 2
   },
   "/furniture-anatomy/boxes/thurston-oak-box/": {
-    "lastmod": "2026-12-02",
-    "hash": "61a1591d3d402174edaceb727f74167bcad59a9354dfe64d6f2f66b0c62392fe",
+    "lastmod": "2026-12-08",
+    "hash": "6d8b883b898db93a23efb9e873c4fc8b363559b53b77eda5bbf9a32522273c8c",
     "hashVersion": 2
   },
   "/furniture-anatomy/boxes/venetian-gilt-cassetta/": {
-    "lastmod": "2026-12-02",
-    "hash": "93b217505a806255ee195b3c1fbd63a9443d72fceaad55de6262fce351073696",
+    "lastmod": "2026-12-08",
+    "hash": "6871fea3eb9974239ec93bdbb6282a197a5f48b998c3d45d425cc8e5c8d95c7f",
     "hashVersion": 2
   },
   "/furniture-anatomy/cabinets/augsburg-curiosity-cabinet/": {
@@ -8010,33 +8015,33 @@
     "hashVersion": 2
   },
   "/furniture-anatomy/clocks/curtis-dunning-banjo-clock/": {
-    "lastmod": "2026-12-02",
-    "hash": "9ab73e9d76638e724148e8fe72a04a3295762242cec9029ba0c46fae99618c3d",
+    "lastmod": "2026-12-08",
+    "hash": "da308c10a45278e2c73a8264a8f4245e3ec6fee333fb333f78038bdd54ad59de",
     "hashVersion": 2
   },
   "/furniture-anatomy/clocks/duffield-mahogany-tall-case-clock/": {
-    "lastmod": "2026-12-02",
-    "hash": "7d9a8f784cfd268221ed61403a152efabe68069027d226012da79180c9025af6",
+    "lastmod": "2026-12-08",
+    "hash": "4862638f49edf07dce830736ca4541f8668badcc99eeb35085a743487f00ca55",
     "hashVersion": 2
   },
   "/furniture-anatomy/clocks/gernier-clock-on-bracket/": {
-    "lastmod": "2026-12-02",
-    "hash": "14d72c2f8109be7b8b723c3efe554b2b39c6f97e512242a8b407f5a9ca5d9651",
+    "lastmod": "2026-12-08",
+    "hash": "4b7eb4a1f7136069131afc37417d104b859629b6594c03032d32b14bb16e9f43",
     "hashVersion": 2
   },
   "/furniture-anatomy/clocks/italian-painted-wooden-clock-case/": {
-    "lastmod": "2026-12-02",
-    "hash": "8e2cc02c37f20d3dfdd4e728800b13b7d64a360a9f159238cf9ac0aad9c12128",
+    "lastmod": "2026-12-08",
+    "hash": "895153a3d6058dd04ecd9539d5445013bc75ef8ec6cca4c68e8edf746d06d901",
     "hashVersion": 2
   },
   "/furniture-anatomy/clocks/pinchbeck-table-bracket-clock/": {
-    "lastmod": "2026-12-02",
-    "hash": "8005083d95408f3d9fca0668ec03d54e30877a69199ef683ec85324507c23cfd",
+    "lastmod": "2026-12-08",
+    "hash": "9ec90f7155179fecefed0597fe01645620913934966a6683281a2f7db28ce695",
     "hashVersion": 2
   },
   "/furniture-anatomy/clocks/simon-willard-wall-clock/": {
-    "lastmod": "2026-12-02",
-    "hash": "d90fb06fec6d7820a46260eb1bfb5398e82cd04f92d6df4fbcd3cb8ac9be6d95",
+    "lastmod": "2026-12-08",
+    "hash": "8e27b125694496bea82cc1cf5238b8b9a6a81e1b593609039cfdced16d5de477",
     "hashVersion": 2
   },
   "/furniture-anatomy/desks/baumhauer-writing-table/": {
@@ -8080,33 +8085,33 @@
     "hashVersion": 2
   },
   "/furniture-anatomy/doors/beveled-pine-door-panel/": {
-    "lastmod": "2026-12-02",
-    "hash": "840b4e615125540d3aac089902e69d2c02e6d776f4e437c39f14d2e058f48c6f",
+    "lastmod": "2026-12-08",
+    "hash": "e1107d3a37b89dace8640a977aa56eefacf23841bc9f9ef05da54156f3348167",
     "hashVersion": 2
   },
   "/furniture-anatomy/doors/egyptian-minbar-door-pair/": {
-    "lastmod": "2026-12-02",
-    "hash": "3b7236af1ad32f4def3849395ee48026d543ecde0ea7e54196cd35ab10eb33c0",
+    "lastmod": "2026-12-08",
+    "hash": "31475752e77e286f50c5b280b97497500b20ad1aa56a3f06573a64d2d1a6267a",
     "hashVersion": 2
   },
   "/furniture-anatomy/doors/french-gilded-oak-double-doors/": {
-    "lastmod": "2026-12-02",
-    "hash": "35399d3caddb9c4d678a73cdddf633be20fb9efddccfd25b8a9388a6a0039713",
+    "lastmod": "2026-12-08",
+    "hash": "1f1e371cbd175b107db38f46d53df0ffaf5b5295ab0a9088a68f65019b63b007",
     "hashVersion": 2
   },
   "/furniture-anatomy/doors/french-late-medieval-oak-door/": {
-    "lastmod": "2026-12-02",
-    "hash": "65bbaac702966bdfc0497c2555861b90ac468df957d4066f5560440be8c86885",
+    "lastmod": "2026-12-08",
+    "hash": "2453b1fc11677f9c7166e3a8bc915bd0fc519d9642559cf2402c787d302c98b4",
     "hashVersion": 2
   },
   "/furniture-anatomy/doors/iranian-carved-teak-doors/": {
-    "lastmod": "2026-12-02",
-    "hash": "c1c0d4b8d05ef87b4e87c6d153b6ebbc496790616627f4cf6bfc5e14916b8465",
+    "lastmod": "2026-12-08",
+    "hash": "1c9abae6c01d0798376b4d6511d9f6820e16364b85530258855242013971fa96",
     "hashVersion": 2
   },
   "/furniture-anatomy/doors/samarra-framed-teak-door-pair/": {
-    "lastmod": "2026-12-02",
-    "hash": "f49b1bc2f20badf912f837b35bb8349c4fe1d3d61a7598032f814808ee450ad0",
+    "lastmod": "2026-12-08",
+    "hash": "e26386cfdd25abfac16098f10fdaf624109daf1ef3b79311c4a57029adfdf53a",
     "hashVersion": 2
   },
   "/furniture-anatomy/egyptian-folding-stool/": {
@@ -8115,33 +8120,63 @@
     "hashVersion": 2
   },
   "/furniture-anatomy/gameboards/abydos-senet-gameboard/": {
-    "lastmod": "2026-12-02",
-    "hash": "f985ef111cd301cc678b95806ba6d71633c8b8a7aa8bd8428b71156820701ffe",
+    "lastmod": "2026-12-08",
+    "hash": "a270de8a471d4941e5e196cbdc7df05559c8e6263428d7b9bfd766a8394bc8c8",
     "hashVersion": 2
   },
   "/furniture-anatomy/gameboards/european-chess-backgammon-box-board/": {
-    "lastmod": "2026-12-02",
-    "hash": "38607380f03fb27a2615446aae1a6739e5e7fa593ea9d148892633ee97bceb15",
+    "lastmod": "2026-12-08",
+    "hash": "3d6c211a2a56428087c88399fd88b640c6b99fb768d0aa62501472e1656dfa24",
     "hashVersion": 2
   },
   "/furniture-anatomy/gameboards/indian-chess-and-backgammon-box-board/": {
-    "lastmod": "2026-12-02",
-    "hash": "2d4e1f6914744fc7aec68297b66ab6a97df7cb74dfb8ef039af4fc5dd3184b5d",
+    "lastmod": "2026-12-08",
+    "hash": "314d7d0d0e88421a4e866f6a33a4e8fc970b6857c3246c71badf94602c080b48",
     "hashVersion": 2
   },
   "/furniture-anatomy/gameboards/indian-painted-hinged-gameboard/": {
-    "lastmod": "2026-12-02",
-    "hash": "782a33d62a03814ba421bd82257963f4ba60ad003b558b9f15120e2c58725fbc",
+    "lastmod": "2026-12-08",
+    "hash": "ee6f0f3795afc2889bca6669d3c056499314b7911541f20d513e565f66baecd0",
     "hashVersion": 2
   },
   "/furniture-anatomy/gameboards/italian-chess-and-backgammon-board/": {
-    "lastmod": "2026-12-02",
-    "hash": "15c8293a66932842aa09ef5e85e7449dcd22e708dd4faf102fa327bcdc9fc116",
+    "lastmod": "2026-12-08",
+    "hash": "e450906c5300f72392ce8d419cabd6fb482cb7178483a3163d2c001ccee72e30",
     "hashVersion": 2
   },
   "/furniture-anatomy/gameboards/taia-wooden-game-box/": {
-    "lastmod": "2026-12-02",
-    "hash": "03d2be1d111fbeb882cc2c1397c4f6caec96191174be589b59ef6b7cecb72fa9",
+    "lastmod": "2026-12-08",
+    "hash": "576b2af8bb1266f17469dc3dd592f7aee67c99f13af824e2d643afcf1d1310a0",
+    "hashVersion": 2
+  },
+  "/furniture-anatomy/hand-tools/coptic-wooden-bow-drill-fragment/": {
+    "lastmod": "2026-12-08",
+    "hash": "881662b79296ffec8f2926a7f30055217edd299300288124d8ddffc1a12136e7",
+    "hashVersion": 2
+  },
+  "/furniture-anatomy/hand-tools/hatshepsut-carpenters-adze/": {
+    "lastmod": "2026-12-08",
+    "hash": "04365d02b1955fa25d0c1731f3942c3224d5f327246d08ada2c10259db9897c8",
+    "hashVersion": 2
+  },
+  "/furniture-anatomy/hand-tools/hatshepsut-foundation-deposit-saw/": {
+    "lastmod": "2026-12-08",
+    "hash": "8d7bdbeb5660e6475f9c369c9216dc9737c832ec4d53abeb34de9866fb5b0f8c",
+    "hashVersion": 2
+  },
+  "/furniture-anatomy/hand-tools/hatshepsut-wood-handled-chisel/": {
+    "lastmod": "2026-12-08",
+    "hash": "2f4215d1778772943691a279d4b2d0b73b2a639ff3efde73815850c37e311bd2",
+    "hashVersion": 2
+  },
+  "/furniture-anatomy/hand-tools/senwosret-wooden-mallet/": {
+    "lastmod": "2026-12-08",
+    "hash": "b3078788db617625aa66c80874b69f040f5926aab361a6e6935a1d487f493bd8",
+    "hashVersion": 2
+  },
+  "/furniture-anatomy/hand-tools/theban-wooden-mallet/": {
+    "lastmod": "2026-12-08",
+    "hash": "5ee125e40c080a1738cef7dbcc2712c3b66ee766ffb18f84a8e175bdf801ca73",
     "hashVersion": 2
   },
   "/furniture-anatomy/medieval-board-stool/": {
@@ -8295,33 +8330,33 @@
     "hashVersion": 2
   },
   "/furniture-anatomy/sound/aneityum-wooden-slit-drum/": {
-    "lastmod": "2026-12-02",
-    "hash": "6ff6043657ff9de3df75b7e80681693f3cb62f3a76703d814673706378443f55",
+    "lastmod": "2026-12-08",
+    "hash": "07dff8b3bd53641fdae8dfe4a319b1a4f52d354925c478b6bac6229dbbb14adb",
     "hashVersion": 2
   },
   "/furniture-anatomy/sound/ferris-giffin-boxwood-flute/": {
-    "lastmod": "2026-12-02",
-    "hash": "dc7251b33b455303722a772cb917453697a7bab0c3998167de7856fff9288208",
+    "lastmod": "2026-12-08",
+    "hash": "1dbd0a7e331944b5cd3e6476c3d0863dba480e64592a649a7c385fe2dcb4a2e6",
     "hashVersion": 2
   },
   "/furniture-anatomy/sound/hopi-wood-and-skin-drum/": {
-    "lastmod": "2026-12-02",
-    "hash": "0cbca852fb4e4b951d7a28427424f27401dbfb9f49d10c9c4f38676dd5e604d6",
+    "lastmod": "2026-12-08",
+    "hash": "5e7cc7504a5151ad7f928adb90014562ce038bd0d3091b2af19018a0f7bb1623",
     "hashVersion": 2
   },
   "/furniture-anatomy/sound/kynseker-alto-recorder/": {
-    "lastmod": "2026-12-02",
-    "hash": "0a09e6e163afd5e7ddfa081042071c486c5a215c6d632e4ff709e479665336ce",
+    "lastmod": "2026-12-08",
+    "hash": "459c32a3ef690560507086338b1e890ed6cb2ed08f4a030990118ece86aa5ad9",
     "hashVersion": 2
   },
   "/furniture-anatomy/sound/maori-wooden-putorino/": {
-    "lastmod": "2026-12-02",
-    "hash": "7f1c251c52723de4d368ade8d171f6b1887cb8bd72cc6768e482194129d4c5fb",
+    "lastmod": "2026-12-08",
+    "hash": "4f07f6b4a310b6ad36bd7eeebdc3a80d505d9b00a67bc9942cabe13e1f16a89e",
     "hashVersion": 2
   },
   "/furniture-anatomy/sound/southern-african-wooden-xylophone/": {
-    "lastmod": "2026-12-02",
-    "hash": "f5cb419b81cdf4d06f5ff840a27c8a1f7384aa17e14d5d4323b97dad9c7333b6",
+    "lastmod": "2026-12-08",
+    "hash": "325782be682e54ce2b877588eb40b103cd01660dd7baf7351c26318de9065ea1",
     "hashVersion": 2
   },
   "/furniture-anatomy/stands/carlin-adjustable-reading-stand/": {
@@ -8365,33 +8400,33 @@
     "hashVersion": 2
   },
   "/furniture-anatomy/stringed/european-wooden-guitar/": {
-    "lastmod": "2026-12-02",
-    "hash": "723faea7ef865c8babc631c736409c7ae6f61d02178c74c50686bc78b60a2ec5",
+    "lastmod": "2026-12-08",
+    "hash": "d8a62fac017649204076f0ffdfa1fe2fa872568c6e2da63cae0183a864cbd926",
     "hashVersion": 2
   },
   "/furniture-anatomy/stringed/french-lyre-guitar/": {
-    "lastmod": "2026-12-02",
-    "hash": "e02068899a50c12891672ee69e2d345bd534709f9e31b194b00a37c0e632d744",
+    "lastmod": "2026-12-08",
+    "hash": "0fc6677c54b05ac9dfd85d375c366fe95388f6ed4e628273ecd93d3bff125701",
     "hashVersion": 2
   },
   "/furniture-anatomy/stringed/italian-eighteenth-century-harp/": {
-    "lastmod": "2026-12-02",
-    "hash": "fb54bab4250ac12ba5432ae488fe4d4ad8609e95a57cadcabd31d5d18f256c3f",
+    "lastmod": "2026-12-08",
+    "hash": "072681cbc78a07cd6161b69a1f1c4d5ef8d5a820d611c59e06886cecd148c4e8",
     "hashVersion": 2
   },
   "/furniture-anatomy/stringed/italian-late-renaissance-lute/": {
-    "lastmod": "2026-12-02",
-    "hash": "ec2bdd1d158cc43452ea5e023f68e67d6518953aae95f72577d2ea9047dca23b",
+    "lastmod": "2026-12-08",
+    "hash": "b91bcdc6ac10823e7cfbd6d080aefa40227a633275ec4776f5e279ad8cf6ed3c",
     "hashVersion": 2
   },
   "/furniture-anatomy/stringed/scherr-american-harp-guitar/": {
-    "lastmod": "2026-12-02",
-    "hash": "9d8510065a43193ba7c208c40901f34daa25b8c3a0d222b9fc272628e1153a8a",
+    "lastmod": "2026-12-08",
+    "hash": "b7388aaaca06504358eca862834d3c88b84efcf94c815a61b769d13366c53beb",
     "hashVersion": 2
   },
   "/furniture-anatomy/stringed/shigemoto-japanese-shamisen/": {
-    "lastmod": "2026-12-02",
-    "hash": "927376d4ceaadddd7db6371eed6bca0daca3898e08d7fb36ebd64a28044c9133",
+    "lastmod": "2026-12-08",
+    "hash": "497acaccb850cd28e6775aebd6bee3d122b9e363ddc1274762ae6b8cd940ca6e",
     "hashVersion": 2
   },
   "/furniture-anatomy/tables/bayreuth-console-table/": {
@@ -8445,93 +8480,93 @@
     "hashVersion": 2
   },
   "/furniture-anatomy/textile-tools/coptic-wooden-weavers-shuttle/": {
-    "lastmod": "2026-12-02",
-    "hash": "fd1f5a8a222adc225e7e78577db3eb6cbcb7360c6d07b1cd4879bb1229a61c27",
+    "lastmod": "2026-12-08",
+    "hash": "87966c09c0ea505365cdac965e75fec93b0acb5f4fb6ee7dd725f6776408376a",
     "hashVersion": 2
   },
   "/furniture-anatomy/textile-tools/egyptian-carved-textile-printing-block/": {
-    "lastmod": "2026-12-02",
-    "hash": "97660a8a5e71227df453f80789a5d0eb0e1d5d551a213808f788ecc3cbfd2844",
+    "lastmod": "2026-12-08",
+    "hash": "e05b05682df21ec9e895a7e3616e6cb97959dcd37fbdb751230aa5d03976e58d",
     "hashVersion": 2
   },
   "/furniture-anatomy/textile-tools/egyptian-long-weaving-tool/": {
-    "lastmod": "2026-12-02",
-    "hash": "f83c42430163bf1d5dc62db66a01438394a2daaf7d02a9184d973497601e9d15",
+    "lastmod": "2026-12-08",
+    "hash": "26917d2de2db524fc0bffa85e8beb97943cbd778993634e42da98cd6f3c914d5",
     "hashVersion": 2
   },
   "/furniture-anatomy/textile-tools/egyptian-shaped-loom-equipment/": {
-    "lastmod": "2026-12-02",
-    "hash": "fb8e9f7497cedd38506303d7b1fdfe3d2a130b2edfbf2008fa819c27f60f46b5",
+    "lastmod": "2026-12-08",
+    "hash": "b81783d4180a126c2228b859227a51c4538e891dc4da3fdf722e6028825b2e65",
     "hashVersion": 2
   },
   "/furniture-anatomy/textile-tools/peruvian-wood-and-fiber-spindle/": {
-    "lastmod": "2026-12-02",
-    "hash": "8a9e8f5e15bad305debe6ad2a7882eea44894a6d003f9220763ac4fd6512da7b",
+    "lastmod": "2026-12-08",
+    "hash": "a2201ce7dbbe4f35ef8c6aa56af2b97a24c657154a56130aad3726f77dcbfe78",
     "hashVersion": 2
   },
   "/furniture-anatomy/textile-tools/wari-wooden-weaving-implement/": {
-    "lastmod": "2026-12-02",
-    "hash": "9f304cac1a57497a3b8338e9fa7e065ca0f28ded6b79e2ee20b7b281e6bdbea4",
+    "lastmod": "2026-12-08",
+    "hash": "a90596fb59ad976510f4cf966ea6a24bea4c1361028dbca443b728ff4c333551",
     "hashVersion": 2
   },
   "/furniture-anatomy/timber-details/austrian-red-pine-ceiling/": {
-    "lastmod": "2026-12-02",
-    "hash": "12cc9dbf77be1a3f299f52ec1b6ebaf6ebe2cf60e73090300de6ef20aadcf94f",
+    "lastmod": "2026-12-08",
+    "hash": "9c4bde248324c640b07262640151383f705334f14e64d22357f9562aa71e9e64",
     "hashVersion": 2
   },
   "/furniture-anatomy/timber-details/french-carved-oak-lintel/": {
-    "lastmod": "2026-12-02",
-    "hash": "fe537be11bd2fb4e06cdcae6efd1c2b791ce571ff376b53a19de384557d51605",
+    "lastmod": "2026-12-08",
+    "hash": "fef51bd109944ca27e93eb18746b7063bd87807679fb2982fafc845415fe9836",
     "hashVersion": 2
   },
   "/furniture-anatomy/timber-details/french-corbel-with-angels/": {
-    "lastmod": "2026-12-02",
-    "hash": "8b8e494bdf3b507736c599011c7402005cc8a79c5db18783856b351814fc7f0e",
+    "lastmod": "2026-12-08",
+    "hash": "9e79fb77809b2245cf1fd0a33ef5e5b39149e493477a23cf9a4034d5bfc0bce1",
     "hashVersion": 2
   },
   "/furniture-anatomy/timber-details/french-projected-wooden-corbel/": {
-    "lastmod": "2026-12-02",
-    "hash": "d8aefe25faab2984623c0e8527bdd35ac008d3024eb191be8e0c09197c5e90d1",
+    "lastmod": "2026-12-08",
+    "hash": "52cda7666c8e3560eab61b5f5ec1a8a27f13c25f7c7891944523f6de5c6057db",
     "hashVersion": 2
   },
   "/furniture-anatomy/timber-details/granada-artesonado-panel/": {
-    "lastmod": "2026-12-02",
-    "hash": "7ef31a9a60e9c2ac645554fa87ed72f0bcfe4d90053d3fc77bf5c691950227af",
+    "lastmod": "2026-12-08",
+    "hash": "1ce720a96be4695fa368b2b7bd2f3059af0b775c7d2bf3485b08743f78db2d79",
     "hashVersion": 2
   },
   "/furniture-anatomy/timber-details/oak-architectural-support-jester/": {
-    "lastmod": "2026-12-02",
-    "hash": "65da267828faa21aeed207032f2f9c0fc41156ac4129d3dece673c25a62315cf",
+    "lastmod": "2026-12-08",
+    "hash": "999b8ac5db0434ae8268bd4f8f67ae84f6781883ff109471ca32f42935cccab6",
     "hashVersion": 2
   },
   "/furniture-anatomy/vessels/cedar-staved-tankard/": {
-    "lastmod": "2026-12-02",
-    "hash": "c1dcd4220a62866227678faf07155268ad18890f485415a93f757096fad7621a",
+    "lastmod": "2026-12-08",
+    "hash": "e538bb8e241908248866a89c40ddb472b2425007bd4d596df9dd8d5d39ff6f42",
     "hashVersion": 2
   },
   "/furniture-anatomy/vessels/chimu-carved-wooden-bowl/": {
-    "lastmod": "2026-12-02",
-    "hash": "9eec9f145b17307303bf8aa0cac730e73792d2dc41b497e35321d3cc66b089cd",
+    "lastmod": "2026-12-08",
+    "hash": "1a1967dd136ac302ed57b94d9b03b43b3148458870faa98c30d2d10b11466d8c",
     "hashVersion": 2
   },
   "/furniture-anatomy/vessels/inca-kero-beaker/": {
-    "lastmod": "2026-12-02",
-    "hash": "1c9e696ae850139132a61d89415b14110b10a9369b8f091fdf18f2be9c708b4f",
+    "lastmod": "2026-12-08",
+    "hash": "dc48183b9aa8351f1f41c408fb131b8e6a776c21b2f568bb0d815c22b40777ce",
     "hashVersion": 2
   },
   "/furniture-anatomy/vessels/nineteenth-century-burl-bowl/": {
-    "lastmod": "2026-12-02",
-    "hash": "8b5b0e8b3f5919a867ee28522f2479f29fc23d95fc56e0803ff028d5317ce355",
+    "lastmod": "2026-12-08",
+    "hash": "fe8ed0c67c564354d862019f218acb652c2abbbdc6b31e2b054a23032f7ff571",
     "hashVersion": 2
   },
   "/furniture-anatomy/vessels/southern-african-lidded-prestige-vessel/": {
-    "lastmod": "2026-12-02",
-    "hash": "37c0997e536eac81972ba47d934b2052e19690965f67f59186ba17ac51e392df",
+    "lastmod": "2026-12-08",
+    "hash": "689bc452c74ad42d1f9edf656a928f39a91038a397ebe4e6103195e07d6f85ee",
     "hashVersion": 2
   },
   "/furniture-anatomy/vessels/wendat-wooden-bowl/": {
-    "lastmod": "2026-12-02",
-    "hash": "8f443f4fcf3825d14a9832077e04ebdb27ecd5ee16eda95207d84a15ee44829e",
+    "lastmod": "2026-12-08",
+    "hash": "b7ad6b5ee4ed6bb0c43eee3571b9c3b2f92b083edcccca70822c8ec1cf5dde71",
     "hashVersion": 2
   },
   "/furniture-anatomy/windsor-armchair/": {

@@ -38,7 +38,7 @@ const volumes = [
     count: 6, mode: volume.movementLabel, alternates: 6, movingPart: "surface", series: "objects",
   })),
 ];
-assert.equal(volumes.length, 20);
+assert.equal(volumes.length, 21);
 const all = volumes.flatMap(({ collection }) => collection);
 assert.equal(new Set(all.map(({ object }) => object)).size, all.length);
 assert.equal(new Set(all.map(({ slug }) => slug)).size, all.length);
@@ -93,4 +93,4 @@ for (const { model } of screens.filter(({ model }) => model.panels === 1)) {
   assert.deepEqual(screenFootprint(model, 0), screenFootprint(model, 60));
   assert.equal(screenFootprint(model, 0).feet.length, model.style === "pole" ? 3 : model.baseDepth ? 2 : 0);
 }
-console.log("All twenty Furniture Anatomy Atlas collections, credits, alternate views and screen projections passed.");
+console.log(`All ${volumes.length} Furniture Anatomy Atlas collections, credits, alternate views and screen projections passed.`);

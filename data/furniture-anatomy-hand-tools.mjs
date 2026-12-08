@@ -1,0 +1,92 @@
+export const handToolFamilies = {
+  edge: "Edge tools",
+  strike: "Wooden mallets",
+  drill: "Drilling tools",
+};
+
+export const handTools = [
+  {
+    object: 547562, slug: "hatshepsut-carpenters-adze", title: "Hatshepsut’s carpenter’s adze", family: "edge",
+    model: { style: "adze" },
+    summary: "A bent wooden handle and leather binding hold a transverse metal blade on this foundation-deposit model.",
+    parts: {
+      surface: ["Transverse blade", "The wide edge runs across the head. The Met identifies this blade as too thin for cutting and classifies the object as a model."],
+      frame: ["Bent wooden handle", "The grip rises away from the blade seat, with the lower end running alongside the blade."],
+      bearing: ["Leather binding", "The visible wrapping holds the blade and the lower end of the handle together."],
+    },
+    load: "On a working adze, force travels through the bent handle and its bearing against the blade. The illustrated arrow marks an approach to the work surface.",
+    movement: "The working view places a reference board just below the transverse edge to show where contact would occur.",
+    clue: "Start at the leather wrapping and trace the curve of the handle and the straighter outline of the blade.",
+    related: "/wood-mechanics/",
+  },
+  {
+    object: 548780, slug: "hatshepsut-wood-handled-chisel", title: "Wood-handled chisel from Hatshepsut’s temple", family: "edge",
+    model: { style: "chisel" },
+    summary: "A short metal blade extends from a thick wooden grip on a chisel found in a temple foundation deposit.",
+    parts: {
+      surface: ["Short cutting blade", "The metal narrows beyond the shoulder before widening slightly at the cutting end."],
+      frame: ["Wooden grip", "The broad handle and thin blade share a long axis."],
+      bearing: ["Blade shoulder", "The visible transition marks where metal emerges from wood. The photograph leaves the hidden connection unspecified."],
+    },
+    load: "A force directed along a working chisel travels from the handle toward the tip. The projection puts the edge beyond the bulk of the grip.",
+    movement: "A reference board meets the blade tip so its straight approach can be compared with the adze’s transverse edge.",
+    clue: "Locate the shoulder between the thick grip and the narrow metal, then check how far the tip projects.",
+    related: "/joinery-lab/",
+  },
+  {
+    object: 547588, slug: "hatshepsut-foundation-deposit-saw", title: "Saw from Hatshepsut’s temple", family: "edge",
+    model: { style: "saw" },
+    summary: "A narrow curved wooden grip holds a long metal blade that tapers to a point.",
+    parts: {
+      surface: ["Tapered blade", "The long blade has a wide region near the grip and a narrower tip. The drawing simplifies the fine edge detail."],
+      frame: ["Curved grip", "The wood bends away from the blade and leaves most of the metal length exposed."],
+      bearing: ["Blade entry", "The end of the grip marks where wood and metal meet. The drawing traces the visible interface."],
+    },
+    load: "A working saw passes force through the handle into the blade and distributes cutting contact along its edge. The example arrow shows one direction along that edge.",
+    movement: "The board outline indicates where a length of the cutting edge meets the work.",
+    clue: "Find the end of the grip, then trace the long edge and the taper toward the tip.",
+    related: "/solid-wood-milling/",
+  },
+  {
+    object: 552479, slug: "theban-wooden-mallet", title: "Theban wooden mallet", family: "strike",
+    model: { style: "mallet", width: 47, neck: 31, head: 82, grip: 154 },
+    summary: "A slim handle rises from a broad wooden head that widens toward the base.",
+    parts: {
+      surface: ["Broad wooden head", "The museum records a head diameter of 16.5 cm and a grip diameter of 4.3 cm."],
+      frame: ["Narrow grip", "The handle and broad head share a centerline, making the change in section easy to see."],
+      bearing: ["Head-to-grip transition", "The drawing marks the neck where the head narrows to meet the grip."],
+    },
+    load: "The hand moves the head through the grip and neck. The larger head presents a contact region out to the side of that axis.",
+    movement: "The alternate view marks a representative side contact on the lower part of the head. It explains the profile without assigning a historic strike pattern.",
+    clue: "Compare the narrow neck with the broad lower outline, then look for splits in the head.",
+    related: "/wood-anatomy/",
+  },
+  {
+    object: 559637, slug: "senwosret-wooden-mallet", title: "Wooden mallet from Senwosret I’s temple", family: "strike",
+    model: { style: "mallet", width: 42, neck: 25, head: 99, grip: 166 },
+    summary: "This mallet from Senwosret I’s pyramid temple has a tall head and narrow handle. The museum photographs it alongside a separate chisel.",
+    parts: {
+      surface: ["Rounded head", "The head rounds from the lower rim toward its neck. The photographed chisel is a separate museum object."],
+      frame: ["Straight grip", "The long grip sits on the narrow end of the head and defines its main axis."],
+      bearing: ["Neck", "The visible change in width marks where load passes between the grip and the mass of the head."],
+    },
+    load: "The chisel in the museum photo illustrates why the location of striking contact and the direction of force through a second tool are separate observations.",
+    movement: "A reference block touches the side of the head in the diagram. Compare the side profile with the broad Theban mallet.",
+    clue: "Read the rounded transition from handle to head, then locate the separate chisel below it in the photograph.",
+    related: "/joinery-lab/",
+  },
+  {
+    object: 474916, slug: "coptic-wooden-bow-drill-fragment", title: "Coptic wooden bow-drill fragment", family: "drill",
+    model: { style: "drill" },
+    summary: "Two round recesses survive on a small wooden fragment that The Met catalogs as part of a bow drill.",
+    parts: {
+      surface: ["Face with recesses", "Two depressions remain visible on the photographed face. The larger one has a distinct central hollow."],
+      frame: ["Surviving piece of wood", "The broken edges delimit the evidence. The model simplifies them into a single irregular block."],
+      bearing: ["Possible spindle contact", "A schematic axis marks how a shaft could meet a recess. It is an illustration of the bow-drill principle."],
+    },
+    load: "In a bow drill, a bearing can locate the spindle while letting it turn. The arrow shows an axial force at that contact.",
+    movement: "The working view adds a reference axis through the larger recess while keeping the wood fragment fixed.",
+    clue: "Compare the two circular recesses and look for where they meet the surrounding flat face.",
+    related: "/drill-bit-finder/",
+  },
+];
