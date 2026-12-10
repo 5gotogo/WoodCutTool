@@ -2118,6 +2118,8 @@ export const conversionRoutes = new Set([
   "/legal/CabinetRefit/support/",
   "/legal/CarpetSeamFit/privacy/",
   "/legal/CarpetSeamFit/support/",
+  "/legal/CartonDraft/privacy/",
+  "/legal/CartonDraft/support/",
   "/legal/Casework/privacy/",
   "/legal/Casework/support/",
   "/legal/CeilingGridFit/privacy/",

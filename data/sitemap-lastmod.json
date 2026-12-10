@@ -190,8 +190,8 @@
     "hashVersion": 2
   },
   "/apps/": {
-    "lastmod": "2026-12-04",
-    "hash": "32702db2eed112a609e6b3b4961340d8afdf9b7d3922f936ff5d9c9f69daf41c",
+    "lastmod": "2026-12-10",
+    "hash": "afb01821094ea3ec228fbd7434e4560ad4514bc9bada5d5f2e806a622ecaa5fb",
     "hashVersion": 2
   },
   "/apps/cutlist/": {
@@ -10687,6 +10687,16 @@
   "/legal/CarpetSeamFit/support/": {
     "lastmod": "2026-12-04",
     "hash": "d170c1dc44125889a0bd1b24390fd49f74823c35d7fcaf9eabe4e77a3f0367f8",
+    "hashVersion": 2
+  },
+  "/legal/CartonDraft/privacy/": {
+    "lastmod": "2026-12-10",
+    "hash": "9a1a774ca907797e3796cdaffee72412d4e9f552f5824ad3473c8f205688fa94",
+    "hashVersion": 2
+  },
+  "/legal/CartonDraft/support/": {
+    "lastmod": "2026-12-10",
+    "hash": "a7d4ec333954883e1316e0e4e31c506159672fe5c9e82396b9831ad56ffe84da",
     "hashVersion": 2
   },
   "/legal/Casework/privacy/": {
