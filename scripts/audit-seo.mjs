@@ -69,8 +69,47 @@ function hasLegitimateFunctionalEnding(value) {
 }
 
 function getAttribute(tag, name) {
-  const match = tag.match(new RegExp(`\\b${name}=(["'])(.*?)\\1`, "i"));
+  const match = tag.match(new RegExp(`\\s${name}\\s*=\\s*(["'])(.*?)\\1`, "i"));
   return match?.[2]?.trim() ?? "";
+}
+
+function* duplicateJsonKeys(json) {
+  // JSON.parse has already checked the syntax, but it keeps only the last
+  // value of a repeated key. Scan the source with a separate key set per object.
+  const objectKeys = [];
+  const tokens = /("(?:[^"\\]|\\.)*")\s*(:)?|([{}])/g;
+  for (const [, string, colon, brace] of json.matchAll(tokens)) {
+    if (brace === "{") {
+      objectKeys.push(new Set());
+    } else if (brace === "}") {
+      objectKeys.pop();
+    } else if (colon) {
+      const key = JSON.parse(string);
+      const keys = objectKeys.at(-1);
+      if (keys.has(key)) yield key;
+      keys.add(key);
+    }
+  }
+}
+
+function auditJsonLd(html, file, issues) {
+  let count = 0;
+  for (const script of html.matchAll(/<script\b([^>]*)>([\s\S]*?)<\/script\s*>/gi)) {
+    if (getAttribute(script[1], "type").toLowerCase() !== "application/ld+json") continue;
+    count++;
+    const json = script[2];
+    const location = `${file} (JSON-LD block ${count})`;
+    try {
+      JSON.parse(json);
+    } catch (error) {
+      issues.push(["invalid jsonld", location, error.message]);
+      continue;
+    }
+    for (const key of duplicateJsonKeys(json)) {
+      issues.push(["duplicate jsonld key", location, JSON.stringify(key)]);
+    }
+  }
+  return count;
 }
 
 function metaContent(html, name) {
@@ -136,6 +175,7 @@ const canonicalsByFile = new Map();
 
 for (const file of files) {
   const html = readFileSync(join(root, file), "utf8");
+  const jsonLdCount = auditJsonLd(html, file, issues);
   if (hasNoindex(html)) continue;
 
   const title = firstMatch(html, /<title>([^<]*)<\/title>/i);
@@ -198,7 +238,7 @@ for (const file of files) {
   if (ogTitleCount > 1) issues.push(["og:title count", file, ogTitleCount]);
   if (twitterCardCount === 0) issues.push(["missing twitter card", file]);
   if (twitterCardCount > 1) issues.push(["twitter card count", file, twitterCardCount]);
-  if (!/application\/ld\+json/i.test(html)) issues.push(["missing jsonld", file]);
+  if (jsonLdCount === 0) issues.push(["missing jsonld", file]);
 
   const articleSchema = /"@type"\s*:\s*"(?:Article|BlogPosting)"/i.test(html);
   if (articleSchema && !/href=["']\/about\/["']/i.test(html)) {
