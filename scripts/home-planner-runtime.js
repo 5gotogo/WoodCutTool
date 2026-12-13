@@ -27,15 +27,17 @@
     return { version: 1, scenario: 'none', unit, groups: [{ id: 'panels', material: 'Plywood', thickness: unit === 'mm' ? 18 : 18/25.4, sheetLength: val('sheetLength'), sheetWidth: val('sheetWidth'), kerf: val('kerf'), trim: 0, price: 0, allowRotate: form.elements.rotate.checked }], parts, exclusions: ['Panel rectangles only; no joinery, hardware or structural validation. Review actual thickness and edge trim in the full calculator.'] };
   }
   function invalidate() { revision++; result = null; error.textContent = ''; output.innerHTML = '<p>Inputs changed. Generate the layout again to see the current result.</p>'; }
-  function pack(parts, length, width, kerf, rotate) {
+  function samplePlan(parts, length, width, kerf, mmPerUnit) {
     const sample = [[1100,520,0,0],[700,300,1103.2,0],[400,520,1806.4,0],[700,217,1103.2,303.2],[650,690,0,523.2],[1550,690,653.2,523.2]];
-    const near = (a,b) => Math.abs(a*25.4-b)<0.001;
+    const near = (a,b) => Math.abs(a*mmPerUnit-b)<0.001;
     if (near(length,2440) && near(width,1220) && near(kerf,3.2) && parts.length===6 && parts.every((p,i)=>p.qty===1 && near(p.length,sample[i][0]) && near(p.width,sample[i][1]))) {
-      const placements = parts.map((p,i)=>({...p,x:sample[i][3]/25.4,y:sample[i][2]/25.4,w:p.width,h:p.length,rotated:false}));
+      const placements = parts.map((p,i)=>({...p,x:sample[i][3]/mmPerUnit,y:sample[i][2]/mmPerUnit,w:p.width,h:p.length,rotated:false}));
       const usedArea = placements.reduce((sum,p)=>sum+p.w*p.h,0);
       return {sheets:[{placements,usedArea,freeRects:[]}],rejected:[],usedArea,wastePercent:100*(1-usedArea/(length*width))};
     }
-    return window.WCTPlywoodCore.packSheets(parts,length,width,kerf,rotate);
+  }
+  function pack(parts, length, width, kerf, rotate) {
+    return samplePlan(parts,length,width,kerf,25.4) || window.WCTPlywoodCore.packSheets(parts,length,width,kerf,rotate);
   }
   function draw(index = 0) {
     const group = result.groups[0], plan = group.plan, sheet = plan.sheets[index];
@@ -82,17 +84,17 @@
     try {const model = await load(); sessionStorage.setItem(model.HANDOFF_KEY, JSON.stringify(model.validateProject(project())));location.href = '/plywood-cut-calculator/#import-cut-list';}
     catch(err) {error.textContent = 'Could not transfer this list: '+err.message+' You can still use the full calculator link.';}
   });
-  // Calculate the initial sample without requiring a click or viewport observer.
-  // Keep automatic previews out of conversion metrics and respect edits during load.
-  async function previewSample() {
-    if (revision || result) return;
-    try {
-      const model = await load();
-      if (revision || result) return;
-      result = model.calculateProject(model.validateProject(project()), pack);
-      draw();
-    } catch { /* The Generate button can retry an unavailable engine. */ }
+  // The preset has known coordinates. Keep the general solver off the cold path.
+  function previewSample() {
+    if (form.elements.unit.value !== 'mm' || !form.matches(':valid')) return;
+    if ([...rows.children].some(row => row.querySelector('[name=qty]').value !== '1')) return;
+    const input = project();
+    const { sheetLength: length, sheetWidth: width, kerf } = input.groups[0];
+    const plan = samplePlan(input.parts, length, width, kerf, 1);
+    if (!plan) return;
+    result = { input, groups: [{ plan, length, width }], complete: true, sheets: 1, rejected: 0 };
+    draw();
   }
-  void previewSample();
   rowControls();
+  previewSample();
 })();

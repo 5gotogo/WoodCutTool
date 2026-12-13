@@ -162,6 +162,15 @@ const homeRuntime = readFileSync(join(root, "assets/home.js"), "utf8");
 if (homePage.includes('src="/assets/app.js"') || !homePage.includes('src="/assets/home.js"') || !homePage.includes('src="/assets/content-page.js"')) {
   failures.push("Home page must use the lightweight planner and on-demand language runtimes");
 }
+const mobileHero = "/assets/images/apps/cutlist/cutlist-layout-stats-414.avif";
+const mobileMedia = 'media="(max-width: 680px)"';
+const mobileHint = `<link rel="preload" as="image" type="image/avif" ${mobileMedia} href="${mobileHero}" fetchpriority="high">`;
+if (!homePage.split('<style')[0].includes(mobileHint) ||
+    !homePage.includes(`<source type="image/avif" ${mobileMedia} srcset="${mobileHero}">`) ||
+    statSync(join(root, mobileHero)).size > 12000) {
+  failures.push("Home needs a matching early mobile hero preload and picture source within 12 KB");
+}
+if (!/<img [^>]*cutlist-app-store-qr\.svg"[^>]*loading="lazy"/.test(homePage)) failures.push("Home must defer the desktop QR image");
 if (homeRuntime !== homeRuntimeSource() || Buffer.byteLength(homeRuntime) > 9_000) failures.push("Home runtime is stale or exceeds 9 KB");
 
 const constructionHub = readFileSync(join(root, "learn/plywood/index.html"), "utf8");
