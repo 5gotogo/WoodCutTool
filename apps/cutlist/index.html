@@ -281,22 +281,22 @@
       </div>
       <div class="cutlist-screenshot-grid">
         <figure class="cutlist-screenshot-card">
-          <img src="/assets/images/apps/cutlist/cutlist-layout.webp" width="600" height="1300" loading="lazy" fetchpriority="low" decoding="async" alt="Start a checked cut list in the CutList app">
+          <picture data-nearby-wrap style="display:contents"><source data-nearby media="(scripting: enabled)" srcset="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20width='600'%20height='1300'/%3E"><img src="/assets/images/apps/cutlist/cutlist-layout.webp" width="600" height="1300" loading="lazy" fetchpriority="low" decoding="async" alt="Start a checked cut list in the CutList app"></picture>
           <figcaption><strong>Start a checked cut list</strong><span>Add the sheet stock and named parts, then generate a layout in seconds.</span></figcaption>
         </figure><figure class="cutlist-screenshot-card">
-          <picture style="display:contents"><source type="image/avif" srcset="/assets/images/apps/cutlist/cutlist-layout-stats-598.avif"><img src="/assets/images/apps/cutlist/cutlist-layout-stats.webp" width="600" height="1300" loading="lazy" fetchpriority="low" decoding="async" alt="See yield, cost, and waste in the CutList app"></picture>
+          <picture style="display:contents"><source data-nearby media="(scripting: enabled)" srcset="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20width='600'%20height='1300'/%3E"><source type="image/avif" srcset="/assets/images/apps/cutlist/cutlist-layout-stats-598.avif"><img src="/assets/images/apps/cutlist/cutlist-layout-stats.webp" width="600" height="1300" loading="lazy" fetchpriority="low" decoding="async" alt="See yield, cost, and waste in the CutList app"></picture>
           <figcaption><strong>See yield, cost, and waste</strong><span>Review sheet use, material cost, waste value, and the visual layout before cutting.</span></figcaption>
         </figure><figure class="cutlist-screenshot-card">
-          <img src="/assets/images/apps/cutlist/cutlist-parts-view.webp" width="600" height="1300" loading="lazy" fetchpriority="low" decoding="async" alt="Inspect every part in the CutList app">
+          <picture data-nearby-wrap style="display:contents"><source data-nearby media="(scripting: enabled)" srcset="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20width='600'%20height='1300'/%3E"><img src="/assets/images/apps/cutlist/cutlist-parts-view.webp" width="600" height="1300" loading="lazy" fetchpriority="low" decoding="async" alt="Inspect every part in the CutList app"></picture>
           <figcaption><strong>Inspect every part</strong><span>Check exact dimensions and placement instead of interpreting an unlabeled rectangle.</span></figcaption>
         </figure><figure class="cutlist-screenshot-card">
-          <img src="/assets/images/apps/cutlist/cutlist-cut-sequence.webp" width="600" height="1300" loading="lazy" fetchpriority="low" decoding="async" alt="Follow the cutting sequence in the CutList app">
+          <picture data-nearby-wrap style="display:contents"><source data-nearby media="(scripting: enabled)" srcset="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20width='600'%20height='1300'/%3E"><img src="/assets/images/apps/cutlist/cutlist-cut-sequence.webp" width="600" height="1300" loading="lazy" fetchpriority="low" decoding="async" alt="Follow the cutting sequence in the CutList app"></picture>
           <figcaption><strong>Follow the cutting sequence</strong><span>Work through coordinates and completed cuts directly beside the material.</span></figcaption>
         </figure><figure class="cutlist-screenshot-card">
-          <img src="/assets/images/apps/cutlist/cutlist-ai-scan.webp" width="600" height="1300" loading="lazy" fetchpriority="low" decoding="async" alt="Scan a paper list with AI OCR in the CutList app">
+          <picture data-nearby-wrap style="display:contents"><source data-nearby media="(scripting: enabled)" srcset="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20width='600'%20height='1300'/%3E"><img src="/assets/images/apps/cutlist/cutlist-ai-scan.webp" width="600" height="1300" loading="lazy" fetchpriority="low" decoding="async" alt="Scan a paper list with AI OCR in the CutList app"></picture>
           <figcaption><strong>Scan a paper list with AI OCR</strong><span>CutList Pro can read a handwritten or printed list locally; review the imported parts before use.</span></figcaption>
         </figure><figure class="cutlist-screenshot-card">
-          <img src="/assets/images/apps/cutlist/cutlist-offline-private.webp" width="600" height="1300" loading="lazy" fetchpriority="low" decoding="async" alt="Keep project data on device in the CutList app">
+          <picture data-nearby-wrap style="display:contents"><source data-nearby media="(scripting: enabled)" srcset="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20width='600'%20height='1300'/%3E"><img src="/assets/images/apps/cutlist/cutlist-offline-private.webp" width="600" height="1300" loading="lazy" fetchpriority="low" decoding="async" alt="Keep project data on device in the CutList app"></picture>
           <figcaption><strong>Keep project data on device</strong><span>No account, no cloud upload, and no project tracking are required for the workflow.</span></figcaption>
         </figure>
       </div>
@@ -425,5 +425,18 @@
 
 
   <div data-site-footer></div>
-</body>
+<script data-nearby>(() => {
+  const sources = document.querySelectorAll("source[data-nearby]");
+  const reveal = img => img.parentElement.querySelector("source[data-nearby]")?.remove();
+  const all = () => sources.forEach(source => source.remove());
+  if (!("IntersectionObserver" in window)) return all();
+  const observer = new IntersectionObserver(entries => {
+    for (const entry of entries) if (entry.isIntersecting) {
+      observer.unobserve(entry.target);
+      reveal(entry.target);
+    }
+  }, {rootMargin:"160px 0px"});
+  for (const source of sources) observer.observe(source.parentElement.querySelector("img"));
+  window.addEventListener("beforeprint", () => { observer.disconnect(); all(); }, {once:true});
+})();</script></body>
 </html>

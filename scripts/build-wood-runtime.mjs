@@ -1,4 +1,5 @@
-import { readFileSync, readdirSync, writeFileSync } from "node:fs";
+import { writeChanged } from "./build-fast-assets.mjs";
+import { readFileSync, readdirSync } from "node:fs";
 import { join, resolve } from "node:path";
 import vm from "node:vm";
 import { asyncNavigation } from "./async-navigation.mjs";
@@ -38,20 +39,8 @@ export function woodRuntimeSource() {
       if (!item.querySelector(".mega-menu")) item.insertAdjacentHTML("beforeend", markup);`);
   if (!navigation.includes("await ensureMenu(item)") || navigation.includes("deferredMenus.get")) throw new Error("Wood navigation extraction is stale");
   const experiences = between(chrome, "function initBackToTop()", "renderSiteChrome();");
-  const languageLoader = readFileSync(join(root, "assets/content-page.js"), "utf8")
-    .replace('"/assets/app.js"', '"/assets/wood-language.js"')
-    .replaceAll("WCTAppInitialized", "WCTWoodLanguageInitialized")
-    .replace('script.addEventListener("error", reject, { once: true });', `script.addEventListener("error", () => {
-        appPromise = null;
-        script.remove();
-        reject(new Error("Language runtime failed to load"));
-      }, {once: true});`)
-    .replace('loadApp().catch((error) => console.warn("Language runtime failed to load.", error));', `const requested = event.target.value;
-        const alreadyReady = window.WCTWoodLanguageInitialized;
-        loadApp().then(() => {
-          if (!alreadyReady) window.WCTWoodLanguage.setLanguage(requested);
-        }).catch((error) => console.warn("Language runtime failed to load.", error));`);
-  return `// Generated from shared site-chrome.js/content-page.js by scripts/build-wood-runtime.mjs.
+  const languageLoader = readFileSync(join(root, "scripts/wood-language-loader.js"), "utf8");
+  return `// Generated from site-chrome.js/wood-language-loader.js by scripts/build-wood-runtime.mjs.
 (function () {
   // Keep the reserved header height, and mount after the text-led document
   // parses. Streaming a full header ahead of the lead delayed its paint.
@@ -89,10 +78,7 @@ export function woodLanguageSource() {
   ]));
   // Keep the shared translation behavior and all language options. Wood pages
   // never use Blog's remote translation provider or calculator initialization.
-  let i18n = between(app, "const originalTextNodes =", "function initHeroCutPlanner()");
-  i18n = i18n.replace('const getActiveLang = () => normalizeLang(localStorage.getItem("woodcuttool-lang") || "en");',
-    'const getActiveLang = () => { try { return normalizeLang(localStorage.getItem("woodcuttool-lang") || "en"); } catch { return normalizeLang(document.documentElement.lang); } };')
-    .replace('localStorage.setItem("woodcuttool-lang", nextLang);', 'try { localStorage.setItem("woodcuttool-lang", nextLang); } catch {}');
+  const i18n = between(app, "const originalTextNodes =", "function initHeroCutPlanner()");
   return `// Generated Wood-only translations from assets/app.js by scripts/build-wood-runtime.mjs.
 (function () {
   const LANGUAGE_OPTIONS = ${JSON.stringify(dictionaries.data.LANGUAGE_OPTIONS)};
@@ -116,7 +102,7 @@ export function buildWoodRuntime() {
     ["wood-language.js", woodLanguageSource()],
     ["wood-menus.json", JSON.stringify(renderWoodChrome("/wood/").menus)],
   ]) {
-    writeFileSync(join(root, "assets", file), source + (source.endsWith("\n") ? "" : "\n"));
+    writeChanged("assets/" + file, source + (source.endsWith("\n") ? "" : "\n"));
     console.log(`Built ${file}: ${Buffer.byteLength(source)} bytes.`);
   }
 }

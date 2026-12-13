@@ -1,3 +1,4 @@
+import { writeChanged } from "./build-fast-assets.mjs";
 import { readFileSync, readdirSync, writeFileSync } from "node:fs";
 import { join, resolve } from "node:path";
 import { transform } from "lightningcss";
@@ -75,8 +76,8 @@ export function compileBlogArticleStyles() {
 
 export function compileCompareStyles() { return compilePages(compareHtmlFiles(), "compare.css"); }
 
-export function inlineCompareStyles() {
-  const { css, pages } = compileCompareStyles();
+export function inlineCompareStyles(styles) {
+  const { css, pages } = styles?.get("compare.css") ?? compileCompareStyles();
   const markup = `<style data-compare-styles>${css}</style>`;
   for (const file of pages) {
     const path = join(root, file);
@@ -87,9 +88,9 @@ export function inlineCompareStyles() {
   console.log(`Inlined Compare styles for ${pages.length} pages: ${Buffer.byteLength(css)} bytes.`);
 }
 
-export function inlineArticleStyles() {
+export function inlineArticleStyles(styles) {
   for (const [marker, result] of [
-    ["blog-article", compileBlogArticleStyles()],
+    ["blog-article", styles?.get("blog-article.css") ?? compileBlogArticleStyles()],
     ["editorial", compilePages(["blog/archive/index.html"], "Blog archive inline CSS")],
   ]) {
     for (const file of result.pages) {
@@ -118,12 +119,13 @@ export function inlineBlogIndexStyles() {
 }
 
 export function buildEditorialStyles() {
-  for (const [name, result] of [
+  const styles = new Map([
     ["editorial.css", compileEditorialStyles()],
     ["blog-article.css", compileBlogArticleStyles()],
     ["compare.css", compileCompareStyles()],
-  ]) {
-    writeFileSync(join(root, "assets", name), result.css);
+  ]);
+  for (const [name, result] of styles) {
+    writeChanged("assets/" + name, result.css);
     console.log(`Built ${name} for ${result.pages.length} pages: ${Buffer.byteLength(result.css)} bytes.`);
   }
 }

@@ -23,7 +23,10 @@ const normalizeLang = (lang) => {
 // Keep the canonical, server-rendered page in English unless a visitor explicitly
 // selects another language. Auto-detecting the browser locale produced partially
 // translated pages under the same URL, which weakened both readability and SEO.
-const getActiveLang = () => { try { return normalizeLang(localStorage.getItem("woodcuttool-lang") || "en"); } catch { return normalizeLang(document.documentElement.lang); } };
+const getActiveLang = () => {
+  try { return normalizeLang(localStorage.getItem("woodcuttool-lang") || "en"); }
+  catch { return normalizeLang(document.documentElement.lang); }
+};
 const isBlogPage = () => Boolean(document.querySelector("[data-blog-index], .blog-article-shell"));
 const googleTranslateLanguages = {
   "zh-CN": "zh-CN",
@@ -130,6 +133,7 @@ function setGoogleTranslateCookie(lang) {
 }
 
 function applyGoogleTranslate(lang) {
+  if (getActiveLang() !== lang) return;
   if (!isBlogPage()) return;
   if (lang === "zh-CN" || lang === "zh-TW") return;
   const code = googleTranslateLanguages[lang];
@@ -167,7 +171,7 @@ function applyGoogleTranslate(lang) {
 
   const combo = document.querySelector(".goog-te-combo");
   if (!combo) {
-    if (!googleTranslateReady) return;
+    if (!googleTranslateReady || getActiveLang() !== lang) return;
     window.setTimeout(() => applyGoogleTranslate(lang), 250);
     return;
   }
@@ -189,7 +193,7 @@ function setLanguage(lang) {
     translateElement(document.body, nextLang);
   }
   if (isBlogPage() && nextLang !== "en") {
-    loadBlogTranslations(nextLang).then(() => translateElement(document.body, nextLang));
+    loadBlogTranslations(nextLang).then(() => translateElement(document.body, getActiveLang()));
   }
   applyGoogleTranslate(nextLang);
 }

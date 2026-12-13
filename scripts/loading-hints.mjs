@@ -4,8 +4,12 @@ export function applyBootstrapHints(html, profile) {
   let next = html.replace(/\s*<link rel="preload" data-site-bootstrap[^>]*>/g, "");
   const paths = profile.stylesheet
     ? [profile.runtimes.includes("/assets/wood-page.js") ? "/assets/wood-page.js" : "/assets/site-navigation.js",
-      ...profile.runtimes.filter(path => path === "/assets/app.js")]
+      ...profile.runtimes.filter(path => path === "/assets/app.js" || path.startsWith("/assets/fast/calc-"))]
     : [];
+  for (const module of profile.modules || []) {
+    const tag = `<link rel="modulepreload" href="${module}">`;
+    next = next.replace("\n  " + tag, "").replace(/(<meta\s+name="viewport"[^>]*>)/, `$1\n  ${tag}`);
+  }
   if (paths.length) next = next.replace(/(<meta\s+name="viewport"[^>]*>)/,
     `$1\n${paths.map(path => `  <link rel="preload" data-site-bootstrap as="script" href="${path}" fetchpriority="low">`).join("\n")}`);
   return next;

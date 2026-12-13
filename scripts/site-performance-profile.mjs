@@ -1,3 +1,4 @@
+import { calculators } from "./build-fast-assets.mjs";
 export const generatedRuntimePaths = new Set([
   "/assets/app.js",
   "/assets/content-page.js",
@@ -37,7 +38,7 @@ export function needsFullAppRuntime(html) {
   return fullAppMarkers.some((marker) => html.includes(marker));
 }
 
-export function performanceProfile(file, html) {
+function pageBundle(file, html) {
   // Stylesheet class names and injected runtime tags are not page features.
   // Profile only authored markup so inlining is stable across repeated builds.
   const markup = html.replace(/<style\b[^>]*>[\s\S]*?<\/style>/gi, "");
@@ -102,7 +103,15 @@ export function performanceProfile(file, html) {
     return { stylesheet: "/assets/interactive.css", runtimes: ["/assets/content-page.js"] };
   }
 
-  if (needsFullAppRuntime(html)) {
+  const entries = new Set();
+  for (const [, id] of markup.matchAll(/<form\b[^>]*\bid="([^"]+)"/g)) {
+    if (calculators.has(id)) entries.add(calculators.get(id));
+  }
+  if (entries.size) {
+    return { stylesheet: "/assets/interactive.css", runtimes: ["/assets/content-page.js", ...entries] };
+  }
+
+  if (needsFullAppRuntime(markup)) {
     return { stylesheet: "/assets/interactive.css", runtimes: ["/assets/app.js"] };
   }
 
@@ -131,4 +140,17 @@ export function performanceProfile(file, html) {
   const runtimes = ["/assets/content-page.js"];
   if (markup.includes("template-category-section")) runtimes.push("/assets/directory-page.js");
   return { stylesheet: "/assets/content.css", runtimes };
+}
+
+
+// Shared by the HTML renderer, build cache and release checks.
+export function performanceProfile(file, html) {
+  const bundle = pageBundle(file, html);
+  const css = bundle.stylesheet;
+  const deferExtras = css && !["/assets/interactive.css", "/assets/content.css"].includes(css)
+    && file !== "blog/archive/index.html";
+  const nearby = file === "index.html" || /^furniture-anatomy\//.test(file)
+    || /^(?:apps(?:\/cutlist)?|compare|tools|projects)\/index\.html$/.test(file);
+  const modules = file === "plywood-cut-calculator/index.html" ? ["/assets/cut-handoff-model.js"] : [];
+  return { ...bundle, deferExtras, nearby, modules };
 }

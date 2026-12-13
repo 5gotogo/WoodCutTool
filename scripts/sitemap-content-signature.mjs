@@ -1,3 +1,4 @@
+import { originalImages } from "./image-delivery.mjs";
 import { createHash } from "node:crypto";
 
 export const SITEMAP_SIGNATURE_VERSION = 2;
@@ -6,7 +7,7 @@ export const SITEMAP_SIGNATURE_VERSION = 2;
 // only changes JavaScript, CSS, shared chrome, or image loading hints. Otherwise a
 // site-wide technical release tells crawlers that thousands of URLs are fresh.
 export function sitemapSignificantContent(html) {
-  return String(html)
+  return originalImages(String(html))
     // These generated hints insert their own leading newline, including in
     // otherwise compact heads. Remove that wrapper without changing lastmod.
     .replace(/\s*<link rel="preload" data-site-bootstrap[^>]*>/gi, "")

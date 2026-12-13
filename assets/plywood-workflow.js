@@ -204,6 +204,7 @@ function init() {
       });
     }));
   }
+  performance.mark?.('wct-calculator-ready');
   form.addEventListener('submit', event => {
     event.preventDefault();
     track('calculator_submit', { calculator: 'plywood' });

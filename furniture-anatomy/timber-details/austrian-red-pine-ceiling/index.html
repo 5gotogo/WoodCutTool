@@ -369,17 +369,30 @@
       <div class="fa-section-head"><div><h2 id="related-title">Keep looking</h2><p><a href="/wood-panel-atlas/">Explore the related woodworking reference</a> or <a href="/furniture-anatomy/timber-details/#collection">return to the architectural woodwork collection</a>.</p></div></div>
       <div class="fa-cards"><article class="fa-card" data-fa-card="ceiling" data-fa-keywords="Granada wooden ceiling panel Spain Wood; mortised, tenoned, mitered, rabbeted, and painted Joined wooden members make a ceiling panel with a geometric pattern. Ceiling assemblies">
     <a href="/furniture-anatomy/timber-details/granada-artesonado-panel/">
-      <picture><source media="(max-width: 440px)" srcset="/assets/images/furniture-anatomy/granada-artesonado-panel-384.webp"><img src="/assets/images/furniture-anatomy/granada-artesonado-panel-768.webp" srcset="/assets/images/furniture-anatomy/granada-artesonado-panel-384.webp 384w, /assets/images/furniture-anatomy/granada-artesonado-panel-768.webp 768w" sizes="auto, (max-width: 740px) 45vw, (max-width: 1440px) 30vw, 420px" width="768" height="768" alt="" loading="lazy" fetchpriority="low" decoding="async"></picture>
+      <picture><source data-nearby media="(scripting: enabled)" srcset="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20width='768'%20height='768'/%3E"><source media="(max-width: 440px)" srcset="/assets/images/furniture-anatomy/granada-artesonado-panel-384.webp"><img src="/assets/images/furniture-anatomy/granada-artesonado-panel-768.webp" srcset="/assets/images/furniture-anatomy/granada-artesonado-panel-384.webp 384w, /assets/images/furniture-anatomy/granada-artesonado-panel-768.webp 768w" sizes="auto, (max-width: 740px) 45vw, (max-width: 1440px) 30vw, 420px" width="768" height="768" alt="" loading="lazy" fetchpriority="low" decoding="async"></picture>
       <div class="fa-card-copy"><span>14th–15th century · Ceiling assemblies</span><h3>Granada wooden ceiling panel</h3><p>Joined wooden members make a ceiling panel with a geometric pattern.</p></div>
     </a>
   </article><article class="fa-card" data-fa-card="corbel" data-fa-keywords="French carved wooden corbel French Wood A projecting carved profile broadens near the seat where it meets the assembly above. Projecting supports">
     <a href="/furniture-anatomy/timber-details/french-projected-wooden-corbel/">
-      <picture><source media="(max-width: 440px)" srcset="/assets/images/furniture-anatomy/french-projected-wooden-corbel-384.webp"><img src="/assets/images/furniture-anatomy/french-projected-wooden-corbel-768.webp" srcset="/assets/images/furniture-anatomy/french-projected-wooden-corbel-384.webp 384w, /assets/images/furniture-anatomy/french-projected-wooden-corbel-768.webp 768w" sizes="auto, (max-width: 740px) 45vw, (max-width: 1440px) 30vw, 420px" width="768" height="768" alt="" loading="lazy" fetchpriority="low" decoding="async"></picture>
+      <picture><source data-nearby media="(scripting: enabled)" srcset="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20width='768'%20height='768'/%3E"><source media="(max-width: 440px)" srcset="/assets/images/furniture-anatomy/french-projected-wooden-corbel-384.webp"><img src="/assets/images/furniture-anatomy/french-projected-wooden-corbel-768.webp" srcset="/assets/images/furniture-anatomy/french-projected-wooden-corbel-384.webp 384w, /assets/images/furniture-anatomy/french-projected-wooden-corbel-768.webp 768w" sizes="auto, (max-width: 740px) 45vw, (max-width: 1440px) 30vw, 420px" width="768" height="768" alt="" loading="lazy" fetchpriority="low" decoding="async"></picture>
       <div class="fa-card-copy"><span>15th century · Projecting supports</span><h3>French carved wooden corbel</h3><p>A projecting carved profile broadens near the seat where it meets the assembly above.</p></div>
     </a>
   </article></div>
     </section>
   </main>
   <div data-site-footer></div>
-</body>
+<script data-nearby>(() => {
+  const sources = document.querySelectorAll("source[data-nearby]");
+  const reveal = img => img.parentElement.querySelector("source[data-nearby]")?.remove();
+  const all = () => sources.forEach(source => source.remove());
+  if (!("IntersectionObserver" in window)) return all();
+  const observer = new IntersectionObserver(entries => {
+    for (const entry of entries) if (entry.isIntersecting) {
+      observer.unobserve(entry.target);
+      reveal(entry.target);
+    }
+  }, {rootMargin:"160px 0px"});
+  for (const source of sources) observer.observe(source.parentElement.querySelector("img"));
+  window.addEventListener("beforeprint", () => { observer.disconnect(); all(); }, {once:true});
+})();</script></body>
 </html>

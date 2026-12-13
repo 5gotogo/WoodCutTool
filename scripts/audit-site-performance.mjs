@@ -185,6 +185,7 @@ try {
         return {
           ...window.__wctPerformance,
           lcpBreakdown: breakdown,
+          calculatorReady: performance.getEntriesByName("wct-calculator-ready", "mark")[0]?.startTime ?? null,
           fcp: paint["first-contentful-paint"] || 0,
           ttfb: navigation?.responseStart || 0,
           htmlDownload: navigation ? navigation.responseEnd - navigation.responseStart : 0,
@@ -246,11 +247,24 @@ try {
   }
 
   const median = values => values.sort((a, b) => a - b)[Math.floor(values.length / 2)];
+  function labTiming(values) {
+    const times = values.filter(Number.isFinite).sort((a,b) => a-b);
+    if (!times.length) return null;
+    return {
+      samples: times.length,
+      p75: times[Math.ceil(times.length * 0.75) - 1],
+      within1s: times.filter(ms => ms <= 1000).length / times.length,
+      within2s: times.filter(ms => ms <= 2000).length / times.length,
+    };
+  }
   const summary = routes.map(route => {
     const samples = rows.filter(row => row.route === route);
     return { route, lcp: median(samples.map(row => row.lcp)), load: median(samples.map(row => row.load)),
       lcpMax: Math.max(...samples.map(row => row.lcp)), loadMax: Math.max(...samples.map(row => row.load)),
       ttfb: median(samples.map(row => row.ttfb)),
+      labLcp: labTiming(samples.map(row => row.lcp)),
+      labTtfb: labTiming(samples.map(row => row.ttfb)),
+      labCalculatorReady: labTiming(samples.map(row => row.calculatorReady)),
       passed: (!maxLcp || samples.every(row => row.lcp < maxLcp)) && (!maxLoad || samples.every(row => row.load > 0 && row.load < maxLoad)) };
   });
   writeFileSync(output, `${JSON.stringify({

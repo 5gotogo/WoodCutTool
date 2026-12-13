@@ -369,17 +369,30 @@
       <div class="fa-section-head"><div><h2 id="related-title">Keep looking</h2><p><a href="/wood-mechanics/">Explore the related woodworking reference</a> or <a href="/furniture-anatomy/beds/#collection">return to the bed collection</a>.</p></div></div>
       <div class="fa-cards"><article class="fa-card" data-fa-card="frame" data-fa-keywords="Lannuier and Cochois bedstead United States Mahogany, ebony and rosewood (secondary woods: ash and yellow poplar), gilded gesso, die-cut and stamped brass, and iron Sweeping end boards meet long side rails around an open mattress bay. Bedsteads and upholstered forms">
     <a href="/furniture-anatomy/beds/lannuier-sleigh-bedstead/">
-      <picture><source media="(max-width: 440px)" srcset="/assets/images/furniture-anatomy/lannuier-sleigh-bedstead-384.webp"><img src="/assets/images/furniture-anatomy/lannuier-sleigh-bedstead-768.webp" srcset="/assets/images/furniture-anatomy/lannuier-sleigh-bedstead-384.webp 384w, /assets/images/furniture-anatomy/lannuier-sleigh-bedstead-768.webp 768w" sizes="auto, (max-width: 740px) 45vw, (max-width: 1440px) 30vw, 420px" width="768" height="768" alt="" loading="lazy" fetchpriority="low" decoding="async"></picture>
+      <picture><source data-nearby media="(scripting: enabled)" srcset="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20width='768'%20height='768'/%3E"><source media="(max-width: 440px)" srcset="/assets/images/furniture-anatomy/lannuier-sleigh-bedstead-384.webp"><img src="/assets/images/furniture-anatomy/lannuier-sleigh-bedstead-768.webp" srcset="/assets/images/furniture-anatomy/lannuier-sleigh-bedstead-384.webp 384w, /assets/images/furniture-anatomy/lannuier-sleigh-bedstead-768.webp 768w" sizes="auto, (max-width: 740px) 45vw, (max-width: 1440px) 30vw, 420px" width="768" height="768" alt="" loading="lazy" fetchpriority="low" decoding="async"></picture>
       <div class="fa-card-copy"><span>ca. 1805–8 · Bedsteads and upholstered forms</span><h3>Lannuier and Cochois bedstead</h3><p>Sweeping end boards meet long side rails around an open mattress bay.</p></div>
     </a>
   </article><article class="fa-card" data-fa-card="tension" data-fa-keywords="Chinese couch with rattan surface China Wood (huanghuali, or Dalbergia odorifera) A broad woven surface sits inside a low frame with three enclosing sides. Woven surfaces">
     <a href="/furniture-anatomy/beds/chinese-rattan-couch/">
-      <picture><source media="(max-width: 440px)" srcset="/assets/images/furniture-anatomy/chinese-rattan-couch-384.webp"><img src="/assets/images/furniture-anatomy/chinese-rattan-couch-768.webp" srcset="/assets/images/furniture-anatomy/chinese-rattan-couch-384.webp 384w, /assets/images/furniture-anatomy/chinese-rattan-couch-768.webp 768w" sizes="auto, (max-width: 740px) 45vw, (max-width: 1440px) 30vw, 420px" width="768" height="768" alt="" loading="lazy" fetchpriority="low" decoding="async"></picture>
+      <picture><source data-nearby media="(scripting: enabled)" srcset="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20width='768'%20height='768'/%3E"><source media="(max-width: 440px)" srcset="/assets/images/furniture-anatomy/chinese-rattan-couch-384.webp"><img src="/assets/images/furniture-anatomy/chinese-rattan-couch-768.webp" srcset="/assets/images/furniture-anatomy/chinese-rattan-couch-384.webp 384w, /assets/images/furniture-anatomy/chinese-rattan-couch-768.webp 768w" sizes="auto, (max-width: 740px) 45vw, (max-width: 1440px) 30vw, 420px" width="768" height="768" alt="" loading="lazy" fetchpriority="low" decoding="async"></picture>
       <div class="fa-card-copy"><span>17th century · Woven surfaces</span><h3>Chinese couch with rattan surface</h3><p>A broad woven surface sits inside a low frame with three enclosing sides.</p></div>
     </a>
   </article></div>
     </section>
   </main>
   <div data-site-footer></div>
-</body>
+<script data-nearby>(() => {
+  const sources = document.querySelectorAll("source[data-nearby]");
+  const reveal = img => img.parentElement.querySelector("source[data-nearby]")?.remove();
+  const all = () => sources.forEach(source => source.remove());
+  if (!("IntersectionObserver" in window)) return all();
+  const observer = new IntersectionObserver(entries => {
+    for (const entry of entries) if (entry.isIntersecting) {
+      observer.unobserve(entry.target);
+      reveal(entry.target);
+    }
+  }, {rootMargin:"160px 0px"});
+  for (const source of sources) observer.observe(source.parentElement.querySelector("img"));
+  window.addEventListener("beforeprint", () => { observer.disconnect(); all(); }, {once:true});
+})();</script></body>
 </html>

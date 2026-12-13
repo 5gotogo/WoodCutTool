@@ -76,3 +76,23 @@ assert.equal(invalid.headers.get("x-robots-tag"), "noindex");
 const sentinel = new Response("static HTML");
 assert.equal(await onRequest({ request: new Request("https://woodcuttool.com/wood/oak/"), next: () => sentinel }), sentinel);
 console.log(`Pages routing guards passed: ${staticPages} HTML paths bypass Functions and ${slashlessPaths.length} entry aliases target canonical pages directly. Dynamic www redirects, template 410 and endpoint invocation validated.`);
+
+const home = readFileSync(new URL("../index.html", import.meta.url), "utf8");
+const get = (path = "/", options = {}, env = {}) => onRequest({
+  request: new Request("https://woodcuttool.com" + path, options), env, next: () => sentinel,
+});
+const delivered = await get();
+assert.equal(await delivered.text(), home);
+const etag = delivered.headers.get("etag");
+assert.match(etag, /^W\/"[a-f0-9]{16}"$/);
+for (const name of ["content-type", "x-content-type-options", "referrer-policy", "permissions-policy", "server-timing"]) assert(delivered.headers.has(name));
+assert.equal(await (await get("/?utm_source=example")).text(), home);
+assert.equal((await get("/", {headers: {"If-None-Match": '"another", ' + etag}})).status, 304);
+assert.equal((await get("/", {headers: {"If-None-Match": '"old"'}})).status, 200);
+assert.equal((await get("/?q={search_term_string}", {headers: {"If-None-Match": etag}})).status, 410);
+assert.equal((await get("/", {method: "HEAD"})).body, null);
+assert.equal(await get("/", {method: "POST"}), sentinel);
+assert.equal(await get("/", {headers: {Range: "bytes=0-20"}}), sentinel);
+assert.equal(await get("/", {}, {WCT_STATIC_HOME:"off"}), sentinel);
+assert.equal(await get("/api/conversion-report"), sentinel);
+assert.equal(await get("/go/cutlist/"), sentinel);

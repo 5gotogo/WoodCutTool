@@ -69,8 +69,8 @@ function readText(path) {
 const siteChromeSource = readText("assets/site-chrome.js");
 const contentPageSource = readText("assets/content-page.js");
 const conversionSource = readText("assets/conversion.js");
-if (!contentPageSource.includes('const appScriptPath = "/assets/app.js"')) {
-  errors.push("Lightweight content runtime cannot load the full app runtime on demand.");
+if (!contentPageSource.includes("/assets/fast/translate.") || contentPageSource.includes("/assets/app.js")) {
+  errors.push("Lightweight content runtime must load only the selected language on demand.");
 }
 if (!siteChromeSource.includes("function initMegaNavigation()")) {
   errors.push("Shared navigation runtime is missing from site-chrome.js.");

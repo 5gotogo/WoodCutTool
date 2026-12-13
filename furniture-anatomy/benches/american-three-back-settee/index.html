@@ -368,17 +368,30 @@
       <div class="fa-section-head"><div><h2 id="related-title">Keep looking</h2><p><a href="/furniture-anatomy/">Explore the related woodworking reference</a> or <a href="/furniture-anatomy/benches/#collection">return to the bench collection</a>.</p></div></div>
       <div class="fa-cards"><article class="fa-card" data-fa-card="backed" data-fa-keywords="Shaker meeting bench American, Shaker Pine An extra support divides a long shared seat into two shorter openings. Backed benches">
     <a href="/furniture-anatomy/benches/shaker-meeting-bench/">
-      <picture><source media="(max-width: 440px)" srcset="/assets/images/furniture-anatomy/shaker-meeting-bench-384.webp"><img src="/assets/images/furniture-anatomy/shaker-meeting-bench-768.webp" srcset="/assets/images/furniture-anatomy/shaker-meeting-bench-384.webp 384w, /assets/images/furniture-anatomy/shaker-meeting-bench-768.webp 768w" sizes="auto, (max-width: 740px) 45vw, (max-width: 1440px) 30vw, 420px" width="768" height="768" alt="" loading="lazy" fetchpriority="low" decoding="async"></picture>
+      <picture><source data-nearby media="(scripting: enabled)" srcset="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20width='768'%20height='768'/%3E"><source media="(max-width: 440px)" srcset="/assets/images/furniture-anatomy/shaker-meeting-bench-384.webp"><img src="/assets/images/furniture-anatomy/shaker-meeting-bench-768.webp" srcset="/assets/images/furniture-anatomy/shaker-meeting-bench-384.webp 384w, /assets/images/furniture-anatomy/shaker-meeting-bench-768.webp 768w" sizes="auto, (max-width: 740px) 45vw, (max-width: 1440px) 30vw, 420px" width="768" height="768" alt="" loading="lazy" fetchpriority="low" decoding="async"></picture>
       <div class="fa-card-copy"><span>1825–50 · Backed benches</span><h3>Shaker meeting bench</h3><p>An extra support divides a long shared seat into two shorter openings.</p></div>
     </a>
   </article><article class="fa-card" data-fa-card="backed" data-fa-keywords="Philadelphia leather settle American Black walnut A tall leather back continues below the seat to shield the sitter from drafts. Backed benches">
     <a href="/furniture-anatomy/benches/philadelphia-leather-settle/">
-      <picture><source media="(max-width: 440px)" srcset="/assets/images/furniture-anatomy/philadelphia-leather-settle-384.webp"><img src="/assets/images/furniture-anatomy/philadelphia-leather-settle-768.webp" srcset="/assets/images/furniture-anatomy/philadelphia-leather-settle-384.webp 384w, /assets/images/furniture-anatomy/philadelphia-leather-settle-768.webp 768w" sizes="auto, (max-width: 740px) 45vw, (max-width: 1440px) 30vw, 420px" width="768" height="768" alt="" loading="lazy" fetchpriority="low" decoding="async"></picture>
+      <picture><source data-nearby media="(scripting: enabled)" srcset="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20width='768'%20height='768'/%3E"><source media="(max-width: 440px)" srcset="/assets/images/furniture-anatomy/philadelphia-leather-settle-384.webp"><img src="/assets/images/furniture-anatomy/philadelphia-leather-settle-768.webp" srcset="/assets/images/furniture-anatomy/philadelphia-leather-settle-384.webp 384w, /assets/images/furniture-anatomy/philadelphia-leather-settle-768.webp 768w" sizes="auto, (max-width: 740px) 45vw, (max-width: 1440px) 30vw, 420px" width="768" height="768" alt="" loading="lazy" fetchpriority="low" decoding="async"></picture>
       <div class="fa-card-copy"><span>1710–40 · Backed benches</span><h3>Philadelphia leather settle</h3><p>A tall leather back continues below the seat to shield the sitter from drafts.</p></div>
     </a>
   </article></div>
     </section>
   </main>
   <div data-site-footer></div>
-</body>
+<script data-nearby>(() => {
+  const sources = document.querySelectorAll("source[data-nearby]");
+  const reveal = img => img.parentElement.querySelector("source[data-nearby]")?.remove();
+  const all = () => sources.forEach(source => source.remove());
+  if (!("IntersectionObserver" in window)) return all();
+  const observer = new IntersectionObserver(entries => {
+    for (const entry of entries) if (entry.isIntersecting) {
+      observer.unobserve(entry.target);
+      reveal(entry.target);
+    }
+  }, {rootMargin:"160px 0px"});
+  for (const source of sources) observer.observe(source.parentElement.querySelector("img"));
+  window.addEventListener("beforeprint", () => { observer.disconnect(); all(); }, {once:true});
+})();</script></body>
 </html>

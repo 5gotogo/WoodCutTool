@@ -167,3 +167,18 @@
 
 /assets/site-menus.js
   Cache-Control: public, max-age=3600, stale-while-revalidate=86400
+
+/assets/fast/*
+  Cache-Control: public, max-age=31536000, immutable
+
+/furniture-anatomy/*
+  Cache-Control: public, max-age=60, stale-while-revalidate=240
+
+/plywood-cut-calculator/
+  Cache-Control: public, max-age=60, stale-while-revalidate=240
+
+/cut-list-calculator/
+  Cache-Control: public, max-age=60, stale-while-revalidate=240
+
+/apps/cutlist/
+  Cache-Control: public, max-age=60, stale-while-revalidate=240

@@ -361,22 +361,35 @@
       <div class="fa-section-head"><div><h2 id="related-title">Keep looking</h2><p><a href="/assembly-check/">Explore the related woodworking reference</a> or <a href="/furniture-anatomy/#collection">return to the chair collection</a>.</p></div></div>
       <div class="fa-cards"><article class="fa-card" data-fa-card="frame" data-fa-keywords="Shaker ladder-back chair American, Shaker Maple, beech A woven seat pulls against a light frame of turned posts and rails. Rail-and-post frames">
     <a href="/furniture-anatomy/shaker-ladderback/">
-      <picture><source media="(max-width: 440px)" srcset="/assets/images/furniture-anatomy/shaker-ladderback-384.webp"><img src="/assets/images/furniture-anatomy/shaker-ladderback-768.webp" srcset="/assets/images/furniture-anatomy/shaker-ladderback-384.webp 384w, /assets/images/furniture-anatomy/shaker-ladderback-768.webp 768w" sizes="auto, (max-width: 740px) 45vw, (max-width: 1440px) 30vw, 420px" width="768" height="768" alt="" loading="lazy" fetchpriority="low" decoding="async"></picture>
+      <picture><source data-nearby media="(scripting: enabled)" srcset="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20width='768'%20height='768'/%3E"><source media="(max-width: 440px)" srcset="/assets/images/furniture-anatomy/shaker-ladderback-384.webp"><img src="/assets/images/furniture-anatomy/shaker-ladderback-768.webp" srcset="/assets/images/furniture-anatomy/shaker-ladderback-384.webp 384w, /assets/images/furniture-anatomy/shaker-ladderback-768.webp 768w" sizes="auto, (max-width: 740px) 45vw, (max-width: 1440px) 30vw, 420px" width="768" height="768" alt="" loading="lazy" fetchpriority="low" decoding="async"></picture>
       <div class="fa-card-copy"><span>1830–50 · Rail-and-post frames</span><h3>Shaker ladder-back chair</h3><p>A woven seat pulls against a light frame of turned posts and rails.</p></div>
     </a>
   </article><article class="fa-card" data-fa-card="frame" data-fa-keywords="Chinese splat-back armchair China Purple sandalwood (zitan) A broad back splat and slender curved arms meet a rectilinear seat frame. Rail-and-post frames">
     <a href="/furniture-anatomy/chinese-splat-back-armchair/">
-      <picture><source media="(max-width: 440px)" srcset="/assets/images/furniture-anatomy/chinese-splat-back-armchair-384.webp"><img src="/assets/images/furniture-anatomy/chinese-splat-back-armchair-768.webp" srcset="/assets/images/furniture-anatomy/chinese-splat-back-armchair-384.webp 384w, /assets/images/furniture-anatomy/chinese-splat-back-armchair-768.webp 768w" sizes="auto, (max-width: 740px) 45vw, (max-width: 1440px) 30vw, 420px" width="768" height="768" alt="" loading="lazy" fetchpriority="low" decoding="async"></picture>
+      <picture><source data-nearby media="(scripting: enabled)" srcset="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20width='768'%20height='768'/%3E"><source media="(max-width: 440px)" srcset="/assets/images/furniture-anatomy/chinese-splat-back-armchair-384.webp"><img src="/assets/images/furniture-anatomy/chinese-splat-back-armchair-768.webp" srcset="/assets/images/furniture-anatomy/chinese-splat-back-armchair-384.webp 384w, /assets/images/furniture-anatomy/chinese-splat-back-armchair-768.webp 768w" sizes="auto, (max-width: 740px) 45vw, (max-width: 1440px) 30vw, 420px" width="768" height="768" alt="" loading="lazy" fetchpriority="low" decoding="async"></picture>
       <div class="fa-card-copy"><span>17th century · Rail-and-post frames</span><h3>Chinese splat-back armchair</h3><p>A broad back splat and slender curved arms meet a rectilinear seat frame.</p></div>
     </a>
   </article><article class="fa-card" data-fa-card="frame" data-fa-keywords="New England slat-back armchair American Poplar, ash Three broad slats sit between full-height turned rear posts. Rail-and-post frames">
     <a href="/furniture-anatomy/new-england-slat-back/">
-      <picture><source media="(max-width: 440px)" srcset="/assets/images/furniture-anatomy/new-england-slat-back-384.webp"><img src="/assets/images/furniture-anatomy/new-england-slat-back-768.webp" srcset="/assets/images/furniture-anatomy/new-england-slat-back-384.webp 384w, /assets/images/furniture-anatomy/new-england-slat-back-768.webp 768w" sizes="auto, (max-width: 740px) 45vw, (max-width: 1440px) 30vw, 420px" width="768" height="768" alt="" loading="lazy" fetchpriority="low" decoding="async"></picture>
+      <picture><source data-nearby media="(scripting: enabled)" srcset="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20width='768'%20height='768'/%3E"><source media="(max-width: 440px)" srcset="/assets/images/furniture-anatomy/new-england-slat-back-384.webp"><img src="/assets/images/furniture-anatomy/new-england-slat-back-768.webp" srcset="/assets/images/furniture-anatomy/new-england-slat-back-384.webp 384w, /assets/images/furniture-anatomy/new-england-slat-back-768.webp 768w" sizes="auto, (max-width: 740px) 45vw, (max-width: 1440px) 30vw, 420px" width="768" height="768" alt="" loading="lazy" fetchpriority="low" decoding="async"></picture>
       <div class="fa-card-copy"><span>1650–90 · Rail-and-post frames</span><h3>New England slat-back armchair</h3><p>Three broad slats sit between full-height turned rear posts.</p></div>
     </a>
   </article></div>
     </section>
   </main>
   <div data-site-footer></div>
-</body>
+<script data-nearby>(() => {
+  const sources = document.querySelectorAll("source[data-nearby]");
+  const reveal = img => img.parentElement.querySelector("source[data-nearby]")?.remove();
+  const all = () => sources.forEach(source => source.remove());
+  if (!("IntersectionObserver" in window)) return all();
+  const observer = new IntersectionObserver(entries => {
+    for (const entry of entries) if (entry.isIntersecting) {
+      observer.unobserve(entry.target);
+      reveal(entry.target);
+    }
+  }, {rootMargin:"160px 0px"});
+  for (const source of sources) observer.observe(source.parentElement.querySelector("img"));
+  window.addEventListener("beforeprint", () => { observer.disconnect(); all(); }, {once:true});
+})();</script></body>
 </html>

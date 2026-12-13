@@ -1,3 +1,4 @@
+import { writeChanged } from "./build-fast-assets.mjs";
 import { readFileSync, readdirSync, writeFileSync } from "node:fs";
 import { join, resolve } from "node:path";
 import { transform } from "lightningcss";
@@ -18,14 +19,25 @@ function collectHtmlFiles(directory = root, prefix = "") {
   return files.sort();
 }
 
+// One inventory per build process. Build and inline phases share the same
+// compiled result; no subsequent phase should re-scan generated inline CSS.
+const groups = new Map(), compiled = new Map();
 function pagesFor(stylesheet) {
-  return collectHtmlFiles().filter((file) => {
+  if (!groups.size) for (const file of collectHtmlFiles()) {
     const html = readFileSync(join(root, file), "utf8");
-    return performanceProfile(file, html).stylesheet === stylesheet;
-  });
+    const key = performanceProfile(file, html).stylesheet;
+    if (!groups.has(key)) groups.set(key, []);
+    groups.get(key).push(file);
+  }
+  return groups.get(stylesheet) || [];
 }
 
 function compile(stylesheet) {
+  if (!compiled.has(stylesheet)) compiled.set(stylesheet, compileGroup(stylesheet));
+  return compiled.get(stylesheet);
+}
+
+function compileGroup(stylesheet) {
   const pages = pagesFor(stylesheet);
   // Generated inline styles must not retain obsolete class names on rebuild.
   const html = pages.map((file) => readFileSync(join(root, file), "utf8")
@@ -34,6 +46,8 @@ function compile(stylesheet) {
     // links too so CSS selection is identical before and after inlining.
     .replace(/<link\b[^>]*\brel=["']stylesheet["'][^>]*>/gi, ""));
   const runtimePaths = new Set(["assets/site-chrome.js", "assets/conversion.js"]);
+  // Retain all legacy dynamically rendered result selectors during splitting.
+  if (stylesheet === "/assets/interactive.css") runtimePaths.add("assets/app.js");
   for (const source of html) {
     for (const match of source.matchAll(/<script\b[^>]*\bsrc=["']\/(assets\/[^"'?]+\.js)(?:\?[^"']*)?["']/g)) {
       runtimePaths.add(match[1]);
@@ -166,7 +180,7 @@ export function buildSiteStyles() {
     ["glossary.css", compileGlossaryStyles()],
     ["workflow-shell.css", compileWorkflowStyles()],
   ]) {
-    writeFileSync(join(root, "assets", name), result.css);
+    writeChanged("assets/" + name, result.css);
     console.log(`Built ${name} for ${result.pages.length} pages: ${Buffer.byteLength(result.css)} bytes.`);
   }
 }

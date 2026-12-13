@@ -369,17 +369,30 @@
       <div class="fa-section-head"><div><h2 id="related-title">Keep looking</h2><p><a href="/drill-bit-finder/">Explore the related woodworking reference</a> or <a href="/furniture-anatomy/hand-tools/#collection">return to the hand tool collection</a>.</p></div></div>
       <div class="fa-cards"><article class="fa-card" data-fa-card="edge" data-fa-keywords="Hatshepsut’s carpenter’s adze Egypt Wood, bronze or copper alloy, leather A bent wooden handle and leather binding hold a transverse metal blade on this foundation-deposit model. Edge tools">
     <a href="/furniture-anatomy/hand-tools/hatshepsut-carpenters-adze/">
-      <picture><source media="(max-width: 440px)" srcset="/assets/images/furniture-anatomy/hatshepsut-carpenters-adze-384.webp"><img src="/assets/images/furniture-anatomy/hatshepsut-carpenters-adze-768.webp" srcset="/assets/images/furniture-anatomy/hatshepsut-carpenters-adze-384.webp 384w, /assets/images/furniture-anatomy/hatshepsut-carpenters-adze-768.webp 768w" sizes="auto, (max-width: 740px) 45vw, (max-width: 1440px) 30vw, 420px" width="768" height="768" alt="" loading="lazy" fetchpriority="low" decoding="async"></picture>
+      <picture><source data-nearby media="(scripting: enabled)" srcset="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20width='768'%20height='768'/%3E"><source media="(max-width: 440px)" srcset="/assets/images/furniture-anatomy/hatshepsut-carpenters-adze-384.webp"><img src="/assets/images/furniture-anatomy/hatshepsut-carpenters-adze-768.webp" srcset="/assets/images/furniture-anatomy/hatshepsut-carpenters-adze-384.webp 384w, /assets/images/furniture-anatomy/hatshepsut-carpenters-adze-768.webp 768w" sizes="auto, (max-width: 740px) 45vw, (max-width: 1440px) 30vw, 420px" width="768" height="768" alt="" loading="lazy" fetchpriority="low" decoding="async"></picture>
       <div class="fa-card-copy"><span>ca. 1473–1458 BCE · Edge tools</span><h3>Hatshepsut’s carpenter’s adze</h3><p>A bent wooden handle and leather binding hold a transverse metal blade on this foundation-deposit model.</p></div>
     </a>
   </article><article class="fa-card" data-fa-card="edge" data-fa-keywords="Wood-handled chisel from Hatshepsut’s temple Egypt Wood, bronze or copper alloy A short metal blade extends from a thick wooden grip on a chisel found in a temple foundation deposit. Edge tools">
     <a href="/furniture-anatomy/hand-tools/hatshepsut-wood-handled-chisel/">
-      <picture><source media="(max-width: 440px)" srcset="/assets/images/furniture-anatomy/hatshepsut-wood-handled-chisel-384.webp"><img src="/assets/images/furniture-anatomy/hatshepsut-wood-handled-chisel-768.webp" srcset="/assets/images/furniture-anatomy/hatshepsut-wood-handled-chisel-384.webp 384w, /assets/images/furniture-anatomy/hatshepsut-wood-handled-chisel-768.webp 768w" sizes="auto, (max-width: 740px) 45vw, (max-width: 1440px) 30vw, 420px" width="768" height="768" alt="" loading="lazy" fetchpriority="low" decoding="async"></picture>
+      <picture><source data-nearby media="(scripting: enabled)" srcset="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20width='768'%20height='768'/%3E"><source media="(max-width: 440px)" srcset="/assets/images/furniture-anatomy/hatshepsut-wood-handled-chisel-384.webp"><img src="/assets/images/furniture-anatomy/hatshepsut-wood-handled-chisel-768.webp" srcset="/assets/images/furniture-anatomy/hatshepsut-wood-handled-chisel-384.webp 384w, /assets/images/furniture-anatomy/hatshepsut-wood-handled-chisel-768.webp 768w" sizes="auto, (max-width: 740px) 45vw, (max-width: 1440px) 30vw, 420px" width="768" height="768" alt="" loading="lazy" fetchpriority="low" decoding="async"></picture>
       <div class="fa-card-copy"><span>ca. 1473–1458 BCE · Edge tools</span><h3>Wood-handled chisel from Hatshepsut’s temple</h3><p>A short metal blade extends from a thick wooden grip on a chisel found in a temple foundation deposit.</p></div>
     </a>
   </article></div>
     </section>
   </main>
   <div data-site-footer></div>
-</body>
+<script data-nearby>(() => {
+  const sources = document.querySelectorAll("source[data-nearby]");
+  const reveal = img => img.parentElement.querySelector("source[data-nearby]")?.remove();
+  const all = () => sources.forEach(source => source.remove());
+  if (!("IntersectionObserver" in window)) return all();
+  const observer = new IntersectionObserver(entries => {
+    for (const entry of entries) if (entry.isIntersecting) {
+      observer.unobserve(entry.target);
+      reveal(entry.target);
+    }
+  }, {rootMargin:"160px 0px"});
+  for (const source of sources) observer.observe(source.parentElement.querySelector("img"));
+  window.addEventListener("beforeprint", () => { observer.disconnect(); all(); }, {once:true});
+})();</script></body>
 </html>

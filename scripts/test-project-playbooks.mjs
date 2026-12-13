@@ -167,7 +167,7 @@ for (const [index, blocks] of blockLists.entries()) {
 
 const hub = read("projects/index.html");
 assert(hub.includes('src="/assets/conversion.js"'), "Projects hub is missing the conversion runtime.");
-assert((hub.match(/class="project-card-visual"><img[^>]+loading="lazy"/g) || []).length === 18, "All 18 catalog card images must be lazy-loaded.");
+assert((hub.match(/class="project-card-visual">(?:<picture [^>]+><source data-nearby [^>]+>)?<img[^>]+loading="lazy"/g) || []).length === 18, "All 18 catalog card images must be lazy-loaded.");
 assert(!/assets\/images\/templates\/[^"']+\.png/i.test(hub), "Projects hub still loads a heavyweight template PNG.");
 
 const runtime = read("assets/project-playbooks.js");

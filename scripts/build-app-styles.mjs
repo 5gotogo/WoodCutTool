@@ -1,3 +1,4 @@
+import { writeChanged } from "./build-fast-assets.mjs";
 import { readFileSync, readdirSync, writeFileSync } from "node:fs";
 import { resolve, join } from "node:path";
 import { transform } from "lightningcss";
@@ -54,12 +55,12 @@ export function compileAppStyles() {
 
 export function buildAppStyles() {
   const { css, pages } = compileAppStyles();
-  writeFileSync(join(root, "assets/apps.css"), css);
+  writeChanged("assets/apps.css", css);
   console.log(`Built App stylesheet for ${pages.length} pages: ${Buffer.byteLength(css)} bytes.`);
+  return { css, pages };
 }
 
-export function inlineAppStyles() {
-  const { css, pages } = compileAppStyles();
+export function inlineAppStyles({ css, pages } = compileAppStyles()) {
   for (const file of pages) {
     const path = join(root, file);
     const html = readFileSync(path, "utf8");
@@ -68,4 +69,5 @@ export function inlineAppStyles() {
     if (next !== html) writeFileSync(path, next);
   }
   console.log(`Inlined App styles for ${pages.length} pages: ${Buffer.byteLength(css)} bytes.`);
+  return { css, pages };
 }

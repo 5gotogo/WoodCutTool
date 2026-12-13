@@ -86,9 +86,11 @@ try {
         return bootstrap.length === 1 && bootstrap[0].initiatorType === "link";
       })()`), `${route}: navigation preload must be reused by its deferred script`);
       assert(await evaluate(`(() => {
-        if (!document.querySelector('script[src="/assets/app.js"]')) return true;
-        const app = performance.getEntriesByType("resource").filter(e => new URL(e.name).pathname === "/assets/app.js");
-        return app.length === 1 && app[0].initiatorType === "link";
+        const scripts = [...document.querySelectorAll('script[data-calculator],script[src="/assets/app.js"]')];
+        return scripts.every(script => {
+          const app = performance.getEntriesByType("resource").filter(e => e.name === script.src);
+          return app.length === 1 && app[0].initiatorType === "link";
+        });
       })()`), `${route}: calculator preload must be reused by its deferred script`);
       rows.push({ route, width, stylesMatch: true });
       if (width === 1440 && route.includes("entryway")) {

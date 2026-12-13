@@ -1,4 +1,5 @@
-import { readFileSync, writeFileSync } from "node:fs";
+import { writeChanged } from "./build-fast-assets.mjs";
+import { readFileSync } from "node:fs";
 import { resolve, join } from "node:path";
 import vm from "node:vm";
 import { asyncNavigation } from "./async-navigation.mjs";
@@ -66,7 +67,7 @@ export function siteNavigationSource() {
 
 export function buildSiteNavigation() {
   for (const [file, contents] of [["site-navigation.js", siteNavigationSource()], ["site-menus.js", siteMenuSource()]]) {
-    writeFileSync(join(root, "assets", file), contents);
+    writeChanged("assets/" + file, contents);
     console.log(`Built ${file}: ${Buffer.byteLength(contents)} bytes.`);
   }
 }

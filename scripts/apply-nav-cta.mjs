@@ -7,6 +7,9 @@ import { sheetRuntimeSource } from "./build-sheet-runtime.mjs";
 import { buildAppStyles, inlineAppStyles } from "./build-app-styles.mjs";
 import { buildEditorialStyles, inlineArticleStyles, inlineBlogIndexStyles, inlineCompareStyles } from "./build-editorial-styles.mjs";
 import { buildSiteStyles, inlineWoodStyles, inlineScreenshotRouteStyles } from "./build-site-styles.mjs";
+import { buildFastAssets, homeSnapshot, writeChanged } from "./build-fast-assets.mjs";
+import { scheduleImages } from "./image-delivery.mjs";
+import { postprocessCache } from "./page-cache.mjs";
 import { performanceProfile } from "./site-performance-profile.mjs";
 import { buildWoodRuntime, renderWoodChrome } from "./build-wood-runtime.mjs";
 import { buildSiteNavigation } from "./build-site-navigation.mjs";
@@ -41,8 +44,7 @@ function collectHtmlFiles(dir = root, prefix = "") {
   return files.sort();
 }
 
-function applyStylesVersion(html, file) {
-  const stylesheet = performanceProfile(file, html).stylesheet;
+function applyStylesVersion(html, stylesheet) {
   if (!stylesheet) return html;
   return html.replace(/\/assets\/(?:styles|apps|editorial|compare|blog-article|content|learn|home|interactive|wood|wood-species|wood-database|planning|templates|construction|plywood|checklists|legal|glossary|workflow-shell)\.css(?:\?v=[^"]+)?/g, stylesheet);
 }
@@ -73,12 +75,8 @@ function applySiteChromeScript(html) {
   return next.replace("</head>", `${siteChromeScript}\n</head>`);
 }
 
-function isLcpTailPage(file, html) {
-  return file === "index.html" || /^(?:furniture-anatomy|learn|worksheets|troubleshooting|templates|apps|compare|wood-database|checklists|legal|plywood-cut-calculator|glossary|finishing-planner|edge-banding|cabinet-studio|cabinet-refacing|closet-layout|picture-framing|veneer-layout|tabletop-build|sheet-defect-mapper|shop-drawing-lab|wood-movement|glue-up|shelf-pin-layout|joinery-lab|drawer-fit|door-installation)\//.test(file) || html.includes("data-construction-form") || file.startsWith("wood/") || (file.startsWith("blog/") && file !== "blog/archive/index.html");
-}
-
-function applyConversionScript(html, file) {
-  const conversionScript = isLcpTailPage(file, html)
+function applyConversionScript(html, profile) {
+  const conversionScript = profile.deferExtras
     ? '  <script defer fetchpriority="low" src="/assets/conversion.js"></script>'
     : '  <script defer src="/assets/conversion.js"></script>';
   const next = html.replace(/\s*<script\b(?=[^>]*\bsrc="\/assets\/conversion\.js(?:\?[^\"]*)?")[^>]*>\s*<\/script>/g, "");
@@ -93,11 +91,13 @@ function applyConversionScript(html, file) {
   return next.replace("</head>", `${conversionScript}\n</head>`);
 }
 
-function applyProfiledRuntime(html, file) {
-  const runtimes = performanceProfile(file, html).runtimes;
+function applyProfiledRuntime(html, profile) {
+  const { runtimes } = profile;
   let next = html.replace(/\s*<script\b(?=[^>]*\bsrc="\/assets\/(?:app|content-page|directory-page|blog-index|home|sheet|wood-page)\.js(?:\?[^"]*)?")[^>]*>\s*<\/script>/g, "");
-  const priority = isLcpTailPage(file, html) ? ' fetchpriority="low"' : "";
-  const markup = runtimes.map((path) => `  <script defer${priority} src="${path}"></script>`).join("\n");
+  const priority = profile.deferExtras ? ' fetchpriority="low"' : "";
+  const markup = runtimes.map(path => path.startsWith("/assets/fast/calc-")
+    ? `  <script defer data-calculator src="${path}"></script>`
+    : `  <script defer${priority} src="${path}"></script>`).join("\n");
   const siteChromePattern = /(\s*<script\b(?=[^>]*\bsrc="\/assets\/(?:site-chrome|site-navigation)\.js")[^>]*>\s*<\/script>)/;
   if (siteChromePattern.test(next)) return next.replace(siteChromePattern, `$1\n${markup}`);
   return next.replace("</head>", `${markup}\n</head>`);
@@ -205,37 +205,28 @@ function applySharedChromeMounts(html) {
   return next;
 }
 
+buildFastAssets();
+const files = collectHtmlFiles();
+const cache = postprocessCache(providerToken);
 let updated = 0;
 let skipped = 0;
 
-for (const file of collectHtmlFiles()) {
+for (const file of files) {
   const absolute = join(root, file);
   const html = readFileSync(absolute, "utf8");
+  if (cache.hit(file, html)) { skipped++; continue; }
   const profile = performanceProfile(file, html);
-  let next = !profile.stylesheet && profile.runtimes.length === 0
-    ? stripSharedChrome(html)
-    : applySmartAppBanner(
-    applyProfiledRuntime(
-      applySharedChromeMounts(
-        applyConversionScript(
-          applySiteChromeScript(
-            applyMegaMenuFallback(
-              applyConversionVersion(
-                applySiteChromeVersion(
-                  applyAppVersion(
-                    applyStylesVersion(html, file)
-                  )
-                )
-              )
-            )
-          ),
-          file
-        )
-      ),
-      file
-    ),
-    file
-    );
+  let next = html.replace(/\s*<script defer data-calculator src="\/assets\/fast\/calc-[\w.-]+\.js"><\/script>/g, "");
+  if (!profile.stylesheet && !profile.runtimes.length) {
+    next = stripSharedChrome(next);
+  } else {
+    next = applyStylesVersion(next, profile.stylesheet);
+    next = applyConversionVersion(applySiteChromeVersion(applyAppVersion(next)));
+    next = applySiteChromeScript(applyMegaMenuFallback(next));
+    next = applySharedChromeMounts(applyConversionScript(next, profile));
+    next = applyProfiledRuntime(next, profile);
+    next = applySmartAppBanner(next, file);
+  }
 
   if (file.startsWith("wood/")) {
     const chrome = renderWoodChrome(`/${file.replace(/index\.html$/, "")}`);
@@ -256,6 +247,7 @@ for (const file of collectHtmlFiles()) {
     if (schemas.length) next = next.replace("</main>", `</main>\n  ${schemas.join("\n  ")}`);
   }
 
+  next = scheduleImages(next, profile.nearby);
   next = applyImageConnections(next);
   next = applyBootstrapHints(next, profile);
   // The header is mounted by a deferred runtime. Discover its tiny shared logo
@@ -273,23 +265,23 @@ for (const file of collectHtmlFiles()) {
 }
 
 console.log(`Applied shared site chrome to ${updated} pages${skipped ? `, skipped ${skipped}` : ""}.`);
-writeFileSync(join(root, "assets/home.js"), homeRuntimeSource());
-writeFileSync(join(root, "assets/sheet.js"), sheetRuntimeSource());
+writeChanged("assets/home.js", homeRuntimeSource());
+writeChanged("assets/sheet.js", sheetRuntimeSource());
 buildSiteNavigation();
 buildWoodRuntime();
-buildAppStyles();
-buildEditorialStyles();
+const styles = buildAppStyles();
+const editorial = buildEditorialStyles();
 buildSiteStyles();
 inlineWoodStyles();
 inlineScreenshotRouteStyles();
 inlineBlogIndexStyles();
-inlineCompareStyles();
-inlineAppStyles();
-inlineArticleStyles();
+inlineCompareStyles(editorial);
+inlineAppStyles(styles);
+inlineArticleStyles(editorial);
 
 // Preserve the authored order of route-specific CSS, including project and
 // calculator controls. Refresh these on every build; never retain stale copies.
-for (const file of collectHtmlFiles()) {
+for (const file of files) {
   const path = join(root, file);
   const html = readFileSync(path, "utf8");
   const next = html.replace(/<link rel="stylesheet" href="(\/assets\/[\w-]+\.css)">|<style data-page-styles="(\/assets\/[\w-]+\.css)">[\s\S]*?<\/style>/g,
@@ -298,6 +290,9 @@ for (const file of collectHtmlFiles()) {
       return `<style data-page-styles="${source}">${readFileSync(join(root, source), "utf8")}</style>`;
     }).replace(/^[ \t]+$/gm, "");
   if (next !== html) writeFileSync(path, next);
+  cache.record(file, next);
+  if (file === "index.html") writeChanged("functions/lib/home-snapshot.js", homeSnapshot(next));
 }
 
-writeFileSync(join(root, "assets/plywood-core.js"), plywoodCoreSource());
+writeChanged("assets/plywood-core.js", plywoodCoreSource());
+cache.save();

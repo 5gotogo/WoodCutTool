@@ -20,6 +20,11 @@
     ]).then(([model]) => model).catch(err => { dependencies = null; throw err; });
     return dependencies;
   }
+  const radio = navigator.connection;
+  if (!radio?.saveData && !/2g/.test(radio?.effectiveType)) {
+    form.addEventListener('focusin', () => load().catch(() => {}), { once:true });
+  }
+  performance.mark?.("wct-calculator-ready");
   function project() {
     const val = name => Number(form.elements[name].value);
     const parts = [...rows.children].map(row => ({ label: row.querySelector('[name=label]').value.trim(), length: Number(row.querySelector('[name=length]').value), width: Number(row.querySelector('[name=width]').value), qty: Number(row.querySelector('[name=qty]').value), group: 'panels', allowRotate: form.elements.rotate.checked }));

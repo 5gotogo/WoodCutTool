@@ -369,17 +369,30 @@
       <div class="fa-section-head"><div><h2 id="related-title">Keep looking</h2><p><a href="/furniture-anatomy/boxes/">Explore the related woodworking reference</a> or <a href="/furniture-anatomy/clocks/#collection">return to the clock case collection</a>.</p></div></div>
       <div class="fa-cards"><article class="fa-card" data-fa-card="table" data-fa-keywords="Gernier clock with wall bracket French, Paris Wood, brass, enamel A separate bracket carries a clock case away from the wall plane. Table and bracket clocks">
     <a href="/furniture-anatomy/clocks/gernier-clock-on-bracket/">
-      <picture><source media="(max-width: 440px)" srcset="/assets/images/furniture-anatomy/gernier-clock-on-bracket-384.webp"><img src="/assets/images/furniture-anatomy/gernier-clock-on-bracket-768.webp" srcset="/assets/images/furniture-anatomy/gernier-clock-on-bracket-384.webp 384w, /assets/images/furniture-anatomy/gernier-clock-on-bracket-768.webp 768w" sizes="auto, (max-width: 740px) 45vw, (max-width: 1440px) 30vw, 420px" width="768" height="768" alt="" loading="lazy" fetchpriority="low" decoding="async"></picture>
+      <picture><source data-nearby media="(scripting: enabled)" srcset="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20width='768'%20height='768'/%3E"><source media="(max-width: 440px)" srcset="/assets/images/furniture-anatomy/gernier-clock-on-bracket-384.webp"><img src="/assets/images/furniture-anatomy/gernier-clock-on-bracket-768.webp" srcset="/assets/images/furniture-anatomy/gernier-clock-on-bracket-384.webp 384w, /assets/images/furniture-anatomy/gernier-clock-on-bracket-768.webp 768w" sizes="auto, (max-width: 740px) 45vw, (max-width: 1440px) 30vw, 420px" width="768" height="768" alt="" loading="lazy" fetchpriority="low" decoding="async"></picture>
       <div class="fa-card-copy"><span>mid-18th century · Table and bracket clocks</span><h3>Gernier clock with wall bracket</h3><p>A separate bracket carries a clock case away from the wall plane.</p></div>
     </a>
   </article><article class="fa-card" data-fa-card="tall" data-fa-keywords="Duffield mahogany tall-case clock American Mahogany, yellow poplar, white pine; brass, iron, glass The dial occupies the head while the falling-weight space extends into the tall case. Tall cases">
     <a href="/furniture-anatomy/clocks/duffield-mahogany-tall-case-clock/">
-      <picture><source media="(max-width: 440px)" srcset="/assets/images/furniture-anatomy/duffield-mahogany-tall-case-clock-384.webp"><img src="/assets/images/furniture-anatomy/duffield-mahogany-tall-case-clock-768.webp" srcset="/assets/images/furniture-anatomy/duffield-mahogany-tall-case-clock-384.webp 384w, /assets/images/furniture-anatomy/duffield-mahogany-tall-case-clock-768.webp 768w" sizes="auto, (max-width: 740px) 45vw, (max-width: 1440px) 30vw, 420px" width="768" height="768" alt="" loading="lazy" fetchpriority="low" decoding="async"></picture>
+      <picture><source data-nearby media="(scripting: enabled)" srcset="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20width='768'%20height='768'/%3E"><source media="(max-width: 440px)" srcset="/assets/images/furniture-anatomy/duffield-mahogany-tall-case-clock-384.webp"><img src="/assets/images/furniture-anatomy/duffield-mahogany-tall-case-clock-768.webp" srcset="/assets/images/furniture-anatomy/duffield-mahogany-tall-case-clock-384.webp 384w, /assets/images/furniture-anatomy/duffield-mahogany-tall-case-clock-768.webp 768w" sizes="auto, (max-width: 740px) 45vw, (max-width: 1440px) 30vw, 420px" width="768" height="768" alt="" loading="lazy" fetchpriority="low" decoding="async"></picture>
       <div class="fa-card-copy"><span>1765–75 · Tall cases</span><h3>Duffield mahogany tall-case clock</h3><p>The dial occupies the head while the falling-weight space extends into the tall case.</p></div>
     </a>
   </article></div>
     </section>
   </main>
   <div data-site-footer></div>
-</body>
+<script data-nearby>(() => {
+  const sources = document.querySelectorAll("source[data-nearby]");
+  const reveal = img => img.parentElement.querySelector("source[data-nearby]")?.remove();
+  const all = () => sources.forEach(source => source.remove());
+  if (!("IntersectionObserver" in window)) return all();
+  const observer = new IntersectionObserver(entries => {
+    for (const entry of entries) if (entry.isIntersecting) {
+      observer.unobserve(entry.target);
+      reveal(entry.target);
+    }
+  }, {rootMargin:"160px 0px"});
+  for (const source of sources) observer.observe(source.parentElement.querySelector("img"));
+  window.addEventListener("beforeprint", () => { observer.disconnect(); all(); }, {once:true});
+})();</script></body>
 </html>

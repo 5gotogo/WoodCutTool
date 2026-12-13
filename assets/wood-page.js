@@ -1,4 +1,4 @@
-// Generated from shared site-chrome.js/content-page.js by scripts/build-wood-runtime.mjs.
+// Generated from site-chrome.js/wood-language-loader.js by scripts/build-wood-runtime.mjs.
 (function () {
   // Keep the reserved header height, and mount after the text-led document
   // parses. Streaming a full header ahead of the lead delayed its paint.
@@ -301,62 +301,29 @@
   else setTimeout(experience, 0);
 })();
 (function () {
-  const appScriptPath = "/assets/wood-language.js";
-  let appPromise = null;
-
-  function loadApp() {
-    if (window.WCTWoodLanguageInitialized) return Promise.resolve();
-    if (appPromise) return appPromise;
-
-    const existing = document.querySelector(`script[src="${appScriptPath}"]`);
-    if (existing) {
-      appPromise = new Promise((resolve, reject) => {
-        existing.addEventListener("load", resolve, { once: true });
-        existing.addEventListener("error", reject, { once: true });
-      });
-      return appPromise;
-    }
-
-    appPromise = new Promise((resolve, reject) => {
+  const picker = document.getElementById("language-select");
+  if (!picker) return;
+  let pending;
+  function load() {
+    if (!pending) pending = new Promise((resolve, reject) => {
       const script = document.createElement("script");
-      script.src = appScriptPath;
-      script.async = true;
-      script.addEventListener("load", resolve, { once: true });
-      script.addEventListener("error", () => {
-        appPromise = null;
-        script.remove();
-        reject(new Error("Language runtime failed to load"));
-      }, {once: true});
+      script.src = "/assets/wood-language.js";
+      script.onload = resolve;
+      script.onerror = () => { script.remove(); pending = null; reject(Error("Language load failed")); };
       document.head.appendChild(script);
     });
-    return appPromise;
+    return pending;
   }
-
-  function initContentPage() {
-    const selectors = document.querySelectorAll(".language-picker select");
-    for (const selector of selectors) {
-      if (selector.dataset.boundContentLanguageLoader) continue;
-      selector.dataset.boundContentLanguageLoader = "true";
-      selector.addEventListener("change", (event) => {
-        try { localStorage.setItem("woodcuttool-lang", event.target.value); } catch {}
-        const requested = event.target.value;
-        const alreadyReady = window.WCTWoodLanguageInitialized;
-        loadApp().then(() => {
-          if (!alreadyReady) window.WCTWoodLanguage.setLanguage(requested);
-        }).catch((error) => console.warn("Language runtime failed to load.", error));
-      });
-    }
-
-    let savedLanguage = "en";
-    try { savedLanguage = localStorage.getItem("woodcuttool-lang") || "en"; } catch {}
-    if (savedLanguage !== "en") {
-      loadApp().catch((error) => console.warn("Language runtime failed to load.", error));
-    }
-  }
-
-  if (document.readyState === "loading") {
-    document.addEventListener("DOMContentLoaded", initContentPage, { once: true });
-  } else {
-    initContentPage();
-  }
+  let saved;
+  try { saved = localStorage.getItem("woodcuttool-lang"); } catch {}
+  if (saved && saved !== "en") load().catch(console.warn);
+  let latest = 0;
+  picker.addEventListener("change", () => {
+    if (window.WCTWoodLanguageInitialized) return;
+    const request = ++latest, lang = picker.value;
+    try { localStorage.setItem("woodcuttool-lang", lang); } catch {}
+    load().then(() => {
+      if (request === latest) window.WCTWoodLanguage.setLanguage(lang);
+    }).catch(console.warn);
+  });
 })();

@@ -26,6 +26,35 @@ Top navigation and footer markup are rendered from `assets/site-chrome.js`. HTML
 
 That command also compiles `assets/apps.css` from `assets/styles.css` using Lightning CSS for every `/apps/` route. It retains classes used by App HTML and shared runtimes, including interactive states and on-demand translation. Edit the original stylesheet, then run `npm run apply:nav-cta`; do not edit the compiled CSS. App directory, detail, and comparison generators use the lightweight content runtime, loading the full language bundle only when needed.
 
+## Builds and delivery
+
+- Run `npm run build` for releases, changes spanning multiple families or a
+  clean checkout. It regenerates the site and runs the shared finalization step.
+- On a built checkout, `npm run build:incremental -- furniture-anatomy`
+  regenerates selected families in build order. Use the suffix of an existing
+  `generate:*` content stage. Include all affected families when changing shared
+  inputs. This path refreshes metadata, navigation, styles, sitemap and route
+  manifests. Run `npm run check` for the complete test suite.
+- For CSS or runtime changes only, `npm run build:incremental` runs the shared
+  renderer. It caches normalized page digests in the OS temp directory and
+  still rebuilds shared styles. CI and `npm run apply:nav-cta -- --full` bypass
+  cache reads.
+
+The route profile in `scripts/site-performance-profile.mjs` selects styles,
+scripts, preload hints and image scheduling. Keep calculator declarations in
+`assets/app.js` and list their dependencies in `scripts/build-fast-assets.mjs`.
+The renderer emits immutable calculator and language files in `assets/fast/`.
+Keep old hashes available for cached pages. The language selector imports the
+translation engine and requested dictionary on demand. On gallery pages only
+nearby lazy images compete with the hero. Print and no-script views use the
+original sources.
+
+The renderer also snapshots the final homepage in `functions/lib/home-snapshot.js`.
+Deploy it together with the HTML and assets. Canonical homepage GET/HEAD
+responses include `Server-Timing: wct;desc="home-snapshot"`. Set the Pages
+variable `WCT_STATIC_HOME=off` to restore asset forwarding. Keep API and
+redirect handling separate from HTML caching.
+
 ## Validation
 
 The first-paint pipeline in `npm run apply:nav-cta` inlines the complete scoped
@@ -37,6 +66,14 @@ and calculator bootstraps preload before inline CSS while keeping deferred
 execution order, avoiding late script discovery on a busy main thread.
 Edit the generators and `assets/styles.css`; generated inline copies refresh on
 every build. CSS tokens must not determine which page runtimes are loaded.
+
+Run `npm run test:fast-assets` to compare generated files with source.
+With a local preview and a dedicated Chromium debugging port, run
+`WCT_PERF_ORIGIN=http://127.0.0.1:4175 WCT_CDP_PORT=9357 npm run test:fast-browser`.
+This checks calculator equivalence, language switching, responsive galleries
+and no-script fallback. Performance audit JSON includes per-route lab P75 and
+fractions within one and two seconds. Calculator timing measures the ready
+mark, with null for uninstrumented pages.
 
 For a reproducible loading budget, start the preview with
 `WCT_PREVIEW_GZIP=1 WCT_PREVIEW_HTML_DELAY_MS=250 npm run dev`. Then run

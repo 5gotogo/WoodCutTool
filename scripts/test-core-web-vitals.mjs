@@ -318,6 +318,7 @@ const allProfiledPages = [
   ...compileWorkflowStyles().pages,
 ];
 for (const [route, dependencies] of [
+  ["plywood-cut-calculator", ["cut-handoff-model"]],
   ["wood-movement", ["wood-movement-core"]],
   ["finishing-planner", ["finishing-core"]],
   ["edge-banding", ["edge-banding-core", "cut-handoff-model"]],

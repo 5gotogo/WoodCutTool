@@ -3453,7 +3453,10 @@ const normalizeLang = (lang) => {
 // Keep the canonical, server-rendered page in English unless a visitor explicitly
 // selects another language. Auto-detecting the browser locale produced partially
 // translated pages under the same URL, which weakened both readability and SEO.
-const getActiveLang = () => normalizeLang(localStorage.getItem("woodcuttool-lang") || "en");
+const getActiveLang = () => {
+  try { return normalizeLang(localStorage.getItem("woodcuttool-lang") || "en"); }
+  catch { return normalizeLang(document.documentElement.lang); }
+};
 const isBlogPage = () => Boolean(document.querySelector("[data-blog-index], .blog-article-shell"));
 const googleTranslateLanguages = {
   "zh-CN": "zh-CN",
@@ -3560,6 +3563,7 @@ function setGoogleTranslateCookie(lang) {
 }
 
 function applyGoogleTranslate(lang) {
+  if (getActiveLang() !== lang) return;
   if (!isBlogPage()) return;
   if (lang === "zh-CN" || lang === "zh-TW") return;
   const code = googleTranslateLanguages[lang];
@@ -3597,7 +3601,7 @@ function applyGoogleTranslate(lang) {
 
   const combo = document.querySelector(".goog-te-combo");
   if (!combo) {
-    if (!googleTranslateReady) return;
+    if (!googleTranslateReady || getActiveLang() !== lang) return;
     window.setTimeout(() => applyGoogleTranslate(lang), 250);
     return;
   }
@@ -3610,7 +3614,7 @@ function applyGoogleTranslate(lang) {
 
 function setLanguage(lang) {
   const nextLang = normalizeLang(lang);
-  localStorage.setItem("woodcuttool-lang", nextLang);
+  try { localStorage.setItem("woodcuttool-lang", nextLang); } catch {}
   document.documentElement.lang = nextLang;
   document.documentElement.dir = nextLang === "ar" ? "rtl" : "ltr";
   const selector = document.getElementById("language-select");
@@ -3619,7 +3623,7 @@ function setLanguage(lang) {
     translateElement(document.body, nextLang);
   }
   if (isBlogPage() && nextLang !== "en") {
-    loadBlogTranslations(nextLang).then(() => translateElement(document.body, nextLang));
+    loadBlogTranslations(nextLang).then(() => translateElement(document.body, getActiveLang()));
   }
   applyGoogleTranslate(nextLang);
 }
@@ -5558,6 +5562,7 @@ function initApp() {
   window.WCTAppInitialized = true;
   initI18n();
   initHeroCutPlanner();
+  if (document.querySelector("script[data-calculator]")) return;
   initCutList();
   initStairs();
   initBoardFoot();

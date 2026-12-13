@@ -27,15 +27,13 @@ try {
   for (const width of [360, 390, 430, 1440]) {
     await send('Emulation.setDeviceMetricsOverride', { width, height: 844, deviceScaleFactor: 1, mobile: width < 600 });
     await navigate('/');
-    assert.equal(await evaluate('document.querySelectorAll("[data-pilot-paths] a").length'), 6);
-    assert.ok(await evaluate('document.querySelector(".demo-disclosure").textContent.includes("simulated")'));
-    assert.ok(await evaluate('document.querySelector(".lab-stats").textContent.includes("Simulated savings")'));
-    await click('[data-preset=shelves]');
-    assert.ok(await evaluate('document.querySelector(".lab-stats").textContent.includes("Demo sheets")'));
-    await evaluate('document.querySelector("[data-pilot-paths]").scrollIntoView({behavior:"instant",block:"center"})');
+    await wait('document.querySelector("#home-cut-form")');
+    await evaluate('document.querySelector("#home-cut-form").requestSubmit()');
+    await wait('document.querySelector("#home-cut-result svg")');
+    await evaluate('document.querySelector("#home-cut-form").scrollIntoView({behavior:"instant",block:"center"})');
     assert.ok((await overflow()).scroll <= width);
     if (width < 600) {
-      assert.equal(await evaluate('getComputedStyle(document.querySelector("[data-pilot-paths]")).gridTemplateColumns.split(" ").length'), 1);
+      assert.equal(await evaluate('getComputedStyle(document.querySelector(".home-cut-workspace")).gridTemplateColumns.split(" ").length'), 1);
       await click('.mobile-nav-toggle');
       assert.equal(await evaluate('document.querySelector(".mobile-nav-toggle").getAttribute("aria-expanded")'), 'true');
       await send('Input.dispatchKeyEvent', { type: 'keyDown', key: 'Escape', code: 'Escape' });
@@ -49,7 +47,7 @@ try {
       assert.equal(await evaluate('document.querySelector(".nav-menu-toggle").getAttribute("aria-expanded")'), 'true');
       await send('Input.dispatchKeyEvent', { type: 'keyDown', key: 'Escape', code: 'Escape' });
     }
-    if (width === 390) { await evaluate('document.querySelector("[data-pilot-paths]").scrollIntoView({behavior:"instant"})'); const shot = await send('Page.captureScreenshot', { format: 'png' }); writeFileSync(`${output}/home-projects-390.png`, Buffer.from(shot.data, 'base64')); }
+    if (width === 390) { await evaluate('document.querySelector(".home-cut-workspace").scrollIntoView({behavior:"instant"})'); const shot = await send('Page.captureScreenshot', { format: 'png' }); writeFileSync(`${output}/home-projects-390.png`, Buffer.from(shot.data, 'base64')); }
     for (const route of ['/examples/bookshelf-cut-list/', '/examples/base-cabinet-cut-list/', '/templates/bookshelf-cut-list/', '/templates/base-cabinet-cut-list/', '/templates/garage-shelving-cut-list/']) {
       await navigate(route + '#use-cut-list');
       await wait('document.querySelector("[data-send-cut-list]")');
@@ -87,19 +85,19 @@ try {
   await evaluate('const select=document.querySelector(".language-picker select");select.value="zh-CN";select.dispatchEvent(new Event("change",{bubbles:true}))');
   await wait('window.WCTAppInitialized === true');
   assert.equal(await evaluate('document.querySelector("[data-part] [name=length]").value'), length);
-  assert.equal(await evaluate('performance.getEntriesByType("resource").filter(r=>new URL(r.name).pathname==="/assets/app.js").length'), 1);
+  assert.equal(await evaluate('performance.getEntriesByType("resource").filter(r=>new URL(r.name).pathname.startsWith("/assets/fast/lang-zh-CN.")).length'), 1);
   await evaluate('const select=document.querySelector(".language-picker select");select.value="en";select.dispatchEvent(new Event("change",{bubbles:true}))');
-  // The home page keeps its demo interactive without the full calculator bundle.
+  // The home page keeps its planner interactive without the full calculator bundle.
   // Loading translations later must not bind its controls a second time.
   await navigate('/');
   assert.ok(await evaluate('performance.getEntriesByType("resource").some(r=>new URL(r.name).pathname==="/assets/home.js")'));
   assert.ok(await evaluate('!performance.getEntriesByType("resource").some(r=>new URL(r.name).pathname==="/assets/app.js")'));
   await evaluate('const select=document.querySelector(".language-picker select");select.value="zh-CN";select.dispatchEvent(new Event("change",{bubbles:true}))');
   await wait('window.WCTAppInitialized === true');
-  await click('[data-add-part="shelf"]');
-  assert.equal(await evaluate('document.querySelectorAll(".planner-part.extra").length'), 1);
-  assert.equal(await evaluate('performance.getEntriesByType("resource").filter(r=>new URL(r.name).pathname==="/assets/app.js").length'), 1);
+  await click('[data-add-part]');
+  assert.equal(await evaluate('document.querySelectorAll("#home-cut-rows .home-cut-row").length'), 7);
+  assert.equal(await evaluate('performance.getEntriesByType("resource").filter(r=>new URL(r.name).pathname.startsWith("/assets/fast/lang-zh-CN.")).length'), 1);
   await evaluate('const select=document.querySelector(".language-picker select");select.value="en";select.dispatchEvent(new Event("change",{bubbles:true}))');
   assert.deepEqual(errors, []);
-  writeFileSync(`${output}/qa.json`, JSON.stringify({ surfaces: results, errors, checks: ['demo labels', '3 visible pilot starts', 'mobile menu and Escape', 'source action anchors', 'actual keyboard submission', 'focused validation summary', 'visible primary export', 'contextual next step', 'CSV/JSON', 'lazy language preserves draft', 'home runtime stays interactive without duplicate bindings'] }, null, 2));
+  writeFileSync(`${output}/qa.json`, JSON.stringify({ surfaces: results, errors, checks: ['home planner submission and responsive layout', 'mobile menu and Escape', 'source action anchors', 'actual keyboard submission', 'focused validation summary', 'visible primary export', 'contextual next step', 'CSV/JSON', 'lazy language preserves draft', 'home runtime stays interactive without duplicate bindings'] }, null, 2));
 } finally { ws.close(); }
