@@ -21,6 +21,17 @@ import { benchDiagram, shelfDiagram, mirrorDiagram, standDiagram } from "./furni
 import { objectVolumes } from "./furniture-anatomy-object-volumes.mjs";
 
 const read = (path) => readFile(new URL(".." + path, import.meta.url), "utf8");
+function checkPhotoPriority(html, route) {
+  const hint = html.split("<style")[0].match(/<link rel="preload" as="image"[^>]+>/)?.[0];
+  const [hero, ...cards] = html.match(/<img [^>]+>/g);
+  assert.ok(hint?.includes('fetchpriority="high"') && hero.includes('fetchpriority="high"'), route);
+  for (const attr of ["srcset", "sizes"]) {
+    const value = hero.match(new RegExp(' ' + attr + '="([^"]+)"'))?.[1];
+    assert.ok(value && hint.includes(`image${attr}="${value}"`), route);
+  }
+  assert.ok(cards.length && cards.every(img => img.includes('loading="lazy" fetchpriority="low"')), route);
+}
+
 const root = "/furniture-anatomy/";
 const volumes = [
   { base: root, collection: chairs, types: families, render: diagram, count: 12 },
@@ -45,6 +56,7 @@ assert.equal(new Set(all.map(({ slug }) => slug)).size, all.length);
 
 for (const { base, collection, types, render, count, mode, alternates = 0, movingPart, series } of volumes) {
   const index = await read(base + "index.html");
+  checkPhotoPriority(index, base);
   assert.equal(collection.length, count);
   assert.ok(index.includes('href="/furniture-anatomy/"'));
   assert.ok(index.includes('href="/furniture-anatomy/boxes/"'));
@@ -58,6 +70,7 @@ for (const { base, collection, types, render, count, mode, alternates = 0, movin
     assert.ok(index.includes(`href="${route}"`), "Missing card for " + specimen.slug);
     assert.ok(index.includes(`<template id="fa-model-${specimen.slug}">`), "Missing comparison template for " + specimen.slug);
     const article = await read(route + "index.html");
+    checkPhotoPriority(article, route);
     assert.ok(article.includes(`href="${base}?left=${specimen.slug}#compare"`), "Missing compare link for " + specimen.slug);
     assert.ok(article.includes(`https://www.metmuseum.org/art/collection/search/${specimen.object}`), "Missing collection record for " + specimen.slug);
     assert.ok(article.includes(objects[specimen.object].accession), "Missing accession ID for " + specimen.slug);

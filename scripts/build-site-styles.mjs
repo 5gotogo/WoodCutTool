@@ -39,7 +39,12 @@ function compile(stylesheet) {
       runtimePaths.add(match[1]);
     }
   }
-  const sources = [...html, ...[...runtimePaths].map((file) => readFileSync(join(root, file), "utf8"))];
+  // Atlas prose and diagram labels contain words such as "lead" that
+  // are also unrelated utility classes. Only scan markup for these pages.
+  const markup = html.map((source, i) => pages[i].startsWith("furniture-anatomy/")
+    ? source.replace(/>[^<]+</g, "><")
+    : source);
+  const sources = [...markup, ...[...runtimePaths].map((file) => readFileSync(join(root, file), "utf8"))];
   const usedTokens = new Set(sources.join("\n").match(/[a-zA-Z_][\w-]*/g));
   const sourceCss = readFileSync(join(root, "assets/styles.css"));
   const classes = new Set();

@@ -162,6 +162,9 @@ const homeRuntime = readFileSync(join(root, "assets/home.js"), "utf8");
 if (homePage.includes('src="/assets/app.js"') || !homePage.includes('src="/assets/home.js"') || !homePage.includes('src="/assets/content-page.js"')) {
   failures.push("Home page must use the lightweight planner and on-demand language runtimes");
 }
+const desktopHero = "/assets/images/apps/cutlist/cutlist-layout-stats-598.avif";
+assert(homePage.split("<style")[0].includes(`<link rel="preload" as="image" type="image/avif" media="(width > 680px)" href="${desktopHero}" fetchpriority="high">`));
+assert(homePage.includes(`<source type="image/avif" srcset="${desktopHero}">`));
 const mobileHero = "/assets/images/apps/cutlist/cutlist-layout-stats-414.avif";
 const mobileMedia = 'media="(max-width: 680px)"';
 const mobileHint = `<link rel="preload" as="image" type="image/avif" ${mobileMedia} href="${mobileHero}" fetchpriority="high">`;

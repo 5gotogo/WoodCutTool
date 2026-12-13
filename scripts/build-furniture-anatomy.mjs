@@ -125,12 +125,21 @@ const volumes = [
 
 const routeFor = (volume, specimen) => volume.route + specimen.slug + "/";
 
-function photo(specimen, { hero = false, decorative = false } = {}) {
-  const src = photoFor(specimen);
-  return `<img src="${src}" srcset="${photoFor(specimen, 384)} 384w, ${src} 768w" sizes="${hero ? "(max-width: 740px) 92vw, 46vw" : "(max-width: 540px) 92vw, 360px"}" width="768" height="768" alt="${decorative ? "" : esc(specimen.title + " in The Metropolitan Museum of Art collection")}" ${hero ? 'fetchpriority="high"' : 'loading="lazy"'} decoding="async">`;
+const heroSizes = "(max-width: 740px) 92vw, (max-width: 1440px) 46vw, 610px";
+const photoCandidates = (specimen) => `${photoFor(specimen, 384)} 384w, ${photoFor(specimen)} 768w`;
+
+function photo(specimen, { hero = false, decorative = false, cover } = {}) {
+  const sizes = hero ? heroSizes : "auto, (max-width: 740px) 45vw, (max-width: 1440px) 30vw, 420px";
+  const priority = hero ? 'fetchpriority="high"' : 'loading="lazy" fetchpriority="low"';
+  const img = `<img src="${photoFor(specimen)}" srcset="${photoCandidates(specimen)}" sizes="${sizes}" width="768" height="768" alt="${decorative ? "" : esc(specimen.title + " in The Metropolitan Museum of Art collection")}" ${priority} decoding="async">`;
+  // Two-column phone cards are under 200 CSS pixels wide. Reuse the full
+  // hero candidate for its own card to avoid downloading the image twice.
+  if (hero || specimen === cover) return img;
+  return `<picture><source media="(max-width: 440px)" srcset="${photoFor(specimen, 384)}">${img}</picture>`;
 }
 
 async function page({ volume, path, title, description, specimen, body, schema }) {
+  const cover = specimen || volume.specimens[0];
   const url = SITE + path;
   const pageTitle = title + " | WoodCutTool";
   const series = volume.series || "furniture";
@@ -144,15 +153,16 @@ async function page({ volume, path, title, description, specimen, body, schema }
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="preload" as="image" type="image/webp" imagesrcset="${photoCandidates(cover)}" imagesizes="${heroSizes}" fetchpriority="high">
   <title>${esc(pageTitle)}</title>
   <meta name="description" content="${esc(description)}">
   <link rel="canonical" href="${url}">
-  ${ogTags({ title: pageTitle, description, canonical: url, type: specimen ? "article" : "website", image: SITE + photoFor(specimen || volume.specimens[0]), imageWidth: 768, imageHeight: 768 })}
+  ${ogTags({ title: pageTitle, description, canonical: url, type: specimen ? "article" : "website", image: SITE + photoFor(cover), imageWidth: 768, imageHeight: 768 })}
   <link rel="icon" href="/favicon.ico">
   <meta name="theme-color" content="${volume.color}">
-  <link rel="stylesheet" href="/assets/content.css">
+  <link rel="stylesheet" href="/assets/workflow-shell.css">
   <link rel="stylesheet" href="/assets/furniture-anatomy.css">
-  <script defer src="/assets/furniture-anatomy.js"></script>${volume.footprint ? '\n  <script type="module" src="/assets/furniture-anatomy-screens.js"></script>' : ""}
+  <script defer fetchpriority="low" src="/assets/furniture-anatomy.js"></script>${volume.footprint ? '\n  <script type="module" fetchpriority="low" src="/assets/furniture-anatomy-screens.js"></script>' : ""}
   <script type="application/ld+json">${JSON.stringify({ "@context": "https://schema.org", url, ...schema }).replaceAll("<", "\\u003c")}</script>
   ${breadcrumbJsonLd(crumbs)}
 </head>
@@ -213,12 +223,12 @@ function diagramPanel(volume, specimen, withLink = true) {
   </article>`;
 }
 
-function card(volume, specimen) {
+function card(volume, specimen, cover) {
   const item = objectFor(specimen);
   const family = volume.families[specimen.family];
   return `<article class="fa-card" data-fa-card="${specimen.family}" data-fa-keywords="${esc([specimen.title, item.culture, item.medium, specimen.summary, family].join(" "))}">
     <a href="${routeFor(volume, specimen)}">
-      ${photo(specimen, { decorative: true })}
+      ${photo(specimen, { decorative: true, cover })}
       <div class="fa-card-copy"><span>${esc(item.date)} · ${esc(family)}</span><h3>${esc(specimen.title)}</h3><p>${esc(specimen.summary)}</p></div>
     </a>
   </article>`;
@@ -255,7 +265,7 @@ function hub(volume, pair) {
         </div>
       </div>
       <p class="fa-results" data-fa-results role="status" hidden></p>
-      <div class="fa-cards">${volume.specimens.map((specimen) => card(volume, specimen)).join("")}</div>
+      <div class="fa-cards">${volume.specimens.map((specimen) => card(volume, specimen, hero)).join("")}</div>
     </section>
     <section class="fa-workbench" id="compare" data-fa-workbench aria-labelledby="compare-title">
       <div class="fa-wrap fa-section">
