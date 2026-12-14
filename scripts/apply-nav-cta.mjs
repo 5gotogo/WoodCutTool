@@ -16,7 +16,7 @@ import { buildSiteNavigation } from "./build-site-navigation.mjs";
 import { applyBootstrapHints, deferStructuredData } from "./loading-hints.mjs";
 
 const root = resolve(dirname(fileURLToPath(import.meta.url)), "..");
-const ignoredDirs = new Set([".git", ".github", ".agents", ".codex", "node_modules", "assets"]);
+const ignoredDirs = new Set([".git", ".github", ".agents", ".codex", "node_modules", "dist", "assets"]);
 const megaMenuFallbackStyle = "  <style>.mega-menu{display:none}</style>";
 const HEADER_START = "<!-- shared-header:start -->";
 const HEADER_END = "<!-- shared-header:end -->";

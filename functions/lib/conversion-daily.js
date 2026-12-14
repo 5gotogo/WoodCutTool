@@ -1,3 +1,4 @@
+import { topicLinks } from './topic-links.js';
 import { conversionRoutes } from './conversion-routes.js';
 
 export const scenarios = ['none', 'bookshelf', 'garage-shelves', 'base-cabinet', 'plywood-strip-reservation'];
@@ -7,7 +8,16 @@ export function aggregateRecord(input, now = new Date()) {
   const candidate = input.details?.scenario;
   if (candidate !== undefined && !scenarios.includes(candidate)) throw new Error('invalid-scenario');
   const source = input.details?.placement || input.details?.source || '';
-  const placement = /result/.test(source) ? 'result' : ['hero', 'content', 'navigation', 'footer'].includes(source) ? source : 'other';
+  let placement = /result/.test(source) ? 'result' : ['hero', 'content', 'navigation', 'footer'].includes(source) ? source : 'other';
+  // Reuse the existing primary key. Only persist bounded, published actions.
+  if (['topic_action_click', 'pillar_guide_click'].includes(input.event)) {
+    const d = input.details;
+    const key = [input.path, input.event, d.placement, d.destination_type, d.destination_route];
+    if (d.source_route !== input.path || input.path !== `/learn/topics/${d.cluster}/` ||
+        key.some(field => typeof field !== 'string' || field.includes('|')) ||
+        !topicLinks.has(key.join('|'))) throw new Error('invalid-topic-link');
+    placement = key.slice(2).join('|');
+  }
   return {
     date: now.toISOString().slice(0, 10),
     route: input.path,
@@ -34,6 +44,12 @@ export function reportRange(url) {
   return [from, to];
 }
 
+export function reportRow(row) {
+  if (!row.placement.includes('|')) return row;
+  const [placement, destination_type, destination_route] = row.placement.split('|');
+  return { ...row, placement, cluster: row.route.split('/')[3], destination_type, destination_route };
+}
+
 export function summarizeDaily(rows) {
   const groups = new Map();
   for (const row of rows) {
@@ -41,6 +57,10 @@ export function summarizeDaily(rows) {
     const key = JSON.stringify([row.date, row.scenario, row.scenario === 'none' ? row.route : 'all-scenario-routes', row.device]);
     if (!groups.has(key)) groups.set(key, { date: row.date, scenario: row.scenario, route: row.scenario === 'none' ? row.route : 'all-scenario-routes', device: row.device, events: {}, resultCtaImpressions: 0, resultAppClicks: 0 });
     const item = groups.get(key);
+    if (row.destination_route) {
+      item.actions ??= [];
+      item.actions.push({ event: row.event, placement: row.placement, destination: row.destination_route, count: row.count });
+    }
     item.events[row.event] = (item.events[row.event] || 0) + row.count;
     if (row.placement === 'result' && row.event === 'cta_impression') item.resultCtaImpressions += row.count;
     if (row.placement === 'result' && row.event === 'app_store_click') item.resultAppClicks += row.count;
@@ -50,6 +70,6 @@ export function summarizeDaily(rows) {
 }
 
 export function dailyCsv(rows) {
-  const keys = ['date', 'route', 'scenario', 'event', 'device', 'placement', 'count'];
-  return [keys.join(','), ...rows.map(row => keys.map(key => `"${String(row[key]).replaceAll('"', '""')}"`).join(','))].join('\n') + '\n';
+  const keys = ['date', 'route', 'scenario', 'event', 'device', 'placement', 'count', 'cluster', 'destination_type', 'destination_route'];
+  return [keys.join(','), ...rows.map(row => keys.map(key => `"${String(row[key] ?? "").replaceAll('"', '""')}"`).join(','))].join('\n') + '\n';
 }

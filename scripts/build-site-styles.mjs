@@ -5,7 +5,7 @@ import { transform } from "lightningcss";
 import { performanceProfile } from "./site-performance-profile.mjs";
 
 const root = resolve(import.meta.dirname, "..");
-const ignoredDirs = new Set([".git", ".github", ".agents", ".codex", "node_modules", "assets"]);
+const ignoredDirs = new Set([".git", ".github", ".agents", ".codex", "node_modules", "dist", "assets"]);
 
 function collectHtmlFiles(directory = root, prefix = "") {
   const files = [];

@@ -3,7 +3,7 @@ import { dirname, join, resolve } from "node:path";
 import { fileURLToPath } from "node:url";
 
 const root = resolve(dirname(fileURLToPath(import.meta.url)), "..");
-const ignoredDirs = new Set([".git", ".github", ".agents", ".codex", "node_modules", "assets"]);
+const ignoredDirs = new Set([".git", ".github", ".agents", ".codex", "node_modules", "dist", "assets"]);
 const siteHost = "woodcuttool.com";
 const blogTitleMaxLength = 60;
 const danglingBlogTitleWords = new Set([
@@ -93,6 +93,9 @@ function* duplicateJsonKeys(json) {
 }
 
 function auditJsonLd(html, file, issues) {
+  const seen = new Set();
+  const canonical = (_, value) => value && typeof value === "object" && !Array.isArray(value)
+    ? Object.fromEntries(Object.entries(value).sort(([a], [b]) => a.localeCompare(b))) : value;
   let count = 0;
   for (const script of html.matchAll(/<script\b([^>]*)>([\s\S]*?)<\/script\s*>/gi)) {
     if (getAttribute(script[1], "type").toLowerCase() !== "application/ld+json") continue;
@@ -100,7 +103,13 @@ function auditJsonLd(html, file, issues) {
     const json = script[2];
     const location = `${file} (JSON-LD block ${count})`;
     try {
-      JSON.parse(json);
+      const parsed = JSON.parse(json);
+      const nodes = Array.isArray(parsed) ? parsed : parsed?.["@graph"] || [parsed];
+      for (const node of nodes) {
+        const key = JSON.stringify(node, canonical);
+        if (seen.has(key)) issues.push(["duplicate jsonld object", location, node?.["@type"]]);
+        seen.add(key);
+      }
     } catch (error) {
       issues.push(["invalid jsonld", location, error.message]);
       continue;

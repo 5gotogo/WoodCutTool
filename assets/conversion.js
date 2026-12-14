@@ -45,7 +45,7 @@
       } else if (typeof value === "boolean") {
         allowed[key] = value;
       } else if (typeof value === "string") {
-        allowed[key] = value.slice(0, 80);
+        allowed[key] = value.slice(0, key.endsWith("_route") ? 180 : 80);
       }
     }
     return allowed;
@@ -65,9 +65,7 @@
     });
 
     try {
-      if (navigator.sendBeacon) {
-        navigator.sendBeacon(EVENT_ENDPOINT, new Blob([payload], { type: "application/json" }));
-      } else {
+      if (!navigator.sendBeacon?.(EVENT_ENDPOINT, new Blob([payload], { type: "application/json" }))) {
         fetch(EVENT_ENDPOINT, {
           method: "POST",
           headers: { "Content-Type": "application/json" },

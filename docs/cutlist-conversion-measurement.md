@@ -41,6 +41,8 @@ missing, or privacy-unsafe dimensions are rejected by the endpoint instead of
 being logged. Project dimensions, raw measurements, notes, full queries,
 referrers, document contents, and local-storage values are prohibited.
 
+The generated registry in `functions/lib/topic-links.js` pins each Learn action to its actual published destination. Run `npm run sitemap` after hub edits. The existing daily primary key stores placement, destination type and destination route together for registered hub actions. JSON and CSV expose separate fields and preserve historical unsplit counts. Never apportion older totals across new actions. Run `npm run test:topic-conversions` to check all 60 links.
+
 A monthly cluster report can group counts by cluster, source route, placement,
 destination type, and destination route. It can report navigation and action
 rates, but it must not claim that a project result was correct, that a download

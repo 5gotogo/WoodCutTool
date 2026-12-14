@@ -146,7 +146,7 @@ function pageRole(page, cluster) {
 
 function htmlFiles(dir = root, result = []) {
   for (const entry of readdirSync(dir, { withFileTypes: true })) {
-    if (entry.name.startsWith(".") || ["node_modules", "assets"].includes(entry.name)) continue;
+    if (entry.name.startsWith(".") || ["node_modules", "dist", "assets"].includes(entry.name)) continue;
     const absolute = join(dir, entry.name);
     if (entry.isDirectory()) htmlFiles(absolute, result);
     else if (entry.name === "index.html") result.push(absolute);

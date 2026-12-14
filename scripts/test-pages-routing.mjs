@@ -24,7 +24,7 @@ for (const file of readdirSync(new URL("../functions", import.meta.url), { recur
 const root = new URL("../", import.meta.url);
 let staticPages = 0;
 for (const file of readdirSync(root, { recursive: true })) {
-  if (!file.endsWith(".html") || /^(?:node_modules|\.git|\.codex|\.agents)\//.test(file)) continue;
+  if (!file.endsWith(".html") || /^(?:dist|node_modules|\.git|\.codex|\.agents)\//.test(file)) continue;
   const path = file === "index.html" ? "/" : "/" + file.replace(/index\.html$/, "");
   assert.equal(invokes(path), path === "/", path);
   if (path !== "/") staticPages++;

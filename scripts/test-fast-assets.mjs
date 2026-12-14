@@ -13,7 +13,7 @@ let pages = 0, galleries = 0;
 function scan(dir) {
   for (const entry of readdirSync(dir, {withFileTypes:true})) {
     const path = dir + entry.name;
-    if (entry.name.startsWith(".") || entry.name === "node_modules") continue;
+    if (entry.name.startsWith(".") || ["node_modules", "dist"].includes(entry.name)) continue;
     if (entry.isDirectory()) scan(path + "/");
     if (entry.name !== "index.html") continue;
     const html = readFileSync(path, "utf8");

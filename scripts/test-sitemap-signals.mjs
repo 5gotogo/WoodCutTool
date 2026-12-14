@@ -58,3 +58,10 @@ const hinted = compact.replace('<title>', '\n  <link rel="preload" data-site-boo
 assert.equal(sitemapContentSignature(compact), sitemapContentSignature(hinted), "bootstrap hint whitespace must not refresh compact pages");
 
 console.log("Sitemap signal tests passed.");
+
+const responsive = baseline.replace('<img ', '<img sizes="(max-width: 740px) 92vw, 610px" srcset="photo.webp 610w" ')
+  .replace('</head>', '<link rel="preload" as="image" media="(width > 680px)" href="/photo.webp"></head>');
+assert.equal(sitemapContentSignature(responsive), sitemapContentSignature(baseline));
+assert.notEqual(sitemapContentSignature(responsive.replace('Cut layout', 'New caption')), sitemapContentSignature(baseline));
+assert.equal(sitemapContentSignature('<div class="app-detail-mockup tone-2">A</div>'),
+  sitemapContentSignature('<div class="app-detail-mockup tone-5">A</div>'));

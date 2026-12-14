@@ -11,7 +11,7 @@ import { projectPlaybooks } from "./project-playbook-data.mjs";
 
 const root = resolve(dirname(fileURLToPath(import.meta.url)), "..");
 const siteUrl = "https://woodcuttool.com";
-const ignoredDirs = new Set([".git", ".github", ".agents", ".codex", "node_modules", "assets"]);
+const ignoredDirs = new Set([".git", ".github", ".agents", ".codex", "node_modules", "dist", "assets"]);
 const issues = [];
 
 function collectHtmlFiles(dir = root, prefix = "") {

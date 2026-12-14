@@ -128,7 +128,7 @@ const pages = {
   "cutlist/index.html": {
     title: "Plywood Cutting Calculator & CutList Optimizer (Free)",
     desc: "Free plywood cutting calculator and CutList optimizer. Enter sheet size, parts, quantities, and kerf to plan cuts, sheets required, and waste in seconds.",
-    bc: [["Home", "/"], ["Tools", "/tools/"], ["CutList Optimizer", "/cutlist/"]]
+    // The WebPage graph owns the linked breadcrumb on this page.
   },
   "compare/best-plywood-tools/index.html": {
     title: "Best Plywood Cutting Calculator Tools (2026 Compared)",
@@ -319,6 +319,25 @@ for (const [file, cfg] of Object.entries(pages)) {
       `$1\n  ${ogBlock}`
     );
   }
+
+  // Older performance builds moved scripts out of their ownership markers.
+  // Reattach only a single standalone object of the expected type.
+  function restoreMarker(name, type) {
+    const empty = `<!-- ${name}:start -->`;
+    const end = `<!-- ${name}:end -->`;
+    if (!html.includes(empty) || html.split(empty)[1].split(end)[0].trim()) return;
+    const detached = [...html.matchAll(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/g)]
+      .filter(match => JSON.parse(match[1])["@type"] === type);
+    if (detached.length > 1) throw new Error(`Ambiguous ${type} in ${file}`);
+    if (detached.length) {
+      const [script] = detached[0];
+      const prefix = html.slice(0, detached[0].index);
+      const before = prefix.includes("</head>") ? prefix : prefix.trimEnd();
+      html = before + html.slice(prefix.length + script.length);
+    }
+  }
+  if (bc) restoreMarker("breadcrumb", "BreadcrumbList");
+  if (type === "article") restoreMarker("article-schema", "BlogPosting");
 
   // 3. BreadcrumbList (idempotent, right after <body>)
   if (bc) {

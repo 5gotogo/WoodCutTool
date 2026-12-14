@@ -10,7 +10,7 @@ const errors = [];
 function htmlFiles(dir = root, prefix = "") {
   const files = [];
   for (const entry of readdirSync(dir, { withFileTypes: true })) {
-    if (entry.name.startsWith(".") || ["node_modules", "assets"].includes(entry.name)) continue;
+    if (entry.name.startsWith(".") || ["node_modules", "dist", "assets"].includes(entry.name)) continue;
     const absolute = join(dir, entry.name);
     const relative = prefix ? `${prefix}/${entry.name}` : entry.name;
     if (entry.isDirectory()) files.push(...htmlFiles(absolute, relative));

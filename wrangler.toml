@@ -1,6 +1,6 @@
 name = "woodcuttool"
 compatibility_date = "2026-06-19"
-pages_build_output_dir = "."
+pages_build_output_dir = "./dist"
 
 [vars]
 SITE_URL = "https://woodcuttool.com"
@@ -9,7 +9,9 @@ SITE_URL = "https://woodcuttool.com"
 # becomes complete once the production build/runtime receives the token.
 APPLE_PROVIDER_TOKEN = ""
 
-# P0 daily counters: bind a real D1 database as CONVERSION_DB before deployment.
-# Apply migrations/0001_conversion_daily.sql and configure the secret
-# CONVERSION_REPORT_TOKEN. See docs/p0-implementation-2026-09-05.md.
-# No placeholder database_id is committed; use the verified account database.
+# Preview deployments never write to production counters.
+[[env.production.d1_databases]]
+binding = "CONVERSION_DB"
+database_name = "woodcuttool-conversion"
+database_id = "63491cfb-4a4d-42b0-954e-38c6eb650778"
+migrations_dir = "migrations"

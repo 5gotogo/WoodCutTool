@@ -1,3 +1,4 @@
+import { sitemapRouteHash, SITEMAP_SIGNATURE_VERSION } from './sitemap-content-signature.mjs';
 import assert from 'node:assert/strict';
 import { existsSync, readdirSync, readFileSync, statSync } from 'node:fs';
 import { resolve, dirname } from 'node:path';
@@ -12,7 +13,7 @@ const locations = xml => [...xml.matchAll(/<loc>([^<]+)<\/loc>/g)].map(match => 
 const files = [];
 function collect(dir = '') {
   for (const entry of readdirSync(resolve(root, dir), { withFileTypes: true })) {
-    if (entry.name.startsWith('.') || ['node_modules', 'assets'].includes(entry.name)) continue;
+    if (entry.name.startsWith('.') || ['node_modules', 'dist', 'assets'].includes(entry.name)) continue;
     const file = dir ? `${dir}/${entry.name}` : entry.name;
     if (entry.isDirectory()) collect(file);
     else if (entry.name === 'index.html') files.push(file);
@@ -60,6 +61,8 @@ for (const file of childNames) {
     const route = new URL(loc).pathname;
     const lastmod = row.match(/<lastmod>([^<]+)<\/lastmod>/)?.[1];
     assert.equal(lastmod, state[route]?.lastmod, `Lastmod state mismatch: ${route}`);
+    assert.equal(state[route].hashVersion, SITEMAP_SIGNATURE_VERSION, route);
+    assert.equal(state[route].hash, sitemapRouteHash(pages.get(route)), `Stale sitemap content hash: ${route}`);
     const images = [...row.matchAll(/<image:loc>([^<]+)<\/image:loc>/g)].map(match => decode(match[1]));
     assert(images.length <= 1000, `Too many images: ${loc}`);
     assert.equal(new Set(images).size, images.length, `Duplicate image: ${loc}`);

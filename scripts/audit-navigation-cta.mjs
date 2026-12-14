@@ -29,7 +29,7 @@ for (const [file, expected] of [
 
 function collect(dir = root, prefix = "") {
   return readdirSync(dir, { withFileTypes: true }).flatMap(entry => {
-    if (entry.name.startsWith(".") || entry.name === "node_modules") return [];
+    if (entry.name.startsWith(".") || ["node_modules", "dist"].includes(entry.name)) return [];
     const relative = prefix + entry.name;
     if (entry.isDirectory()) return collect(join(dir, entry.name), relative + "/");
     return entry.isFile() && entry.name.endsWith(".html") ? [relative] : [];

@@ -8,7 +8,7 @@ import { SITEMAP_SIGNATURE_VERSION, sitemapContentSignature } from "./sitemap-co
 
 const root = resolve(dirname(fileURLToPath(import.meta.url)), "..");
 const siteUrl = (process.env.SITE_URL || "https://woodcuttool.com").replace(/\/$/, "");
-const ignoredDirs = new Set([".git", ".github", ".agents", ".codex", "node_modules", "assets"]);
+const ignoredDirs = new Set([".git", ".github", ".agents", ".codex", "node_modules", "dist", "assets"]);
 const lastmodStatePath = join(root, "data", "sitemap-lastmod.json");
 
 function collectHtmlFiles(dir = root, prefix = "") {

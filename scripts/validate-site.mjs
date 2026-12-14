@@ -6,7 +6,7 @@ import { performanceProfile } from "./site-performance-profile.mjs";
 const root = resolve(dirname(fileURLToPath(import.meta.url)), "..");
 const siteUrl = (process.env.SITE_URL || "https://woodcuttool.com").replace(/\/$/, "");
 const siteHost = new URL(siteUrl).hostname;
-const ignoredDirs = new Set([".git", ".github", ".agents", ".codex", "node_modules", "assets"]);
+const ignoredDirs = new Set([".git", ".github", ".agents", ".codex", "node_modules", "dist", "assets"]);
 const errors = [];
 const redirectSourcePaths = new Set(
   readFileSync(join(root, "_redirects"), "utf8")
