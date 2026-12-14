@@ -1,0 +1,142 @@
+/* ============================================================
+   Blog inline SVG data charts (deep-chart-section).
+   Vector, responsive, no external assets.
+   ============================================================ */
+.deep-chart-section {
+  margin: 32px 0;
+}
+.deep-chart-figure {
+  margin: 16px 0 0;
+  padding: 18px;
+  background: #fff;
+  border: 1px solid var(--line);
+  border-radius: 14px;
+}
+.deep-chart-figure svg {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+.deep-chart-figure figcaption {
+  margin-top: 10px;
+  font-size: 0.9rem;
+  color: var(--muted);
+}
+.chart-grid {
+  stroke: var(--line);
+  stroke-width: 1;
+  stroke-dasharray: 3 4;
+}
+.chart-axis-line {
+  stroke: #b9c2b7;
+  stroke-width: 1.4;
+}
+.chart-axis {
+  fill: #8a948a;
+  font-size: 12px;
+  font-family: inherit;
+}
+/* Multi-color chart palette: coordinated, natural tones (not all green). */
+.chart-bar { fill: #2f6f4e; }
+.chart-bar-c0 { fill: #2f6f4e; } /* forest green */
+.chart-bar-c1 { fill: #c9852f; } /* amber */
+.chart-bar-c2 { fill: #3a7ca5; } /* slate blue */
+.chart-bar-c3 { fill: #b5562f; } /* terracotta */
+.chart-bar-c4 { fill: #7a8b3a; } /* olive */
+.chart-bar-c5 { fill: #5d5099; } /* muted violet */
+.chart-value {
+  fill: var(--ink);
+  font-size: 13px;
+  font-weight: 700;
+  font-family: inherit;
+}
+.chart-label {
+  fill: #5b665c;
+  font-size: 12.5px;
+  font-family: inherit;
+}
+
+/* Multi-chart grid: two charts side by side on wide screens. */
+.deep-chart-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 16px;
+  margin-top: 14px;
+}
+.deep-chart-figure .chart-title {
+  margin: 0 0 6px;
+  font-size: 0.98rem;
+  font-weight: 750;
+  color: var(--ink);
+}
+
+/* Footer legal disclaimer block. */
+.footer-disclaimer {
+  padding: 18px 0 4px;
+  border-top: 1px solid rgba(93, 106, 97, 0.18);
+}
+.footer-disclaimer p {
+  margin: 0 0 8px;
+  max-width: 100%;
+  color: var(--muted);
+  font-size: 12.5px;
+  line-height: 1.55;
+}
+.footer-disclaimer p:last-child {
+  margin-bottom: 0;
+}
+.footer-disclaimer strong {
+  color: var(--ink);
+}
+
+/* Shared SVG and copyable-output treatment for generated calculators. */
+.calculator-svg {
+  display: block;
+  width: 100%;
+  min-height: 220px;
+  margin: 18px 0;
+  color: var(--ink);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  background: linear-gradient(180deg, #fff, #f6f4ec);
+}
+.calculator-svg rect {
+  fill: rgba(47, 111, 78, 0.1);
+  stroke: var(--accent);
+  stroke-width: 3;
+}
+.calculator-svg line {
+  stroke: var(--accent-2);
+  stroke-width: 2;
+  stroke-dasharray: 6 4;
+}
+.calculator-svg text {
+  fill: currentColor;
+  font-size: 13px;
+  font-family: inherit;
+  font-weight: 750;
+}
+.cut-list-output {
+  margin-top: 18px;
+  overflow: hidden;
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  background: var(--surface);
+}
+.cut-list-output-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 12px 14px;
+  border-bottom: 1px solid var(--line);
+}
+.cut-list-output pre {
+  margin: 0;
+  padding: 14px;
+  overflow-x: auto;
+  white-space: pre-wrap;
+  color: var(--ink);
+  background: #fbfaf6;
+  font: 700 13px/1.65 ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+}

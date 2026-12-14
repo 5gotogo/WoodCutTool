@@ -1,0 +1,40 @@
+name: Pages rollback
+on:
+  workflow_dispatch:
+    inputs:
+      current:
+        description: Expected live deployment UUID
+        required: true
+        type: string
+      target:
+        description: Previous production deployment UUID
+        required: true
+        type: string
+      apply:
+        description: Switch production after checks
+        type: boolean
+        default: false
+permissions:
+  contents: read
+concurrency: pages-production-rollback
+jobs:
+  rollback:
+    if: github.ref == 'refs/heads/main'
+    environment: production
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version-file: .node-version
+      - name: Verify and optionally restore deployment
+        env:
+          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          CURRENT: ${{ inputs.current }}
+          TARGET: ${{ inputs.target }}
+          APPLY: ${{ inputs.apply }}
+        run: |
+          args=("$CURRENT" "$TARGET")
+          if [[ "$APPLY" == true ]]; then args+=(--apply); fi
+          npm run rollback -- "${args[@]}"

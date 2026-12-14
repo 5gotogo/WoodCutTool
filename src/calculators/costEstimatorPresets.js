@@ -1,0 +1,80 @@
+const costEstimatorPresets = {
+  cabinet: {
+    title: "Cabinet cost estimate",
+    unit: "linear ft",
+    size: 20,
+    materialRate: 275,
+    laborRate: 180,
+    fixedCost: 350,
+    wastePercent: 10,
+    contingencyPercent: 12,
+    taxPercent: 8,
+    rangePercent: 15,
+    note: "Cabinet estimates can change quickly with door style, drawer count, hardware, finish, countertops, demolition, and installation access."
+  },
+  deck: {
+    title: "Deck cost estimate",
+    unit: "sq ft",
+    size: 300,
+    materialRate: 18,
+    laborRate: 22,
+    fixedCost: 500,
+    wastePercent: 12,
+    contingencyPercent: 12,
+    taxPercent: 8,
+    rangePercent: 15,
+    note: "Deck estimates should be checked against footing count, railing, stairs, decking material, permits, demolition, and local code requirements."
+  },
+  fence: {
+    title: "Fence cost estimate",
+    unit: "linear ft",
+    size: 160,
+    materialRate: 20,
+    laborRate: 16,
+    fixedCost: 250,
+    wastePercent: 8,
+    contingencyPercent: 10,
+    taxPercent: 8,
+    rangePercent: 15,
+    note: "Fence estimates vary with height, post spacing, gates, terrain, demolition, utility marking, and whether panels or pickets are used."
+  },
+  drywall: {
+    title: "Drywall cost estimate",
+    unit: "sq ft",
+    size: 640,
+    materialRate: 0.8,
+    laborRate: 1.25,
+    fixedCost: 180,
+    wastePercent: 10,
+    contingencyPercent: 10,
+    taxPercent: 8,
+    rangePercent: 15,
+    note: "Drywall estimates should account for ceiling height, board thickness, finish level, corner bead, repairs, texture, access, and cleanup."
+  },
+  tile: {
+    title: "Tile cost estimate",
+    unit: "sq ft",
+    size: 120,
+    materialRate: 5,
+    laborRate: 8,
+    fixedCost: 250,
+    wastePercent: 12,
+    contingencyPercent: 12,
+    taxPercent: 8,
+    rangePercent: 15,
+    note: "Tile estimates depend on tile size, pattern, substrate prep, waterproofing, trim, grout, breakage, and layout complexity."
+  },
+  floor: {
+    title: "Floor cost estimate",
+    unit: "sq ft",
+    size: 500,
+    materialRate: 4.5,
+    laborRate: 3.5,
+    fixedCost: 300,
+    wastePercent: 10,
+    contingencyPercent: 10,
+    taxPercent: 8,
+    rangePercent: 15,
+    note: "Floor estimates vary with flooring type, underlayment, transitions, baseboard work, demolition, subfloor repair, and room shape."
+  }
+};

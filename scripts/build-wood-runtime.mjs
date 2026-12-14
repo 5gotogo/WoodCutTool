@@ -1,3 +1,4 @@
+import { dictionarySource, woodLanguage } from "./source-assets.mjs";
 import { writeChanged } from "./build-fast-assets.mjs";
 import { readFileSync, readdirSync } from "node:fs";
 import { join, resolve } from "node:path";
@@ -66,9 +67,8 @@ ${languageLoader.trimEnd()}
 }
 
 export function woodLanguageSource() {
-  const app = readFileSync(join(root, "assets/app.js"), "utf8");
   const dictionaries = vm.createContext({});
-  vm.runInContext(app.slice(0, app.indexOf("const originalTextNodes =")) + "\nglobalThis.data = {translations, LANGUAGE_OPTIONS};", dictionaries);
+  vm.runInContext(dictionarySource + "\nglobalThis.data = {translations, LANGUAGE_OPTIONS};", dictionaries);
   const html = readdirSync(join(root, "wood"), { recursive: true }).filter(file => file.endsWith(".html"))
     .map(file => readFileSync(join(root, "wood", file), "utf8").replace(/<(?:style|script)\b[^>]*>[\s\S]*?<\/(?:style|script)>/gi, ""));
   const source = [chrome, ...html].join("\n");
@@ -78,7 +78,7 @@ export function woodLanguageSource() {
   ]));
   // Keep the shared translation behavior and all language options. Wood pages
   // never use Blog's remote translation provider or calculator initialization.
-  const i18n = between(app, "const originalTextNodes =", "function initHeroCutPlanner()");
+  const i18n = woodLanguage;
   return `// Generated Wood-only translations from assets/app.js by scripts/build-wood-runtime.mjs.
 (function () {
   const LANGUAGE_OPTIONS = ${JSON.stringify(dictionaries.data.LANGUAGE_OPTIONS)};

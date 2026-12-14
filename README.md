@@ -24,7 +24,7 @@ npm run dev:lan
 
 Top navigation and footer markup are rendered from `assets/site-chrome.js`. HTML pages should keep only the `data-site-header` and `data-site-footer` mount points. Run `npm run apply:nav-cta` after generating pages to normalize any generated HTML back to those shared mount points.
 
-That command also compiles `assets/apps.css` from `assets/styles.css` using Lightning CSS for every `/apps/` route. It retains classes used by App HTML and shared runtimes, including interactive states and on-demand translation. Edit the original stylesheet, then run `npm run apply:nav-cta`; do not edit the compiled CSS. App directory, detail, and comparison generators use the lightweight content runtime, loading the full language bundle only when needed.
+That command also compiles `assets/apps.css` from `assets/styles.css` using Lightning CSS for every `/apps/` route. It retains classes used by App HTML and shared runtimes, including interactive states and on-demand translation. Edit the source sections in `src/styles/`, then run `npm run apply:nav-cta`; do not edit the compiled CSS. App directory, detail, and comparison generators use the lightweight content runtime, loading the full language bundle only when needed.
 
 ## Builds and delivery
 
@@ -42,7 +42,7 @@ That command also compiles `assets/apps.css` from `assets/styles.css` using Ligh
 
 The route profile in `scripts/site-performance-profile.mjs` selects styles,
 scripts, preload hints and image scheduling. Keep calculator declarations in
-`assets/app.js` and list their dependencies in `scripts/build-fast-assets.mjs`.
+`src/calculators/` and list their dependencies in `scripts/build-fast-assets.mjs`.
 The renderer emits immutable calculator and language files in `assets/fast/`.
 Keep old hashes available for cached pages. The language selector imports the
 translation engine and requested dictionary on demand. On gallery pages only
@@ -64,7 +64,7 @@ Learn photos use matching AVIF picture/preload candidates with WebP fallbacks.
 Template pictures also offer 480/960/1448px AVIF candidates. Critical navigation
 and calculator bootstraps preload before inline CSS while keeping deferred
 execution order, avoiding late script discovery on a busy main thread.
-Edit the generators and `assets/styles.css`; generated inline copies refresh on
+Edit the generators and `src/styles/`; generated inline copies refresh on
 every build. CSS tokens must not determine which page runtimes are loaded.
 
 Run `npm run test:fast-assets` to compare generated files with source.
@@ -147,7 +147,7 @@ Expect `200 1` and `200 0`, respectively, with the same final URL. Disable the e
 ## Focused plywood runtime
 
 The plywood calculator uses `assets/plywood-core.js`, generated from the existing
-calculation functions in `assets/app.js` by `scripts/build-plywood-core.mjs`.
+calculation functions in `src/calculators/` by `scripts/build-plywood-core.mjs`.
 `npm run apply:nav-cta` refreshes it automatically. Edit the source, not the
 compiled copy. See [P1 validation and performance](docs/p1-implementation-2026-09-06.md).
 
@@ -166,3 +166,31 @@ npm run check
 ```
 
 `npm run test:cabinet-studio` verifies geometry, stock containment, non-overlap, kerf separation, grain rules, deterministic layouts, parsing, and exports. Layouts are candidates, not globally optimal or shop-release guarantees. Cabinet geometry assumes butt joints, an optional overlay back, 2 mm shelf side clearance, and a 12 mm front setback. Back-panel grain follows its longer axis. Verify actual loads, fixings, edging, joinery, and cut sequence before building.
+
+## Source modules and release checks
+
+Edit shared browser behavior in `src/runtime/`, calculator declarations in
+`src/calculators/`, and ordered stylesheet sections in `src/styles/`. Register
+new sections in `scripts/source-assets.mjs`. Run `npm run generate:sources` to
+refresh the tracked compatibility files `assets/app.js` and `assets/styles.css`.
+Blog articles, SEO, feed, translations and Learn pages live in `scripts/content/`.
+Run `npm run build` after source changes and review generated files before commit.
+
+On pull requests and main pushes, Site checks runs the Pages pipeline, uploads
+the reviewed static preview for seven days, then independently regenerates and
+tests the site. Pages continues to publish checked-in pages. Run `npm run preview`
+to verify and serve dist on 127.0.0.1 port 4175 with temporary in-memory conversion
+data. The local server emulates API and redirect handlers. Verify edge middleware
+and real bindings separately on a Cloudflare branch deployment.
+
+## Restore a Pages deployment
+
+Configure CLOUDFLARE_ACCOUNT_ID and CLOUDFLARE_API_TOKEN (Pages Edit for the
+site account) as GitHub production environment secrets or local environment
+variables. In Pages rollback on main, enter the current and previous production
+deployment UUIDs. Leave apply unchecked for a dry run. The equivalent local command
+is `npm run rollback -- CURRENT_UUID TARGET_UUID`. To switch, check apply or append
+`--apply`. The target pages.dev URL must allow direct checks of the homepage,
+sitemap and private file exclusions. If verification fails after a request, inspect
+the active deployment before retrying. Check the live domain and conversion
+report after switching. This procedure does not restore D1 data or secrets.

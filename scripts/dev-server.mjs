@@ -12,10 +12,12 @@ import { onRequest as redirectCutList } from "../functions/go/cutlist.js";
 import { onRequest as conversionReport } from "../functions/api/conversion-report.js";
 import { openConversionDb } from "./local-conversion-db.mjs";
 import { tmpdir } from "node:os";
-const conversionDb = openConversionDb(process.env.CONVERSION_DB_PATH || join(tmpdir(), "woodcuttool-conversion-dev.sqlite"));
-const conversionEnv = { CONVERSION_DB: conversionDb, CONVERSION_REPORT_TOKEN: process.env.CONVERSION_REPORT_TOKEN || "" };
+const smoke = process.argv.includes("--smoke");
+const preview = smoke || process.argv.includes("--dist");
+const conversionDb = openConversionDb(preview ? ":memory:" : process.env.CONVERSION_DB_PATH || join(tmpdir(), "woodcuttool-conversion-dev.sqlite"));
+const conversionEnv = { CONVERSION_DB: conversionDb, CONVERSION_REPORT_TOKEN: preview ? "" : process.env.CONVERSION_REPORT_TOKEN || "" };
 
-const root = resolve(dirname(fileURLToPath(import.meta.url)), "..");
+const root = resolve(dirname(fileURLToPath(import.meta.url)), "..", preview ? "dist" : ".");
 const defaultPort = Number(process.env.PORT || 4175);
 const portFlag = process.argv.indexOf("--port");
 const port = Number(portFlag >= 0 ? process.argv[portFlag + 1] : defaultPort);
@@ -144,7 +146,7 @@ async function serveStatic(request, response, url) {
 async function handle(request, response) {
   const url = requestUrl(request);
 
-  if (url.pathname === "/__health") {
+  if (!preview && url.pathname === "/__health") {
     response.writeHead(200, {
       "Content-Type": "application/json; charset=utf-8",
       "Cache-Control": "no-store",
@@ -166,7 +168,7 @@ async function handle(request, response) {
   if (url.pathname === "/go/cutlist" || url.pathname === "/go/cutlist/") {
     const result = await redirectCutList({
       request: await webRequest(request, url),
-      env: { APPLE_PROVIDER_TOKEN: process.env.APPLE_PROVIDER_TOKEN || "" },
+      env: { APPLE_PROVIDER_TOKEN: preview ? "" : process.env.APPLE_PROVIDER_TOKEN || "" },
     });
     await sendWebResponse(result, response);
     return;
@@ -203,7 +205,29 @@ const server = createServer((request, response) => {
   });
 });
 
-server.listen(port, host, () => {
-  console.log(`WoodCutTool local preview: http://127.0.0.1:${port}/`);
-  console.log("Cloudflare-compatible routes: /go/app-store/, /go/cutlist/, and /api/conversion-event");
+server.listen(smoke ? 0 : port, smoke ? "127.0.0.1" : host, async () => {
+  const origin = "http://127.0.0.1:" + server.address().port;
+  console.log("WoodCutTool local preview: " + origin);
+  if (!smoke) return;
+  try {
+    for (const [path, status, content] of [
+      ["/", 200, "<main"], ["/learn/", 200, "<main"], ["/cutlist/", 200, "cut-list-form"],
+      ["/sitemap.xml", 200, "<loc>"], ["/assets/conversion.js", 200, "conversion"],
+      ["/README.md", 404], ["/package.json", 404], ["/src/calculators/format.js", 404],
+      ["/go/cutlist/", 302], ["/api/conversion-report", 503],
+    ]) {
+      const response = await fetch(origin + path, { redirect: "manual", signal: AbortSignal.timeout(10000) });
+      const body = await response.text();
+      if (response.status !== status || (content && !body.includes(content))) {
+        throw Error(path + " failed preview check, status " + response.status);
+      }
+    }
+    console.log("Preview checks passed");
+  } catch (error) {
+    console.error(error);
+    process.exitCode = 1;
+  } finally {
+    server.close();
+    conversionDb.close();
+  }
 });

@@ -18,5 +18,6 @@ for (const name of requested) {
     throw new Error("Choose from " + families.map(item => item.key.slice(9)).join(", "));
   }
 }
+run("generate:sources");
 for (const {key} of families) if (requested.has(key.slice(9))) run(key);
 run(requested.size ? "build:finalize" : "apply:nav-cta");

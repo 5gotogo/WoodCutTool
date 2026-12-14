@@ -1,3 +1,4 @@
+import { blocks, dictionarySource, languageSource } from "./source-assets.mjs";
 import { createHash } from "node:crypto";
 import { mkdirSync, readFileSync, existsSync, writeFileSync } from "node:fs";
 import { join, resolve } from "node:path";
@@ -5,7 +6,7 @@ import vm from "node:vm";
 
 const root = resolve(import.meta.dirname, "..");
 const read = file => readFileSync(join(root, file), "utf8");
-const app = read("assets/app.js");
+
 const assets = new Map();
 const digest = body => createHash("sha256").update(body).digest("hex").slice(0, 16);
 
@@ -22,19 +23,6 @@ function publish(name, source, limit) {
   return url;
 }
 
-// Only top-level declarations from the shared calculator source are eligible.
-// Keep dependencies explicit. Each bundle runs in its own scope, even after a
-// language switch. The translation engine never initializes a calculator.
-const start = app.indexOf("const format =");
-const end = app.indexOf("function initBlogDirectorySearch()");
-if (start < 0 || end < start) throw Error("Calculator source boundaries changed");
-const blocks = new Map();
-for (const block of app.slice(start, end).split(/\n(?=(?:function|const) \w+)/)) {
-  const name = block.match(/^(?:function|const) (\w+)/)?.[1];
-  if (!name || blocks.has(name)) throw Error("Ambiguous calculator declaration: " + name);
-  blocks.set(name, block.trim());
-}
-for (const line of app.split("\n").slice(0, 3)) blocks.set(line.split(" ")[1], line);
 const entries = {
   "board-foot": ["initBoardFoot", "setupRows", "appCta"],
   "conversion-fraction": ["initConversionCalculators"],
@@ -73,14 +61,11 @@ ${code}
   calculators.set(key + "-form", publish("calc-" + key, source, 16_000));
 }
 
-const dictionaryEnd = app.indexOf("const originalTextNodes =");
-const engineEnd = app.indexOf("function initI18n()");
-if (dictionaryEnd < 0 || engineEnd < dictionaryEnd) throw Error("Translation boundaries changed");
-const dictionaries = vm.runInNewContext(app.slice(0, dictionaryEnd) + "\ntranslations");
+const dictionaries = vm.runInNewContext(dictionarySource + "\ntranslations");
 const languages = Object.fromEntries(Object.entries(dictionaries).map(([lang, messages]) =>
   [lang, publish("lang-" + lang, "export default " + JSON.stringify(messages) + ";", 45_000)]));
 const engine = publish("translate", `const translations = Object.create(null);
-${app.slice(dictionaryEnd, engineEnd)}
+${languageSource}
 let observing = false;
 export function apply(lang, dictionary) {
   if (dictionary) translations[lang] = { ...dictionary, ...translations[lang] };
