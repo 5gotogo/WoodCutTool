@@ -44,10 +44,10 @@ const snapshot = `(() => {
   const seen = new Set();
   const props = ["display", "position", "fontFamily", "fontSize", "fontWeight", "lineHeight", "color", "backgroundColor", "backgroundImage", "margin", "padding", "border", "borderRadius", "maxWidth", "minHeight", "gap", "gridTemplateColumns", "flexDirection", "alignItems", "justifyContent", "objectFit", "aspectRatio", "overflow", "boxShadow"];
   return [...document.querySelectorAll("main, main *, .site-header, .site-header *, .mega-menu, .mega-menu *")].filter(e => {
-    const key = (e.closest("main") ? "main:" : "chrome:") + e.tagName + "." + e.className;
+    const key = (e.closest("main") ? "main:" : "chrome:") + e.tagName + "." + (e.getAttribute("class") || "");
     if (["SCRIPT", "STYLE", "SVG", "PATH"].includes(e.tagName) || seen.has(key)) return false;
     seen.add(key); return true;
-  }).map(e => ({scope: e.closest("main") ? "main" : "chrome", tag: e.tagName, className: e.className, styles: Object.fromEntries(props.map(p => [p, getComputedStyle(e)[p]]))}));
+  }).map(e => ({scope: e.closest("main") ? "main" : "chrome", tag: e.tagName, className: e.getAttribute("class") || "", styles: Object.fromEntries(props.map(p => [p, getComputedStyle(e)[p]]))}));
 })()`;
 const rows = [], noScript = [], images = [], languages = [];
 try {

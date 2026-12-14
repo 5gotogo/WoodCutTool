@@ -1,3 +1,4 @@
+import { libraryCover, libraryStyles } from "./learn-library.mjs";
 import { mkdirSync, writeFileSync } from "node:fs";
 import { dirname, join, resolve } from "node:path";
 import { fileURLToPath } from "node:url";
@@ -55,7 +56,7 @@ function learnArticleSections(article) {
   }).join("\n      ");
 }
 
-function head({ title, description, canonical, jsonLd = "", ogType = "website", preloadImage = "" }) {
+function head({ title, description, canonical, jsonLd = "", ogType = "website", preloadImage = "", extraStyles = "" }) {
   return `<head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -72,7 +73,7 @@ function head({ title, description, canonical, jsonLd = "", ogType = "website", 
   <meta name="theme-color" content="#e8d9b4">
 ${preloadImage ? `  ${woodworkingPreload(preloadImage)}\n` : ""}  <style>.mega-menu{display:none}</style>
   <link rel="stylesheet" href="/assets/styles.css">
-  <script defer src="/assets/site-chrome.js"></script>
+${extraStyles ? `  <style>${extraStyles}</style>\n` : ""}  <script defer src="/assets/site-chrome.js"></script>
   <script defer src="/assets/app.js"></script>
   ${jsonLd}
 </head>`;
@@ -1413,17 +1414,17 @@ ${head({
 }
 
 function learnClusterNavigation() {
-  return `<nav class="template-category-nav" aria-label="Learn topic pillars">
+  return `<nav class="topics template-category-nav" aria-label="Learn topics">
       ${learnClusters.map((cluster) => `<a href="/learn/topics/${cluster.id}/">${escapeHtml(cluster.title)} <span>${learnPagesByCluster.get(cluster.id).length}</span></a>`).join("\n      ")}
     </nav>`;
 }
 
 function learnClusterSections() {
-  return learnClusters.map((cluster) => {
+  return learnClusters.map((cluster, index) => {
     const pages = learnPagesByCluster.get(cluster.id);
     return `<section class="section template-category-section" id="${cluster.id}">
       <div class="template-category-heading">
-        <div><p class="eyebrow">Learn pillar</p><h2>${escapeHtml(cluster.title)}</h2><p>${escapeHtml(cluster.description)}</p><p><a href="/learn/topics/${cluster.id}/">Open the ${escapeHtml(cluster.title)} topic hub →</a></p></div>
+        <div><p class="index-number">Topic ${String(index + 1).padStart(2, "0")}</p><h2>${escapeHtml(cluster.title)}</h2><p>${escapeHtml(cluster.description)}</p><p><a href="/learn/topics/${cluster.id}/">Open the ${escapeHtml(cluster.title)} topic hub →</a></p></div>
         <span>${pages.length} guides</span>
       </div>
       <div class="grid tools">
@@ -1440,25 +1441,24 @@ ${head({
     title: `${allLearnPages.length} Woodworking Guides by Project | WoodCutTool`,
     description: `Browse ${allLearnPages.length} woodworking guides in 12 pillars covering cut lists, cabinets, plywood, cutting quality, estimating, installation, stairs, tile, quilts, and shop workflow.`,
     canonical: `${siteUrl}/learn/`,
-    jsonLd: learnJsonLd()
+    jsonLd: learnJsonLd(),
+    extraStyles: libraryStyles
   })}
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
   ${header("Learn")}
-  <main id="main" class="learn-page">
-    <section class="page-hero">
-      <p class="breadcrumb"><a href="/">Home</a> / Learn</p>
-      <p class="eyebrow">12 connected planning pillars</p>
-      <h1>Woodworking Learn Hub</h1>
-      <p class="lead">Browse ${allLearnPages.length} guides organized by the decision you need to make: build a cut-list system, size cabinets, choose plywood, improve cutting quality, estimate purchases, verify field fit, or plan a specific project. Every pillar connects the method to a diagnostic, template, example, dataset, calculator, or CutList action.</p>
-      <div class="hero-actions"><a class="button" href="/tools/">Explore tools</a><a class="button secondary" href="/apps/cutlist/">Open CutList</a></div>
-    </section>
-    <section class="section"><div class="research-note"><h2>Wood science and the timber industry</h2><p>Read growth rings, pores, rays and color changes in the illustrated <a href="/wood-anatomy/">Wood Anatomy</a> guides. See how a board loses moisture and when it is ready to mill in <a href="/wood-drying/">Wood Drying</a>. Compare sheet edges, overlays and grade marks in the illustrated <a href="/wood-panel-atlas/">Wood Panel Atlas</a>. Follow wood from the log yard to the supply counter in the <a href="/timber-industry/">Timber Industry Guide</a> and look up mill terms and grade marks in the <a href="/timber-dictionary/">Timber Industry Dictionary</a>.</p><p>Follow parts and forces through the <a href="/furniture-anatomy/">Furniture Anatomy Atlas</a>, including <a href="/furniture-anatomy/cabinets/">cabinets and chests</a>, <a href="/furniture-anatomy/beds/">beds and daybeds</a>, <a href="/furniture-anatomy/desks/">desks and drawers</a>, and <a href="/furniture-anatomy/screens/">screens and partitions</a>. Browse studies of <a href="/furniture-anatomy/benches/">benches and settees</a>, <a href="/furniture-anatomy/shelves/">shelves and brackets</a>, <a href="/furniture-anatomy/mirrors/">mirrors and frames</a>, and <a href="/furniture-anatomy/stands/">reading and music stands</a>. See how wood carries load in <a href="/wood-mechanics/">Wood Mechanics</a> and how moisture, weather and materials affect its service life in <a href="/wood-durability/">Wood Durability</a>.</p></div></section>
-    <section class="section"><div class="research-note"><h2>Wooden objects and structures</h2><p>Follow wooden structures through <a href="/furniture-anatomy/boxes/">boxes and caskets</a>, <a href="/furniture-anatomy/vessels/">vessels</a>, <a href="/furniture-anatomy/doors/">doors</a>, <a href="/furniture-anatomy/timber-details/">architectural woodwork</a>, <a href="/furniture-anatomy/stringed/">stringed instruments</a>, <a href="/furniture-anatomy/sound/">winds and percussion</a>, <a href="/furniture-anatomy/textile-tools/">textile tools</a>, <a href="/furniture-anatomy/clocks/">clock cases</a>, <a href="/furniture-anatomy/gameboards/">gameboards</a>, <a href="/furniture-anatomy/boat-models/">boat models</a> and <a href="/furniture-anatomy/hand-tools/">woodworking hand tools</a>.</p></div></section>
-    <section class="section"><div class="research-note"><p class="eyebrow">Diagnose a problem</p><h2>When the plan no longer matches the shop</h2><p>Open the <a href="/troubleshooting/">woodworking troubleshooting library</a> for answer-first checks covering layouts that do not fit, drifting cut sizes, cabinet clearances, material defects, mixed units, and revision errors. Each page returns you to the right guide, calculator, example, or dataset after the cause is isolated.</p><p><a class="button" href="/troubleshooting/">Browse 100 troubleshooting checks</a></p></div></section>
-    <section class="section">
-      <div class="section-heading compact"><p class="eyebrow">Choose a topic</p><h2>Start with one planning pillar</h2><p>The pillar map keeps closely related guides together and gives every supporting page a stable route back to its main method.</p></div>
+  <main id="main" class="learn-page library">
+    ${libraryCover(allLearnPages.length, learnClusters.length)}
+    <section class="section shelf">
+      <h2>Browse by topic</h2>
       ${learnClusterNavigation()}
+    </section>
+    <section class="section references" aria-label="Reference library">
+      <div>
+    <details><summary>Wood science and the timber industry</summary><p>Read growth rings, pores, rays and color changes in the illustrated <a href="/wood-anatomy/">Wood Anatomy</a> guides. See how a board loses moisture and when it is ready to mill in <a href="/wood-drying/">Wood Drying</a>. Compare sheet edges, overlays and grade marks in the illustrated <a href="/wood-panel-atlas/">Wood Panel Atlas</a>. Follow wood from the log yard to the supply counter in the <a href="/timber-industry/">Timber Industry Guide</a> and look up mill terms and grade marks in the <a href="/timber-dictionary/">Timber Industry Dictionary</a>.</p><p>Follow parts and forces through the <a href="/furniture-anatomy/">Furniture Anatomy Atlas</a>, including <a href="/furniture-anatomy/cabinets/">cabinets and chests</a>, <a href="/furniture-anatomy/beds/">beds and daybeds</a>, <a href="/furniture-anatomy/desks/">desks and drawers</a>, and <a href="/furniture-anatomy/screens/">screens and partitions</a>. Browse studies of <a href="/furniture-anatomy/benches/">benches and settees</a>, <a href="/furniture-anatomy/shelves/">shelves and brackets</a>, <a href="/furniture-anatomy/mirrors/">mirrors and frames</a>, and <a href="/furniture-anatomy/stands/">reading and music stands</a>. See how wood carries load in <a href="/wood-mechanics/">Wood Mechanics</a> and how moisture, weather and materials affect its service life in <a href="/wood-durability/">Wood Durability</a>.</p></details>
+    <details><summary>Wooden objects and structures</summary><p>Follow wooden structures through <a href="/furniture-anatomy/boxes/">boxes and caskets</a>, <a href="/furniture-anatomy/vessels/">vessels</a>, <a href="/furniture-anatomy/doors/">doors</a>, <a href="/furniture-anatomy/timber-details/">architectural woodwork</a>, <a href="/furniture-anatomy/stringed/">stringed instruments</a>, <a href="/furniture-anatomy/sound/">winds and percussion</a>, <a href="/furniture-anatomy/textile-tools/">textile tools</a>, <a href="/furniture-anatomy/clocks/">clock cases</a>, <a href="/furniture-anatomy/gameboards/">gameboards</a>, <a href="/furniture-anatomy/boat-models/">boat models</a> and <a href="/furniture-anatomy/hand-tools/">woodworking hand tools</a>.</p></details>
+      </div>
+      <aside><span class="index-number">Troubleshooting</span><p>Parts don’t fit? Check measurements, clearances and material defects.</p><p><a href="/troubleshooting/">Browse 100 troubleshooting checks →</a></p></aside>
     </section>
     ${learnClusterSections()}
     ${toolLinks()}
