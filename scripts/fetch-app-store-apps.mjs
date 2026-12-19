@@ -1,3 +1,4 @@
+import { websiteDescription } from "./app-subscription-copy.mjs";
 import { readFileSync, writeFileSync } from "node:fs";
 import { dirname, join, resolve } from "node:path";
 import { fileURLToPath } from "node:url";
@@ -29,7 +30,7 @@ function normalizeResult(existing, result) {
     url: url.href,
     artworkUrl512: result.artworkUrl512 || result.artworkUrl100 || existing.artworkUrl512,
     screenshotUrls: (result.screenshotUrls || []).map(highResolutionScreenshotUrl),
-    description: result.description || "",
+    description: websiteDescription(result.description || ""),
     version: result.version || "",
     releaseDate: result.releaseDate || "",
     currentVersionReleaseDate: result.currentVersionReleaseDate || "",

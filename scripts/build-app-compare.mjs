@@ -132,13 +132,17 @@ function factorAnalysis(article, app) {
           <span class="eyebrow">${esc(factor)}</span>
           <h3>${esc(app.appName)} vs ${esc(article.vs)}</h3>
           <p><strong>${esc(app.appName)}:</strong> ${esc(appValue)}. <strong>${esc(article.vs)}:</strong> ${esc(otherValue)}.</p>
-          <p>Use this factor as a decision check when ${esc(factor.toLowerCase())} changes how often you repeat the task, review the result, or correct a mistake.</p>
+          <p>${appValue === "Required" || appValue === "Subscription required"
+            ? "Check the subscription price and billing period in the app before you decide."
+            : `Use this factor as a decision check when ${esc(factor.toLowerCase())} changes how often you repeat the task, review the result, or correct a mistake.`}</p>
         </article>`).join("\n        ");
 }
 
 function decisionChecklist(article, app) {
   return article.rows.slice(0, 4).map(([factor, appValue, otherValue]) =>
-    `<li>Choose ${esc(app.appName)} when ${esc(factor.toLowerCase())} needs ${esc(appValue.toLowerCase())}; keep ${esc(article.vs)} when ${esc(otherValue.toLowerCase())} is sufficient.</li>`
+    appValue === "Required" || appValue === "Subscription required"
+      ? `<li>${esc(app.appName)} requires an active subscription. Compare the cost over the time you expect to use it.</li>`
+      : `<li>Choose ${esc(app.appName)} when ${esc(factor.toLowerCase())} needs ${esc(appValue.toLowerCase())}; keep ${esc(article.vs)} when ${esc(otherValue.toLowerCase())} is sufficient.</li>`
   ).join("\n          ");
 }
 

@@ -30,7 +30,7 @@ const appCta = ({
           <a class="button secondary" href="/apps/cutlist/">See how the app workflow differs</a>
         </div>
         <ul class="conversion-proof-list" aria-label="CutList app features">
-          <li>Free basic layouts</li>
+          <li>Subscription required</li>
           <li>No login</li>
           <li>No cloud upload</li>
           <li>Works offline</li>

@@ -32,7 +32,7 @@
   <script defer src="/assets/site-navigation.js"></script>
   <script defer fetchpriority="low" src="/assets/content-page.js"></script>
   <script defer fetchpriority="low" src="/assets/conversion.js"></script>
-<script type="application/ld+json">
+  <script type="application/ld+json">
   {
   "@context": "https://schema.org",
   "@graph": [
@@ -60,7 +60,7 @@
         "Saved local projects",
         "PDF export"
       ],
-      "isAccessibleForFree": true,
+      "isAccessibleForFree": false,
       "audience": {
         "@type": "Audience",
         "audienceType": "Woodworkers, cabinet makers, carpenters, DIY builders, and small shops"
@@ -70,6 +70,7 @@
       },
       "offers": {
         "@type": "Offer",
+        "description": "Free download. An active subscription is required to use the app.",
         "price": "0",
         "priceCurrency": "USD",
         "availability": "https://schema.org/InStock",
@@ -184,7 +185,7 @@
           "name": "Is CutList a product or a free calculator?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "CutList is an iPhone app product for saved woodworking projects, offline plywood layouts, cut optimization, and PDF export. WoodCutTool also provides free browser calculators for quick estimates."
+            "text": "CutList requires an active subscription. It is an iPhone app for saved woodworking projects, offline plywood layouts, cut optimization, and PDF export. WoodCutTool also provides free browser calculators for quick estimates."
           }
         },
         {
@@ -204,7 +205,32 @@
 </head>
 <body class="cutlist-app-page">
   <!-- breadcrumb:start -->
-
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Home",
+      "item": "https://woodcuttool.com/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Apps",
+      "item": "https://woodcuttool.com/apps/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "CutList: Plywood Optimizer",
+      "item": "https://woodcuttool.com/apps/cutlist/"
+    }
+  ]
+}
+</script>
   <!-- breadcrumb:end -->
   <a class="skip-link" href="#main">Skip to content</a>
   <div data-site-header></div>
@@ -221,7 +247,7 @@
         </div>
         <ul class="cutlist-app-proof" aria-label="CutList proof points">
           <li><strong>5.0/5</strong><span>3 public US ratings</span></li>
-          <li><strong>Free</strong><span>Basic layout generation</span></li>
+          <li><strong>Subscription</strong><span>Required to use CutList</span></li>
           <li><strong>Private</strong><span>No account or cloud upload</span></li>
           <li><strong>Offline</strong><span>Project data stays on device</span></li>
         </ul>
@@ -305,11 +331,11 @@
     <section class="section cutlist-pricing-section">
       <div class="cutlist-pricing-copy">
         <p class="eyebrow">Clear before download</p>
-        <h2>Start with free basic layouts. Upgrade only for the advanced workflow.</h2>
-        <p>CutList is free to download and includes basic layout generation. CutList Pro is required for AI Scan, PDF export, AirPrint, unlimited projects, and additional professional tools. Subscription pricing is shown inside the App Store and the app for your region.</p>
+        <h2>An active subscription is required to use CutList.</h2>
+        <p>CutList is free to download. A CutList Pro subscription covers layout generation, AI Scan, PDF export, AirPrint, unlimited projects, and additional professional tools. Subscription pricing is shown inside the App Store and the app for your region.</p>
       </div>
-      <div class="cutlist-plan-grid" aria-label="CutList free and Pro feature comparison">
-        <article><span>Free</span><h3>Basic layout generation</h3><ul><li>Enter sheets and parts</li><li>Generate and review layouts</li><li>Work locally on device</li></ul></article>
+      <div class="cutlist-plan-grid" aria-label="CutList subscription features">
+        <article><span>CutList Pro</span><h3>Basic layout generation</h3><ul><li>Enter sheets and parts</li><li>Generate and review layouts</li><li>Work locally on device</li></ul></article>
         <article class="featured"><span>CutList Pro</span><h3>Advanced shop workflow</h3><ul><li>On-device AI Scan</li><li>PDF export and AirPrint</li><li>Unlimited projects and advanced tools</li></ul></article>
       </div>
     </section>
@@ -337,7 +363,7 @@
     <section class="section cutlist-faq-section">
       <div class="section-heading compact"><p class="eyebrow">Before you install</p><h2>CutList questions</h2></div>
       <div class="faq-list">
-        <details><summary>Can I use CutList for free?</summary><p>Yes. Basic layout generation is free. AI Scan, PDF export, AirPrint, unlimited projects, and other professional tools require CutList Pro.</p></details>
+        <details><summary>Can I use CutList for free?</summary><p>No. CutList is free to download, but using it requires an active subscription. The browser calculator is free to use.</p></details>
         <details><summary>Does CutList upload my project?</summary><p>No. Project data and cut-list processing stay on your device. No account or cloud upload is required.</p></details>
         <details><summary>Can I scan a handwritten cut list?</summary><p>CutList Pro includes local AI OCR for handwritten or printed lists. Review every recognized name, dimension, quantity, and grain rule before generating a layout.</p></details>
         <details><summary>Can the website send this exact calculator result into the app?</summary><p>Not currently. The website is for a quick browser estimate. Use CutList to create and retain the reviewed project, or scan a prepared parts list with CutList Pro.</p></details>
@@ -349,13 +375,13 @@
     <div class="conversion-cta-copy">
       <p class="eyebrow">Keep the checked result</p>
       <h2>Make the next plywood layout a saved project</h2>
-      <p>Start with free basic layout generation, then decide whether the advanced scan, export, and printing workflow fits the job.</p>
+      <p>CutList requires an active subscription for layout generation, scanning, export and printing.</p>
       <div class="cta-row">
         <a class="button" href="/go/cutlist/?source=app-page&placement=result-cta" data-app-store-link data-platform-label data-conversion-placement="result-cta" rel="nofollow noopener">Get CutList on the App Store</a>
         <a class="button secondary" href="/plywood-cut-calculator/" data-conversion-placement="result-details">Use the browser calculator first</a>
       </div>
       <ul class="conversion-proof-list" aria-label="CutList trust points">
-        <li>Free basic layouts</li><li>No login</li><li>No cloud upload</li><li>Works offline</li>
+        <li>Subscription required</li><li>No login</li><li>No cloud upload</li><li>Works offline</li>
       </ul>
     </div>
     <a class="conversion-qr" href="/go/cutlist/?source=app-page&placement=result-cta" data-app-store-link data-conversion-placement="result-qr" aria-label="Scan or open the CutList App Store page">
@@ -364,66 +390,7 @@
     </a>
   </section>
     </section>
-    <!-- app-comparisons:start -->
-    <section class="app-detail-comparisons section" aria-label="CutList: Plywood Optimizer comparisons">
-      <div class="section-heading compact">
-        <p class="eyebrow">Compare before choosing</p>
-        <h2>CutList: Plywood Optimizer versus common alternatives</h2>
-        <p>Use these decision guides to compare the documented app workflow with manual methods and familiar alternatives.</p>
-      </div>
-      <div class="related-grid">
-        <a href="/apps/compare/cutlist-vs-sketchup-for-cut-lists/">
-          <span>Decision guide</span>
-          <strong>CutList vs SketchUp for Cut Lists: Which Is Faster?</strong>
-          <em>CutList vs SketchUp for woodworking cut lists: speed, learning curve, sheet layout, and kerf. See which gets you to a cutting plan faster for plywood projects.</em>
-        </a>
-        <a href="/apps/compare/cutlist-vs-cut-optimizer-websites/">
-          <span>Decision guide</span>
-          <strong>CutList App vs Free Cut Optimizer Websites</strong>
-          <em>CutList app vs free online cut optimizers: saved projects, offline use, mobile workflow, and PDF export. See when a dedicated app beats a browser tool.</em>
-        </a>
-        <a href="/apps/compare/cutlist-vs-paper-parts-list/">
-          <span>Decision guide</span>
-          <strong>CutList vs a Paper Parts List for Plywood Projects</strong>
-          <em>CutList vs a paper parts list: compare kerf-aware sheet layout, labels, revisions, and PDF cut sheets against handwritten plywood notes.</em>
-        </a>
-        <a href="/apps/compare/cutlist-vs-home-center-cutting-service/">
-          <span>Decision guide</span>
-          <strong>CutList vs Home Center Cutting Service</strong>
-          <em>CutList vs home center cutting services: compare planned cut sheets, kerf, part labels, and better plywood handoff at the store.</em>
-        </a>
-      </div>
-    </section>
-    <!-- app-comparisons:end -->
   </main>
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "BreadcrumbList",
-  "itemListElement": [
-    {
-      "@type": "ListItem",
-      "position": 1,
-      "name": "Home",
-      "item": "https://woodcuttool.com/"
-    },
-    {
-      "@type": "ListItem",
-      "position": 2,
-      "name": "Apps",
-      "item": "https://woodcuttool.com/apps/"
-    },
-    {
-      "@type": "ListItem",
-      "position": 3,
-      "name": "CutList: Plywood Optimizer",
-      "item": "https://woodcuttool.com/apps/cutlist/"
-    }
-  ]
-}
-</script>
-
-
   <div data-site-footer></div>
 <script data-nearby>(() => {
   const sources = document.querySelectorAll("source[data-nearby]");

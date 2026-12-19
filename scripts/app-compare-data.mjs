@@ -351,12 +351,12 @@ export const compareData = {
         slug: "private-transcriber-vs-cloud-transcription",
         vs: "Cloud Transcription Services",
         title: "Private Meeting Transcriber vs Cloud Transcription",
-        desc: "Private Meeting Transcriber vs cloud transcription services: on-device privacy, no upload, no subscription, and offline use. See the private alternative to cloud tools.",
+        desc: "Private Meeting Transcriber vs cloud services: compare offline transcription, on-device privacy and subscription costs.",
         intro: "Cloud transcription services upload your audio to a server and often charge per minute. Private Meeting Transcriber does the work on your device, so sensitive conversations never leave your phone.",
         rows: [
           ["Audio upload", "None, on-device", "Uploaded to server"],
           ["Privacy", "Stays on phone", "Depends on provider"],
-          ["Subscription", "No per-minute fees", "Often metered"],
+          ["Subscription", "Required", "Often metered"],
           ["Offline", "Yes", "Needs connection"],
           ["Speaker labels", "Yes", "Yes"]
         ],
@@ -388,7 +388,7 @@ export const compareData = {
           ["Frequency sweep", "Yes", "No"],
           ["Left/right balance", "Verified", "By ear"],
           ["Repeatable test", "Yes", "No"],
-          ["Cost", "An app", "Trial and error"]
+          ["Cost", "Subscription required", "Trial and error"]
         ],
         whyApp: "A few test tones quickly confirm which speaker is which, whether a channel is dead, and how the room handles different frequencies, things your ear alone cannot reliably judge.",
         whenOther: "Casual listening setups may not need test tones at all. For home theater, studio, or troubleshooting, measuring beats guessing.",
@@ -611,21 +611,21 @@ export const compareData = {
         slug: "marketvendor-vs-pos-system",
         vs: "a Full POS System",
         title: "MarketVendor vs a Full POS System",
-        desc: "MarketVendor: Sales & Profit vs a full point-of-sale system: simple, no hardware, no fees for small vendors vs heavy POS setups. See the right-sized sales tracker.",
+        desc: "MarketVendor: Sales & Profit vs a full point-of-sale system: compare subscription costs, sales tracking and hardware needs for small vendors.",
         intro: "A full POS system is overkill for a market stall: hardware, fees, and setup you do not need. MarketVendor gives a small vendor the sales and profit tracking that matters without the weight.",
         rows: [
           ["Hardware", "None", "Terminal / reader"],
-          ["Monthly fees", "None", "Common"],
+          ["Subscription", "Required", "Common"],
           ["Setup", "Minutes", "Involved"],
           ["Sales & profit tracking", "Yes", "Yes"],
           ["Right-sized for stalls", "Yes", "Often too much"]
         ],
-        whyApp: "MarketVendor is sized for a small seller: track sales and profit, see the day's totals, and keep records, without POS hardware, fees, or setup.",
+        whyApp: "MarketVendor is sized for a small seller: track sales and profit, see the day's totals, and keep records, without dedicated POS hardware. An active subscription is required.",
         whenOther: "A full POS wins for a shop with card processing, inventory integration, and staff. For a market stall, that is more than you need.",
         faqs: [
-          ["Do I need a full POS for a market stall?", "Usually not. MarketVendor tracks sales and profit without POS hardware, fees, or setup."],
+          ["Do I need a full POS for a market stall?", "Usually not. MarketVendor tracks sales and profit without dedicated POS hardware. An active subscription is required."],
           ["Does it require hardware?", "No. It runs on your phone with no terminal or card reader."],
-          ["Are there monthly fees?", "No per-transaction or monthly POS fees; it is a simple app."],
+          ["Are there monthly fees?", "MarketVendor requires a subscription. Check the app for billing periods and prices."],
           ["When is a POS better?", "For a shop needing card processing, inventory integration, and multiple staff."]
         ]
       }
@@ -664,9 +664,9 @@ export const compareData = {
         vs: "Buying More iCloud Storage",
         title: "SnapCleaner vs Buying More iCloud Storage",
         desc: "SnapCleaner – Clean Photos vs paying for more iCloud storage: clean duplicates first to free space vs a monthly fee. See how to reclaim space before you upgrade.",
-        intro: "When storage fills up, the easy answer is to pay for more iCloud space every month. SnapCleaner offers the cheaper first step: clear the duplicates and junk shots so you may not need the upgrade at all.",
+        intro: "When storage fills up, the easy answer is to pay for more iCloud space every month. SnapCleaner requires a subscription and can help you clear the duplicates and junk shots so you may not need the upgrade at all.",
         rows: [
-          ["Ongoing cost", "One app", "Monthly fee"],
+          ["Ongoing cost", "Subscription required", "Monthly fee"],
           ["Removes clutter", "Yes", "No"],
           ["Frees existing space", "Yes", "Adds space instead"],
           ["Tidier library", "Yes", "Same clutter"],
@@ -676,7 +676,7 @@ export const compareData = {
         whenOther: "If your library is already lean and simply large, more storage is the real fix. Clean first, then upgrade only if you still need to.",
         faqs: [
           ["Can SnapCleaner help me avoid paying for more storage?", "Often yes. Clearing duplicates and similar shots can free enough space to skip an upgrade."],
-          ["Is cleaning better than buying storage?", "Clean first; it is a one-time app versus a recurring fee, and it tidies the library too."],
+          ["Is cleaning better than buying storage?", "SnapCleaner requires a subscription. Removing duplicates can help you decide how much storage you need."],
           ["Does it remove similar photos?", "Yes. It groups near-identical shots so you can keep the best and clear the rest."],
           ["What if my library is already lean?", "Then more storage may be the right fix; cleaning helps most with cluttered libraries."]
         ]
@@ -1079,12 +1079,12 @@ export const compareData = {
         slug: "snapreceipt-vs-cloud-expense-apps",
         vs: "Cloud Expense Apps",
         title: "SnapReceipt vs Cloud Expense Apps",
-        desc: "SnapReceipt: Expenses & Tax vs cloud expense apps: account-free, on-device privacy, and no subscription vs uploading financial data. See the private expense tracker.",
+        desc: "SnapReceipt: Expenses & Tax vs cloud expense apps: compare on-device records, account requirements and subscription access.",
         intro: "Most expense apps require an account and upload your financial data to a server. SnapReceipt keeps receipts, expenses, and mileage on your device, with no account required.",
         rows: [
           ["Account required", "No", "Usually yes"],
           ["Data location", "On device", "Vendor server"],
-          ["Subscription", "No", "Often"],
+          ["Subscription", "Required", "Often"],
           ["Privacy", "High", "Depends"],
           ["Core features", "Full", "Full"]
         ],
@@ -1093,7 +1093,7 @@ export const compareData = {
         faqs: [
           ["Is SnapReceipt more private than cloud expense apps?", "Yes. It keeps data on your device with no account, unlike apps that upload to a server."],
           ["Does it require an account?", "No. The core workflow is account-free."],
-          ["Is there a subscription?", "It avoids the subscription model common to cloud expense apps."],
+          ["Is there a subscription?", "Yes. SnapReceipt requires an active subscription."],
           ["When is a cloud app better?", "For teams needing shared, synced expense reports."]
         ]
       }
@@ -1339,19 +1339,19 @@ export const compareData = {
         slug: "invoice-maker-vs-online-invoicing-services",
         vs: "Online Invoicing Services",
         title: "Invoice Maker vs Online Invoicing Services",
-        desc: "Invoice Maker: Estimate PDF vs subscription invoicing services: no monthly fee, no account, and on-device PDFs vs recurring cloud billing. See the simpler invoicing tool.",
-        intro: "Many invoicing services charge a monthly subscription and host your data online. Invoice Maker creates professional invoice and estimate PDFs on your phone without a recurring fee.",
+        desc: "Invoice Maker: Estimate PDF vs subscription invoicing services: compare on-device PDFs, account requirements and cloud billing.",
+        intro: "Many invoicing services charge a monthly subscription and host your data online. Invoice Maker creates professional invoice and estimate PDFs on your phone with an active subscription.",
         rows: [
-          ["Monthly fee", "No", "Common"],
+          ["Subscription", "Required", "Common"],
           ["Account required", "No", "Usually"],
           ["Data location", "On device", "Cloud"],
           ["PDF invoices & estimates", "Yes", "Yes"],
           ["Right-sized for solo / small", "Yes", "Often more than needed"]
         ],
-        whyApp: "For a freelancer or small business, Invoice Maker covers professional PDFs without a subscription or account, where online services add recurring cost and cloud hosting.",
-        whenOther: "An online service suits a business needing online payments, client portals, and automated reminders. For straightforward PDF invoicing, the app is simpler and cheaper.",
+        whyApp: "For a freelancer or small business, Invoice Maker creates PDFs locally without a separate account. An active subscription is required.",
+        whenOther: "An online service suits a business needing online payments, client portals, and automated reminders. For straightforward PDF invoicing, the app is simpler.",
         faqs: [
-          ["Is Invoice Maker cheaper than online invoicing services?", "Yes. It avoids the monthly subscription common to cloud invoicing services."],
+          ["Is Invoice Maker cheaper than online invoicing services?", "That depends on the plans. Compare the in-app subscription price with the online service you are considering."],
           ["Does it require an account?", "No. It creates invoices on-device without an account."],
           ["Can it make estimates as well as invoices?", "Yes, both as PDFs."],
           ["When is an online service better?", "For online payments, client portals, and automated reminders."]
@@ -1450,7 +1450,7 @@ export const compareData = {
           ["Mobile", "iPhone", "Desktop"],
           ["Batch watermark", "Yes", "Actions / scripting"],
           ["Learning curve", "Low", "Higher"],
-          ["Cost", "An app", "Subscription often"]
+          ["Cost", "Subscription required", "Subscription often"]
         ],
         whyApp: "For the single task of watermarking, SignatureMark is faster and mobile, where a desktop editor is powerful but overkill and tied to a computer.",
         whenOther: "A full editor wins when you also need deep retouching and design. For just adding a brand mark, the app is quicker.",
@@ -1495,19 +1495,19 @@ export const compareData = {
         slug: "glowfeel-vs-generic-meditation-apps",
         vs: "Large Meditation Apps",
         title: "GlowFeel vs Large Meditation Apps",
-        desc: "GlowFeel: Stress Ease vs big subscription meditation apps: simple, quick stress relief vs long courses and monthly fees. See the lightweight calm option.",
+        desc: "GlowFeel: Stress Ease vs big subscription meditation apps: simple, quick stress relief vs long courses. See the lightweight calm option.",
         intro: "Big meditation apps can feel like a commitment: long courses, subscriptions, and a library to wade through. GlowFeel keeps it simple with quick stress-ease exercises when you need them.",
         rows: [
           ["Quick relief", "Yes", "Often course-based"],
-          ["Subscription", "Lightweight", "Common"],
+          ["Subscription", "Required", "Common"],
           ["Overwhelm factor", "Low", "Large library"],
           ["Just-in-time use", "Yes", "Varies"],
           ["Simplicity", "High", "Feature-heavy"]
         ],
-        whyApp: "GlowFeel is for the moment you feel stressed: open it, breathe, feel better, without committing to a course or subscription. Large apps offer more but ask for more too.",
+        whyApp: "GlowFeel is for the moment you feel stressed: open it, breathe, feel better, without committing to a course. An active subscription is required. Large apps offer more but ask for more too.",
         whenOther: "A big meditation app is great if you want structured courses and a deep library. For quick, simple relief, GlowFeel is lighter.",
         faqs: [
-          ["Is GlowFeel simpler than big meditation apps?", "Yes. It focuses on quick stress-ease exercises rather than long courses and subscriptions."],
+          ["Is GlowFeel simpler than big meditation apps?", "Yes. It focuses on quick stress-ease exercises rather than long courses."],
           ["Is it good for a quick reset?", "Yes. It is built for just-in-time calm."],
           ["When is a large meditation app better?", "If you want structured courses and a deep content library."],
           ["Is it a wellness tool, not medical care?", "Yes. It supports relaxation and is not medical treatment."]
@@ -2181,7 +2181,7 @@ addExtra(
   [
     ["Setup", "Lightweight", "System configuration"],
     ["Barcode counts", "Core workflow", "Depends on POS"],
-    ["Cost", "App-focused", "Often subscription bundle"],
+    ["Cost", "Subscription required", "Often subscription bundle"],
     ["Low-stock review", "Built for inventory", "Tied to sales system"],
     ["Best use", "Small stock rooms", "Full retail operations"]
   ],
@@ -2445,7 +2445,7 @@ addExtra(
   [
     ["Code type", "Static QR", "Dynamic redirects"],
     ["Account", "No account focus", "Usually required"],
-    ["Cost", "Simple app workflow", "Often subscription"],
+    ["Cost", "Subscription required", "Often subscription"],
     ["Analytics", "Not the point", "Often included"],
     ["Best use", "Menus, Wi-Fi, signs", "Campaign tracking"]
   ],
@@ -2901,7 +2901,7 @@ addExtra(
   [
     ["Scope", "Invoices and estimates", "Full bookkeeping"],
     ["Setup", "Lightweight", "Chart of accounts"],
-    ["Cost", "App-level", "Often subscription"],
+    ["Cost", "Subscription required", "Often subscription"],
     ["Reports", "Basic billing records", "Deep financial reports"],
     ["Best use", "Simple client billing", "Complete accounting"]
   ],

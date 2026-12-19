@@ -73,7 +73,7 @@ export function cutlistConversionCta({
   secondaryHref = "/apps/cutlist/",
   secondaryLabel = "See how CutList works",
   projectName = "",
-  proof = ["Free basic layouts", "No login", "No cloud upload", "Works offline"],
+  proof = ["Subscription required", "No login", "No cloud upload", "Works offline"],
 } = {}) {
   const defaults = contextDefaults[context] || contextDefaults.guide;
   const resolvedTitle = title || (projectName

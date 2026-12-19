@@ -414,6 +414,7 @@ function featuredAppsSection() {
         <div>
           <p class="breadcrumb"><a href="/">Home</a> / Apps</p>
           <h1>iPhone Apps</h1>
+          <p>All apps require an active subscription.</p>
         </div>
       </div>
       <div class="app-library-grid featured-app-grid" aria-label="Featured iPhone apps by JiaBao Dai">
@@ -824,6 +825,7 @@ function appOffer(app) {
   return {
     "@type": "Offer",
     url: app.url,
+    description: "Download price only. An active subscription is required to use the app.",
     price,
     priceCurrency: "USD",
     availability: "https://schema.org/InStock"
@@ -913,13 +915,14 @@ ${head({
         ${app.storeNameNote ? `<p>${escapeHtml(app.storeNameNote)}</p>\n        ` : ""}<div class="app-detail-actions">
           <a class="button" href="${escapeHtml(app.url)}" rel="noopener noreferrer">Download on App Store</a>
           ${secondaryAction}
-        </div>${isDuctLab ? '\n        <p class="ductlab-store-note">An active subscription is required to use the app.</p>' : ""}
+        </div>
+        <p class="subscription-note">An active subscription is required to use the app.</p>
       </div>
       ${detailVisual(app, index)}
     </section>
 ${isDuctLab ? `${fittingOverview()}\n` : ""}    <section class="app-detail-layout">
       <article class="app-description-panel">
-        <p class="eyebrow">${isDuctLab ? "From fitting to job packet" : "App Store description"}</p>
+        <p class="eyebrow">${isDuctLab ? "From fitting to job packet" : "App overview"}</p>
         <h2>What it does</h2>
         ${isDuctLab ? `<h3>Lay out and save each fitting</h3>
         <p>Enter real opening sizes in Imperial or Metric units and review measurements, a fitting diagram, and ordered layout steps. Imperial input accepts fractional inches. Save quantities and seam allowances per part, or duplicate a fitting to keep the original while you work through a revision.</p>
@@ -933,7 +936,7 @@ ${isDuctLab ? `${fittingOverview()}\n` : ""}    <section class="app-detail-layou
         <h2>App details</h2>
         <dl>
           <div><dt>Category</dt><dd>${escapeHtml(app.genre)}</dd></div>
-          <div><dt>Price</dt><dd>${isDuctLab ? "Free download; subscription required" : escapeHtml(app.formattedPrice || "App Store")}</dd></div>
+          <div><dt>Price</dt><dd>${/^free$/i.test(app.formattedPrice) ? "Free download · Subscription required" : "Subscription required"}</dd></div>
           <div><dt>Version</dt><dd>${escapeHtml(app.version || "Current")}</dd></div>
           <div><dt>Rating</dt><dd>${escapeHtml(app.trackContentRating || "App Store")}</dd></div>
           <div><dt>Minimum iOS</dt><dd>${escapeHtml(app.minimumOsVersion || "See App Store")}</dd></div>${release ? `

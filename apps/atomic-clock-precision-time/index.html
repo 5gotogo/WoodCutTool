@@ -34,7 +34,7 @@
   <script defer src="/assets/site-navigation.js"></script>
   <script defer fetchpriority="low" src="/assets/content-page.js"></script>
   <script defer fetchpriority="low" src="/assets/conversion.js"></script>
-<script type="application/ld+json">
+  <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@graph": [
@@ -68,6 +68,7 @@
       "offers": {
         "@type": "Offer",
         "url": "https://apps.apple.com/us/app/atomic-clock-precision-time/id6760377377",
+        "description": "Download price only. An active subscription is required to use the app.",
         "price": "0",
         "priceCurrency": "USD",
         "availability": "https://schema.org/InStock"
@@ -121,8 +122,9 @@
           <a class="button" href="https://apps.apple.com/us/app/atomic-clock-precision-time/id6760377377" rel="noopener noreferrer">Download on App Store</a>
           <a class="button secondary" href="/apps/">Back to apps</a>
         </div>
+        <p class="subscription-note">An active subscription is required to use the app.</p>
       </div>
-      <div class="app-detail-mockup tone-6" aria-label="Atomic Clock – Precision Time visual preview">
+      <div class="app-detail-mockup tone-1" aria-label="Atomic Clock – Precision Time visual preview">
             <div class="mock-phone">
               <div class="mock-screen-top"><span></span><span></span><span></span></div>
               <div class="mock-icon-row"><img src="https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/e6/c8/7e/e6c87e5d-e9fb-5958-8970-ae88bc0ea95a/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/512x512bb.jpg" alt="Atomic Clock – Precision Time app icon" loading="lazy"><strong>Atomic Clock – Precision Time</strong></div>
@@ -137,7 +139,7 @@
     </section>
     <section class="app-detail-layout">
       <article class="app-description-panel">
-        <p class="eyebrow">App Store description</p>
+        <p class="eyebrow">App overview</p>
         <h2>What it does</h2>
         <p>Atomic Clock – Precision Time is a professional precision clock and NTP time synchronization utility for anyone who needs highly accurate time directly on their device.</p>
         <p>Use reliable network time synchronization to view precise time with millisecond-level detail. Compare your device clock with network time, check sync offset and latency, switch between local time and UTC, and keep the screen on when you need a stable reference clock.</p>
@@ -149,7 +151,7 @@
         <h2>App details</h2>
         <dl>
           <div><dt>Category</dt><dd>Productivity</dd></div>
-          <div><dt>Price</dt><dd>Free</dd></div>
+          <div><dt>Price</dt><dd>Free download · Subscription required</dd></div>
           <div><dt>Version</dt><dd>1.0.2</dd></div>
           <div><dt>Rating</dt><dd>4+</dd></div>
           <div><dt>Minimum iOS</dt><dd>17.6</dd></div>
@@ -260,7 +262,6 @@
       </div>
 </section>
   </main>
-
   <div data-site-footer></div>
 </body>
 </html>

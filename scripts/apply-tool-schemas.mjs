@@ -59,7 +59,7 @@ const softwareTools = [
     appStoreReviewSlug: "cutlist-plywood-optimizer",
     faq: [
       ...commonFaq,
-      ["Is CutList a product or a free calculator?", "CutList is an iPhone app product for saved woodworking projects, offline plywood layouts, cut optimization, and PDF export. WoodCutTool also provides free browser calculators for quick estimates."],
+      ["Is CutList a product or a free calculator?", "CutList requires an active subscription. It is an iPhone app for saved woodworking projects, offline plywood layouts, cut optimization, and PDF export. WoodCutTool also provides free browser calculators for quick estimates."],
       ["Does CutList work offline?", "Yes. CutList is designed for offline iPhone project planning with no account required for the core cut list workflow."]
     ]
   },
@@ -415,7 +415,7 @@ function softwareSchema(tool, { includeReviews = false } = {}) {
     description: tool.description,
     keywords: tool.keywords.join(", "),
     featureList: tool.features,
-    isAccessibleForFree: true,
+    isAccessibleForFree: tool.operatingSystem !== "iOS",
     audience: {
       "@type": "Audience",
       audienceType: tool.audience
@@ -425,6 +425,7 @@ function softwareSchema(tool, { includeReviews = false } = {}) {
     },
     offers: {
       "@type": "Offer",
+      ...(tool.operatingSystem === "iOS" ? { description: "Free download. An active subscription is required to use the app." } : {}),
       price: "0",
       priceCurrency: "USD",
       availability: "https://schema.org/InStock",

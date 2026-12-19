@@ -92,8 +92,8 @@ for (const screenshot of screenshots) {
   if (!appPage.includes(`/assets/images/apps/cutlist/${screenshot}`)) errors.push(`CutList landing page does not use ${screenshot}`);
 }
 
-if (!appPage.includes("Basic layout generation") || !appPage.includes("CutList Pro")) {
-  errors.push("CutList landing page is missing free/Pro pricing clarity");
+if (!appPage.includes("An active subscription is required to use CutList.") || !appPage.includes("CutList Pro")) {
+  errors.push("CutList landing page is missing subscription disclosure");
 }
 if (!appPage.includes("data-conversion-cta")) errors.push("CutList landing page is missing the tracked conversion CTA");
 if ((appPage.match(/class="cutlist-screenshot-card"/g) || []).length !== 6) errors.push("CutList landing page must render six screenshot cards");

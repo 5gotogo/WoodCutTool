@@ -73,7 +73,7 @@ const softwareJsonLd = {
         url: app.url,
         price: "0",
         priceCurrency: "USD",
-        description: "Free basic layout generation. Advanced Pro features require a subscription.",
+        description: "Free download. An active subscription is required to use CutList.",
       },
       featureList: [
         "Fast visual sheet layout generation",
@@ -113,7 +113,7 @@ const softwareJsonLd = {
     {
       "@type": "FAQPage",
       mainEntity: [
-        ["Can I use CutList for free?", "Yes. CutList includes free basic layout generation. AI Scan, PDF export, AirPrint, unlimited projects, and other advanced tools require CutList Pro."],
+        ["Can I use CutList for free?", "No. CutList is free to download, but using it requires an active subscription. The browser calculator is free to use."],
         ["Does CutList upload my project?", "No. CutList runs on device, requires no account, and does not upload project data to the cloud."],
         ["Can CutList scan a handwritten parts list?", "CutList Pro includes on-device AI OCR for handwritten or printed parts lists. Every imported row should be reviewed before layout generation."],
         ["Does CutList create a cutting sequence?", "Yes. After a layout is generated, CutList provides an ordered cutting guide with coordinates for each part."],
@@ -169,7 +169,7 @@ const html = `<!doctype html>
         </div>
         <ul class="cutlist-app-proof" aria-label="CutList proof points">
           <li><strong>${ratingValue.toFixed(1)}/5</strong><span>${ratingCount} public US ratings</span></li>
-          <li><strong>Free</strong><span>Basic layout generation</span></li>
+          <li><strong>Subscription</strong><span>Required to use CutList</span></li>
           <li><strong>Private</strong><span>No account or cloud upload</span></li>
           <li><strong>Offline</strong><span>Project data stays on device</span></li>
         </ul>
@@ -218,11 +218,11 @@ const html = `<!doctype html>
     <section class="section cutlist-pricing-section">
       <div class="cutlist-pricing-copy">
         <p class="eyebrow">Clear before download</p>
-        <h2>Start with free basic layouts. Upgrade only for the advanced workflow.</h2>
-        <p>CutList is free to download and includes basic layout generation. CutList Pro is required for AI Scan, PDF export, AirPrint, unlimited projects, and additional professional tools. Subscription pricing is shown inside the App Store and the app for your region.</p>
+        <h2>An active subscription is required to use CutList.</h2>
+        <p>CutList is free to download. A CutList Pro subscription covers layout generation, AI Scan, PDF export, AirPrint, unlimited projects, and additional professional tools. Subscription pricing is shown inside the App Store and the app for your region.</p>
       </div>
-      <div class="cutlist-plan-grid" aria-label="CutList free and Pro feature comparison">
-        <article><span>Free</span><h3>Basic layout generation</h3><ul><li>Enter sheets and parts</li><li>Generate and review layouts</li><li>Work locally on device</li></ul></article>
+      <div class="cutlist-plan-grid" aria-label="CutList subscription features">
+        <article><span>CutList Pro</span><h3>Basic layout generation</h3><ul><li>Enter sheets and parts</li><li>Generate and review layouts</li><li>Work locally on device</li></ul></article>
         <article class="featured"><span>CutList Pro</span><h3>Advanced shop workflow</h3><ul><li>On-device AI Scan</li><li>PDF export and AirPrint</li><li>Unlimited projects and advanced tools</li></ul></article>
       </div>
     </section>
@@ -235,7 +235,7 @@ const html = `<!doctype html>
     <section class="section cutlist-faq-section">
       <div class="section-heading compact"><p class="eyebrow">Before you install</p><h2>CutList questions</h2></div>
       <div class="faq-list">
-        <details><summary>Can I use CutList for free?</summary><p>Yes. Basic layout generation is free. AI Scan, PDF export, AirPrint, unlimited projects, and other professional tools require CutList Pro.</p></details>
+        <details><summary>Can I use CutList for free?</summary><p>No. CutList is free to download, but using it requires an active subscription. The browser calculator is free to use.</p></details>
         <details><summary>Does CutList upload my project?</summary><p>No. Project data and cut-list processing stay on your device. No account or cloud upload is required.</p></details>
         <details><summary>Can I scan a handwritten cut list?</summary><p>CutList Pro includes local AI OCR for handwritten or printed lists. Review every recognized name, dimension, quantity, and grain rule before generating a layout.</p></details>
         <details><summary>Can the website send this exact calculator result into the app?</summary><p>Not currently. The website is for a quick browser estimate. Use CutList to create and retain the reviewed project, or scan a prepared parts list with CutList Pro.</p></details>
@@ -247,7 +247,7 @@ const html = `<!doctype html>
         context: "result",
         source: "app-page",
         title: "Make the next plywood layout a saved project",
-        description: "Start with free basic layout generation, then decide whether the advanced scan, export, and printing workflow fits the job.",
+        description: "CutList requires an active subscription for layout generation, scanning, export and printing.",
         primaryLabel: "Get CutList on the App Store",
         secondaryHref: "/plywood-cut-calculator/",
         secondaryLabel: "Use the browser calculator first",

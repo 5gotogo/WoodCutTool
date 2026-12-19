@@ -20,8 +20,8 @@
     "hashVersion": 3
   },
   "/one-sheet-projects/": {
-    "lastmod": "2026-09-26",
-    "hash": "64ee2b9847e49cd107b1a9c18f900f4c0f8f0c0d9d11cf18ba6337ff7ca1ce7c",
+    "lastmod": "2026-12-19",
+    "hash": "bba854693bf11f64c832e5a0425e030af31e85f5728fced668249058337e06b2",
     "hashVersion": 3
   },
   "/learn/": {
@@ -190,18 +190,18 @@
     "hashVersion": 3
   },
   "/apps/": {
-    "lastmod": "2026-12-10",
-    "hash": "0dfca562488923779b94a9d4694a575fafbcb1255302841b9051068a41c5f371",
+    "lastmod": "2026-12-19",
+    "hash": "47edc5961018b514db80ab57993cd35168e0878c406a9c8b2a87f4ccd5245597",
     "hashVersion": 3
   },
   "/apps/cutlist/": {
-    "lastmod": "2026-11-14",
-    "hash": "180315df4b29c49b6577e1fb7c69d4cef33a02d69a97334ad147ef860a8629dc",
+    "lastmod": "2026-12-19",
+    "hash": "1ecdf00005030fe78260e11b5cb32281dda7aee6194de18fe65fb12451eae437",
     "hashVersion": 3
   },
   "/apps/quiltfit/": {
-    "lastmod": "2026-07-23",
-    "hash": "626fdfa258096bdb6403d38140c0d0b56deb226eb8cd5ef7dd41add3865d2eb8",
+    "lastmod": "2026-12-19",
+    "hash": "efe954d03b765071464b00be54cf779268302907f69bff7837858ac81e31efce",
     "hashVersion": 3
   },
   "/cutlist/": {
@@ -300,38 +300,38 @@
     "hashVersion": 3
   },
   "/apps/address-label-maker-and-envelope/": {
-    "lastmod": "2026-12-04",
-    "hash": "133034eabfa85779657b6f3472b8e72ba007e4fb0d0e366620a3c5f0cf2a47a9",
+    "lastmod": "2026-12-19",
+    "hash": "0c36911f81a5b933c7d6a42e437084b2023c1766d042d72c5aa755e7ae1dda64",
     "hashVersion": 3
   },
   "/apps/atomic-clock-precision-time/": {
-    "lastmod": "2026-10-08",
-    "hash": "4241eb5da33af2f9aa0c5e91fea7ad22914e2e76900892ce1b80e44d98f4a0cb",
+    "lastmod": "2026-12-19",
+    "hash": "871f34c21c4681731e8da93160fb99b8b272921072251bd2352c4da0f027fa1f",
     "hashVersion": 3
   },
   "/apps/blockfit-block-puzzle/": {
-    "lastmod": "2026-10-08",
-    "hash": "1128cf16461a32c7599c42bdd33bae2fe1b54abf5dd23a7c79001b478f8c9289",
+    "lastmod": "2026-12-19",
+    "hash": "473650ad95027fb03912ad74e475161f47255b939dfce26e60fee94393d91e1c",
     "hashVersion": 3
   },
   "/apps/cadenza-metronome-and-tuner/": {
-    "lastmod": "2026-10-08",
-    "hash": "f59161af3c8d282ade73fae70ab596a61df2333808557e54da2a832d29114930",
+    "lastmod": "2026-12-19",
+    "hash": "014ca90cfdfecb4197c21368e3551cafcf5797db5aaf213fd2202b93fb11fde8",
     "hashVersion": 3
   },
   "/apps/casework-cabinet-cut-lists/": {
-    "lastmod": "2026-12-04",
-    "hash": "59ffddfc23389e7f2b328ac41dc76d1cdc17cf5c011a6f65b157b856edb1d32b",
+    "lastmod": "2026-12-19",
+    "hash": "2bf93cbd29166dc109c3ed22029beabd0a72647a4de1410a24487b49610aa811",
     "hashVersion": 3
   },
   "/apps/ceilinggridfit-drop-ceiling/": {
-    "lastmod": "2026-12-04",
-    "hash": "f3ac25cb7458cb7d5fbf86c7d1f506dd9b078082b430d9b97034574bc93ec9f7",
+    "lastmod": "2026-12-19",
+    "hash": "8937bd87af2941e39e837841f75aaee3a63d57df246d6058ee0ca98358d81383",
     "hashVersion": 3
   },
   "/apps/colorpop-color-block-tap-game/": {
-    "lastmod": "2026-10-08",
-    "hash": "802fcd073ba34b87ec8f8e17b0d888ad5d8ec708c6cdb7d22efd5f620792169a",
+    "lastmod": "2026-12-19",
+    "hash": "2bb93625b473249b4860a57b84df21a476bf3c83df2e7262b20c4262d2dc024b",
     "hashVersion": 3
   },
   "/apps/compare/": {
@@ -515,8 +515,8 @@
     "hashVersion": 3
   },
   "/apps/compare/glowfeel-vs-generic-meditation-apps/": {
-    "lastmod": "2026-07-23",
-    "hash": "81020382cc6d90a30abdd3e83ebd1fc477056a118e61d94b2c3621f49db15714",
+    "lastmod": "2026-12-19",
+    "hash": "ceaccd6a3efc148d0084160b7dd46554ff35a0fe13a956d4dd58ca8a3147a4f0",
     "hashVersion": 3
   },
   "/apps/compare/image-compressor-vs-desktop-image-editors/": {
@@ -535,13 +535,13 @@
     "hashVersion": 3
   },
   "/apps/compare/invoice-maker-vs-accounting-software/": {
-    "lastmod": "2026-07-23",
-    "hash": "aa21affc4ff4c25ce8aa9b42b7cd663ece64a7b93929919c71429b955f1b86fc",
+    "lastmod": "2026-12-19",
+    "hash": "a79e9980d0b37dfcf5effa1d40b79f9ba86e4db56c26bc8491f5b50fcb0ec7a2",
     "hashVersion": 3
   },
   "/apps/compare/invoice-maker-vs-online-invoicing-services/": {
-    "lastmod": "2026-07-23",
-    "hash": "a90b6ae1e21d94d7ddd4cb33f53d1ea3a16f43a17732e386b0e3c161446c911b",
+    "lastmod": "2026-12-19",
+    "hash": "7ddf50ff412aecb2f27a25f1d47198312d6e1d2186f9ec9c25d8baa7d4721a38",
     "hashVersion": 3
   },
   "/apps/compare/invoice-maker-vs-payment-app-notes/": {
@@ -580,8 +580,8 @@
     "hashVersion": 3
   },
   "/apps/compare/marketvendor-vs-pos-system/": {
-    "lastmod": "2026-07-23",
-    "hash": "68551a05c7d95f2cd5690e9a3d230a02d8bef21722e7b1af38abc696d6cb3103",
+    "lastmod": "2026-12-19",
+    "hash": "00af4d784248f20007ba6ef53cad6aa2c8b18adfbb2203fc98beefddf126dbd4",
     "hashVersion": 3
   },
   "/apps/compare/marketvendor-vs-spreadsheet-sales-tracker/": {
@@ -695,8 +695,8 @@
     "hashVersion": 3
   },
   "/apps/compare/private-transcriber-vs-cloud-transcription/": {
-    "lastmod": "2026-07-23",
-    "hash": "371caffd47a4f2bc099e6577bf62c8b5de8fd53ebd21fcf43ee68017c5bafde2",
+    "lastmod": "2026-12-19",
+    "hash": "62986070ca493051f0d74797852e3b16e48fae5820cefe211238e21c63fbda93",
     "hashVersion": 3
   },
   "/apps/compare/private-transcriber-vs-meeting-summary-bots/": {
@@ -775,8 +775,8 @@
     "hashVersion": 3
   },
   "/apps/compare/signaturemark-vs-desktop-photo-editors/": {
-    "lastmod": "2026-07-23",
-    "hash": "8f1726d595874e474cb5317da6e267161ff145f606c1e1be64ac5e73a8b10378",
+    "lastmod": "2026-12-19",
+    "hash": "807d01a95773d866b8fe88699ab3b799564742cd7c0a155028b0ed33b0bea832",
     "hashVersion": 3
   },
   "/apps/compare/signaturemark-vs-no-watermark/": {
@@ -785,8 +785,8 @@
     "hashVersion": 3
   },
   "/apps/compare/snapcleaner-vs-buying-more-storage/": {
-    "lastmod": "2026-07-23",
-    "hash": "99f57314a773b4d0753cbbd7375d17cdb8e5ec2ad99e47555274c3efd0f3da22",
+    "lastmod": "2026-12-19",
+    "hash": "97c46de6e8c28ea21077716a904eecf61c57945a2d939984c4cd3605b4dd0d77",
     "hashVersion": 3
   },
   "/apps/compare/snapcleaner-vs-deleting-photos-by-hand/": {
@@ -830,8 +830,8 @@
     "hashVersion": 3
   },
   "/apps/compare/snapqr-vs-dynamic-qr-services/": {
-    "lastmod": "2026-07-23",
-    "hash": "aaadbc807adae83dbbb6972f98d1c2b76c945a48375019c54d433b09c9880344",
+    "lastmod": "2026-12-19",
+    "hash": "427db3a13fb9cafd973ac861ef4061d118ffd9e6f2f7277e0bc4d90f693f014d",
     "hashVersion": 3
   },
   "/apps/compare/snapqr-vs-free-online-qr-generators/": {
@@ -850,8 +850,8 @@
     "hashVersion": 3
   },
   "/apps/compare/snapreceipt-vs-cloud-expense-apps/": {
-    "lastmod": "2026-07-23",
-    "hash": "415d42c64e140859ca0981aaf57ef6f93955664c6d784d575368b22b87078953",
+    "lastmod": "2026-12-19",
+    "hash": "3a5f12f7e99fa815cc9645a7d2a67c26536c3ea7f9a876a4e3ffc0adbe652bbb",
     "hashVersion": 3
   },
   "/apps/compare/snapreceipt-vs-manual-tax-folder/": {
@@ -875,8 +875,8 @@
     "hashVersion": 3
   },
   "/apps/compare/snapstock-vs-pos-inventory-module/": {
-    "lastmod": "2026-07-23",
-    "hash": "94ac6d2824b35a593b5eeda781acc9e103b6b1ad4da705c402f05dd4baf0cf07",
+    "lastmod": "2026-12-19",
+    "hash": "25df41294eeb53c6b6adfdb00946f88478e1e9dd35c73cc1147ca667feb9a928",
     "hashVersion": 3
   },
   "/apps/compare/snapstock-vs-spreadsheet-inventory/": {
@@ -890,8 +890,8 @@
     "hashVersion": 3
   },
   "/apps/compare/speaker-tools-vs-guessing-speaker-placement/": {
-    "lastmod": "2026-07-23",
-    "hash": "7073d95f426e8bc7a015ad4cc399c0991c96669eeb9763c69e3882682b34b4b3",
+    "lastmod": "2026-12-19",
+    "hash": "fa74dc2a0de140a851d81b733a2bd734e17728d87d389749bb3e9cece6019625",
     "hashVersion": 3
   },
   "/apps/compare/speaker-tools-vs-phone-speaker-test-videos/": {
@@ -920,13 +920,13 @@
     "hashVersion": 3
   },
   "/apps/cushioncut-fabric-foam/": {
-    "lastmod": "2026-11-05",
-    "hash": "f55c6533efc886099f4c1e8baf35af9e9ab308d613dd763c3d5058fa0cb3a02d",
+    "lastmod": "2026-12-19",
+    "hash": "eb2e909ef752cce448595a5cef2dd3ce403c4b3c021d510090029be1287adbd3",
     "hashVersion": 3
   },
   "/apps/ductlab-hvac-duct-layout/": {
-    "lastmod": "2026-11-20",
-    "hash": "4808f77af28c8370cd77e602083d5199de5e3c067af0509775998ea472f4ddcb",
+    "lastmod": "2026-12-19",
+    "hash": "0c0a2b513118678e43b62e5b6ee685896748cabb6f0f04115f80b668303643e2",
     "hashVersion": 3
   },
   "/apps/ductlab-hvac-duct-layout/square-to-round-example/": {
@@ -935,203 +935,203 @@
     "hashVersion": 3
   },
   "/apps/expensereportmaker-and-receipts/": {
-    "lastmod": "2026-10-12",
-    "hash": "a17be3700cf7df4f1224e56535849016952e4ee964a2b9a44f4d75dbe5b5d83f",
+    "lastmod": "2026-12-19",
+    "hash": "4c98edd9180e9400247df41ab4b4821d190b14a3145765b8415f01422db7e31a",
     "hashVersion": 3
   },
   "/apps/export-backup-all-contacts-pro/": {
-    "lastmod": "2026-10-08",
-    "hash": "4848691f87a36206a8b45dec644491b16f5b0df27e50a1609a33e609c8177d60",
+    "lastmod": "2026-12-19",
+    "hash": "9b069949c774c79aac5e2a7e046294a699c2d45a84ad73fce405ca3fbcd029cd",
     "hashVersion": 3
   },
   "/apps/fabricnest-fabric-planner/": {
-    "lastmod": "2026-11-05",
-    "hash": "d9b30025332b4c9681fe2641f87a4a1afc3304fce3e81ef5f63fa10e860500fc",
+    "lastmod": "2026-12-19",
+    "hash": "2b1671bf9a828261e6270d7fcd3ad09dc52e36a9b5e30094b7a6aefdd95983fb",
     "hashVersion": 3
   },
   "/apps/fast-rhythm-fasting-and-sleep/": {
-    "lastmod": "2026-10-08",
-    "hash": "bd2f8536dfba548f25150cb661e428f74a1b1fe97326f7048432da98c7299d31",
+    "lastmod": "2026-12-19",
+    "hash": "b3cfeddd9be9bf00462dcbc4fa764332f8d1bab9a8b8fe3c6ff495a851482347",
     "hashVersion": 3
   },
   "/apps/flashinglab-sheet-metal/": {
-    "lastmod": "2026-11-26",
-    "hash": "59983b156b3a1eb59c43edfc34a580c589c50138490ed3fbda8f426cb453c768",
+    "lastmod": "2026-12-19",
+    "hash": "a3ffa526f3384e6ef006d2b3baffad1494d367d929975a613d07bea9014090c0",
     "hashVersion": 3
   },
   "/apps/flockmanager-chicken-keeper/": {
-    "lastmod": "2026-12-04",
-    "hash": "996bbaacc6aace58126cf1774bf85fff742f05d20a4899539938ade5215aa957",
+    "lastmod": "2026-12-19",
+    "hash": "f17f3c616100470daa9212810dbef1dfb1f0df518566413e5dcb2e03d66e81e8",
     "hashVersion": 3
   },
   "/apps/floorquote-flooring-quotes/": {
-    "lastmod": "2026-12-04",
-    "hash": "469297b25ec3dcf06b43409f777a6518cbd79157b5e6b8c8adcd1f5890b0d5e0",
+    "lastmod": "2026-12-19",
+    "hash": "3f4690b552d64bae9f9b73d38f975409187683ec8502d9ef49cef6ef20ddabea",
     "hashVersion": 3
   },
   "/apps/fridgetrack-fridge-inventory/": {
-    "lastmod": "2026-12-04",
-    "hash": "35d92370cf6a58c7faac3300ae02ec03d22124d37a9caea9627fba0886e19d29",
+    "lastmod": "2026-12-19",
+    "hash": "0380cfdc3fc7d86721e098a47736a6424035fd0b4d2854f155c0df43cd659bb5",
     "hashVersion": 3
   },
   "/apps/glowfeel-stress-ease/": {
-    "lastmod": "2026-10-08",
-    "hash": "96307a651c3edf70eb0e920a7f28f62a191333c5a45a4a0d6785962052aa8ded",
+    "lastmod": "2026-12-19",
+    "hash": "c4aa032609119816360845feaa632e25ad252e63c65ec87e835d41fba0916f10",
     "hashVersion": 3
   },
   "/apps/image-compressor-and-zip/": {
-    "lastmod": "2026-10-08",
-    "hash": "6e62485f0a79529659b0715055d21b6d744095b07405c45f129cc3b4b485e422",
+    "lastmod": "2026-12-19",
+    "hash": "0a801cc9220b96856cc3f84c8649c8f492b2176d92a968c96da0c57dcf92516a",
     "hashVersion": 3
   },
   "/apps/invoice-maker-estimate-pdf/": {
-    "lastmod": "2026-10-12",
-    "hash": "88e8aead013406fda8afb40aad27388f73a148b03af3795adb123c4a85135515",
+    "lastmod": "2026-12-19",
+    "hash": "412d64316fdf6f6fbcadd51a9b8b937516ff3f46216fc84fe5b21dee04230aca",
     "hashVersion": 3
   },
   "/apps/jobphotolog-work-reports/": {
-    "lastmod": "2026-11-14",
-    "hash": "287a3c13102c20ab97c60ea3557f082774f09fef3291e3ac63381f885442410a",
+    "lastmod": "2026-12-19",
+    "hash": "ad5ba33fcf7f2081bbfd45c742abaf15a4df4ba1d27992dc532d69e6db7931b1",
     "hashVersion": 3
   },
   "/apps/magnifier-reader-big-text/": {
-    "lastmod": "2026-10-08",
-    "hash": "1aa626ca4345444609a731facf804a13274484eae9722b733ea6f36902bf23a2",
+    "lastmod": "2026-12-19",
+    "hash": "efabd7f5f1111b6da59bee86ef6bef74ab20fdca5f12753a4d224ca8f9e209be",
     "hashVersion": 3
   },
   "/apps/marketvendor-sales-and-profit/": {
-    "lastmod": "2026-10-12",
-    "hash": "2f8fd8140706f0dd364516b03a6720163c20edf8bb59d64a2c488efbfa8a03d8",
+    "lastmod": "2026-12-19",
+    "hash": "c0b37495cde076fa4a8c557e935151ac04a2f16e3fdb8ad0eb116ffaabee7bbb",
     "hashVersion": 3
   },
   "/apps/mindnest-secret-journal/": {
-    "lastmod": "2026-10-08",
-    "hash": "672a0f104eb50a48040970906f4dc33f0cd22e8f4924881dafc19bc5eadd8abf",
+    "lastmod": "2026-12-19",
+    "hash": "bc6006093cc43501c62625f84ab93d537a8383cf315188bb0344e6026a6b6c5b",
     "hashVersion": 3
   },
   "/apps/moodloop-mood-tracker-journal/": {
-    "lastmod": "2026-12-04",
-    "hash": "e722b601b12acd8d68c3938d139b9a98493ab4f282676cf6892d72fb00a59cea",
+    "lastmod": "2026-12-19",
+    "hash": "9318f383c8bd665ad7275a757f468f48b36a1a2b3724533483e13329c5473c67",
     "hashVersion": 3
   },
   "/apps/pantry-label-maker-kitchen/": {
-    "lastmod": "2026-12-04",
-    "hash": "e14a274c986acce996c25ded8f10d92b7e33f0cd57037fcf9a6316a14e490532",
+    "lastmod": "2026-12-19",
+    "hash": "a2ac6338a8c6c341e3481b24f9c914aa4e672043c09a1bd030035fe758358fbd",
     "hashVersion": 3
   },
   "/apps/pdf-scan-scanner-and-reader/": {
-    "lastmod": "2026-10-08",
-    "hash": "dfcd50ee71c9bb05203d94be96107ef6a76d38edcfb55e1b8350b613b0392877",
+    "lastmod": "2026-12-19",
+    "hash": "619f07467a14856dfb51494c7444e3d827513d8f863c728d3736a5bbec0d1f74",
     "hashVersion": 3
   },
   "/apps/photosafe-private-photo-vault/": {
-    "lastmod": "2026-12-04",
-    "hash": "a7e5ea21f9f9a0aeca5255bd403a9f5c76c9399ed2e2ac7f2a8c41c43a6cf8e7",
+    "lastmod": "2026-12-19",
+    "hash": "a5f5a7e950258f34d8559c577d3cf8f726569c6ca113e6a55010f35bdb873aa0",
     "hashVersion": 3
   },
   "/apps/pickone-random-choice-picker/": {
-    "lastmod": "2026-10-08",
-    "hash": "5e50b0b0d7ab267ac799afc2f6c30643518c22260f12be2b635487c9f4eceeb5",
+    "lastmod": "2026-12-19",
+    "hash": "ae804c2c8904a1a8a27ff6cae1a5e2bfd05983333d7bcc243610fda402bb54a5",
     "hashVersion": 3
   },
   "/apps/poolpilot-pool-service-log/": {
-    "lastmod": "2026-10-12",
-    "hash": "ef6b5835de9547043d97795509abe54e59db997325f1f962d9ec3b182fc3506a",
+    "lastmod": "2026-12-19",
+    "hash": "b6ca5aae935475b0c9c67b7541a73119badccb7b9a9d22236bf74f6352d265f5",
     "hashVersion": 3
   },
   "/apps/printer-app-print-pdf-docs/": {
-    "lastmod": "2026-10-08",
-    "hash": "fd2e32ed5a7f06ca19f12cf28b700e3e51c56774c4f67226b2d9833681f15d0b",
+    "lastmod": "2026-12-19",
+    "hash": "c76f0c7320f5d874a3e31bf46b52df4dd85b4f2183eea7fad1c6e6c679e53663",
     "hashVersion": 3
   },
   "/apps/private-meeting-transcriber/": {
-    "lastmod": "2026-11-14",
-    "hash": "d195bcb46f70854922fe946cbf3925d2db695a0c9e85ef66a8207590d9fd6cf5",
+    "lastmod": "2026-12-19",
+    "hash": "f6f4ecbb7cf25f4965ca93b5dd3ff4e57acb8691ffa06e751fa1bf5364d1bd6b",
     "hashVersion": 3
   },
   "/apps/ritualix-habits-and-streaks/": {
-    "lastmod": "2026-10-08",
-    "hash": "3f6e9ebf8fca7d48c2c9c30d0a42cc000d94c353012702781d5d7f7d4abe3cb9",
+    "lastmod": "2026-12-19",
+    "hash": "d0aad89369bc4a21750a282cf09990613f858beed1e7a41f2a12cdfe9bedf753",
     "hashVersion": 3
   },
   "/apps/shelf-planner-cabinet-shelves/": {
-    "lastmod": "2026-11-03",
-    "hash": "f79b9fbb51da8025de2ed620c1970c12875886d5383c77a1ec289865a08ecc73",
+    "lastmod": "2026-12-19",
+    "hash": "d42b51dccd0d2950f0b463b41d77968633f15cba1ae0baedb7c0fa26dea81a12",
     "hashVersion": 3
   },
   "/apps/signaturemark-brand-mark/": {
-    "lastmod": "2026-10-08",
-    "hash": "c0600b7f702ebdad8d7f6079268492d1bcd3021fb36b5f48dc5747bfec4ce105",
+    "lastmod": "2026-12-19",
+    "hash": "754fd3c4d55e5a1b6c4a664a45c5c8f811a357726b220ff43003ff89cb37cfe4",
     "hashVersion": 3
   },
   "/apps/snapcleaner-clean-photos/": {
-    "lastmod": "2026-12-04",
-    "hash": "553816d871f88a1dc5b663e14848aa12db69fe861ec9053a574ba828bf165a27",
+    "lastmod": "2026-12-19",
+    "hash": "18ab75443117efeafc99b3fffb7e6dce96758c4325c87e3b1990e672dcb00158",
     "hashVersion": 3
   },
   "/apps/snaplabel-photo-text-label/": {
-    "lastmod": "2026-12-04",
-    "hash": "638099d717573cca232d50b61216b610e17c388f8fe485f2db60547dc00663e2",
+    "lastmod": "2026-12-19",
+    "hash": "5d413a1b8e33ccd9a020391881bf7da39b8a6ca3891fba67a200720ea469f676",
     "hashVersion": 3
   },
   "/apps/snapqr-qr-generator-app/": {
-    "lastmod": "2026-12-04",
-    "hash": "029050be1e777163ad3411333483196f813704d5bc7b043c8f085aebb1d52e2b",
+    "lastmod": "2026-12-19",
+    "hash": "28f7c0304fa6ea89b3b45b3c6203edd8c643f04a96f4938cbe96fe7a8371f2f3",
     "hashVersion": 3
   },
   "/apps/snapreceipt-expenses-and-tax/": {
-    "lastmod": "2026-10-12",
-    "hash": "e0075d5a3d95d2420a1bf5e1f9c894b53f3c0f1dca205bbc573aee6fdbf4d7c9",
+    "lastmod": "2026-12-19",
+    "hash": "a924baa8d109f78d37f4033dda44b075cfa06e672e1a2a29d9a8ec66e4c7c32a",
     "hashVersion": 3
   },
   "/apps/snapstock-inventory-scanner/": {
-    "lastmod": "2026-10-12",
-    "hash": "6236bdb2fe2772a1a50673d932c11f012c34ce0b124a82380d848e3fdce2b9bf",
+    "lastmod": "2026-12-19",
+    "hash": "048e2c0cf3de681ae4acf06418f6114059294233a8ba45fd095cfffd08fc5337",
     "hashVersion": 3
   },
   "/apps/speaker-tools-audio-test/": {
-    "lastmod": "2026-10-08",
-    "hash": "abea74f841299cb929e91bb8d804d13c95f2ba48585767809180daa5267ff1e0",
+    "lastmod": "2026-12-19",
+    "hash": "ffa0a0652b5609040aafad9485c8a8579dc080f4cea12a2a225eec4e2b0dc634",
     "hashVersion": 3
   },
   "/apps/spring-miter-bevel/": {
-    "lastmod": "2026-11-03",
-    "hash": "7d97a07f452ea6672c7305d343880fffbbb1efacf128f8d652c96f8b0a6ed859",
+    "lastmod": "2026-12-19",
+    "hash": "1cebffd0f6f2da7ac4eff39d9186d0e5702bb77449de7e94416d31bc37954dd3",
     "hashVersion": 3
   },
   "/apps/stringer/": {
-    "lastmod": "2026-10-08",
-    "hash": "f9cc71f014cabe06c22f9e380664c1eb2e1fbb27d5f65d25d58bd69d0030fb2a",
+    "lastmod": "2026-12-19",
+    "hash": "6cf0e0ca285114d5169058fccfec52cb28e225365ad8df60f7f2e61856e2fe50",
     "hashVersion": 3
   },
   "/apps/thumbtype-typing-speed-test/": {
-    "lastmod": "2026-10-08",
-    "hash": "387179e878891a9911ea18920ae38cca70b4aa15e150b06b480623acc2d5f75e",
+    "lastmod": "2026-12-19",
+    "hash": "88308728af5e26fe2a764c70907a1088ba4c7ee6fc795b57066f9f9b6e6a939a",
     "hashVersion": 3
   },
   "/apps/tilefit-tile-layout-planner/": {
-    "lastmod": "2026-12-04",
-    "hash": "d851cbc6e455bc840036f52cb115bf1f23d5d6bec38504edcf33c64b05a8b56a",
+    "lastmod": "2026-12-19",
+    "hash": "5c34974cd109867fb8ea87bcbb1a768e5405ad0a4fe16aeb7dc6f3be5291e243",
     "hashVersion": 3
   },
   "/apps/tinnitus-relief-sound-masking/": {
-    "lastmod": "2026-10-08",
-    "hash": "10866110ddaf82046c1d127400b163e84dbf1b62247e2b0e297183a907a53994",
+    "lastmod": "2026-12-19",
+    "hash": "2f95d4b93da8a0dabcc7cbbb1894dc32fd8e329054be1ec5f91917fe657b277a",
     "hashVersion": 3
   },
   "/apps/woodcheck-carpentry-checklist/": {
-    "lastmod": "2026-12-04",
-    "hash": "ad3c466bbf433129e92ad239ceaa7ebf34c8c7f69fbf99b385e0d54f75f5c383",
+    "lastmod": "2026-12-19",
+    "hash": "483213500bebf924895d523f328a2339ccbc4edc5bfd07b6196550867b5f6756",
     "hashVersion": 3
   },
   "/apps/work-shift-schedule-calendar/": {
-    "lastmod": "2026-10-12",
-    "hash": "316031120f9344e11920820e8394e497f558971fed7e452db680e73661fd3885",
+    "lastmod": "2026-12-19",
+    "hash": "eb7d41d754f89f1d05fe88b55e906b5af4b60bc323f9c540a845f364609bb929",
     "hashVersion": 3
   },
   "/apps/yarnfit-knit-crochet-charts/": {
-    "lastmod": "2026-11-05",
-    "hash": "d57f884eac9b1c5d613304cb0e0988598787680bc7b85069ca98a7136bd8629f",
+    "lastmod": "2026-12-19",
+    "hash": "3da63cfe87ce1d2bfe664ed80447ff6aa82a98225d4c06fb97eb791881665351",
     "hashVersion": 3
   },
   "/assembly-check/": {
@@ -7370,413 +7370,413 @@
     "hashVersion": 3
   },
   "/estimating/": {
-    "lastmod": "2026-09-12",
-    "hash": "b48056a9c2bbfc7e00b25e80b55fd4f1c9eb4d3eac05922f862d51e5c8830597",
+    "lastmod": "2026-12-19",
+    "hash": "a545bdd093756852d3543323e2e571e6fb817871436c51edec06494f71d0d94d",
     "hashVersion": 3
   },
   "/estimating/bookshelf/": {
-    "lastmod": "2026-09-12",
-    "hash": "2742bf7dfb098f930116c9e93b179cf080e79b51519e7186b25fea8abbeae454",
+    "lastmod": "2026-12-19",
+    "hash": "f51b443915ab46bd50de79bded0b2bd862d667842cee0ba13f63b66234c2616d",
     "hashVersion": 3
   },
   "/estimating/kitchen-cabinet/": {
-    "lastmod": "2026-09-12",
-    "hash": "1e27c38549f3858c89af0d3763fd61fd322322ec4df4dee496465e10cbbabf5d",
+    "lastmod": "2026-12-19",
+    "hash": "b52fc035fff715dfdd54c6ea395a5b5ca2406c10c2a754ce3260307789070b6b",
     "hashVersion": 3
   },
   "/estimating/laundry-fit-out/": {
-    "lastmod": "2026-09-12",
-    "hash": "7480ed55727119c52c89af689ea3f9005a27906fd22bfecec3eca2fae182e06e",
+    "lastmod": "2026-12-19",
+    "hash": "b17655f4150af6ccb35b5b3af1377ca6c46cf8f48a6edd00fb5dbe24f5fcb73d",
     "hashVersion": 3
   },
   "/estimating/under-stair-storage/": {
-    "lastmod": "2026-09-12",
-    "hash": "7276c204737d4b3b0c2ffbde5ef7f50f2b71204833ee65a65e7ab79b3f8b2beb",
+    "lastmod": "2026-12-19",
+    "hash": "f936ecb503ff9c7bd1f33adac27e9ca10ac74c61bf603c5175797eae9cf84338",
     "hashVersion": 3
   },
   "/estimating/wardrobe/": {
-    "lastmod": "2026-09-12",
-    "hash": "69cef28c3288b11acf74adc3cc1ade24ffea5dfe87d7501cfe0b8115c27f9b03",
+    "lastmod": "2026-12-19",
+    "hash": "65641bc03301818395080edef9e72b8bbf94b1f502aa38a17270da1c3c908535",
     "hashVersion": 3
   },
   "/estimating/workbench/": {
-    "lastmod": "2026-09-12",
-    "hash": "4b495dce32a7534bc4c456fdaae0ab5433db835658f24e3670078703c680afd3",
+    "lastmod": "2026-12-19",
+    "hash": "1510f3b5b95eae4fb46b41c070e8aa5dd9319c8a533c1d45309f5bacaa964321",
     "hashVersion": 3
   },
   "/examples/appliance-garage-cut-list/": {
-    "lastmod": "2026-07-23",
-    "hash": "9a6744a07116d9d4fd42d0b2593da726a322175d70e412343c4f7b9830895b39",
+    "lastmod": "2026-12-19",
+    "hash": "b7fccc45bf952475418d368ff01658307763830896da1a4878160ad58dce0814",
     "hashVersion": 3
   },
   "/examples/assembly-table-cut-list/": {
-    "lastmod": "2026-07-23",
-    "hash": "00747d162f7a0d0590d3194cf64b9c91a7740f5a708e116b14a5a2638e87edb9",
+    "lastmod": "2026-12-19",
+    "hash": "832fc22b5f2ee57f318358c509e8aaddc88d744dada3864fd1e691439ab123ed",
     "hashVersion": 3
   },
   "/examples/balcony-storage-bench-cut-list/": {
-    "lastmod": "2026-07-23",
-    "hash": "4429385d8ec3993e29786015d2a083777f60b380375abbef5f94664e1904314e",
+    "lastmod": "2026-12-19",
+    "hash": "4029f311e4fcf68b3bd732c57b1dedfafc9cb285a7ac881bde0dec8bb3639b49",
     "hashVersion": 3
   },
   "/examples/base-cabinet-cut-list/": {
-    "lastmod": "2026-09-06",
-    "hash": "8c74a20a2e5fad52294fbcffbcd7f61c230124220e97007b558feef684798403",
+    "lastmod": "2026-12-19",
+    "hash": "871ddbc233fe51c41203fc79e57362eb82f6848bb1c080799380cc8b8f771c07",
     "hashVersion": 3
   },
   "/examples/bathroom-vanity-cut-list/": {
-    "lastmod": "2026-07-23",
-    "hash": "2733466f163b660c7d9ecbbbb56911e3760a8d70b5bc2e762c1d8c5a19a1c5f5",
+    "lastmod": "2026-12-19",
+    "hash": "74fc65a938fff2c2a4a3f50842b7675de9783631d27d053c4c6f5414654adafe",
     "hashVersion": 3
   },
   "/examples/bookshelf-cut-list/": {
-    "lastmod": "2026-12-02",
-    "hash": "6c56090c8c309b2782aab2c039eef870140e1e7092723d7512ba020a0bf65120",
+    "lastmod": "2026-12-19",
+    "hash": "18abcbd7a082b4bb5b7568238874b9cef9ca622161167394282be4d79319a670",
     "hashVersion": 3
   },
   "/examples/clamp-rack-cut-list/": {
-    "lastmod": "2026-07-23",
-    "hash": "9cca98c81d5b9a6db1acd84faf8775c1535d967ec8dc28c584ffd23cee589d2a",
+    "lastmod": "2026-12-19",
+    "hash": "56fde09bd32682eb1efe371dfabc836e9219463550cda0d44f54e65d46614a3b",
     "hashVersion": 3
   },
   "/examples/closet-tower-cut-list/": {
-    "lastmod": "2026-07-23",
-    "hash": "cf8141283b894b785f6c1436e737fe0aa07ea7124f81f31ad52788ba00e554ba",
+    "lastmod": "2026-12-19",
+    "hash": "6a62a591cda81be40ceff4a0cb3e8fe0177b4bd90b5efaa2da621c8f35aa7237",
     "hashVersion": 3
   },
   "/examples/coffee-table-cut-list/": {
-    "lastmod": "2026-07-23",
-    "hash": "6834e7d81f1e34a4081c3b9c9dd254444ec0627329dc219333e545b2281dee26",
+    "lastmod": "2026-12-19",
+    "hash": "788f5f5b48ce45a72bff4cf54126399d1a8690755580f5ed5c3eb6aead6d21f3",
     "hashVersion": 3
   },
   "/examples/compact-craft-cart-cut-list/": {
-    "lastmod": "2026-07-23",
-    "hash": "a5159dc426c2746cd70e9e7ea20fc11557ebf2f8264194cd77ce0407faaafa0e",
+    "lastmod": "2026-12-19",
+    "hash": "6cd3e050140550cad487662945c55120d5698b4eeb1db4fea72a850513110fb1",
     "hashVersion": 3
   },
   "/examples/console-table-cut-list/": {
-    "lastmod": "2026-07-23",
-    "hash": "23a75c44e45a007448e1dfd88aa08423dee470b012bc2fba2938e8a9439b4cff",
+    "lastmod": "2026-12-19",
+    "hash": "9d556ea37727717c157908bdbd378010bed35ab48a280e65e2368628b3c5b884",
     "hashVersion": 3
   },
   "/examples/craft-storage-cabinet-cut-list/": {
-    "lastmod": "2026-07-23",
-    "hash": "7d19bbb028a4f3c18e1fbd71df9111db0d295adc5e17d130fcc916ecc8ddfce8",
+    "lastmod": "2026-12-19",
+    "hash": "68a9d3231ee136b445e116c1aa844225b60e92ca1e8432e9134360b0b6d3f2c1",
     "hashVersion": 3
   },
   "/examples/cube-storage-cut-list/": {
-    "lastmod": "2026-07-23",
-    "hash": "6f47fa2bca4475d0c77d3a6b3855b87f88fdc9cc95c1571dd60fe1799a5bfee7",
+    "lastmod": "2026-12-19",
+    "hash": "740a55834e2ffa8a0eaad78eebd160d1bfe6736f96b25ce44f80ce5fbdc6604c",
     "hashVersion": 3
   },
   "/examples/cutoff-storage-bin-cut-list/": {
-    "lastmod": "2026-07-23",
-    "hash": "0279b2b4922a626a1ac0d2e60f042d23ff2f042e28d39681593d2f29ead86068",
+    "lastmod": "2026-12-19",
+    "hash": "43d2ef605190724743657c31d6534b058f4033f55152c59f1143d46e24346442",
     "hashVersion": 3
   },
   "/examples/desk-organizer-cut-list/": {
-    "lastmod": "2026-07-23",
-    "hash": "fffd44fe744607a7ca53faad4ecde618a32c4bc75ad8ffa0bdff0dd2e569feda",
+    "lastmod": "2026-12-19",
+    "hash": "ebc42eb517bdb339626afeb84d56e688e4995b1c336d526471c97efaaa1954ce",
     "hashVersion": 3
   },
   "/examples/dining-bench-cut-list/": {
-    "lastmod": "2026-07-23",
-    "hash": "aaae4568d6853baf61ec1e8379f094bd2a70e86423aeaa87defce507d3ca9a48",
+    "lastmod": "2026-12-19",
+    "hash": "5d693d11c4314a70fbc0c9679277309f831d0347a1c01440dbef25949eb5b284",
     "hashVersion": 3
   },
   "/examples/dollhouse-cut-list/": {
-    "lastmod": "2026-07-23",
-    "hash": "2ba3cfb9d8ef56344c74c4000b8d109804e0f423229b3799f1dfe378bdc0272f",
+    "lastmod": "2026-12-19",
+    "hash": "0a71be577c243aa960d5aebaef8efccdaee976f4cc1c896f4d70c6e883d00120",
     "hashVersion": 3
   },
   "/examples/drill-press-stand-cut-list/": {
-    "lastmod": "2026-07-23",
-    "hash": "31d171b7db591a0b941d799a9deccd993da0f3ecad56d4bdf42f89ea042c31ca",
+    "lastmod": "2026-12-19",
+    "hash": "91ec8c17c229b776bcbf63d4d6c378919b2a9b60b1a70e683df38e725398ace1",
     "hashVersion": 3
   },
   "/examples/drop-leaf-dining-table-cut-list/": {
-    "lastmod": "2026-07-23",
-    "hash": "529fbb2728d5d292e92c20afb75f503cd6eba24adc75b9e0f76ad48e5e038d3d",
+    "lastmod": "2026-12-19",
+    "hash": "ca261f59994a989f72584abfd4b37000637653644d66f28b1ef67829de172165",
     "hashVersion": 3
   },
   "/examples/entryway-locker-cut-list/": {
-    "lastmod": "2026-07-23",
-    "hash": "9930f68ef956680a6f5674033c5a40f1548d0dad48c9f6cec5096fdacd4ec46e",
+    "lastmod": "2026-12-19",
+    "hash": "440cf22dcf39082f758aa57fa509686549eba54829ac1e0f933ee3475d60075c",
     "hashVersion": 3
   },
   "/examples/entryway-table-cut-list/": {
-    "lastmod": "2026-07-23",
-    "hash": "9f459292547f55065dd3596785c4ba955435e3cc59ccbb2c81c55dcfe22642d7",
+    "lastmod": "2026-12-19",
+    "hash": "328aa75e2c884964838f35685b391fb4ca73f743b20e027d8049a80f263b7588",
     "hashVersion": 3
   },
   "/examples/file-cabinet-cut-list/": {
-    "lastmod": "2026-07-23",
-    "hash": "502d7e1600ed2df6067e31a4d413c55b3d619a58a9b25844ecba7d352339c0ca",
+    "lastmod": "2026-12-19",
+    "hash": "a2bac411ab2dc93a1ed74efaec7795bb880ac696635e570aaacfc9a6589025cc",
     "hashVersion": 3
   },
   "/examples/floating-shelf-cut-list/": {
-    "lastmod": "2026-07-23",
-    "hash": "96533295228f7cd5ac6912e85e6aa449ea68146b66699f60db89cfdb819eec88",
+    "lastmod": "2026-12-19",
+    "hash": "222b2351224bb28a085faa9837626e5b73f721f3bc46e9bcf59cd48b633b00fd",
     "hashVersion": 3
   },
   "/examples/folding-craft-table-cut-list/": {
-    "lastmod": "2026-07-23",
-    "hash": "ff32052e4a4652ea875f9d9f5371096ce2b73cfbf473b060714b8f386f3876ab",
+    "lastmod": "2026-12-19",
+    "hash": "3adc0b220743551c60ddaa0f8f22bc76239640fdc2b88433256364a7042da663",
     "hashVersion": 3
   },
   "/examples/folding-wall-desk-cut-list/": {
-    "lastmod": "2026-07-23",
-    "hash": "2eb4f6b9f4c7731254cec0f12157fa99a0650386d37e4cc3be523886d1e771f4",
+    "lastmod": "2026-12-19",
+    "hash": "6e0edfb2a6fe1cfb38b97911bcd9bd9ec368cbaff6109a5b121c296dcc382416",
     "hashVersion": 3
   },
   "/examples/folding-work-table-cut-list/": {
-    "lastmod": "2026-07-23",
-    "hash": "977ac401f2c08ced73ab86a69f08871d3fa8af51596446140c4d89de9a1994c4",
+    "lastmod": "2026-12-19",
+    "hash": "1b098514ffdc42dd8653a031f7e354ae2d3e6b1eb85062d3d20eff641bf97cf0",
     "hashVersion": 3
   },
   "/examples/french-cleat-wall-cut-list/": {
-    "lastmod": "2026-07-23",
-    "hash": "d855b28f731bb2cb0574137bdc22c28dc3ddfa661ba0190c99dc03d088f2670f",
+    "lastmod": "2026-12-19",
+    "hash": "e674df3a7ffcfa3bfcabcb0516ba709e66bcac452d9ab82033220193e8fbc0da",
     "hashVersion": 3
   },
   "/examples/kids-table-cut-list/": {
-    "lastmod": "2026-07-23",
-    "hash": "6674e249fe8e21563d080e006957a8ad3fd2cd6feb8cd7fe71879e79308ed9a3",
+    "lastmod": "2026-12-19",
+    "hash": "3f4c170748fe1bf09008306e515f1c8d502cf2a186a260154dd233bc2056b51e",
     "hashVersion": 3
   },
   "/examples/kitchen-island-cut-list/": {
-    "lastmod": "2026-07-23",
-    "hash": "b7bf9a31bb88f869322c3359488ab2d9c41c02ba950e7b16ea8a2799d9c468f7",
+    "lastmod": "2026-12-19",
+    "hash": "070de778d9d2e0e21709d47c5dd459ab3710ca50b7a50b36ec111a91c83918b3",
     "hashVersion": 3
   },
   "/examples/knock-down-bookcase-cut-list/": {
-    "lastmod": "2026-07-23",
-    "hash": "3cf2a6864b04bbba6b6cb208330e168caf3ab18cdcd44d27873a0f9f6e175445",
+    "lastmod": "2026-12-19",
+    "hash": "277cd47ddba6c9d129dfb89bab45ab7ecd6e17eec6e912933f41cd5fbf8bd4c4",
     "hashVersion": 3
   },
   "/examples/laundry-cabinet-cut-list/": {
-    "lastmod": "2026-07-23",
-    "hash": "df8370371a765488eb0e2dfbc8080e528b963fa13f249d7adcdb03a0bd9a8771",
+    "lastmod": "2026-12-19",
+    "hash": "1d78b66bffa95e8f3009aead0ac8ac39c28b267587ab831ced021d501f97b0b0",
     "hashVersion": 3
   },
   "/examples/laundry-folding-table-cut-list/": {
-    "lastmod": "2026-07-23",
-    "hash": "2937e8dc7b3f51a0402c512c3aa81adfc935fb13b05fc3c1e59ba8b01e661a13",
+    "lastmod": "2026-12-19",
+    "hash": "2ddbfee58731302d836b313dc02904bc408f8ca4ad5747b2ee4481f6720c33f8",
     "hashVersion": 3
   },
   "/examples/linen-cabinet-cut-list/": {
-    "lastmod": "2026-07-23",
-    "hash": "ee77e3755ccd162cd65b6bf131165380112dad51fd42e01903fa1a34e7c5251a",
+    "lastmod": "2026-12-19",
+    "hash": "732793607688cca64a7a1b3a6d6e49063dd33ab1c1c3d05da3bb1df94c7935ab",
     "hashVersion": 3
   },
   "/examples/lounge-chair-cut-list/": {
-    "lastmod": "2026-07-23",
-    "hash": "bf50a72a174a0d3f4b43ddb30afea8c9154c5823f11f206c7a2008a69a614bba",
+    "lastmod": "2026-12-19",
+    "hash": "b1585f62970b03d7bdeff70aabaae81e63b4620d922a2f6ee3e72c7fb4d76827",
     "hashVersion": 3
   },
   "/examples/media-cabinet-cut-list/": {
-    "lastmod": "2026-07-23",
-    "hash": "50563be2b0fb6cf7490a2f549d00e9d8b7f667daa17cb0b523afa7ac0b05f02e",
+    "lastmod": "2026-12-19",
+    "hash": "2e018ff1754641eb599438f8fc65c3bb7f19a00e4402d9d67c06031bb4051408",
     "hashVersion": 3
   },
   "/examples/microwave-shelf-cabinet-cut-list/": {
-    "lastmod": "2026-07-23",
-    "hash": "54a4f9647c8df86c0bebf9f56e5de24604f2ef9b53c96df183643b68b3b839be",
+    "lastmod": "2026-12-19",
+    "hash": "34f6f3f7aecb2cf1cc66e80c9e9967ca02b801e5e5b317b1f5fc3d2752634d9d",
     "hashVersion": 3
   },
   "/examples/miter-saw-stand-cut-list/": {
-    "lastmod": "2026-07-23",
-    "hash": "7bf1eb37b62e56b79e2c1fa1d55c0c2e9518a6d3e9182b1d1996d7ee9366fcaf",
+    "lastmod": "2026-12-19",
+    "hash": "c7cc6ffdd30e9c4be5af90f70e28ba3acda1d8607b06ff401abf7b9081e62d30",
     "hashVersion": 3
   },
   "/examples/mobile-workbench-cut-list/": {
-    "lastmod": "2026-07-23",
-    "hash": "9cd065bc79d1bed1cd74730d8fb1e16416b6a8c94f3213f43801e8508585e76c",
+    "lastmod": "2026-12-19",
+    "hash": "e0cd5589013b07a10da8a85a475777dcd78a790a38f18d226d5918d0d292c8d1",
     "hashVersion": 3
   },
   "/examples/monitor-riser-cut-list/": {
-    "lastmod": "2026-07-23",
-    "hash": "1c53d8fc9538faef9a3e9dd7da4a3c7d527fe647b299adf41387983b63029edf",
+    "lastmod": "2026-12-19",
+    "hash": "bfe38e496a0f8ac9869c931c1df431eff7029a99a65025f85197037dd15105b4",
     "hashVersion": 3
   },
   "/examples/mudroom-bench-cut-list/": {
-    "lastmod": "2026-07-23",
-    "hash": "5fe6d53602118a8ed0cdfa382ab0e841b9755924005673986ce646dd9197eb7a",
+    "lastmod": "2026-12-19",
+    "hash": "0ff26ddc57083791634e92cee8ccbd7c60111d2498f4b8e9fccbb575eadc77ba",
     "hashVersion": 3
   },
   "/examples/narrow-entryway-bench-cut-list/": {
-    "lastmod": "2026-07-23",
-    "hash": "83efb4dd9715bb079543168ba56238ada7e09a7f113bbc6d9a21dc535f253e27",
+    "lastmod": "2026-12-19",
+    "hash": "6b1c045a89b3a4b521777d9ca11723f771922a814f5a1bfcf124935c9c7d9a49",
     "hashVersion": 3
   },
   "/examples/nightstand-cut-list/": {
-    "lastmod": "2026-07-23",
-    "hash": "ed929546b02c3f64554184a902bccf46758b2e13bb46966fb302a7dd9388836d",
+    "lastmod": "2026-12-19",
+    "hash": "6e492181188179df41b9cd2c70d72d7d393171362b75fcc914abded1da82ecd6",
     "hashVersion": 3
   },
   "/examples/outdoor-storage-box-cut-list/": {
-    "lastmod": "2026-07-23",
-    "hash": "936ba8e2f4100d1d0496d12a0da4cbb92b5a39c48f0abf5651e03b8f290b5edb",
+    "lastmod": "2026-12-19",
+    "hash": "614c46684c73551e7907d0fe09e7e87a022d067c7751a17a0b61f46cd544130a",
     "hashVersion": 3
   },
   "/examples/over-toilet-storage-cabinet-cut-list/": {
-    "lastmod": "2026-07-23",
-    "hash": "1d6b3e2928d0b1642a284fafb4db013f3efa549d5bbb5ca07003ccbf4ec08aa7",
+    "lastmod": "2026-12-19",
+    "hash": "2d70ee47293ac30b3f6fc9cfa330892516029d82664efc3e867eeab37b8ef258",
     "hashVersion": 3
   },
   "/examples/pantry-cabinet-cut-list/": {
-    "lastmod": "2026-07-23",
-    "hash": "f39cddc635eeeb273f07343b710e71438b569822f03d7118cf07d8e5810a9290",
+    "lastmod": "2026-12-19",
+    "hash": "42876130020f6c4ee9f429be3deb71102ab907e55e61e6a764817a0217e71669",
     "hashVersion": 3
   },
   "/examples/pegboard-organizer-cut-list/": {
-    "lastmod": "2026-07-23",
-    "hash": "bc0ca0603dbc6fd573848527f487a424dd62c14808c1c3a44f5c5ecdb39af0d2",
+    "lastmod": "2026-12-19",
+    "hash": "ada75ea376f9fcc2f64ad41a3dc4f2384074c38979a89843127e38dbdb21f520",
     "hashVersion": 3
   },
   "/examples/planter-box-cut-list/": {
-    "lastmod": "2026-07-23",
-    "hash": "9b79f104d65c434e61d2d0ffcea2c89c5680288894b52236455b27a38cd31dcd",
+    "lastmod": "2026-12-19",
+    "hash": "c494a2803f21a4b88ef19cd1394f7a31eca2748205cd0f77d0363de25c444454",
     "hashVersion": 3
   },
   "/examples/plywood-chair-cut-list/": {
-    "lastmod": "2026-07-23",
-    "hash": "da9145a1822215c008da295536f4a7c02f759fb2c203da75febfa9c17d667af9",
+    "lastmod": "2026-12-19",
+    "hash": "547a44effe136dc3300b9bd2e4fc4fff191e74fee64fb247f31d5de21a5924b3",
     "hashVersion": 3
   },
   "/examples/portable-wardrobe-cubby-cut-list/": {
-    "lastmod": "2026-07-23",
-    "hash": "bdb5d68990b6be70af29c6dc71bb70d97a81a9125ccecd93d56cf8cf14bb94d9",
+    "lastmod": "2026-12-19",
+    "hash": "8542666350281f765fbf22463a62e18c3d03a38b8ff8f56e03a8ae30bf6978c0",
     "hashVersion": 3
   },
   "/examples/printer-stand-cut-list/": {
-    "lastmod": "2026-07-23",
-    "hash": "f67a97f64fd447f2a34e720c56cae91b3a2d60bd5c833de6df4009bd474302d0",
+    "lastmod": "2026-12-19",
+    "hash": "5d53a0e024506d8742b78d8121477b50cf065532524a04b552968655cd206f53",
     "hashVersion": 3
   },
   "/examples/record-cabinet-cut-list/": {
-    "lastmod": "2026-07-23",
-    "hash": "617abc96b48421c53bd5a83be843ddb3f8184644fd09359e4de401b9e8aa061d",
+    "lastmod": "2026-12-19",
+    "hash": "ba583c18a40d6b40b58ec88953055827e44dd68e7a84959ebeacd5aee6e866a3",
     "hashVersion": 3
   },
   "/examples/rolling-cart-cut-list/": {
-    "lastmod": "2026-07-23",
-    "hash": "c54c5d5a216fdc3dfeb2dc1859a0e9b986afde5778e1cc2c7513b165743e4492",
+    "lastmod": "2026-12-19",
+    "hash": "5b80aaf849cf75f2c774bc01fbbfc531434630e96940f6965d674a57c7f558c3",
     "hashVersion": 3
   },
   "/examples/rolling-coffee-bar-cut-list/": {
-    "lastmod": "2026-07-23",
-    "hash": "0b4b1c35d7bf4890ecfbc7fbe8767d46655efbd315d51ed7c853a4024547530c",
+    "lastmod": "2026-12-19",
+    "hash": "d6c42e120befdc087ea457ca58bc4ff5c46c306ab02a97dc443cbc78de6500ac",
     "hashVersion": 3
   },
   "/examples/rolling-kitchen-cart-cut-list/": {
-    "lastmod": "2026-07-23",
-    "hash": "c007d2cf78b16fc45dddfaabeb5f2a093ecb6a2c8fab881d80d442934f68b467",
+    "lastmod": "2026-12-19",
+    "hash": "021b3d4b28e305926596e6d734e2ab8df3fd9b7c7d3074d6fd84ad8bd6ccf805",
     "hashVersion": 3
   },
   "/examples/rolling-pantry-cut-list/": {
-    "lastmod": "2026-07-23",
-    "hash": "f87d2f264f6949f008c7259e68c0508dfd43c7df3c7370c22baec28a62af71b6",
+    "lastmod": "2026-12-19",
+    "hash": "563dba8596a94bec94f1f79baac55a03334a49642f9de4a53dc9800d071da649",
     "hashVersion": 3
   },
   "/examples/room-divider-cubby-cut-list/": {
-    "lastmod": "2026-07-23",
-    "hash": "f1fcb63920d51a679996e1c8860622f503809ce6f0c591065d8ed32fac969327",
+    "lastmod": "2026-12-19",
+    "hash": "fa562badcbf494fcbcc05760b802ec48daa8154659cdfd7e71b7fcb06118c5fe",
     "hashVersion": 3
   },
   "/examples/router-table-cut-list/": {
-    "lastmod": "2026-07-23",
-    "hash": "e36958543eaa84114b3fd1f59f45cbf311c763066218581c67b71872dd352e00",
+    "lastmod": "2026-12-19",
+    "hash": "7e55ee9f0eb44797b6edfe9a319fe0be7e2f52f480ea74351728633109687813",
     "hashVersion": 3
   },
   "/examples/sanding-station-cut-list/": {
-    "lastmod": "2026-07-23",
-    "hash": "cd1e268878768c0bb7edc079dc4f3ad72278d459d3b7e94054a2bc1e8ec8858c",
+    "lastmod": "2026-12-19",
+    "hash": "90b911781865b20827c7a0f5a71f5120fcf4b815ced7c7b951bba876eecc585c",
     "hashVersion": 3
   },
   "/examples/sewing-table-cut-list/": {
-    "lastmod": "2026-07-23",
-    "hash": "272b08fff6877cf4908694f7b37cc5e7d490130a2872e5136bfa088a25f22e7a",
+    "lastmod": "2026-12-19",
+    "hash": "4cf69764c7f7f47ccf8262e22a90a15b2020a4b40d84e4692796cb69ec63f17c",
     "hashVersion": 3
   },
   "/examples/sheet-goods-storage-cart-cut-list/": {
-    "lastmod": "2026-07-23",
-    "hash": "9e269ca726e6259f5958f19c96c8044d257a308a7272996b1c722330a049a22f",
+    "lastmod": "2026-12-19",
+    "hash": "d4ecba5cbeee77d63ba1f31b6d480dc253629fd6a205123af64fc6da672ac189",
     "hashVersion": 3
   },
   "/examples/shoe-rack-cut-list/": {
-    "lastmod": "2026-07-23",
-    "hash": "a38fdf7a0dbfd0eeeb7c39011e3f025afab39e998d31d52b8ccb473234af7176",
+    "lastmod": "2026-12-19",
+    "hash": "a49fbdb3c71bd3bd9aafeeea8a58448b501466ebecc1da4ab544a7fc246eb9e7",
     "hashVersion": 3
   },
   "/examples/shop-cabinet-cut-list/": {
-    "lastmod": "2026-07-23",
-    "hash": "7b045abf20808741b38dbed3b26fbb6b8f4581790e43fe1577549491e4fe3241",
+    "lastmod": "2026-12-19",
+    "hash": "5e500645b2de15fab2002eece9612de684ab0e2d754db7487d765ef0e55411c8",
     "hashVersion": 3
   },
   "/examples/slim-laundry-tower-cut-list/": {
-    "lastmod": "2026-07-23",
-    "hash": "250612902c97a4bf7a628281a1863e179f4a7dccdc5c44fff451ed7d733f8476",
+    "lastmod": "2026-12-19",
+    "hash": "34bea9b75524a2f113a41411a4d7edcb6f9326c62bba4176176233254970a538",
     "hashVersion": 3
   },
   "/examples/small-parts-drawer-cabinet-cut-list/": {
-    "lastmod": "2026-07-23",
-    "hash": "e095ffbd4e933f0c8857fd2ef98ea66fa89044cc04fabf3d06e75345ce691b57",
+    "lastmod": "2026-12-19",
+    "hash": "e332a2fcb20144eee8f2b1c2607081a01de2513d8e9c52a9658563abb8372b05",
     "hashVersion": 3
   },
   "/examples/sofa-side-table-cut-list/": {
-    "lastmod": "2026-07-23",
-    "hash": "b266f27ef516f764a8fc958d11a1c0ba263f3f3782779f8fb5b37d5db98cda73",
+    "lastmod": "2026-12-19",
+    "hash": "b7864f26b96f152f68bcb5c824aa266739dce8745fcca906e767512176ede1ad",
     "hashVersion": 3
   },
   "/examples/stackable-shoe-cubby-cut-list/": {
-    "lastmod": "2026-07-23",
-    "hash": "03eaa3e160ffb1df771272ba93f98e75f95ba7a7f106e450ccba727e8227caac",
+    "lastmod": "2026-12-19",
+    "hash": "68013acabd56ce3cda2d2b36e8d94b09166c43ebd776ee311b1952cb92fbd390",
     "hashVersion": 3
   },
   "/examples/storage-bench-cut-list/": {
-    "lastmod": "2026-07-23",
-    "hash": "c39f336c7d20ac013078c1815177c78051a1fc28107292ca08fe5a88cfa72abe",
+    "lastmod": "2026-12-19",
+    "hash": "aa0ef600408e0c4069866bb1ec4e78be3d1f7facf41647a14b3a1bb4e295b926",
     "hashVersion": 3
   },
   "/examples/tool-cabinet-cut-list/": {
-    "lastmod": "2026-07-23",
-    "hash": "c88d24f674b369d21514383a86e51a0ae7c9fdb89011005ee43b30e827b7e77a",
+    "lastmod": "2026-12-19",
+    "hash": "84b4e9e672591710cfb12a997f1c56b270b113fbdabb8d2da20e5241d3e25afe",
     "hashVersion": 3
   },
   "/examples/toy-box-cut-list/": {
-    "lastmod": "2026-07-23",
-    "hash": "458c4e58bb521d2cc529bb7433e610c750c4eac2a95dea466455a8e6996af060",
+    "lastmod": "2026-12-19",
+    "hash": "c34f97b0ff7d4660d44b844e64062886e0aeb7fca80452d89645d679e8f05a00",
     "hashVersion": 3
   },
   "/examples/under-bed-drawers-cut-list/": {
-    "lastmod": "2026-07-23",
-    "hash": "1da8381fed2685a2d2e0534526e70bfc431835132d2ce5f0b524d44eabe68572",
+    "lastmod": "2026-12-19",
+    "hash": "2cd59e447eea81c91a72740cd4bff2ed5fe4d81f8428ab9d7c78bb9be8271195",
     "hashVersion": 3
   },
   "/examples/under-desk-rolling-cabinet-cut-list/": {
-    "lastmod": "2026-07-23",
-    "hash": "9d02150c60aa4f8503e0d785a2980b6465dddecb9184b51aa305afa406c1854f",
+    "lastmod": "2026-12-19",
+    "hash": "9c4925f127d5b75aaa9eb8db0a4ccdaedc887dc5a0e7fbf92924bfa4bf856c8d",
     "hashVersion": 3
   },
   "/examples/utility-closet-cut-list/": {
-    "lastmod": "2026-07-23",
-    "hash": "b8847ffb78b06bb0a217ed14efa6b0fe73b9599fdc46e0ada5fe79d5e34d8858",
+    "lastmod": "2026-12-19",
+    "hash": "dc7e8f12bf8854f63e27e30c1bc113013cc553057e4e24299f721fa2c5d0bc49",
     "hashVersion": 3
   },
   "/examples/wall-cabinet-cut-list/": {
-    "lastmod": "2026-07-23",
-    "hash": "55750251d58b1f54ce2e729b235ef368ef89b6d5cd9596da29a5e6c23736c439",
+    "lastmod": "2026-12-19",
+    "hash": "01298095ff390d28450295db1930ff15005d9a8a2b4c11d19c49c4397e1b35a2",
     "hashVersion": 3
   },
   "/examples/wall-garage-cabinet-cut-list/": {
-    "lastmod": "2026-07-23",
-    "hash": "1d8be1045959db009636a85797396ac01a950032b7996fff29c5d1f6b460fc69",
+    "lastmod": "2026-12-19",
+    "hash": "6b67d1f2156862b752471d3773d765e89a4a441552e61ed36663e051ee516938",
     "hashVersion": 3
   },
   "/examples/window-seat-cut-list/": {
-    "lastmod": "2026-07-23",
-    "hash": "3453481d109e4117ee7e173c1f8bc514645a801ca145c29c5acfc4ac63ee8812",
+    "lastmod": "2026-12-19",
+    "hash": "caf9d235ee30aa01d82f10b7aeb7acc20fde05edd375bd41ab3e9e7537579f81",
     "hashVersion": 3
   },
   "/fence-calculator/": {
@@ -9790,13 +9790,13 @@
     "hashVersion": 3
   },
   "/learn/actual-lumber-size-vs-nominal-size/": {
-    "lastmod": "2026-09-08",
-    "hash": "428582eaa798bc9c9577a38c4010206ea190b2f9689bbc6367bbfbe814d190c3",
+    "lastmod": "2026-12-19",
+    "hash": "3b003b4f239873f26cf3edf91c19a270479ce51cd97dd7f4d9af237d9f6889e4",
     "hashVersion": 3
   },
   "/learn/already-cut-parts-during-revision/": {
-    "lastmod": "2026-09-08",
-    "hash": "59d054c48d901af94e122ac9a08c7de457a23bb4d430349875f1b4749acdf571",
+    "lastmod": "2026-12-19",
+    "hash": "b7f1ed2b256e19b27c1d24e53ec829edfc17298d4442c6142c6ebada6c4ed08c",
     "hashVersion": 3
   },
   "/learn/backsplash-tile-measuring-guide/": {
@@ -9805,13 +9805,13 @@
     "hashVersion": 3
   },
   "/learn/bar-cart-caster-and-shelf-guide/": {
-    "lastmod": "2026-09-08",
-    "hash": "3e5ae49d091c26127096a2cad80d4e2d150a9f5fb1e8dae0bdb3c0ec0172cbaf",
+    "lastmod": "2026-12-19",
+    "hash": "9844de7a4e723de2c26fb2cf1af9ce93dd0dd548ee91370112a2c7986bdaa755",
     "hashVersion": 3
   },
   "/learn/bathroom-linen-cabinet-planning-guide/": {
-    "lastmod": "2026-09-08",
-    "hash": "21123962403b109a39bec0abcf9acccc4018da3286cb5eecd6a5dd8fe8433201",
+    "lastmod": "2026-12-19",
+    "hash": "ac2f858a7f0e5c732501c9ac7f7be708464ad708aed293c151bed4e57266b1fa",
     "hashVersion": 3
   },
   "/learn/bathroom-tile-layout-measurement-guide/": {
@@ -9820,33 +9820,33 @@
     "hashVersion": 3
   },
   "/learn/bathroom-vanity-cut-list-guide/": {
-    "lastmod": "2026-09-08",
-    "hash": "03a6e9ce7101538b5f23b5f9b245167530e3972478bec64394e7ee339f7bed44",
+    "lastmod": "2026-12-19",
+    "hash": "381a26f00008aacf17505a3152edd237aaf23e3fdffbff5b70c793f5964f3455",
     "hashVersion": 3
   },
   "/learn/best-plywood-sheet-size-for-cut-list/": {
-    "lastmod": "2026-09-08",
-    "hash": "afc9985ec27374e02c201adc4d9c0f27b15bb2850edfbc6cb1bdae399aa399bf",
+    "lastmod": "2026-12-19",
+    "hash": "27db4b9b6ca4fbe59a89d0892726e5c7aaf7e7a89073a8149df942e0f27ab6ce",
     "hashVersion": 3
   },
   "/learn/best-woodworking-calculator-workflow/": {
-    "lastmod": "2026-09-08",
-    "hash": "64ffd9f8ce456c2d16fda59bd5bf245ec4f569784d6a56d282b275e7165ef347",
+    "lastmod": "2026-12-19",
+    "hash": "c27fdec7a10bd295a6b1802b2df30d1ba231aad9a6fbbc0ea3a49d66fdc96239",
     "hashVersion": 3
   },
   "/learn/board-foot-calculator-for-hardwood-buying/": {
-    "lastmod": "2026-09-08",
-    "hash": "80320506878847e57b9cc7a22a7969eae9a71ac7c3c2abff2df70bd2721edc73",
+    "lastmod": "2026-12-19",
+    "hash": "09bff7a9f8ede8ccf1cfa4517200d1a6cf43c60bdb32f24c5b72529d4792065f",
     "hashVersion": 3
   },
   "/learn/built-in-bookcase-measurement-guide/": {
-    "lastmod": "2026-09-08",
-    "hash": "598a38002b34c3e66d6a82fa62404ef094df3691954fb85e036bec6d3b408c83",
+    "lastmod": "2026-12-19",
+    "hash": "e5998184b09b7ea5b5bf9a8ee59ecc90d2ac869df81c04fafa4d5d39650e2c03",
     "hashVersion": 3
   },
   "/learn/cabinet-back-construction-dimension-guide/": {
-    "lastmod": "2026-09-08",
-    "hash": "baceed0f77e530333e5fa1180f3ffef17e93b5621e54c2db7905152fec397bad",
+    "lastmod": "2026-12-19",
+    "hash": "3db51100c7200f434cd371178aea4a3f74795a81880c282435ad67544adc3829",
     "hashVersion": 3
   },
   "/learn/cabinet-box-cut-list-basics/": {
@@ -9855,13 +9855,13 @@
     "hashVersion": 3
   },
   "/learn/cabinet-box-squareness-before-cutting/": {
-    "lastmod": "2026-09-08",
-    "hash": "77a94e475a9bd9b9451799fd9e088851345846105f574ca0c8fdd000b126f802",
+    "lastmod": "2026-12-19",
+    "hash": "36489270c21701febdd21b4c0fbb6d52f9fc78a26b932ab77c1630d92d2b8093",
     "hashVersion": 3
   },
   "/learn/cabinet-dimension-chain-from-opening-to-parts/": {
-    "lastmod": "2026-09-08",
-    "hash": "d55eab7f338b4b85943747291df2f527f1d22b8a0b5fabf84b9812c7f04316af",
+    "lastmod": "2026-12-19",
+    "hash": "bcaf1266873596781ff2e0fad04cec8614b7093dd5734287ddf19a9b6b116395",
     "hashVersion": 3
   },
   "/learn/cabinet-door-cut-list-planning/": {
@@ -9870,123 +9870,123 @@
     "hashVersion": 3
   },
   "/learn/cabinet-door-overlay-and-inset-guide/": {
-    "lastmod": "2026-09-08",
-    "hash": "591bb566c43aaeefd85e93b6dbe391461841ab611b2782147133a625d0a5204e",
+    "lastmod": "2026-12-19",
+    "hash": "af23c5883c3c5790f3ca5044d06f261c21eeb18cc33c92d5d64d4a69c3fdcd31",
     "hashVersion": 3
   },
   "/learn/cabinet-filler-and-scribe-strip-guide/": {
-    "lastmod": "2026-09-08",
-    "hash": "8bc51c1005aa183701ae11675b1ad9b11f51aea378cea7884d299d887356033a",
+    "lastmod": "2026-12-19",
+    "hash": "b10b7fd896560652fb4df7d231deb164b305e46864dab0580c65659e5f17d272",
     "hashVersion": 3
   },
   "/learn/cabinet-installation-release-checklist/": {
-    "lastmod": "2026-09-08",
-    "hash": "d0b9d8f17730646b3f32b5981ccbd7d6d63c03126ec915279e9362f59def6b82",
+    "lastmod": "2026-12-19",
+    "hash": "9dcf388775ee2ad4de57db83472c1348d5a38f7d67bc7d9b37441ad11c3d6be4",
     "hashVersion": 3
   },
   "/learn/can-you-rotate-plywood-parts/": {
-    "lastmod": "2026-09-08",
-    "hash": "d5ddf4ad7ae1536692c78c9d8fef4cc439d2f69a2f4beb73ac350a1b34253f12",
+    "lastmod": "2026-12-19",
+    "hash": "94d876790721c6e1d6d8987e6844945660806372366e3896dd57934a8498588c",
     "hashVersion": 3
   },
   "/learn/choosing-between-calculator-template-and-app/": {
-    "lastmod": "2026-09-08",
-    "hash": "690448d00c2b7eee22550c5bad927674690e86be5222200cc7889c7edb284a3d",
+    "lastmod": "2026-12-19",
+    "hash": "348aa6894a717ae30ec6e17765c243323f46dd8bfe6c073f97061376ce39278a",
     "hashVersion": 3
   },
   "/learn/circular-saw-plywood-cutting-guide/": {
-    "lastmod": "2026-09-08",
-    "hash": "702cdb7723cba4d57de6f89b1f656ea865ef063638af29e2f7fb6ea312717dec",
+    "lastmod": "2026-12-19",
+    "hash": "5e64546ad5cd2cddd2ab42ec8d8a0044b6c77860587a9cc4553d82aed46fc38d",
     "hashVersion": 3
   },
   "/learn/closet-drawer-tower-material-plan/": {
-    "lastmod": "2026-09-08",
-    "hash": "2fbbd809700f7297ea5252bc0434395d97f58ae82bb08b15475d45ece738e662",
+    "lastmod": "2026-12-19",
+    "hash": "d5c9112dd01f0e3c9f9e89db29a76116b221550406b8b5c2e7c1f23509a35a5d",
     "hashVersion": 3
   },
   "/learn/closet-shelving-cut-list-workflow/": {
-    "lastmod": "2026-09-08",
-    "hash": "1a9204eaa25f03857add40822be55c0969a245139dc6f8cbb5364689559008ef",
+    "lastmod": "2026-12-19",
+    "hash": "727ade9cc39eec84c0bde66c4f64011d250c3400c09fda12fa91c77d5463f408",
     "hashVersion": 3
   },
   "/learn/coffee-bar-cabinet-planning-guide/": {
-    "lastmod": "2026-09-08",
-    "hash": "4957983c93236cb4ac6dcee6971f8b40633c5b5893ce413a61afb89c9d69c594",
+    "lastmod": "2026-12-19",
+    "hash": "9e1b08fe27e0b3b07cc1c915d42efd3a09ed21867621a0ac4c8629c6cbf14bb7",
     "hashVersion": 3
   },
   "/learn/craft-table-storage-planning-guide/": {
-    "lastmod": "2026-09-08",
-    "hash": "fd67bc229c5a48f6195ec2fcb61461c0ffa9840948eed20da8d91bcfef286c06",
+    "lastmod": "2026-12-19",
+    "hash": "f9433d5e16cccc61066dbcd8e5fee9f3a575115f04c2fbebc27049e2d1f3306d",
     "hashVersion": 3
   },
   "/learn/custom-wardrobe-planning-guide/": {
-    "lastmod": "2026-09-08",
-    "hash": "2bec25b9dfbf153dae77203c1cc7965ccf4a57646d21bda7d6ea8e3b722a37ac",
+    "lastmod": "2026-12-19",
+    "hash": "96dc219be0424a4762e58aefcf2c017354f193d58d593ac4d1e81c61f0231f3f",
     "hashVersion": 3
   },
   "/learn/cut-dimension-drift-sampling-plan/": {
-    "lastmod": "2026-09-08",
-    "hash": "c658661ad46378ed5d7fdbe2755a06ae18f9b0eb0c2e806ffbd506663536dd55",
+    "lastmod": "2026-12-19",
+    "hash": "6821b58da9536eb5ae3dedfd3fde2da20de7fdf340523a99fc7a9796c8221d68",
     "hashVersion": 3
   },
   "/learn/cut-list-change-impact-review/": {
-    "lastmod": "2026-09-08",
-    "hash": "1c4220bea37fe4ca7e7b335217c9fc6169e22d2fdcc6269ed86c5140a289ec1a",
+    "lastmod": "2026-12-19",
+    "hash": "4410618665f6058874cdcf2d1734ff831814cdc434ba2acf4082eca7ceb4edff",
     "hashVersion": 3
   },
   "/learn/cut-list-closeout-and-as-built-record/": {
-    "lastmod": "2026-09-08",
-    "hash": "bbd83283151c04784c957345787c0c166ad5b1a0c21e90742bbdce0fb6031f45",
+    "lastmod": "2026-12-19",
+    "hash": "7287b3291692f06f27b04c85de273037ce03eec830c2058b55794f71b47e2aa1",
     "hashVersion": 3
   },
   "/learn/cut-list-labeling-system/": {
-    "lastmod": "2026-09-08",
-    "hash": "3720a7afed17805d2032cfb53f0cd7da44534ec1b21092990f326bcbca644656",
+    "lastmod": "2026-12-19",
+    "hash": "c09e6a7b97da7789a05871acb402998afef5cf3c8fa249804d1dd94dd77ba791",
     "hashVersion": 3
   },
   "/learn/cut-list-optimizer/": {
-    "lastmod": "2026-09-08",
-    "hash": "9c91e3b47f80c37a9b4993e485c8eeb4252ad87c0f4b66c0c36f868de5dedc51",
+    "lastmod": "2026-12-19",
+    "hash": "a9b74e01831de909539cfa30c126319d45f3b1bcba8951dcb08ab3f592f9ff39",
     "hashVersion": 3
   },
   "/learn/cut-list-planner/": {
-    "lastmod": "2026-09-08",
-    "hash": "efbd47c4014a5f651dd7d9260bf3a57dd563362126a6acbc713a1c7988d07b4d",
+    "lastmod": "2026-12-19",
+    "hash": "06128fbe4a4cc7ca34d9157ce23b80a4bc5c6cd44d4b54f73f8431b14410ab47",
     "hashVersion": 3
   },
   "/learn/cut-list-quality-check-before-buying-material/": {
-    "lastmod": "2026-09-08",
-    "hash": "0aafc85a71ea193ead66decd1058895423a0f2e62910cb2899d55428c2219e83",
+    "lastmod": "2026-12-19",
+    "hash": "b357c0d8c943a6ed94b42881332a6d0b30eee7ff7f0a922bfe08aab88b1ac5c0",
     "hashVersion": 3
   },
   "/learn/cut-list-review-before-cutting-guide/": {
-    "lastmod": "2026-09-08",
-    "hash": "3a68ddca19d92397338b708e11226d3e21dc25290a1ed90e262381f5793a4664",
+    "lastmod": "2026-12-19",
+    "hash": "762c9c7bbf6431e5787f785fe8bf2208fc34c1a80aa9582eac8fdde47d415d08",
     "hashVersion": 3
   },
   "/learn/cut-list-revision-workflow/": {
-    "lastmod": "2026-09-08",
-    "hash": "6689c362bcc282a08d1eca46e105ebb684235881fd7fed885bfa5145e283481c",
+    "lastmod": "2026-12-19",
+    "hash": "750c62460125c049074f7717ef9351a58821adda2f3a434a431c27551abbadf7",
     "hashVersion": 3
   },
   "/learn/cut-list-software/": {
-    "lastmod": "2026-09-08",
-    "hash": "dd622e3f2bd9e3b75d1dfd992aba58149f96f7d978a6cbe182b11ae6d097857c",
+    "lastmod": "2026-12-19",
+    "hash": "9e8b311b48da55823ad58227986f1c1bf5b2df05a1766549de1b6d6d65ebf44d",
     "hashVersion": 3
   },
   "/learn/cut-list-version-control-guide/": {
-    "lastmod": "2026-09-08",
-    "hash": "dc19e777e8a74c50d58623bf43db8bdef8f96c79bf714a4a00c48ad297f797a7",
+    "lastmod": "2026-12-19",
+    "hash": "2806b3010a8316157dd3770e3a019c7d3598e8b7465e4b159594920b24f7c4c3",
     "hashVersion": 3
   },
   "/learn/cut-list-yield-variance-closeout/": {
-    "lastmod": "2026-09-08",
-    "hash": "ba00f9e88cb6803b9b6fec4ceb96747235bd0e627ecd7e81496b4196ad45e14d",
+    "lastmod": "2026-12-19",
+    "hash": "05baa322687cc71f8c67ea45a0480f07422657bc259492fdeec5bb3e606f5c96",
     "hashVersion": 3
   },
   "/learn/dado-and-rabbet-allowance-in-cut-lists/": {
-    "lastmod": "2026-09-08",
-    "hash": "7a1de82abc28b3cb034b0e5fb0f16e08e9800f8503b4624f8caa56eadceefb06",
+    "lastmod": "2026-12-19",
+    "hash": "35e72c7cd19b555e40f67ceb3450da22186ca1c19a1ed66642312cb837d898ad",
     "hashVersion": 3
   },
   "/learn/deck-stair-material-estimate/": {
@@ -10000,48 +10000,48 @@
     "hashVersion": 3
   },
   "/learn/diy-closet-island-planning-guide/": {
-    "lastmod": "2026-09-08",
-    "hash": "5890f78692ffd6359cc5ca8741aaa382484398ab4e7434542cd0c58115218f9a",
+    "lastmod": "2026-12-19",
+    "hash": "43232161903568ed657b854b64f3a994ff051ca3f4a22f64eb0c0e9ad7284520",
     "hashVersion": 3
   },
   "/learn/diy-plywood-cost-planning-guide/": {
-    "lastmod": "2026-09-08",
-    "hash": "2fba8327938ef4f04c2aa29720e512a40f477f14121f8a4d3f857d4a52b617f5",
+    "lastmod": "2026-12-19",
+    "hash": "77eff61947c9d9ecd3f297a2d6023e3ec20d3edaed6591a99e3136404d33a8d2",
     "hashVersion": 3
   },
   "/learn/diy-wood-project-estimation/": {
-    "lastmod": "2026-09-08",
-    "hash": "05aaf84d83a2a4fd039b6928924fcbb924454bc0562c5eda81553a4336dae1c4",
+    "lastmod": "2026-12-19",
+    "hash": "9746fcc86caf71197b03f7ef690039e6d1d252d58871a344da4a2237274a3a4e",
     "hashVersion": 3
   },
   "/learn/diy-workshop-planning-guide/": {
-    "lastmod": "2026-09-08",
-    "hash": "8a90f9ff922c08ca7fc95709881268e6cca5a0fe0fc956cf6d2275bba8695f5b",
+    "lastmod": "2026-12-19",
+    "hash": "7df783fe750b5df206495f724095f4032e98c77a6a7a43955ce60fcc807240e4",
     "hashVersion": 3
   },
   "/learn/drawer-box-cut-list-basics/": {
-    "lastmod": "2026-09-08",
-    "hash": "1834a6acc8ff55a5248d020883b294b44ce091abfb2d53aff40bb9c4fb720215",
+    "lastmod": "2026-12-19",
+    "hash": "4060594abfffc089cb3d8a7187cdba6fbde8bc03a9337144a4df46a6fd2e274b",
     "hashVersion": 3
   },
   "/learn/drawer-slide-clearance-to-cut-list/": {
-    "lastmod": "2026-09-08",
-    "hash": "24d9e489b4084445d18f97019f05d59ea0ad54d66c50536b69b24f169e45851e",
+    "lastmod": "2026-12-19",
+    "hash": "3de6ceedc45b3cc96ae02da08242c64e8fd914c4dc7d0898c251fb715fd20394",
     "hashVersion": 3
   },
   "/learn/edge-banding-allowance-in-cut-lists/": {
-    "lastmod": "2026-09-08",
-    "hash": "ca7929242ce096c9b4ad3c90b8c45fe304b888cebce340a7aa8e40e4e095fca2",
+    "lastmod": "2026-12-19",
+    "hash": "798fd348d3cecce276b71187bd7c922a365958c66d5e5a913f70fb07e9d28e55",
     "hashVersion": 3
   },
   "/learn/edgebanding-material-estimate-guide/": {
-    "lastmod": "2026-09-08",
-    "hash": "df4de1c6ac898a111bd89c47fdf9774a694f6d7dca7631b4b16ac837d1b297a6",
+    "lastmod": "2026-12-19",
+    "hash": "6bf9d0048d9f41216e050e274c4e6a8dbd5ba22ba677685932d9f5ebbabc3f96",
     "hashVersion": 3
   },
   "/learn/entryway-shoe-cabinet-planning-guide/": {
-    "lastmod": "2026-09-08",
-    "hash": "ffa6886f0a1fb6a53ae6e48b9aee0f2aad8f29d6cb4a0a032c96835678873943",
+    "lastmod": "2026-12-19",
+    "hash": "12683828745da57181292bed88d1de099b991694c7132f9b29d7233c55be6725",
     "hashVersion": 3
   },
   "/learn/face-frame-material-estimate-guide/": {
@@ -10050,8 +10050,8 @@
     "hashVersion": 3
   },
   "/learn/farmhouse-table-material-planning-guide/": {
-    "lastmod": "2026-09-08",
-    "hash": "cd78d96db537397fc7af4629459f72a4171ed3de8495edeeddf075221be022a4",
+    "lastmod": "2026-12-19",
+    "hash": "f008466f1899515b7cbfb5f4d000c3ac2ee527edb6a6a5b4aa72006c7dff53b3",
     "hashVersion": 3
   },
   "/learn/fence/": {
@@ -10060,98 +10060,98 @@
     "hashVersion": 3
   },
   "/learn/field-change-hold-and-release/": {
-    "lastmod": "2026-09-08",
-    "hash": "31d1cfc0b7a3f387cd3271aa9903d557620e7dfed79d4e94a0ef675782cb580a",
+    "lastmod": "2026-12-19",
+    "hash": "2c42e8cc1a5c798328956b7b14374613091ed47aae239eb71be33456811f036b",
     "hashVersion": 3
   },
   "/learn/field-measurement-checklist-before-cut-list/": {
-    "lastmod": "2026-09-08",
-    "hash": "2f22096f149979a15158d25e6db19d6f3dd3f862b1387e7447a29f14446d1705",
+    "lastmod": "2026-12-19",
+    "hash": "1a999e863b711d523356d6d6436db69dbc9e6007908a591c477e8e8a6a49928e",
     "hashVersion": 3
   },
   "/learn/first-article-check-for-repeated-parts/": {
-    "lastmod": "2026-09-08",
-    "hash": "ba8c5db45e0009bcf326229295c687c04433ea45fed94b81d1aa5dcd888f0b16",
+    "lastmod": "2026-12-19",
+    "hash": "c7bc36a4d7a1898714f3b48070b1b8c5f6e559c852c8b04b4c5cb299859267be",
     "hashVersion": 3
   },
   "/learn/first-sheet-cutting-inspection-record/": {
-    "lastmod": "2026-09-08",
-    "hash": "ec5725ac861bcf8f6099b8e6e808fb3642d7fba95bb3c454b4f281fb8d9cfbb3",
+    "lastmod": "2026-12-19",
+    "hash": "b2d72c0a26f8beff3dc543b4bfa58d6a5d4fdcf0a2c136ea25075db86e518d3d",
     "hashVersion": 3
   },
   "/learn/folding-desk-wall-mount-guide/": {
-    "lastmod": "2026-09-08",
-    "hash": "d18498eef58dd2db86d0f2d3fd96933ad37ea707e067113983063e64bb44700c",
+    "lastmod": "2026-12-19",
+    "hash": "79ddde840c3b8941ccc116961a24225c3c5bc9e9b19cb03c5c27e34bbda7c2e0",
     "hashVersion": 3
   },
   "/learn/french-cleat-tool-holder-planning/": {
-    "lastmod": "2026-09-08",
-    "hash": "340aded862711b7c4d942d2dae58da2947a33166366fdb7c38b932de98732aa3",
+    "lastmod": "2026-12-19",
+    "hash": "3a4d8a344a904e3329dbe10a14ee3932049bfbfd68cd0d13cf38668d84920bde",
     "hashVersion": 3
   },
   "/learn/garage-cabinet-material-estimate-guide/": {
-    "lastmod": "2026-09-08",
-    "hash": "f583981dcd4a5d8c488256d0d06a5e8077c45dbf4e787ec811742aabec6ced2e",
+    "lastmod": "2026-12-19",
+    "hash": "8d6b8bf261f260f40be5dace9d9b2da8a739096f0ea44c753316b427bcf72c75",
     "hashVersion": 3
   },
   "/learn/garage-shelving-material-estimate/": {
-    "lastmod": "2026-09-08",
-    "hash": "82cc5b77a5dcf33f4ad217fa9ec64fea4fbc340bd109fcdeb5edca8d04ab8caa",
+    "lastmod": "2026-12-19",
+    "hash": "3849196027479dd3c547de88f0994b5d593503c5c46c444a6828b7242cc7d63e",
     "hashVersion": 3
   },
   "/learn/grain-direction-in-plywood-layouts/": {
-    "lastmod": "2026-09-08",
-    "hash": "0fbe383978b5f1769fc8f5adf0e89f4d359c6804bf5a4f985e65c7230cb70784",
+    "lastmod": "2026-12-19",
+    "hash": "57e11db1a08118fe9ed94467e3a32719fffdc0ac5bf3b83afdbbab73aa8c03c4",
     "hashVersion": 3
   },
   "/learn/home-office-built-in-desk-planning/": {
-    "lastmod": "2026-09-08",
-    "hash": "447fc8ef3d6fc2f9a2c44d6a295f8c75358e41ade833718ba86b33aef77399fe",
+    "lastmod": "2026-12-19",
+    "hash": "23005aa8cb8046c7e0e863544d56d6de1398678afd10f613e197e264eea7bcf4",
     "hashVersion": 3
   },
   "/learn/how-many-sheets-of-plywood-do-i-need/": {
-    "lastmod": "2026-09-08",
-    "hash": "934deecbe1c58102f40bd2417679a26f73076847f2e5e3c710e8985835d1f5ec",
+    "lastmod": "2026-12-19",
+    "hash": "92820c7474aaf242b19a7929e5d88d4ddb54b5f58ffd639b2a0ef45c8222606e",
     "hashVersion": 3
   },
   "/learn/how-to-calculate-usable-plywood-sheet-size/": {
-    "lastmod": "2026-09-08",
-    "hash": "90a9b06ec98af91b397a53efe8b521436e32188d76b86f0d94117b2fbd205751",
+    "lastmod": "2026-12-19",
+    "hash": "551682d6185785da19962b2c9173e6ee55a070b5e497011687fe8738618d36fe",
     "hashVersion": 3
   },
   "/learn/how-to-read-a-cut-list/": {
-    "lastmod": "2026-09-08",
-    "hash": "fdc95b8c51734218a044e15ab4b3be1ee8b2375a7da8633db49d2d196b16ef79",
+    "lastmod": "2026-12-19",
+    "hash": "94baf7c2abddc19cec89a317b3caf088374fcc67d86cee578d38fd12b6b662b6",
     "hashVersion": 3
   },
   "/learn/how-to-reduce-plywood-waste/": {
-    "lastmod": "2026-11-25",
-    "hash": "e0b5d3ad6638e7988441d64bf7debf1de6ccce0a23e03d4d868424cd632763b4",
+    "lastmod": "2026-12-19",
+    "hash": "7bb5e3bab79bae155b65dc5d617d95c936439a10d19e0a79a530cbd3159deeda",
     "hashVersion": 3
   },
   "/learn/installer-punch-list-closeout/": {
-    "lastmod": "2026-09-08",
-    "hash": "5e042a537e89af4627ff5082a120cc48db53ec43ae6a562e04711ad98b99051a",
+    "lastmod": "2026-12-19",
+    "hash": "156cbd53e2c5bea16cc3f3c67fec12acdc04ac4bf50f34a208b184d1b16c4e71",
     "hashVersion": 3
   },
   "/learn/kerf-allowance-for-table-saw-and-track-saw/": {
-    "lastmod": "2026-09-08",
-    "hash": "ec253c85d7e5225e618a33e9c105272746b6fd109fd829f30e07c7495ada21bc",
+    "lastmod": "2026-12-19",
+    "hash": "28a91f11955ad4ec6e44fef5d322591637cf25e32814cd64b39b2ed2d77db83a",
     "hashVersion": 3
   },
   "/learn/kids-storage-cabinet-safety-guide/": {
-    "lastmod": "2026-09-08",
-    "hash": "e21b8a6c2d92183a9a123685cf1068f05f541736f6d9d9e91547afe8977774f9",
+    "lastmod": "2026-12-19",
+    "hash": "cd1e7ac1c9cfa930774ae683399550e39c3d339eab79f9095a30e3165181236e",
     "hashVersion": 3
   },
   "/learn/kitchen-cabinet-sheet-count-estimate/": {
-    "lastmod": "2026-09-08",
-    "hash": "9bb3998c209a05b3e9b1c3c7b35d526525eb829f00d50db4003ba2cd7debbe91",
+    "lastmod": "2026-12-19",
+    "hash": "818fac2eb5e758d34240f66ae12ccb535f4bbd2b00bcd796d35ba45e51162306",
     "hashVersion": 3
   },
   "/learn/kitchen-island-plywood-planning-guide/": {
-    "lastmod": "2026-09-08",
-    "hash": "432594ce63781ded5d85d3f81b2cd18f0707ff7625575ce322ce3310235feb4b",
+    "lastmod": "2026-12-19",
+    "hash": "acba282fd334e2815664d48bf22905bd551e0978e55f323705f2a1888fa6e94a",
     "hashVersion": 3
   },
   "/learn/large-format-tile-waste-planning/": {
@@ -10160,63 +10160,63 @@
     "hashVersion": 3
   },
   "/learn/laundry-room-cabinet-planning-guide/": {
-    "lastmod": "2026-09-08",
-    "hash": "7f187e3c0c44d0ff89b9df5af8836daa1f28b7918f1b83b44e846bbe9b1acb5f",
+    "lastmod": "2026-12-19",
+    "hash": "906aa64c16d9434c4ace7ef19d600aaa269717f6fbcbc87e20b06c8f77a0f499",
     "hashVersion": 3
   },
   "/learn/loft-bed-space-planning-guide/": {
-    "lastmod": "2026-09-08",
-    "hash": "facd84b0aaaf36e99a7b5cf4f73d3ee67b0e2300a529ee4c688d0837ef6b9334",
+    "lastmod": "2026-12-19",
+    "hash": "c0d4c08ad40a76c932628cc82adf9f90e55470aa084ab563cf19b0b7d0f4efda",
     "hashVersion": 3
   },
   "/learn/material-estimation-for-carpentry/": {
-    "lastmod": "2026-09-08",
-    "hash": "ec3d1334b7117e1638e26834c2c4393fef3c1867959e05bbe0c435024988709d",
+    "lastmod": "2026-12-19",
+    "hash": "9773173748a2c589339719f3cf08cbdbe7c3964bf1fcbad9513e613701e28ec0",
     "hashVersion": 3
   },
   "/learn/material-groups-to-purchase-list/": {
-    "lastmod": "2026-09-08",
-    "hash": "84967fd06295ecdaec79b763dd6c1115efcd17c527830a7ad3f25a9e66e8977c",
+    "lastmod": "2026-12-19",
+    "hash": "b4c68529bf33fdacb555a4921a4eff6f5e02224ed503642b24b55ffc35b4016d",
     "hashVersion": 3
   },
   "/learn/material-list-before-hardware-shopping/": {
-    "lastmod": "2026-09-08",
-    "hash": "dd97b078c9b14a4e3cdb60e27e4b2cf9338ed35838b258dc42c75d6e511a9b9b",
+    "lastmod": "2026-12-19",
+    "hash": "a7f371763eeca776f3773448778870b04eb8a03f0e8eb43ca269689a6f16a89c",
     "hashVersion": 3
   },
   "/learn/material-substitution-approval-workflow/": {
-    "lastmod": "2026-09-08",
-    "hash": "2f436dfc373c1d0992164722bcbbb6e16aa82511c340d30391d7ef3d45d666f3",
+    "lastmod": "2026-12-19",
+    "hash": "91203c8befa8991a649ba7fa00ed2a8cdd64f15afb77bcb657323357988eee4d",
     "hashVersion": 3
   },
   "/learn/mdf-cut-list-planning-guide/": {
-    "lastmod": "2026-09-08",
-    "hash": "98e9d37031d2ee966c059e8f018ce3a4ac078449d7b69d31d127871803cb58ab",
+    "lastmod": "2026-12-19",
+    "hash": "4cf56d43902cf614e622056a87059f68fa1381d606782b95f7821681d5e16170",
     "hashVersion": 3
   },
   "/learn/media-console-ventilation-guide/": {
-    "lastmod": "2026-09-08",
-    "hash": "a5b91b8518f9621f54c3feda3a035bda624a92b2e18da82c2213016a4d470644",
+    "lastmod": "2026-12-19",
+    "hash": "56e1e6b7becd66ba6923812d529d095f0bd3bcb797186fd4162b2ad19de200c4",
     "hashVersion": 3
   },
   "/learn/melamine-cutting-plan-for-clean-edges/": {
-    "lastmod": "2026-09-08",
-    "hash": "3f40de7fbfedd13798174e773e148993bce8ea6d1d7ca26f56de4da168a9d5a9",
+    "lastmod": "2026-12-19",
+    "hash": "a857727a4cdb0bc7ab34d62750a63cfb540764cc4645a89729e294d154de5689",
     "hashVersion": 3
   },
   "/learn/missing-part-and-rework-closeout/": {
-    "lastmod": "2026-09-08",
-    "hash": "9b87fa796236a522f02a73c272d14de465fec2a763fa25819c7a603de3a55eff",
+    "lastmod": "2026-12-19",
+    "hash": "9c249ad7ecac3b6cc6c732cbeef1109ca751f9b6eb2432dab54b76ba7a6a4eb8",
     "hashVersion": 3
   },
   "/learn/mobile-workbench-caster-planning/": {
-    "lastmod": "2026-09-08",
-    "hash": "e76f73c23b5bb6b7e8442870cefe5a8b98fa7c0e4b163c332611632b8eb36f64",
+    "lastmod": "2026-12-19",
+    "hash": "94f29a483495fd664d859f713f2cc4c972482d35015b45ad3bcf23d5dc989167",
     "hashVersion": 3
   },
   "/learn/mudroom-locker-planning-guide/": {
-    "lastmod": "2026-09-08",
-    "hash": "5e2e65370a03f11c23de46acad6c49cf964b1f4c722b2ac875504579d5121f05",
+    "lastmod": "2026-12-19",
+    "hash": "93426586f86000de1653d83647fda1b1e913baa652f402f7c8b8edd7e524c10f",
     "hashVersion": 3
   },
   "/learn/multi-room-material-estimate-workflow/": {
@@ -10225,128 +10225,128 @@
     "hashVersion": 3
   },
   "/learn/multi-room-plywood-planning-guide/": {
-    "lastmod": "2026-09-08",
-    "hash": "7d3005b5a0ca38b0e79d86f239f943405cb5cb30bfeabe7ee261e70a578e78ed",
+    "lastmod": "2026-12-19",
+    "hash": "c80013566103c16e9c95bcbbbf0caa5300f6b85d4e98a8c7c525f22fdc34c536",
     "hashVersion": 3
   },
   "/learn/offcut-storage-system-for-sheet-goods/": {
-    "lastmod": "2026-09-08",
-    "hash": "e441ba50f24f8cc5177ffea4911259a9e398ba46b41ea063b30ec8c3826ef785",
+    "lastmod": "2026-12-19",
+    "hash": "c0f034d26a2d96af5fbd49f16b7463fb2530ad3e0232847e9dfa0a046d634136",
     "hashVersion": 3
   },
   "/learn/one-sheet-plywood-furniture-guide/": {
-    "lastmod": "2026-09-08",
-    "hash": "bfd9be785ea8e044181dc7c82e3878b6367398c64fbf6310f0cb9b44a4b5db3f",
+    "lastmod": "2026-12-19",
+    "hash": "215af182f65c6d8542685ea24f65490033f9db3479ca527c7cad1dd9f20e3e00",
     "hashVersion": 3
   },
   "/learn/one-sheet-plywood-project-planning/": {
-    "lastmod": "2026-09-08",
-    "hash": "33755bf9062f649a638bf35062d01d55f229a9eb31ae86c392926c4a32144ec4",
+    "lastmod": "2026-12-19",
+    "hash": "abecd4b39ad9162a8a70b1cadd2904a8fd0478270b1d458aca90079c4c65e8c8",
     "hashVersion": 3
   },
   "/learn/pantry-pull-out-shelf-planning/": {
-    "lastmod": "2026-09-08",
-    "hash": "e155b0a3a95e73d78b269c171846df230d23fbeb9fff1a221a1854b14061acf8",
+    "lastmod": "2026-12-19",
+    "hash": "9f2917c732d80707bc3f96f094a9aa69c018059b1d066d41631dc645a9a55e65",
     "hashVersion": 3
   },
   "/learn/part-id-and-labeling-for-shop-handoff/": {
-    "lastmod": "2026-09-08",
-    "hash": "391fbd1cc6d69c3da7770ef238ee31b2bc357c66202dc716eaa0735a00ccc2cf",
+    "lastmod": "2026-12-19",
+    "hash": "69e42f24369208c607ebe5f405774c4e669a9a3b95468cb8e39e129eb710b117",
     "hashVersion": 3
   },
   "/learn/pet-furniture-plywood-planning-guide/": {
-    "lastmod": "2026-09-08",
-    "hash": "c5747ac9a3442406f43ee8ebfff1a5b8725aebcd4007298005cfa89f14061915",
+    "lastmod": "2026-12-19",
+    "hash": "4726d5f28de3bf9e897ae57b76930b0e7d76cbd524429368fb068cc1f83c7fba",
     "hashVersion": 3
   },
   "/learn/playhouse-plywood-material-guide/": {
-    "lastmod": "2026-09-08",
-    "hash": "cae4c5410a2248ed7ec1201ebf10289cc553ab1d61ca0ee9d3bed1c9aacb0c9f",
+    "lastmod": "2026-12-19",
+    "hash": "b8d52f3a09d976746e3ca2deae8d888eca655e0303ad592bf120b3b92e68c060",
     "hashVersion": 3
   },
   "/learn/plywood-breakdown-cut-sequence/": {
-    "lastmod": "2026-12-12",
-    "hash": "838434e4ebca9265bdb4fadcc213bb2437db16b8d8e8185380bae568658db8fa",
+    "lastmod": "2026-12-19",
+    "hash": "987e4dd0e3a07e1bc646f5895a85f62407f94f9243f43f043d00e36e747e38b8",
     "hashVersion": 3
   },
   "/learn/plywood-core-selection-by-cabinet-part/": {
-    "lastmod": "2026-09-08",
-    "hash": "ffc51538c2e3b9adca951fc5e464f4aafc721e77bb2a8892f58c908b82e48d0a",
+    "lastmod": "2026-12-19",
+    "hash": "cc502611c7a7e709259d84a97d0d2505c67062cf3d0e25249b5056e7bfa2d2c3",
     "hashVersion": 3
   },
   "/learn/plywood-cut-calculator/": {
-    "lastmod": "2026-09-08",
-    "hash": "831baaaed1c316e27f3cb622f961bef7d05756f229e708d988f6449fe389cb05",
+    "lastmod": "2026-12-19",
+    "hash": "b9ff95c22a1ff5f80f50a143fd60a9e8d68e1e103b817eae787796032106e1f8",
     "hashVersion": 3
   },
   "/learn/plywood-cut-list-calculator/": {
-    "lastmod": "2026-09-08",
-    "hash": "4e40904987d1f85cb4fe0801b6367ce4a235c10891a3a8a7d509dc727180391b",
+    "lastmod": "2026-12-19",
+    "hash": "094845e576854d401fda42a221a1878a697cddf2036b55e78ffc243468cf4029",
     "hashVersion": 3
   },
   "/learn/plywood-cut-plan-for-built-ins/": {
-    "lastmod": "2026-09-08",
-    "hash": "862f0b27923eb743e53e66cff57f73d4da82b5a38d999da9283e689c12c4874b",
+    "lastmod": "2026-12-19",
+    "hash": "221acd887e488f395923e89291e1632474aee22cba500accead05c4e0bcd777e",
     "hashVersion": 3
   },
   "/learn/plywood-cutting-optimization/": {
-    "lastmod": "2026-11-25",
-    "hash": "8c71d973a80431fd79e1ccb8bfcb7e030efa99d0bb8791fa60ac2eff6ea27eb9",
+    "lastmod": "2026-12-19",
+    "hash": "dc5e3b1aa0ccc31e23a824dc616a58440127d8f6d7caf44dd83e6d3fd430ab96",
     "hashVersion": 3
   },
   "/learn/plywood-delivery-inspection-guide/": {
-    "lastmod": "2026-09-08",
-    "hash": "00c915853771251aca31b076ac8bdfaef97ae24ed4b03ac1962887ccb7406846",
+    "lastmod": "2026-12-19",
+    "hash": "d56825517381f4d80f94d52f9fefe8811051d830a6d31c5941abef85da9786e5",
     "hashVersion": 3
   },
   "/learn/plywood-edge-finishing-planning-guide/": {
-    "lastmod": "2026-09-08",
-    "hash": "6e17e3e3049f2f89424029954c953875df7e4a9e10adb189415cb943e36841cd",
+    "lastmod": "2026-12-19",
+    "hash": "50eb5c3a912b6d6ff2a91bf4138f475d0fa6482f72f2a333907dbe33cdb20422",
     "hashVersion": 3
   },
   "/learn/plywood-edge-trim-allowance-guide/": {
-    "lastmod": "2026-09-08",
-    "hash": "e9c504f06d3eb96c9ccc3b7f13703c4ab3891a57e66fb6287344e945f4f32940",
+    "lastmod": "2026-12-19",
+    "hash": "1b899609491224cc6dce31721363b597b3c2069f0c053f1a2994bacdf3a262d8",
     "hashVersion": 3
   },
   "/learn/plywood-face-grade-part-placement/": {
-    "lastmod": "2026-09-08",
-    "hash": "56eb50b18c2680eb85427cb0e148b8f17d35764ea09f7bb2e4b7552e99dff971",
+    "lastmod": "2026-12-19",
+    "hash": "462bdc08ce41cdd4f293716b3670662ee1b40919e48aa6d295be6767b41feb70",
     "hashVersion": 3
   },
   "/learn/plywood-grade-selection-for-cabinets/": {
-    "lastmod": "2026-09-08",
-    "hash": "92a0fab269a5af4a49e1a666e437b5b0ef40b6e32077ca9c014979576a99acd5",
+    "lastmod": "2026-12-19",
+    "hash": "998e2d399782769b744a9b5f46bb17789133e9d3462ac8923e393e7db9080656",
     "hashVersion": 3
   },
   "/learn/plywood-grain-matching-guide/": {
-    "lastmod": "2026-09-08",
-    "hash": "3821b976320741a0fab849d256059f12090354e360ffb67e22174a63b529a4c7",
+    "lastmod": "2026-12-19",
+    "hash": "fba9a5643945dab3793290b49158c0e5a0e18609a958757e6f251bdbfe8e4503",
     "hashVersion": 3
   },
   "/learn/plywood-offcut-inventory-workflow/": {
-    "lastmod": "2026-09-08",
-    "hash": "c5fa8a68ce5f1b5c9532ee4a28e37b046dd6efc2cccc37c642ddaaf17cfe59e5",
+    "lastmod": "2026-12-19",
+    "hash": "4f667dcd642c2fe608e74eca5f7f8633e659a3da9d3d138228320a603ff88baa",
     "hashVersion": 3
   },
   "/learn/plywood-offcut-size-guide/": {
-    "lastmod": "2026-09-08",
-    "hash": "7234b1cc59a7523a1a927bbb4ba95cd63f93952681d6433ed6a0e8731c56ea41",
+    "lastmod": "2026-12-19",
+    "hash": "e36bafab6d41f7627e32e199c21ed3cf96c02d8ed7e366327e7be3c216d06e9e",
     "hashVersion": 3
   },
   "/learn/plywood-sheet-breakdown-for-beginners/": {
-    "lastmod": "2026-09-08",
-    "hash": "afd5c89c60b55fbaeb5ac921311178b628c7046c5bf483f34346ec467a05734a",
+    "lastmod": "2026-12-19",
+    "hash": "3f6626bdabf32c6373ee49af7377dc1e37bbc64480c5278640cc23a5da499862",
     "hashVersion": 3
   },
   "/learn/plywood-thickness-tolerance-in-cabinet-layouts/": {
-    "lastmod": "2026-09-08",
-    "hash": "33304c6d4040f979f94ac38130d0872164c7ce0e74337cb19218e122be759025",
+    "lastmod": "2026-12-19",
+    "hash": "aa87dca426b81e10fc64c6c798d7865a528384be9b566ad7331982cd775ffb2a",
     "hashVersion": 3
   },
   "/learn/plywood-yield-percentage-explained/": {
-    "lastmod": "2026-11-25",
-    "hash": "4ab16199878266b76e44014e27fef833d685e79482567bda8630e20bb8d60328",
+    "lastmod": "2026-12-19",
+    "hash": "4bb27a074e59295919c19b6427cf221d7aa429ba179875578e232576a1d71d1c",
     "hashVersion": 3
   },
   "/learn/plywood/": {
@@ -10355,23 +10355,23 @@
     "hashVersion": 3
   },
   "/learn/prefinished-plywood-cut-list-workflow/": {
-    "lastmod": "2026-09-08",
-    "hash": "d135b6ccbdf263888df8b7c9f0097a42f384f40ca9d31d2f3bbad12e4bc1e9c0",
+    "lastmod": "2026-12-19",
+    "hash": "97cbb3b7fc267a0eff0ea7d27175aedaee31e3938d353599a6e18d37775379d3",
     "hashVersion": 3
   },
   "/learn/project-cost-estimate-from-cut-list/": {
-    "lastmod": "2026-09-08",
-    "hash": "cb21f7720cddcdb7f2b97de594bffdf8736c4e39c10f36d0d0f49b7c6f763715",
+    "lastmod": "2026-12-19",
+    "hash": "4d88803e82e1a8ab2cf1bebc2529d7949f6532a284f0e47b7422bdffa663997b",
     "hashVersion": 3
   },
   "/learn/project-material-delivery-planning-guide/": {
-    "lastmod": "2026-09-08",
-    "hash": "ce28ceed0e6b77cc75df8b87bcdcb99fd2cd2b762ed6c2a2cb42ca460e093c7e",
+    "lastmod": "2026-12-19",
+    "hash": "3998c2e15c30ac38717445c6814681a1e1779a4f8a7d3031394cbff6eab52c5a",
     "hashVersion": 3
   },
   "/learn/purchase-order-to-cut-list-reconciliation/": {
-    "lastmod": "2026-09-08",
-    "hash": "e57dbe9dd982a3bf175a0d1195b91b83e69966bff3bf89cd471cfbc4937a4a6f",
+    "lastmod": "2026-12-19",
+    "hash": "4778f124f3104a0de13c49deb1219bbc501d8e44fad8d635199cec102ef4b3b5",
     "hashVersion": 3
   },
   "/learn/quilt-backing-binding-batting-estimate/": {
@@ -10395,28 +10395,28 @@
     "hashVersion": 3
   },
   "/learn/record-cabinet-shelf-span-guide/": {
-    "lastmod": "2026-09-08",
-    "hash": "dcdb4861a5d252009e09ec861a44d161d16ec3ebfc2d252f43a7e4620d8dee51",
+    "lastmod": "2026-12-19",
+    "hash": "c7a612f95dd41d3bb71185c19d50cde7e75d0f6087d8c9fa0916536b1cab5f8c",
     "hashVersion": 3
   },
   "/learn/reference-edge-workflow-for-sheet-goods/": {
-    "lastmod": "2026-09-08",
-    "hash": "92c9e45dc39c101b605d15f72d07d53176b934b7b80ab680d373235b74f4e575",
+    "lastmod": "2026-12-19",
+    "hash": "1b5e58ddc0ef0ecd3371edf3704fb5e909313bc78e6aeb4ad414a04d0b546034",
     "hashVersion": 3
   },
   "/learn/rental-furniture-material-planning-guide/": {
-    "lastmod": "2026-09-08",
-    "hash": "f0323ee31d32bbe8fa9ff2720d5bdb9af38d84de8ad019e8621640b163347659",
+    "lastmod": "2026-12-19",
+    "hash": "0b78827e25561d26cd07eccf1b848d92e90e518cfd4862612219ea037a3da935",
     "hashVersion": 3
   },
   "/learn/reserve-plywood-strip-before-cutting/": {
-    "lastmod": "2026-11-25",
-    "hash": "a27e59d9d2c4bf4828fc95d3ec089bf380455f6262b5e8c15b5f5ccf60761dd9",
+    "lastmod": "2026-12-19",
+    "hash": "235e3f701c61a6bda91743bf7990647648b0dd17fb08b8ad260de5ac9263815d",
     "hashVersion": 3
   },
   "/learn/reusable-offcut-inventory-handoff/": {
-    "lastmod": "2026-09-08",
-    "hash": "f1d356c7fff01361f240f01a918a7d4d760229c8e3bddfd2659c42f344bd0685",
+    "lastmod": "2026-12-19",
+    "hash": "9290d3c083106341af2f1d0d689178328f5e1449b4ba17d24a2d814d88ffa159",
     "hashVersion": 3
   },
   "/learn/roofing/": {
@@ -10425,68 +10425,68 @@
     "hashVersion": 3
   },
   "/learn/room-by-room-installation-handoff/": {
-    "lastmod": "2026-09-08",
-    "hash": "ca1f15a5a0cffb2bb9e1e120bfe203c9e34a0de4cf957adabe29924b6acae099",
+    "lastmod": "2026-12-19",
+    "hash": "0a7a2f208a831ccd4c28138307e7c36907e2c818c757c443d40211bfa29806f1",
     "hashVersion": 3
   },
   "/learn/router-table-material-planning-guide/": {
-    "lastmod": "2026-09-08",
-    "hash": "36312f08b05e9752225bf77783a9afbc24ed61c16754a5dc730f35499e6cf3ea",
+    "lastmod": "2026-12-19",
+    "hash": "b7471571c501567029e6cabc8bd64f9a5bf34d5e2615562eb7e3dac08530392b",
     "hashVersion": 3
   },
   "/learn/saw-kerf-explained/": {
-    "lastmod": "2026-09-08",
-    "hash": "db3e8df9cdc105c9271681097f4a8d385ea431e8b12f43d25ffff6726c67a7eb",
+    "lastmod": "2026-12-19",
+    "hash": "07c70c22b77ba977771bb22207ea038cf70183b6164957b69a302e62df296866",
     "hashVersion": 3
   },
   "/learn/saw-kerf-size-for-cut-list/": {
-    "lastmod": "2026-09-08",
-    "hash": "0b407c1dab1f9ac5f0b90fb90b6551eaac03d888add9fbaeead451f43fb19ff6",
+    "lastmod": "2026-12-19",
+    "hash": "41d9160c518822b9e912bb2e47bd4707edef1aac1500758f835c5623a9beeedb",
     "hashVersion": 3
   },
   "/learn/sewing-cabinet-workflow-guide/": {
-    "lastmod": "2026-09-08",
-    "hash": "62cce5f81ee8768fba7968f61d2e16baf863fca2b9a9f618861a99d89fed8e17",
+    "lastmod": "2026-12-19",
+    "hash": "cc20d6fcc42288eba7e6be3a9f02ecabcc775364c62347e66d683ae9cd914cb6",
     "hashVersion": 3
   },
   "/learn/sheet-cutting-calculator/": {
-    "lastmod": "2026-09-08",
-    "hash": "fe2058c0fa71af2684aaa67a74a2f281f3b62db7b48c272178924c01b0d79a22",
+    "lastmod": "2026-12-19",
+    "hash": "88e02666d6d50e30b009a3ba8f2d3c7071e16d503c00ea9ed7a0fdf9d1a13b05",
     "hashVersion": 3
   },
   "/learn/sheet-good-edge-quality-acceptance/": {
-    "lastmod": "2026-09-08",
-    "hash": "9867a3ecae222d95cdc507189c499bdbaf35e6f02e841e606d68779c23cad254",
+    "lastmod": "2026-12-19",
+    "hash": "3fc51ebb20b90264ac2465ed14c8b759d6bf7613f2173189da60903bb4f85db0",
     "hashVersion": 3
   },
   "/learn/sheet-goods-delivery-and-storage-checklist/": {
-    "lastmod": "2026-09-08",
-    "hash": "6531f450d0bea31a09d939af6c1e7633b6656befa86226ba723ef3b2fd375403",
+    "lastmod": "2026-12-19",
+    "hash": "bbb68205b39e7d47f17e144d7124bbd817860e6653e456e399146816494a8a38",
     "hashVersion": 3
   },
   "/learn/sheet-goods-receiving-reconciliation/": {
-    "lastmod": "2026-09-08",
-    "hash": "28966cbf3a8fcbdbf937a854e6d819355e1c73c50dbb1becafe2eb5c41b99b05",
+    "lastmod": "2026-12-19",
+    "hash": "f9bff68fea90c529e06073bec0448e885316a1867ecdf1ffae3ec9ceec71d02b",
     "hashVersion": 3
   },
   "/learn/sheet-layout-optimization/": {
-    "lastmod": "2026-09-08",
-    "hash": "575811c5a47842ae32c0ce389ed1388c892ce352d408bc4b4b7ce3818dcdd012",
+    "lastmod": "2026-12-19",
+    "hash": "64e282879fa674bfd2687a607c531d8a3ce369e982def9dfc5d9d3ba29d2f45b",
     "hashVersion": 3
   },
   "/learn/shelf-span-and-plywood-thickness-guide/": {
-    "lastmod": "2026-09-08",
-    "hash": "36a89a248619993ad211014b548fb30a993a3a1e97bfcb37154c5888b1f9f945",
+    "lastmod": "2026-12-19",
+    "hash": "ee6a9a5f161fc8f3447f53c3d818f95d08438cf1976b8c0caa2f8b0fc145376b",
     "hashVersion": 3
   },
   "/learn/should-you-buy-an-extra-sheet-of-plywood/": {
-    "lastmod": "2026-11-25",
-    "hash": "f42bcf360176273d53cfd3e1d5a1c9245731837ff527904849db829ef204a8d5",
+    "lastmod": "2026-12-19",
+    "hash": "6c242f135c11b7976099a4a4ef624ebafba77d23db353d4c45e0ecbf2b663740",
     "hashVersion": 3
   },
   "/learn/small-shop-lumber-rack-planning-guide/": {
-    "lastmod": "2026-09-08",
-    "hash": "f469e7ae5ec4a5bc20cf83b0bd71a0e2e01241d9229bb6d535a670106a1a925e",
+    "lastmod": "2026-12-19",
+    "hash": "eeb5bd64c73f32c295c40522ed58272f03c76e7a0366b0f31b1c5c806feeb9d6",
     "hashVersion": 3
   },
   "/learn/stair-headroom-measurement-checklist/": {
@@ -10515,23 +10515,23 @@
     "hashVersion": 3
   },
   "/learn/storage-bed-drawer-planning-guide/": {
-    "lastmod": "2026-09-08",
-    "hash": "0d6f266f907ed4bcbea902394b6fd985bed3d29eac74e72c2393f46719535256",
+    "lastmod": "2026-12-19",
+    "hash": "eb74c58e1135adedeb6b1ea35988e9a504197ea06891b0ff19b54f7e09f20908",
     "hashVersion": 3
   },
   "/learn/storage-bench-hinge-clearance-guide/": {
-    "lastmod": "2026-09-08",
-    "hash": "5800cdc12fc3fb2bb58e5e440d3aad90465623f152acaab40e960dce797798cb",
+    "lastmod": "2026-12-19",
+    "hash": "d69dfd5be7fbbe855d3afc017429cc998adc0b95c4a4f79a1f16cada5cb5d1e5",
     "hashVersion": 3
   },
   "/learn/table-saw-cut-sequence-planning/": {
-    "lastmod": "2026-09-08",
-    "hash": "f623ce901f36a041e7d053cadf1dca3cb0a9c2156e8299dec8ee8f5df5e0ef96",
+    "lastmod": "2026-12-19",
+    "hash": "2140c9d79320154108646d97b1ccdb26e5d3e92660f98148377ac3873b9c41ca",
     "hashVersion": 3
   },
   "/learn/table-saw-repeat-cut-workflow/": {
-    "lastmod": "2026-09-08",
-    "hash": "91bde3c4054a8cb5e5c7c4273bcbda09a769a518ed3d420f0381f8def87b7fa6",
+    "lastmod": "2026-12-19",
+    "hash": "e25209fe3d8d578156d6b804168b688a5c08eb5d2b0aaea260fa4693623ac3a0",
     "hashVersion": 3
   },
   "/learn/tile-calculator-inputs-explained/": {
@@ -10545,13 +10545,13 @@
     "hashVersion": 3
   },
   "/learn/toe-kick-cut-list-planning/": {
-    "lastmod": "2026-09-08",
-    "hash": "3f672ec2856d4bc27450cd9ccdbf23aa4865aa38753666b5bd92fd7fc7a99f4d",
+    "lastmod": "2026-12-19",
+    "hash": "3eea1d41148304a3145e9c57553ca1c00bc1e69d71ace667666272477fb5763d",
     "hashVersion": 3
   },
   "/learn/tool-chest-drawer-planning-guide/": {
-    "lastmod": "2026-09-08",
-    "hash": "6a7a64ca0794311b8ffbb6295c3c53b5baf355f8316943d6f388542693db827a",
+    "lastmod": "2026-12-19",
+    "hash": "7a61a970c2e5959158c301205efc4828e2bcceea6a81308edd0be91bd81519bc",
     "hashVersion": 3
   },
   "/learn/topics/cabinet-planning/": {
@@ -10560,8 +10560,8 @@
     "hashVersion": 3
   },
   "/learn/topics/cut-list-operations/": {
-    "lastmod": "2026-09-01",
-    "hash": "9d34d6dc9796670b82a00782b00b1d6ebc548afafef0125533e3fff7542df9ef",
+    "lastmod": "2026-12-19",
+    "hash": "0b35feedc86199c2112962b3cf65a43e948e4cad2f78af08d4b2bed2e78f23d0",
     "hashVersion": 3
   },
   "/learn/topics/cutting-quality/": {
@@ -10575,8 +10575,8 @@
     "hashVersion": 3
   },
   "/learn/topics/furniture-projects/": {
-    "lastmod": "2026-09-01",
-    "hash": "b10720976f776a7ea52d242acd24e57e3f4ee37d21f098013d508697760a8994",
+    "lastmod": "2026-12-19",
+    "hash": "99c6da6580e8ded25a6d07e69942d63efd625adec022327b62ee5dac60316d97",
     "hashVersion": 3
   },
   "/learn/topics/installation-field-fit/": {
@@ -10615,13 +10615,13 @@
     "hashVersion": 3
   },
   "/learn/track-saw-sheet-breakdown-workflow/": {
-    "lastmod": "2026-09-08",
-    "hash": "f69a481c49162dc6bb91568825afb77715f848e9355e60984d81738decfb5e5c",
+    "lastmod": "2026-12-19",
+    "hash": "7a5d34eb9be3d0a3d2d7e2b8b31a31d8aa70cc2f37b5746ade01e8c7fb0612d1",
     "hashVersion": 3
   },
   "/learn/under-stair-storage-measurement-guide/": {
-    "lastmod": "2026-09-08",
-    "hash": "3c9561a92d911d46a027a7d531b0795b665be777439ef482927f7e7f42588b43",
+    "lastmod": "2026-12-19",
+    "hash": "9e75f9e92b60cb411613f0a975db6ba748027174a05449bde4e513c4b0a39b03",
     "hashVersion": 3
   },
   "/learn/wall-cabinet-plywood-layout-guide/": {
@@ -10630,28 +10630,28 @@
     "hashVersion": 3
   },
   "/learn/what-is-cut-list-optimization/": {
-    "lastmod": "2026-09-08",
-    "hash": "ef3b8cc86f8a05a3f5b4d9f1fe0f040b93223db7d301b8969d68f959680a6bf5",
+    "lastmod": "2026-12-19",
+    "hash": "b6c911f52866a45bea702fcad57e1f789d3293de3ce418a30b7757d78e2c05c4",
     "hashVersion": 3
   },
   "/learn/why-plywood-cut-layout-does-not-fit/": {
-    "lastmod": "2026-09-08",
-    "hash": "9a6c2eaa9d4a730ce557f182c6b14c8c97a12bcd20a48841d662f9104cbc97a0",
+    "lastmod": "2026-12-19",
+    "hash": "991bcaf93ccb0f3fd2ed463c881050b56bb833c984628f8df05b17de663055b5",
     "hashVersion": 3
   },
   "/learn/wood-cut-planner/": {
-    "lastmod": "2026-09-08",
-    "hash": "a3cb1eb9dd037679fbba25ebb756c6b0bf402e6da5066fd8514fc4b43728194a",
+    "lastmod": "2026-12-19",
+    "hash": "90bc1089c9faf26f7190ddca5863334ac0aece2d41e75a1eb7b3e12b892fe8ae",
     "hashVersion": 3
   },
   "/learn/woodworking-hardware-allowance-guide/": {
-    "lastmod": "2026-09-08",
-    "hash": "bc2773fc9e354f68a8e10971790b81c0701f72da0caf6f417e11a5761730bc6b",
+    "lastmod": "2026-12-19",
+    "hash": "77183a183f405726e047c4887d2a36702d51b7905a1ea6bdea18ece75faa68ee",
     "hashVersion": 3
   },
   "/learn/woodworking-material-calculator/": {
-    "lastmod": "2026-09-08",
-    "hash": "69ca0fc58c20932b43004763bf23915efc31aadcd5a971cf507927f4126d9876",
+    "lastmod": "2026-12-19",
+    "hash": "53f0a39fae3c5343ebecbcb13c67474fec1d775bcf5c2c2d6807a7e1f4cb27e0",
     "hashVersion": 3
   },
   "/learn/woodworking/": {
@@ -10660,13 +10660,13 @@
     "hashVersion": 3
   },
   "/learn/workbench-height-and-material-guide/": {
-    "lastmod": "2026-09-08",
-    "hash": "63591f9c92c910bfc44fda1a359030738da32bd379096132fb996c9b47690dae",
+    "lastmod": "2026-12-19",
+    "hash": "250b09061c5737e7c94c86daa0eaa709c1a074e5d786b550ae971f441a84eb2f",
     "hashVersion": 3
   },
   "/learn/workbench-material-planning-guide/": {
-    "lastmod": "2026-09-08",
-    "hash": "356b8072dc1d0b7bcaafda6ee5d98399ae4d2da479735c03b7a9676334311906",
+    "lastmod": "2026-12-19",
+    "hash": "17228cf32083cdb796de381f7eca59ccbaf59c79b8c96543a774adea2933c87d",
     "hashVersion": 3
   },
   "/legal/CabinetRefit/privacy/": {
@@ -10710,13 +10710,13 @@
     "hashVersion": 3
   },
   "/legal/CeilingGridFit/privacy/": {
-    "lastmod": "2026-12-16",
-    "hash": "55c1529f602e6fd354caf8076121ae1adc41621f530706fe03eb8bf94c574c85",
+    "lastmod": "2026-12-19",
+    "hash": "aace55af10f51889e542be9e76596c971d37fd4bacc777eb18da3d2942bfd10b",
     "hashVersion": 3
   },
   "/legal/CeilingGridFit/support/": {
-    "lastmod": "2026-12-16",
-    "hash": "379dc077e3753b1a1e60484df887563cc7a592a7e3c2ea8439253627878cc794",
+    "lastmod": "2026-12-19",
+    "hash": "8f887767b05612fbf128916eb328685631520913effd482086114c827865ff74",
     "hashVersion": 3
   },
   "/legal/ColoristBook/privacy/": {
@@ -10730,8 +10730,8 @@
     "hashVersion": 3
   },
   "/legal/CounterFit/privacy/": {
-    "lastmod": "2026-12-16",
-    "hash": "9fdf62d11f209c93d867a18cc17a98fb32708da691201833d2e625219f41aea7",
+    "lastmod": "2026-12-19",
+    "hash": "6555cfea85895329936c7521a6ff66dca44ab06dc41efd2f2c6984c7b928af31",
     "hashVersion": 3
   },
   "/legal/CounterFit/support/": {
@@ -10790,8 +10790,8 @@
     "hashVersion": 3
   },
   "/legal/FabricNest/privacy/": {
-    "lastmod": "2026-12-16",
-    "hash": "ee0be259e7be1afd94146a3608bd6e7c2d36c1dabe631275cff7503aa3cd6ea5",
+    "lastmod": "2026-12-19",
+    "hash": "952c5d8f9e84a51020ec709e6660cd606c2eda2ca8823aecf6204678be1d4de1",
     "hashVersion": 3
   },
   "/legal/FabricNest/support/": {
@@ -10800,13 +10800,13 @@
     "hashVersion": 3
   },
   "/legal/FlashingLab/privacy/": {
-    "lastmod": "2026-12-16",
-    "hash": "21e658288af64d454375cb68c77df8e26acacaba7b60488cc61badccea242d49",
+    "lastmod": "2026-12-19",
+    "hash": "ffd4690f1c3314538fee66861716051ed4e94d2c8a9f9b4a293ed9097a7af6ba",
     "hashVersion": 3
   },
   "/legal/FlashingLab/support/": {
-    "lastmod": "2026-12-16",
-    "hash": "44da80ba60a4463ebf0acc1e81a80f61d3efc2b80abda8f9264c7253da40e492",
+    "lastmod": "2026-12-19",
+    "hash": "7881240234f5ee178256183afad1376399c1f3bc2bb0879dc92680bdd4e2df0d",
     "hashVersion": 3
   },
   "/legal/FlockManager/privacy/": {
@@ -10820,13 +10820,13 @@
     "hashVersion": 3
   },
   "/legal/FloorQuote/privacy/": {
-    "lastmod": "2026-12-16",
-    "hash": "18e6947d2e5cabce1a9937ccaeebec7dc1c0750eb6055de23b32918698a45617",
+    "lastmod": "2026-12-19",
+    "hash": "2d9f5e7a03c0aa9494ad92c8c2cf72e1ddc5e56dca6faaa9955848fa436ba34b",
     "hashVersion": 3
   },
   "/legal/FloorQuote/support/": {
-    "lastmod": "2026-12-16",
-    "hash": "f18d10b16e1115747bd0d953c5dac6f9b228a73b5803b013167b3c4945f210e4",
+    "lastmod": "2026-12-19",
+    "hash": "d23b7705cf454ace788426fc970c5ca4456b6144aedc8b1cd7a5882a0133154c",
     "hashVersion": 3
   },
   "/legal/FrenchDrainFit/privacy/": {
@@ -10840,13 +10840,13 @@
     "hashVersion": 3
   },
   "/legal/GlassRailFit/privacy/": {
-    "lastmod": "2026-12-16",
-    "hash": "5213c32cd23a964a21b97cecc07c381adebf4a8d1426338ccf6d0865d32ba48e",
+    "lastmod": "2026-12-19",
+    "hash": "508aa932d6c60c53635e3b8c3125b77470b99a7f6a648034131ef681fca5126a",
     "hashVersion": 3
   },
   "/legal/GlassRailFit/support/": {
-    "lastmod": "2026-12-16",
-    "hash": "6b744d6c19a883569b31e7e73d93831cc297f09d2229b3c21d643b7cef0f2143",
+    "lastmod": "2026-12-19",
+    "hash": "898b18a9e1ce8151e0617c7972a8d253b8a4b2ed082ae93f1e1fa872743fa036",
     "hashVersion": 3
   },
   "/legal/HideDraft/privacy/": {
@@ -10900,8 +10900,8 @@
     "hashVersion": 3
   },
   "/legal/PoolPilot/privacy/": {
-    "lastmod": "2026-12-16",
-    "hash": "e718d960ab5ac01da654f1a0449320f82c7ddadfd3f532f620da8161bd877603",
+    "lastmod": "2026-12-19",
+    "hash": "8d425ee894126a2092990e3dc94fb1c02788568853d0cba797828a72a29b345d",
     "hashVersion": 3
   },
   "/legal/PoolPilot/support/": {
@@ -11160,93 +11160,93 @@
     "hashVersion": 3
   },
   "/projects/balcony-storage-bench/": {
-    "lastmod": "2026-09-08",
-    "hash": "0bd78e259998a9804ebadf68f5b28096c41decb6301f9bbffe276bee98768cce",
+    "lastmod": "2026-12-19",
+    "hash": "cef40953e7a0305fa3414c91c91bb9902db25fa23b61cbfb6c4c903006cac85b",
     "hashVersion": 3
   },
   "/projects/base-cabinet/": {
-    "lastmod": "2026-09-08",
-    "hash": "56b21ec8c6b3fe5f228deb3ac44b9c6bd7dd482d0daa2bfecd87a118535f2590",
+    "lastmod": "2026-12-19",
+    "hash": "1736f6562cf3559377ff97480a49c7bd17eb98a1f2ec49b4fa0cceef60f4afb6",
     "hashVersion": 3
   },
   "/projects/bathroom-vanity/": {
-    "lastmod": "2026-09-08",
-    "hash": "84ce05ebad790f68e0c1cd3760f08b9e6e79f114937df3ab65831d042208b8f7",
+    "lastmod": "2026-12-19",
+    "hash": "9848c18e7170186bf19d989213c359c2214f7db3d399a099c508aed8ba31ff33",
     "hashVersion": 3
   },
   "/projects/closet-tower/": {
-    "lastmod": "2026-09-08",
-    "hash": "f3ac22179064383338ff44ef45a25fc1a5bf8e918076794c8e4b1fd5d462aaf7",
+    "lastmod": "2026-12-19",
+    "hash": "3490aa9f3b7f572bd80bf9a9ae60ad9a702c6d9fa3fd35430b0e4a5300d46ff3",
     "hashVersion": 3
   },
   "/projects/coffee-table/": {
-    "lastmod": "2026-09-08",
-    "hash": "95a3c9024952c4b32919b4b7444c2a61ccb198d7b103c467394f7bbab9a4b8f8",
+    "lastmod": "2026-12-19",
+    "hash": "0722707b1c71ef360127abde8efebc7d05f6ccca2f2b02e52c37555ed2751673",
     "hashVersion": 3
   },
   "/projects/floating-shelf/": {
-    "lastmod": "2026-09-08",
-    "hash": "0a62a044b88f3a0edb4c538c9ffbd3416da23eac75c4a22c8d8ed8dcb9f89206",
+    "lastmod": "2026-12-19",
+    "hash": "7db0b8a8618c1593980ff1d437c096cdb06134704251f3fd8d4481ba78c3174b",
     "hashVersion": 3
   },
   "/projects/folding-wall-desk/": {
-    "lastmod": "2026-09-08",
-    "hash": "32b91f92bfd2e833e44491a5b1692476886ec6735581d634fd6430fba046adfa",
+    "lastmod": "2026-12-19",
+    "hash": "325d6cfaac85cea606ca77001f67a91ad58efb06cfec2ef0ee992ff2872fbcb4",
     "hashVersion": 3
   },
   "/projects/miter-saw-stand/": {
-    "lastmod": "2026-09-08",
-    "hash": "c18cf37388388c30f6a0f3c6d0fea177b33624f49ad1911d689b5ab477d25d8a",
+    "lastmod": "2026-12-19",
+    "hash": "4fc31ad87c6c56516d2434e3dade02b96118531d105a29286a5489b58555fcff",
     "hashVersion": 3
   },
   "/projects/mobile-workbench/": {
-    "lastmod": "2026-09-08",
-    "hash": "0ab133219d50164a68add2c005db52ab21e2f6502737f077ff055b17ad978f7d",
+    "lastmod": "2026-12-19",
+    "hash": "b3aa1f58a2d390775411ed1ea0ce7063de8086232faf8042c2d2f6c134b348d4",
     "hashVersion": 3
   },
   "/projects/narrow-entryway-bench/": {
-    "lastmod": "2026-09-08",
-    "hash": "0b55ee49b2e091fbe7425ff8160f5380ac49d6b4b924082982271ced4a9aedc6",
+    "lastmod": "2026-12-19",
+    "hash": "7619ad709e0c9e0d018d0bd411ac72c061f8a97caae64ce1b2b861a0ef172deb",
     "hashVersion": 3
   },
   "/projects/nightstand/": {
-    "lastmod": "2026-09-08",
-    "hash": "25015e12a370dac14e0bb51b7973dc1ac5452823ca01d086f0fe1e726afb69f7",
+    "lastmod": "2026-12-19",
+    "hash": "1bfaae4e36cd45303ba1613cfe750e4fca60280c2b7b55b545848fd0bc393194",
     "hashVersion": 3
   },
   "/projects/outdoor-storage-box/": {
-    "lastmod": "2026-09-08",
-    "hash": "ddfdd047ba965973044a37c57d58445b52b4ae0f09877061268b3fa6001e0deb",
+    "lastmod": "2026-12-19",
+    "hash": "2ffe0bb5b58020119b4634c40c266cff9740d271e190f0c97dfcd469bcf6042f",
     "hashVersion": 3
   },
   "/projects/planter-box/": {
-    "lastmod": "2026-09-08",
-    "hash": "302972daa3e6f9b09a029b0ee1c12c2eda7066c3f3a9c1b1030920beb2833e9b",
+    "lastmod": "2026-12-19",
+    "hash": "a22c480c95493f8753e494e3c5cffba86689273cdb05c70b9fd98f837df34af2",
     "hashVersion": 3
   },
   "/projects/plywood-chair/": {
-    "lastmod": "2026-09-08",
-    "hash": "328afffc89552d752d463870141c2238e97136b7ba97d160c7a124a01244e6fd",
+    "lastmod": "2026-12-19",
+    "hash": "7d548bd6b9e33cf010aa7208b3d83253a7fcac4ea43a5d8cda41b0e69aef0525",
     "hashVersion": 3
   },
   "/projects/raised-garden-bed/": {
-    "lastmod": "2026-09-08",
-    "hash": "f6f2999b0788484396af454d230e1fccd19d9784c67df9960b7fbdc1cbbe3756",
+    "lastmod": "2026-12-19",
+    "hash": "c1bd498f480d6e3e6563a16defc84b1d1f4bedcc6831b2f57b681ace76c77b8c",
     "hashVersion": 3
   },
   "/projects/sheet-goods-storage-cart/": {
-    "lastmod": "2026-09-08",
-    "hash": "34273ea327ae7818e6fd0478e3d4701e9a792bacc5738583895a299e0df0c358",
+    "lastmod": "2026-12-19",
+    "hash": "2572966462acd99eac38a74eb215c8e4bc3b0e4e74ecf1b232fea192858e8149",
     "hashVersion": 3
   },
   "/projects/storage-bench/": {
-    "lastmod": "2026-09-08",
-    "hash": "8f2884b71c24ce6387081ac88f6b2b18c4e691b23a2a9b132db15d5070dcfdf0",
+    "lastmod": "2026-12-19",
+    "hash": "0fcdddb1a2d19899d1d2e2c118d3792865bc1a3fe0e2a27687f8fde87d2382a2",
     "hashVersion": 3
   },
   "/projects/wall-cabinet/": {
-    "lastmod": "2026-09-08",
-    "hash": "0486992b7209eb528dc44e0634b79a4381ba91218f927f8ec674bfa27f7ea9df",
+    "lastmod": "2026-12-19",
+    "hash": "8f06c9a634fa21284afd2a338ee607f42936493a277ea6a095f3569a04b2fe5c",
     "hashVersion": 3
   },
   "/rafter-length-calculator/": {
@@ -11480,603 +11480,603 @@
     "hashVersion": 3
   },
   "/templates/4x8-plywood-sheet/": {
-    "lastmod": "2026-07-23",
-    "hash": "c95cbd15439300b4f7b7ded4349e90c38760f2d6490f1ecfae782f328482115e",
+    "lastmod": "2026-12-19",
+    "hash": "f3f5461e9ff44db8c3bbfe3ea5e930d5a2c3e5d7765a80451bcbd9241bb73b75",
     "hashVersion": 3
   },
   "/templates/appliance-garage-cut-list/": {
-    "lastmod": "2026-08-21",
-    "hash": "21d62732cd126ab64d55df630ffc9e5b886fd2f6e834d2b70aee845f2b6f03b9",
+    "lastmod": "2026-12-19",
+    "hash": "54356c5f97d816b1b988e31746e0b7c8a0a1456bd39cb57374a2677fc8d88d74",
     "hashVersion": 3
   },
   "/templates/assembly-table-cut-list/": {
-    "lastmod": "2026-08-21",
-    "hash": "d16ba082f420836f35e54a1ef49079f3c55ad2698b066bc959c7da6b0f7147bf",
+    "lastmod": "2026-12-19",
+    "hash": "634fa0c8bd99282c81c2b163faaa179d97e0b300d0eddb0b4b72503fe30983f1",
     "hashVersion": 3
   },
   "/templates/balcony-storage-bench-cut-list/": {
-    "lastmod": "2026-08-21",
-    "hash": "821a2a1995424f5b7313e916e8cd31b6fb17e4a59638f2ee752bf4fb1356345d",
+    "lastmod": "2026-12-19",
+    "hash": "7ac96eb596404656f27a2cad97acf6fafb8c71d23baaa8246e66ea73f2d44193",
     "hashVersion": 3
   },
   "/templates/banquette-bench-cut-list/": {
-    "lastmod": "2026-08-21",
-    "hash": "c039fb5c801f760caf7a4abfecbb771a86fb04285e0d60c22a26d8be6131e8f5",
+    "lastmod": "2026-12-19",
+    "hash": "fa8a069108d7e28669509d9be089be0ac9d7875655d88d647aba28c305a785bc",
     "hashVersion": 3
   },
   "/templates/base-cabinet-cut-list/": {
-    "lastmod": "2026-09-06",
-    "hash": "41312bea9ede94c7a714d15a11859457956f18fe7f576eb7e02dedc523e411d9",
+    "lastmod": "2026-12-19",
+    "hash": "8a91bcd23cea93eb0651949189486cf977485bdf1505d58c374587f7b34dd2a6",
     "hashVersion": 3
   },
   "/templates/bathroom-vanity-cut-list/": {
-    "lastmod": "2026-08-21",
-    "hash": "02d3a197078f53f822876f29f1184e52cdc6ccf2cd8dfeeb9cb3686c3d8c82b1",
+    "lastmod": "2026-12-19",
+    "hash": "f34d9fdc149373fdf5902e4d41faa19d58c14b95afa03bd4c2b0ffc906dd3738",
     "hashVersion": 3
   },
   "/templates/blind-corner-base-cabinet-cut-list/": {
-    "lastmod": "2026-08-21",
-    "hash": "ebccdb591f829d82264c14c4bba71234ed2d9e3ad4141ae33ace095bb31a9e63",
+    "lastmod": "2026-12-19",
+    "hash": "65b134228719b19fde33a24902b09ed43df8ec2a0a97ddefbcf169e5bc30fdeb",
     "hashVersion": 3
   },
   "/templates/blind-corner-wall-cabinet-cut-list/": {
-    "lastmod": "2026-08-21",
-    "hash": "6bc7863945d00382331fa36a80f9e24a0eb983e7cac8148cdc72906e99ae50c5",
+    "lastmod": "2026-12-19",
+    "hash": "935d4bfc34cc1e16e25fbfc39e901a4cfaca0241eaed10e253fc0ba358bfb7ad",
     "hashVersion": 3
   },
   "/templates/bookcase-cut-list/": {
-    "lastmod": "2026-11-27",
-    "hash": "59efdb1268f8e67cd4a3b3e4ba746c9efa5e5d244b495a3d864da3323828a6d5",
+    "lastmod": "2026-12-19",
+    "hash": "8b45596fc928bedff46167fb6a7f069e7348bcfb860207164677006810f3444a",
     "hashVersion": 3
   },
   "/templates/bookshelf-cut-list/": {
-    "lastmod": "2026-11-27",
-    "hash": "903a156201ea2a949c3a96208b8cf664e32abb8fc1913a4f1d09da287a0232be",
+    "lastmod": "2026-12-19",
+    "hash": "1fe01f4128fda74cec760b967185c28947d2b5552e201aee64757e090b293720",
     "hashVersion": 3
   },
   "/templates/broom-utility-cabinet-cut-list/": {
-    "lastmod": "2026-08-21",
-    "hash": "27ea2495f5fde83b912b20fb06404fb40e48cd6932ac250629465a815ddec05c",
+    "lastmod": "2026-12-19",
+    "hash": "a94dd978ed351a8cf0e696a8746d1a9818c5326db2d96bcd030b3f6673789090",
     "hashVersion": 3
   },
   "/templates/cabinet-filler-panel-cut-list/": {
-    "lastmod": "2026-08-21",
-    "hash": "248a3f85716b10d12758043567bae3ecd2c7ebf7c8dd4f3547728160474acdfe",
+    "lastmod": "2026-12-19",
+    "hash": "297dab5498048bba7216b53f688ab81c9170b5faee41b30c7fcd5a3422d1b812",
     "hashVersion": 3
   },
   "/templates/cabinet-finished-end-panel-cut-list/": {
-    "lastmod": "2026-08-21",
-    "hash": "79e6a6523e0fdc80b2b53a9ca987b5d878a13946282cc53c9d6474d855cc236f",
+    "lastmod": "2026-12-19",
+    "hash": "5ea07e983d453265514545053b1bb87a2e08c7cfe79ff61b2d2c0af9dd43d91e",
     "hashVersion": 3
   },
   "/templates/cabinet-hanging-rail-cut-list/": {
-    "lastmod": "2026-08-21",
-    "hash": "75ef5cab96ad6e39e18c131ec5d517bcff29b19aa528a96143d5ba6c651fd19f",
+    "lastmod": "2026-12-19",
+    "hash": "11dfa391844267c4d1032d32e5c75f13a7c9771b1bf3881aca758d0461c8ddb8",
     "hashVersion": 3
   },
   "/templates/cabinet-toe-kick-platform-cut-list/": {
-    "lastmod": "2026-08-21",
-    "hash": "4d718857de575801f15cd664a849f8743c142b88920f5adc3b4dbbb6e5d4a4d2",
+    "lastmod": "2026-12-19",
+    "hash": "de274f424b4b2cec5f4dc19ec6c4ffadeffe18c88974841fe61bc19f2fe8cbbe",
     "hashVersion": 3
   },
   "/templates/clamp-rack-cut-list/": {
-    "lastmod": "2026-08-21",
-    "hash": "9502774297bf95d66093f084897b076a2cc67ba77988906eac1cbca7981c3b39",
+    "lastmod": "2026-12-19",
+    "hash": "34a3ea8cb3f51fc3aada1d0304c4a0d8fea37028309885367768a7eee8a34ff7",
     "hashVersion": 3
   },
   "/templates/closet-shelving-cut-list/": {
-    "lastmod": "2026-07-23",
-    "hash": "04cf51036d46c94ef7f1c40623550053610bcbec604fe9d2c0f83588d236fb4f",
+    "lastmod": "2026-12-19",
+    "hash": "d0ad58ed0a4aa2f967c4bc6f258c78eba2765781e8a1c1d44f7116ca95356cc7",
     "hashVersion": 3
   },
   "/templates/closet-tower-cut-list/": {
-    "lastmod": "2026-08-21",
-    "hash": "cbe354dc855cd6474941d46b781a37b2b4f5f6e37ddb5a28435bb2abfca1ed48",
+    "lastmod": "2026-12-19",
+    "hash": "3a4ac4fed6b35e3bfb252e9b7e82ec27af26687a8fbeaa1c8ec47a8ba0000bc6",
     "hashVersion": 3
   },
   "/templates/coffee-table-cut-list/": {
-    "lastmod": "2026-08-21",
-    "hash": "4cbbcd411a7c86a0a81dc3f8a240042e0d295e069edcde2cd60200e96cacbee1",
+    "lastmod": "2026-12-19",
+    "hash": "4e9ccf7b628148e0ee4e1422779b5549190503ffb70d06b3c9933b678e4763b2",
     "hashVersion": 3
   },
   "/templates/compact-craft-cart-cut-list/": {
-    "lastmod": "2026-08-21",
-    "hash": "abc138244099dcdebd5675388312482787c7206a2c652016f00357e179601430",
+    "lastmod": "2026-12-19",
+    "hash": "a135d83379b258647a47cad8b26ef0c56b89b59a4e0eb29ede91dce59cec9ce2",
     "hashVersion": 3
   },
   "/templates/console-table-cut-list/": {
-    "lastmod": "2026-08-21",
-    "hash": "16d4941ca58a2352339926e971f402233da581d6bf03ad3e7279f99ad97da4fc",
+    "lastmod": "2026-12-19",
+    "hash": "58f568a3983a25a8cfa8e8eb9919c0710bbf9317f52cba5a0fa18f517bb0cab6",
     "hashVersion": 3
   },
   "/templates/cooktop-base-cabinet-cut-list/": {
-    "lastmod": "2026-08-21",
-    "hash": "42228c154c87331c056417eee1ab688183d2388d6db46be4016eb70205cfacbf",
+    "lastmod": "2026-12-19",
+    "hash": "c3e2f178068313e5e06ae97faf31b81a38aa58c18fdc57e9a3e172fc0ee49fa9",
     "hashVersion": 3
   },
   "/templates/corner-entryway-shelf-cut-list/": {
-    "lastmod": "2026-08-21",
-    "hash": "85278a6f21bd88935919c3216761eba803bf75a504978b08bce26e0162139578",
+    "lastmod": "2026-12-19",
+    "hash": "61bb001cc3bb65b1d95fb4b0455499810f06ccd2372c73ae0acb24771cf47cb6",
     "hashVersion": 3
   },
   "/templates/corner-sink-base-cabinet-cut-list/": {
-    "lastmod": "2026-08-21",
-    "hash": "5cc64d316f474404a0d0ef5fd97dcf1b1f060280bc31db2842ff4f3b4cbd3957",
+    "lastmod": "2026-12-19",
+    "hash": "b2198388ade2b6c4477f8dd6c5504a711a5d2ee43efaa938d3356d1777ff6a2b",
     "hashVersion": 3
   },
   "/templates/craft-storage-cabinet-cut-list/": {
-    "lastmod": "2026-08-21",
-    "hash": "429620d46f291995950589eb6f2505354651e5084ba795259b644da7ad98a8ba",
+    "lastmod": "2026-12-19",
+    "hash": "f628e6529835d65d7950bf38dd71afd1968c3f070c7482f991f0374404f579b3",
     "hashVersion": 3
   },
   "/templates/cube-storage-cut-list/": {
-    "lastmod": "2026-08-21",
-    "hash": "827a004c1a1e4916348696cafbd22b564f887d0358109b81746007b8107db561",
+    "lastmod": "2026-12-19",
+    "hash": "7920a49b802c55e79304ad99b9e6007c5f383ea2d9dbd41786806e49f771bd94",
     "hashVersion": 3
   },
   "/templates/cutoff-storage-bin-cut-list/": {
-    "lastmod": "2026-08-21",
-    "hash": "4a400adbd9e4796a82217492650ccc000b82d3833693204a5c498ab0149e1849",
+    "lastmod": "2026-12-19",
+    "hash": "50470068eb024206f31a561491a6976d891ca13db2ea9bcc169945521776ca70",
     "hashVersion": 3
   },
   "/templates/desk-cut-list/": {
-    "lastmod": "2026-07-23",
-    "hash": "0f7fab148b9873d8388f9db1072bad390ca56725750e7857c70c296112ade60b",
+    "lastmod": "2026-12-19",
+    "hash": "779c6866bb9d111d712be0a3535f8b6979872625343d03448069c68522d21823",
     "hashVersion": 3
   },
   "/templates/desk-organizer-cut-list/": {
-    "lastmod": "2026-08-21",
-    "hash": "a7faf4dbbc83be521c2616398a916dd6a931e12cb8208b1208b255fbac8ee1c2",
+    "lastmod": "2026-12-19",
+    "hash": "0ceba29c123ed3125549ed3242289c068755384210f0fa90814567b0f27018ce",
     "hashVersion": 3
   },
   "/templates/dining-bench-cut-list/": {
-    "lastmod": "2026-08-21",
-    "hash": "643120e9d707e390b19c2ca71a3ab925af61a667b5f0a0d72416745833536178",
+    "lastmod": "2026-12-19",
+    "hash": "234976a80e82aa4a96a573becbfc767f10e0e18f0e125bdb25d1827d748fa5eb",
     "hashVersion": 3
   },
   "/templates/dishwasher-opening-cabinet-cut-list/": {
-    "lastmod": "2026-08-21",
-    "hash": "d08b4641ab9237b544c03caa78e9032fd83ca67c62795197bfc2b892281114ee",
+    "lastmod": "2026-12-19",
+    "hash": "d7ea57e7195631d87089bb23e661264880d0d989ec98d09811aefddb394857b8",
     "hashVersion": 3
   },
   "/templates/dollhouse-cut-list/": {
-    "lastmod": "2026-08-21",
-    "hash": "70a4c4349c6efff2cfdf83e0c56ff97afbb8f56c116ea5e758f55a82213e4fe9",
+    "lastmod": "2026-12-19",
+    "hash": "dc595a146174fb5b1e6d837adbaa358a31bd11c5db5c2b89b242a6c753f423b0",
     "hashVersion": 3
   },
   "/templates/drawer-base-cabinet-cut-list/": {
-    "lastmod": "2026-08-21",
-    "hash": "6e731248addd03da9eada30a2e52d1db75095f86ec0a033aac7533820d2a9a16",
+    "lastmod": "2026-12-19",
+    "hash": "afbac8bc3a3c9714c1e0c3fcaa7fbca2620d0f3f863854ef5d733df135698b87",
     "hashVersion": 3
   },
   "/templates/drawer-box-cut-list/": {
-    "lastmod": "2026-07-23",
-    "hash": "66dec660c4c512720e475ff3a47e73d4e4e137a2fcb10ab1c0beec7887301f44",
+    "lastmod": "2026-12-19",
+    "hash": "793e499c833655041cab20ad53ec1303d1f569993ba4fa6436e6a42bbe461b9d",
     "hashVersion": 3
   },
   "/templates/drill-press-stand-cut-list/": {
-    "lastmod": "2026-08-21",
-    "hash": "12536b90b869996ea4f0def19fc62e0c4962aa56af1f8fc0f6c22bc0e2e380c3",
+    "lastmod": "2026-12-19",
+    "hash": "6409d9ba6874f794f233420646ad3f277c01cfde9ed28adfc5b0bb0c87be766e",
     "hashVersion": 3
   },
   "/templates/drop-leaf-dining-table-cut-list/": {
-    "lastmod": "2026-08-21",
-    "hash": "4bebd7c517d3fc3efff11044023a56cbcac19ec20a86b1a6a1456372ddf39b51",
+    "lastmod": "2026-12-19",
+    "hash": "34d4b833dc3336f27c5e0b7dbe1ddf5bcda1d8db7397245c5669bf2a3b62a4b3",
     "hashVersion": 3
   },
   "/templates/entryway-locker-cut-list/": {
-    "lastmod": "2026-08-21",
-    "hash": "e72e59d11477535df27de23f9935bfe734124649e2a0e247a1b1eeb5d150f073",
+    "lastmod": "2026-12-19",
+    "hash": "250385cc3e51676da614ce6c6a221a9d3d35d1d4975878210d39571db5afe3a9",
     "hashVersion": 3
   },
   "/templates/entryway-table-cut-list/": {
-    "lastmod": "2026-08-21",
-    "hash": "318df54fa277adce4e99d90e2bb4a97a5abb60a62ce74a6755607dc23634c20a",
+    "lastmod": "2026-12-19",
+    "hash": "57e36508b20529c08ad12014ec5bf3a65a4a01c65ed53883a043bb54b6e6e4a7",
     "hashVersion": 3
   },
   "/templates/file-cabinet-cut-list/": {
-    "lastmod": "2026-08-21",
-    "hash": "4d519840e4813bb3a96ebee2122c2a6c3e1616378779fed48943577068d5cf43",
+    "lastmod": "2026-12-19",
+    "hash": "21626d31865ed52c68d2649208c3b2bab3332272b2ffbcbc452d060595330a1c",
     "hashVersion": 3
   },
   "/templates/floating-shelf-cut-list/": {
-    "lastmod": "2026-08-21",
-    "hash": "f022cebad393d0f3fb955558acaec7ba745a23f110cc66d67721f207c1eb0f1b",
+    "lastmod": "2026-12-19",
+    "hash": "3fce1bd15df62f39a0e5f72a66cc70a035c2f0471b50fdd8901a489ec5772de0",
     "hashVersion": 3
   },
   "/templates/folding-balcony-table-cut-list/": {
-    "lastmod": "2026-08-21",
-    "hash": "cc7a61f5f57392112887162f41fe95d4df1ce8bdcd2646a2b1f2da2fad83c465",
+    "lastmod": "2026-12-19",
+    "hash": "f1fdbbbb5ba26142426174bab6721e5a173ad02b41c891ab0746f2dc8ff98176",
     "hashVersion": 3
   },
   "/templates/folding-craft-table-cut-list/": {
-    "lastmod": "2026-08-21",
-    "hash": "c0f60fee467596b4759c00706fa5c353e871eeeba67c06d356d5586ec0c2770e",
+    "lastmod": "2026-12-19",
+    "hash": "0c624f01fe80d74e4504b8da061f2e5536ceaf632a4d300296898309bebfaa48",
     "hashVersion": 3
   },
   "/templates/folding-wall-desk-cut-list/": {
-    "lastmod": "2026-08-21",
-    "hash": "c3911550376c03a520660c4f12fffcb8ee9a3bd3e4438029ac55021e4d13a5c9",
+    "lastmod": "2026-12-19",
+    "hash": "366e950235f52700eb6daa2e440d09ab6281fb01fa1ffb27e5062f736997099b",
     "hashVersion": 3
   },
   "/templates/folding-work-table-cut-list/": {
-    "lastmod": "2026-08-21",
-    "hash": "4a37d98f85cd1c2621954191efd294ee511e18d5816442a48a452840ab1203b5",
+    "lastmod": "2026-12-19",
+    "hash": "b4c48c50b055092fe1d6186166ce7a1cfca3d0ffb7c2ee79510053cbe0917588",
     "hashVersion": 3
   },
   "/templates/french-cleat-wall-cut-list/": {
-    "lastmod": "2026-08-21",
-    "hash": "a7b3c50e55b4c83d13e809322b75226d36a598c87ff30699a052fbcdbc0e7972",
+    "lastmod": "2026-12-19",
+    "hash": "9bcceb43b2516ec5a85c09eed72291b9504c48238bd683933c6b88761ee8cea2",
     "hashVersion": 3
   },
   "/templates/garage-shelving-cut-list/": {
-    "lastmod": "2026-09-06",
-    "hash": "de14ef3f46e66b5dadcb9a8a3f4140e2ef89d83fd25c43157cf138586e15aa05",
+    "lastmod": "2026-12-19",
+    "hash": "176f75009955cc6caf79488596f2c5ed60f0a9be35130fd1be9d4550056a596e",
     "hashVersion": 3
   },
   "/templates/garage-sports-gear-locker-cut-list/": {
-    "lastmod": "2026-08-21",
-    "hash": "47c9eeec60f797040692e9b718295283969a6fbc8cba0cd3b71259392b8397c3",
+    "lastmod": "2026-12-19",
+    "hash": "9850cf67fe975f6958dd6ca548520dfc2244ce24b9dbe05a598f57189f2c3f83",
     "hashVersion": 3
   },
   "/templates/home-office-credenza-cut-list/": {
-    "lastmod": "2026-08-21",
-    "hash": "ae79f1f8843a1119025499daa052b8fdacec2e7dbf1f0008c0171bf58762723f",
+    "lastmod": "2026-12-19",
+    "hash": "4b859503767d5ccb95bdbc58e718ff0efe7f89cd567ed03c55dc89cefc939052",
     "hashVersion": 3
   },
   "/templates/kids-table-cut-list/": {
-    "lastmod": "2026-08-21",
-    "hash": "6f621a97e1334f4146cbc37c0a7d6c60ee6f2eaa329fefbb3fb6331a49ef719f",
+    "lastmod": "2026-12-19",
+    "hash": "86e521921364e2e381595908668e11b5ea37d0ee567f53417968e25b78faf36b",
     "hashVersion": 3
   },
   "/templates/kitchen-cabinet-cut-list/": {
-    "lastmod": "2026-07-23",
-    "hash": "01304188c063225a0ff4c453b47eb2ee4fae7ac4fe2ac54e67679edea6aeab7a",
+    "lastmod": "2026-12-19",
+    "hash": "8452a8face42e692e3a919552ea497f953593cbd3cbb59748f273d3c4bdde428",
     "hashVersion": 3
   },
   "/templates/kitchen-island-cut-list/": {
-    "lastmod": "2026-08-21",
-    "hash": "bf605f28847d99bc2b7cf5e8b19cd896844c0d1a6045e78146e512ef6e77ff66",
+    "lastmod": "2026-12-19",
+    "hash": "ad0925ac9044cad8652b476c491c99f5fd1e9bfd37fd1d3b7764555081f60a9e",
     "hashVersion": 3
   },
   "/templates/knock-down-bookcase-cut-list/": {
-    "lastmod": "2026-08-21",
-    "hash": "5fc349a1db47b7ae9f9a8b5e5c27a07d3ef07992364dbe846732b4b0f9c5a068",
+    "lastmod": "2026-12-19",
+    "hash": "11d64f8f72dff50d648edaa8aac998a1de2af3f324bb5680afefca8b5cacfda8",
     "hashVersion": 3
   },
   "/templates/laundry-folding-table-cut-list/": {
-    "lastmod": "2026-08-21",
-    "hash": "3b10108b3a4f74a57158500a98e9c1b832f06e9b6b4e209a39d44f0cdd51cc2b",
+    "lastmod": "2026-12-19",
+    "hash": "f8dd6d5c97ea24890d139a8b1b3349420d45f68866701cbe8bd79a958e08ddf4",
     "hashVersion": 3
   },
   "/templates/laundry-room-cabinet-cut-list/": {
-    "lastmod": "2026-08-21",
-    "hash": "421170118df6f3245c44e9692425305bd18c18dcd7a36b3b442b7f334c94e7b0",
+    "lastmod": "2026-12-19",
+    "hash": "9a35dbaf24f794b38b5c032d8ed4df54123f356344f916b854ad18d766c1af59",
     "hashVersion": 3
   },
   "/templates/linen-cabinet-cut-list/": {
-    "lastmod": "2026-08-21",
-    "hash": "e5242777ed3e2bacac0ab4dcb9dabfd1abd1ecc246eb31c55452b39c178528cb",
+    "lastmod": "2026-12-19",
+    "hash": "9438aa9011e5fa52c9142907c71f24efaf56140e09dc664e590d7f70368dd331",
     "hashVersion": 3
   },
   "/templates/lounge-chair-cut-list/": {
-    "lastmod": "2026-08-21",
-    "hash": "d15307f082d0703b8f2160dbc62c76d65d21b4289cd5826c070c94a0d0b2225d",
+    "lastmod": "2026-12-19",
+    "hash": "659719dad83d79fc1f3bb7a1c7ce9f15e606ad7eb830d72ee1fc4fdeb0750e12",
     "hashVersion": 3
   },
   "/templates/lumber-storage-cart-cut-list/": {
-    "lastmod": "2026-08-21",
-    "hash": "17277fb322477e449165b032e61f0f69fb0eea3920215a3a355bf78f82049a32",
+    "lastmod": "2026-12-19",
+    "hash": "04a4feb18080d61f14f4fdf49a3b48ef423454d54fd04e3501cb64b140671e89",
     "hashVersion": 3
   },
   "/templates/media-wall-cabinet-cut-list/": {
-    "lastmod": "2026-08-21",
-    "hash": "3177fd43d43bf36664cacd970957f8ad8136043f721f1f33cf9ed36bcee39bc5",
+    "lastmod": "2026-12-19",
+    "hash": "8f6a191c355f082d41ccbd989731a3d6086fcc4debd1d4fb4ef46c60d26bdf14",
     "hashVersion": 3
   },
   "/templates/microwave-shelf-cabinet-cut-list/": {
-    "lastmod": "2026-08-21",
-    "hash": "b22bb94ca73d7947f3d31a019ce01c6a7b661b4672e8b9a104c171d072d3a888",
+    "lastmod": "2026-12-19",
+    "hash": "86a66b692ef3f3ecd0ec3e624fc4edefcc0dc480ad0c76b4e1cde9596a2c5d3f",
     "hashVersion": 3
   },
   "/templates/miter-saw-stand-cut-list/": {
-    "lastmod": "2026-08-21",
-    "hash": "1bc800666ba55cd504d04ee276a476a32134756710425d5e16df38006dfcecfc",
+    "lastmod": "2026-12-19",
+    "hash": "6751090f645809feb03e432546235d39c5ac937e64cf2b1096d064ad02cdcfc1",
     "hashVersion": 3
   },
   "/templates/mobile-workbench-cut-list/": {
-    "lastmod": "2026-08-21",
-    "hash": "c398b8d7386b99b7b88a5a171cf4aa6655929a0feb5d6e5ed56100cdde696137",
+    "lastmod": "2026-12-19",
+    "hash": "e4f01f04eb5099e2af2332edf34bc800c722b4a965591ed67a49652c6dd27d31",
     "hashVersion": 3
   },
   "/templates/modular-media-console-cut-list/": {
-    "lastmod": "2026-08-21",
-    "hash": "72ccfef905ff6cec71163cd4609563fe96a5f11dbbdf88b48f28e3ff8b4203c7",
+    "lastmod": "2026-12-19",
+    "hash": "5105bc72d49fd68c7d802c5dfe6ce816e43bc5668efbb2f5d84c365f021a3858",
     "hashVersion": 3
   },
   "/templates/monitor-riser-cut-list/": {
-    "lastmod": "2026-08-21",
-    "hash": "4bbb10391a5de25ec2f07ff753040ad08f06599ef5ffd03d06616b8d836410b5",
+    "lastmod": "2026-12-19",
+    "hash": "a98b3605a8f2e1b2ecea5a96c80eb6b40f01a4597d40af67a1da614f24929847",
     "hashVersion": 3
   },
   "/templates/mudroom-bench-cut-list/": {
-    "lastmod": "2026-08-21",
-    "hash": "ff3f9938f275b22af2cb6434a860ad7cf0756e3910a8dd77148065b616098062",
+    "lastmod": "2026-12-19",
+    "hash": "06aba09a87cd8a53764960d1cb2d68a81a0935302a59ed1ea2404f267b48fc79",
     "hashVersion": 3
   },
   "/templates/narrow-entryway-bench-cut-list/": {
-    "lastmod": "2026-08-21",
-    "hash": "eb13f77b2929a026ec6e0013c43845120897b6534807c6536f162cbbb0ae7a3d",
+    "lastmod": "2026-12-19",
+    "hash": "26e4aac71dc40f0dca963d6bd9d98a1c36e6c6a2dbe47fe4c9d28939789f3e41",
     "hashVersion": 3
   },
   "/templates/nightstand-cut-list/": {
-    "lastmod": "2026-08-21",
-    "hash": "433bdf6ea490aa3b0d0ad85d4c42161a522efd3cb142fabd2262a52df97f603d",
+    "lastmod": "2026-12-19",
+    "hash": "d008f0893325e655719b0ad0681a6b3f4a001b729f52c5710d69d04238f76d20",
     "hashVersion": 3
   },
   "/templates/outdoor-storage-box-cut-list/": {
-    "lastmod": "2026-08-21",
-    "hash": "94006a6b633bd5eb076f30b8551b44e34ebc3f42ddbc261d1346c0ffe2b54400",
+    "lastmod": "2026-12-19",
+    "hash": "80ffb44189178e1e325205993fd082193b956416e78dcf7827d06a5acdf65681",
     "hashVersion": 3
   },
   "/templates/over-toilet-storage-cabinet-cut-list/": {
-    "lastmod": "2026-08-21",
-    "hash": "838c1f63e6a98af422c10a69152c9b6494fa494200f239565275675a94a1eb24",
+    "lastmod": "2026-12-19",
+    "hash": "82a81531fa3f9d309f3a97709744b1db82e1c0fa454188edc730940c28e6ac9a",
     "hashVersion": 3
   },
   "/templates/pantry-cabinet-cut-list/": {
-    "lastmod": "2026-08-21",
-    "hash": "f498a97316fcc761fee5523fa49155e96346083749e8d380c2d8aee67c803d23",
+    "lastmod": "2026-12-19",
+    "hash": "67c17015bd314725a40c7b4415e9b9aac4934bd7ab3ed3f13762a597c27a1627",
     "hashVersion": 3
   },
   "/templates/pantry-pullout-cabinet-cut-list/": {
-    "lastmod": "2026-08-21",
-    "hash": "3444640e0c487b4d18127ee798e7826c4b316f651aca0882df34b37b04485e1d",
+    "lastmod": "2026-12-19",
+    "hash": "1b0d5ce9d323da7042b87a276606d84e9863ff3409046584053ffd0c221aaad7",
     "hashVersion": 3
   },
   "/templates/pegboard-organizer-cut-list/": {
-    "lastmod": "2026-08-21",
-    "hash": "55114d4adc83cecaa081d087065073e55e800e5c4b2fa7a55e0af116ced147f9",
+    "lastmod": "2026-12-19",
+    "hash": "ed7fd8cba2c3ca7bda9a504e54d2d24f81d3306ee228beb42fc6a3d65608dcac",
     "hashVersion": 3
   },
   "/templates/picnic-table-cut-list/": {
-    "lastmod": "2026-08-21",
-    "hash": "ebddc5220afee775147ce40f729dc22b2ca763d1bf3949bc7c665d0dbe40503b",
+    "lastmod": "2026-12-19",
+    "hash": "124526135b03d99d98742cdfad4847c282baec1f90931f444210fcbf1ae4cd49",
     "hashVersion": 3
   },
   "/templates/planer-stand-cut-list/": {
-    "lastmod": "2026-08-21",
-    "hash": "421ea2ca30decb4bdc68b8d337b608a6fccd757929452a8f2581075a8fbce871",
+    "lastmod": "2026-12-19",
+    "hash": "a0a703c45dd28425f7f3293b748ebaf5e391729981e418a3ac06ede67dfba4a3",
     "hashVersion": 3
   },
   "/templates/planter-box-cut-list/": {
-    "lastmod": "2026-08-21",
-    "hash": "34a5fd65ec0b3ba65509b80fd86202a255a16fc9bc0d935da3919ea347c2c38d",
+    "lastmod": "2026-12-19",
+    "hash": "fedce3620f0dca4960e4024f88fd2d1dc6f0998f6f9126624222280a3da3f22d",
     "hashVersion": 3
   },
   "/templates/platform-bed-storage-cut-list/": {
-    "lastmod": "2026-08-21",
-    "hash": "edbb800585ebf210b3312228047e30fac832cc65f8bcafc28be47dc04e39fee6",
+    "lastmod": "2026-12-19",
+    "hash": "c5b101fddb1bd25023e4cd9422471bf15546ea28e99d2cab4e8e105279785660",
     "hashVersion": 3
   },
   "/templates/plywood-chair-cut-list/": {
-    "lastmod": "2026-08-21",
-    "hash": "f455e2fd5d09bd7308ebb99ec1761aa5598e4d19af02265e75e26109979701e4",
+    "lastmod": "2026-12-19",
+    "hash": "bd27dcaeb282eb3dff10d31f3c5506828d0912fafdc027ee825967e6456beea0",
     "hashVersion": 3
   },
   "/templates/portable-wardrobe-cubby-cut-list/": {
-    "lastmod": "2026-08-21",
-    "hash": "2ff74a5362d9ddc0539fb614482478eb435779c2b6b6d0bf184cfec296012102",
+    "lastmod": "2026-12-19",
+    "hash": "465dd3b1a7c38a6ab448513ea2c7e7532df094482241fe0385080a2714073d1f",
     "hashVersion": 3
   },
   "/templates/printer-stand-cut-list/": {
-    "lastmod": "2026-08-21",
-    "hash": "5e04d80f3cbe4009f3cca8f77e1b43d612ce8d2d8d0763ba5a241aa85cf467b2",
+    "lastmod": "2026-12-19",
+    "hash": "69418ad44e8a01d004bd660787335c810836a0d378e5b7cac80688094a05ae4f",
     "hashVersion": 3
   },
   "/templates/radiator-cover-cabinet-cut-list/": {
-    "lastmod": "2026-08-21",
-    "hash": "8912b183ec40d775626a626197876ed86a25feaa39ba2bd520c434b8bf8e1228",
+    "lastmod": "2026-12-19",
+    "hash": "31f39231438a72a05417354fd6f35bf95534253e345946d2f9d8287fb4dc4c4f",
     "hashVersion": 3
   },
   "/templates/raised-garden-bed-cut-list/": {
-    "lastmod": "2026-08-21",
-    "hash": "1feb38262b593294e780c509ae76125df8de4eabfb3c1c98ba44c6b94b454fdd",
+    "lastmod": "2026-12-19",
+    "hash": "d5ddd4fc667007ece80cff27d6c69b3c0ab232928f2830a3f723dd49569a0cac",
     "hashVersion": 3
   },
   "/templates/range-hood-cabinet-cut-list/": {
-    "lastmod": "2026-08-21",
-    "hash": "346674dcb5513b0f843bf6770f0c27f9ffd0a8f90884c9aab0c9997d811ab200",
+    "lastmod": "2026-12-19",
+    "hash": "5fdad9960aa8d0698e18adfb1f6b4c0d8e80ac15e8e3cf18504c561759e69397",
     "hashVersion": 3
   },
   "/templates/record-cabinet-cut-list/": {
-    "lastmod": "2026-08-21",
-    "hash": "439b346963d2a7f37ce301c2e561695a396ede71eb9249e5065204b287a0aae9",
+    "lastmod": "2026-12-19",
+    "hash": "a3e9bb8892f62f6a0341041669228fa92cb4a9cd53a63817f20a3a522ca94e56",
     "hashVersion": 3
   },
   "/templates/refrigerator-surround-cabinet-cut-list/": {
-    "lastmod": "2026-08-21",
-    "hash": "6bc24f62cf7d52f5c5f85ffd8c8fd52a7d5cc9b995f9174261e6f9e45a3b6d6b",
+    "lastmod": "2026-12-19",
+    "hash": "fe4257935e62f3dcd9b27652746dd7fe1f031656dc9a9a72a4cde53e9dc33bba",
     "hashVersion": 3
   },
   "/templates/rolling-cart-cut-list/": {
-    "lastmod": "2026-08-21",
-    "hash": "99395e1ff8b81192fc274a76fe859e6b8f8704f4c99ebdd1bf3608e259a2c896",
+    "lastmod": "2026-12-19",
+    "hash": "cf1e081fc1aa94721007b7b5427509f1efb46bf8fd511f01e63f2b225cebaa47",
     "hashVersion": 3
   },
   "/templates/rolling-coffee-bar-cut-list/": {
-    "lastmod": "2026-08-21",
-    "hash": "96bc09ec8128f7308987524a564c9c0c5ffddde130a8eacdbff7e3c1d81e118f",
+    "lastmod": "2026-12-19",
+    "hash": "eb412dd756031c3ff2c700850f1eb3d794d13b64ecf8423ab653b7060e8b9c23",
     "hashVersion": 3
   },
   "/templates/rolling-kitchen-cart-cut-list/": {
-    "lastmod": "2026-08-21",
-    "hash": "b1eeaf29b4dbef36fd27947e8fec1ee92d490c94813d24c9d27f313527c684af",
+    "lastmod": "2026-12-19",
+    "hash": "0659af7524d3b921e474bf0d722aadb22c18407418088c9cd077fc6739626a11",
     "hashVersion": 3
   },
   "/templates/rolling-pantry-cut-list/": {
-    "lastmod": "2026-08-21",
-    "hash": "aa1b9193e33ea1dce5e40ed1e3493a046a15da05245ee9259f3571f400a6b6f6",
+    "lastmod": "2026-12-19",
+    "hash": "4862a168f1ee6a0c6c978675048d0c102b537796f0b8b13b261de6d7da5f4524",
     "hashVersion": 3
   },
   "/templates/room-divider-cubby-cut-list/": {
-    "lastmod": "2026-08-21",
-    "hash": "4dcb0dd2fc73f699f30b8aa2c5b8cadcdac89bf2c93be27df9d9d9cf213c5507",
+    "lastmod": "2026-12-19",
+    "hash": "6b709f53e6038ab7beeb3189c56fd750cb62fb221da7ec03ebe14fb876756245",
     "hashVersion": 3
   },
   "/templates/router-table-cut-list/": {
-    "lastmod": "2026-08-21",
-    "hash": "e6898fea9ebac556a9fa2e112685892f638e6dbc5e8b7370fe3e056ade162c12",
+    "lastmod": "2026-12-19",
+    "hash": "c820ec514af4b68e4ee2dd9f359a37a9f6d8be4e480b06ed569ec35fff91addb",
     "hashVersion": 3
   },
   "/templates/sanding-station-cut-list/": {
-    "lastmod": "2026-08-21",
-    "hash": "0bf8121d994ba4fdb71d96bc255f414f035940d787867d90186773131c0593c0",
+    "lastmod": "2026-12-19",
+    "hash": "49598ba08a55e50c9e6d29cf69741876c1f83367742e7f40cf4caa55c5fc88ee",
     "hashVersion": 3
   },
   "/templates/sewing-table-cut-list/": {
-    "lastmod": "2026-08-21",
-    "hash": "447eb83c69aedb971efa7a51e8e5eb61a30b4edf1274f37b0997fec5db4bedd6",
+    "lastmod": "2026-12-19",
+    "hash": "7068f5fb0b2b8ccdbfc7eb1bd829c5268867b4c8a5292c6c1672f4c9c5204fd6",
     "hashVersion": 3
   },
   "/templates/sheet-goods-storage-cart-cut-list/": {
-    "lastmod": "2026-08-21",
-    "hash": "1b7e93388aa28d89b8e76cb0e15a79f79f3352ca2b83b4e60920c14583c71f42",
+    "lastmod": "2026-12-19",
+    "hash": "f11d65bf324ec8a3836ca94c3f44995bd1eb5e8dacd218007e9f3e55242a2e19",
     "hashVersion": 3
   },
   "/templates/shoe-rack-cut-list/": {
-    "lastmod": "2026-08-21",
-    "hash": "7ee0bc62c07ee31158c502c948d7e05d7520a54d38d40c80cbb10685adc01e4d",
+    "lastmod": "2026-12-19",
+    "hash": "5bf38d3d846f351b7342397425c54102690641bfb9002e49437313fd8cd6d763",
     "hashVersion": 3
   },
   "/templates/shop-storage-cabinet-cut-list/": {
-    "lastmod": "2026-08-21",
-    "hash": "d9cd598b55a0326d39ee015fe9bffaf0050487c554ff670214cb6621842df629",
+    "lastmod": "2026-12-19",
+    "hash": "d31f6d6d905357803b245749e122d3719e47584937a827f33f49c5a4e367e3b8",
     "hashVersion": 3
   },
   "/templates/shop-vac-cyclone-cart-cut-list/": {
-    "lastmod": "2026-08-21",
-    "hash": "9ef07094f7484a11407d04a2b23aeb9a7b0e1746a675b474c5689288e286c859",
+    "lastmod": "2026-12-19",
+    "hash": "2c5aaa1c146a22a26ece174a177f11d3d9e38214b500c256b51e7d61a42b22a7",
     "hashVersion": 3
   },
   "/templates/sink-base-cabinet-cut-list/": {
-    "lastmod": "2026-08-21",
-    "hash": "31ca4943c58a645934ddb42281d9c9ddddad48f1a504fe0bd976008af265248b",
+    "lastmod": "2026-12-19",
+    "hash": "f2ca46ead306d3ff7150145697e461d9c1ce54fc2c5105cbb914b319b66f93ec",
     "hashVersion": 3
   },
   "/templates/slim-laundry-tower-cut-list/": {
-    "lastmod": "2026-08-21",
-    "hash": "07816c1321342220c4c3c63b300ec4d525a7c89e5ffcd6555313fbca0ce52b11",
+    "lastmod": "2026-12-19",
+    "hash": "2b5c7238b77c014b5ca43ccc9d4be5cc33bde7f1a6f36da52d49a1ca1f851a8d",
     "hashVersion": 3
   },
   "/templates/sloped-ceiling-closet-cut-list/": {
-    "lastmod": "2026-08-21",
-    "hash": "0c909a50635c34b31bbbc02c1dc83fe700739cae9e20f111eb993404ed6466c2",
+    "lastmod": "2026-12-19",
+    "hash": "9651f14f136f992c82d2c76dc564c1f25682fe1052d8a785533d9394fbb325a0",
     "hashVersion": 3
   },
   "/templates/small-parts-drawer-cabinet-cut-list/": {
-    "lastmod": "2026-08-21",
-    "hash": "6ca64462239be7fb7377aad139f897efa135fdaf773330856e2d56c863ad94d0",
+    "lastmod": "2026-12-19",
+    "hash": "ef6f992c13d3be8da7539f37bf40bb9740fe9d958ed5191856290cdffcb72d12",
     "hashVersion": 3
   },
   "/templates/sofa-side-table-cut-list/": {
-    "lastmod": "2026-08-21",
-    "hash": "1aa1c8f8008392bc963632c96804112261ff40a8380f191487d67d6af6b068a2",
+    "lastmod": "2026-12-19",
+    "hash": "d2bd9818bdc77c905aeef05a13e5da34d7546360c8d3a8804c783af4e587f6e0",
     "hashVersion": 3
   },
   "/templates/stackable-shoe-cubby-cut-list/": {
-    "lastmod": "2026-08-21",
-    "hash": "9bd8978ea86470af16c6202498270d592b5e449f47e9de14c1f0b9b710817c3b",
+    "lastmod": "2026-12-19",
+    "hash": "e2adf42f5d3747b28cb5336c4fb98b039cae26035c6dafaf04c5cc9e8dcf9ccb",
     "hashVersion": 3
   },
   "/templates/stacking-storage-stool-cut-list/": {
-    "lastmod": "2026-08-21",
-    "hash": "255bedb0c4a378befc7c6867e93c262416f6de85c18122ba735fbec93017a6cf",
+    "lastmod": "2026-12-19",
+    "hash": "84654885ae56675b4af573121467fb2f3b9182b6106959314c56ab50e2750ad1",
     "hashVersion": 3
   },
   "/templates/storage-bench-cut-list/": {
-    "lastmod": "2026-08-21",
-    "hash": "81a9750cb09616e4294dc98e0a39c04e209cdb614a9958815c526d94eeb8635a",
+    "lastmod": "2026-12-19",
+    "hash": "57b3a10b504de9a4b8f329d7f7a2e613c3814f194bfd8682fce939d13d8af648",
     "hashVersion": 3
   },
   "/templates/table-saw-outfeed-cabinet-cut-list/": {
-    "lastmod": "2026-08-21",
-    "hash": "8559e6865f630689e03076d46e1840e6e4a5ca26972a86935c8c4abaaa5b33f5",
+    "lastmod": "2026-12-19",
+    "hash": "3a7ed55cf3b404307fa23dc71752fc85bc9d2979dd03a2115e54c17c08ca422e",
     "hashVersion": 3
   },
   "/templates/tall-oven-cabinet-cut-list/": {
-    "lastmod": "2026-08-21",
-    "hash": "db437c9ae4430cc8e13e8e293dc2d0d6a1a0415a7cc68d6e4c1dba4bfbc87b65",
+    "lastmod": "2026-12-19",
+    "hash": "86cc81371bb51f2bcd74bafbf59265b8e4b29170e5b9380caa67562cbb1743e6",
     "hashVersion": 3
   },
   "/templates/tool-cabinet-cut-list/": {
-    "lastmod": "2026-08-21",
-    "hash": "9d5bce8628308e50c61382dc73221a66bc123d540067dbbf64342630ce7d89ba",
+    "lastmod": "2026-12-19",
+    "hash": "d24796642667d547db255f09224b910b431e28270016e28fe1d0d49fbfc275db",
     "hashVersion": 3
   },
   "/templates/toy-box-cut-list/": {
-    "lastmod": "2026-08-21",
-    "hash": "6d8aae11bedb41c9b7f8b6ccd7f17af292f0eea228891012b7452a2f1aac8244",
+    "lastmod": "2026-12-19",
+    "hash": "83e6820ee9c1f94fe1f5d5be0e5f56a6c336b07cddac609beed80bc7bad8f951",
     "hashVersion": 3
   },
   "/templates/trash-pullout-base-cabinet-cut-list/": {
-    "lastmod": "2026-08-21",
-    "hash": "dc8dff67f30723eb27d8cd2b3ac098b3b79d85663129c3ce958234639335850f",
+    "lastmod": "2026-12-19",
+    "hash": "1da74986abf7c43ec3c88a87e5c984effdde6ec955b23b327001556f6b6741d3",
     "hashVersion": 3
   },
   "/templates/tv-stand-cut-list/": {
-    "lastmod": "2026-07-23",
-    "hash": "3c09300110fe359f3c6967f046880917dc6db8b0e259373c1d1c03d69b1ade42",
+    "lastmod": "2026-12-19",
+    "hash": "853d4f40a838e6fcd0c30b0fdadd53d908e8bc96808d0c915dd41ea593d27b42",
     "hashVersion": 3
   },
   "/templates/under-bed-drawer-cut-list/": {
-    "lastmod": "2026-08-21",
-    "hash": "5fbb8a4781fc6026dc2a1333d029f9a73edb032f44fa9fa39d4e1161babe0efa",
+    "lastmod": "2026-12-19",
+    "hash": "c484221155790440148007104319fc07662173c060df0c870515ba085b1f2ee5",
     "hashVersion": 3
   },
   "/templates/under-desk-rolling-cabinet-cut-list/": {
-    "lastmod": "2026-08-21",
-    "hash": "1d0af627ae98344539f91d5749f9eb3c7442e7f260397791090def23c3c7708c",
+    "lastmod": "2026-12-19",
+    "hash": "7cc63d12bc73a2c2f80df39f4751166e40fda6b8f9f1044f058a50c6df1535bc",
     "hashVersion": 3
   },
   "/templates/under-stair-storage-cabinet-cut-list/": {
-    "lastmod": "2026-08-21",
-    "hash": "d98efd5841f9b373a819e3b7454be92a57135277cc0323b7e43e1f66b3756c16",
+    "lastmod": "2026-12-19",
+    "hash": "953099fab19cfd3936b718c458f72706f4243b99fbe1c8a5bcdaf246ae4e5934",
     "hashVersion": 3
   },
   "/templates/utility-closet-cut-list/": {
-    "lastmod": "2026-08-21",
-    "hash": "7ee7cb66138d26076ca3a3f58b0a87d5e69fd05096e73e61c80504f3759cc30e",
+    "lastmod": "2026-12-19",
+    "hash": "65c450808141a7a9895becda8915a7311940f24304b41a84f7a4ce5157944049",
     "hashVersion": 3
   },
   "/templates/wall-cabinet-cut-list/": {
-    "lastmod": "2026-08-21",
-    "hash": "61fdeede0d47e45d2823736fe778fe2f8a46809d9c7f5eca06c8185c5c0a31a8",
+    "lastmod": "2026-12-19",
+    "hash": "f884ed886ef6ee229a58fb9ca0c722280b648fbc60cc000b9360a47ebe0337f3",
     "hashVersion": 3
   },
   "/templates/wall-corner-cabinet-cut-list/": {
-    "lastmod": "2026-08-21",
-    "hash": "82513a12522f098ea8392b4f043ad473d4840272b67858941b0b01b1c441dd02",
+    "lastmod": "2026-12-19",
+    "hash": "3c366fa86ef50e5ff56527931dd6517321059788376f7d3cc102d4c6a3a0382e",
     "hashVersion": 3
   },
   "/templates/wall-garage-cabinet-cut-list/": {
-    "lastmod": "2026-08-21",
-    "hash": "8c93b29e35b6c2dea69c9014b3c044433db323702dc93ab9f2e54e12c9a42648",
+    "lastmod": "2026-12-19",
+    "hash": "5736575713961df071f37a74fef2069d4bf72dc33e9f603b5c01d119c6d6ef99",
     "hashVersion": 3
   },
   "/templates/window-seat-cut-list/": {
-    "lastmod": "2026-08-21",
-    "hash": "afa21e503775dccf12e30d4940da1042cb38624a60490eee664a7a1d8339f914",
+    "lastmod": "2026-12-19",
+    "hash": "1fa1f248a4371d72a020078bc7bcf54a738f0f4a520b82befbf2e4b64a56da09",
     "hashVersion": 3
   },
   "/templates/window-wall-shelving-cut-list/": {
-    "lastmod": "2026-08-21",
-    "hash": "ca14476ded2d33c733e22da0f6ad3be80e2fe1d5c11c46cb2eda963fc9e0f25f",
+    "lastmod": "2026-12-19",
+    "hash": "15796678dc33b029d499d3087f2c5a7106bffb5d812e4fda1f74831ac6eb4e37",
     "hashVersion": 3
   },
   "/templates/workbench-cut-list/": {
-    "lastmod": "2026-07-23",
-    "hash": "2c293f57f1036bb22c5e1f364dfb1ef2d0242f9c55d2664dfed6bb04ed7b33af",
+    "lastmod": "2026-12-19",
+    "hash": "08a7a7a9ecc8d71989e0d1ecf9b9aff570cf5cbadf34611483fe8a4e7ac95f03",
     "hashVersion": 3
   },
   "/timber-industry/chain-of-custody-and-recovered-wood/": {
@@ -12230,503 +12230,503 @@
     "hashVersion": 3
   },
   "/troubleshooting/adjustable-shelves-are-not-level/": {
-    "lastmod": "2026-07-23",
-    "hash": "00f901029b67f0fdea8ec4b3c81aec091c337bc9a88b98ad87255afd13fa7234",
+    "lastmod": "2026-12-19",
+    "hash": "c397550d9a50a7f86be2f5fafed08e2054cfdd575ce51f30779e735ceee89f9f",
     "hashVersion": 3
   },
   "/troubleshooting/ambiguous-dimensions-in-cut-list/": {
-    "lastmod": "2026-07-23",
-    "hash": "8cef39df302af4720cf7d334648f877bf750a6ae2f9c21b5c2ccc287b1708055",
+    "lastmod": "2026-12-19",
+    "hash": "c53102c2ae7a499ae667b03207b68b91c3875dfaa32d885896ad8fea797557bc",
     "hashVersion": 3
   },
   "/troubleshooting/appliance-opening-too-small/": {
-    "lastmod": "2026-07-23",
-    "hash": "bec61a4e65e021bc3102583bcf496bd784a2b0b2de4a882ce7c0ca29a4b27c73",
+    "lastmod": "2026-12-19",
+    "hash": "dfc34656e2594f9f41fc8647494648953d9018e08c8a5949a24b204953a7bfd4",
     "hashVersion": 3
   },
   "/troubleshooting/base-cabinets-uneven-floor/": {
-    "lastmod": "2026-07-23",
-    "hash": "3a503b42839bede058319bd24ac37ef1932acb969dee634f5f09e34249104085",
+    "lastmod": "2026-12-19",
+    "hash": "a8de5dc3ca1b352b2a1eab842ef68550744f2f5f4a11d205647170c734554372",
     "hashVersion": 3
   },
   "/troubleshooting/build-sequence-blocks-assembly/": {
-    "lastmod": "2026-07-23",
-    "hash": "302a5481e7513c4d93f3f65ae8ec08cadc131f919397c7d5230b25eb912b70fb",
+    "lastmod": "2026-12-19",
+    "hash": "69543f1ded90497469553e0f3d34451f982978857d5564e95ddcc8547d6267fc",
     "hashVersion": 3
   },
   "/troubleshooting/cabinet-back-racks-the-box/": {
-    "lastmod": "2026-07-23",
-    "hash": "6755cc33d931f5208351cb0d1f42d3a3396b2938cd88bcf7a5f433d6bce96ab0",
+    "lastmod": "2026-12-19",
+    "hash": "d9df611f49dcf63cd67aba8adee8c3dc1d263dffe92e01fc5581426f9e665d08",
     "hashVersion": 3
   },
   "/troubleshooting/cabinet-back-will-not-fit/": {
-    "lastmod": "2026-07-23",
-    "hash": "f4ada9c0709cf558b97d8d40f1c4cd556c7fb6a413d2b35a35e473ea0c6aa337",
+    "lastmod": "2026-12-19",
+    "hash": "b3df95b0448a70c2b5440ffffa7fc778d17153c6f5e09ad8d7c63b48ae98ad90",
     "hashVersion": 3
   },
   "/troubleshooting/cabinet-box-not-square/": {
-    "lastmod": "2026-07-23",
-    "hash": "a55cd0b9f8722362e33269b6766cbe35ce53222297a91401cea8397a75289d1f",
+    "lastmod": "2026-12-19",
+    "hash": "e27413212a03a546b93822d5f468377d263bfe78107b2c924d0e33d84b2953d4",
     "hashVersion": 3
   },
   "/troubleshooting/cabinet-doors-collide/": {
-    "lastmod": "2026-07-23",
-    "hash": "270aaa7de14f59b22219bef50395ca0796644c4f48986446170c3a1ca430935c",
+    "lastmod": "2026-12-19",
+    "hash": "41ea5bd90d80fbf77225e0b9d34e8784951aa6e31283f0a0535eb67058cacb42",
     "hashVersion": 3
   },
   "/troubleshooting/cabinet-doors-will-not-close/": {
-    "lastmod": "2026-07-23",
-    "hash": "6ce5deafbf2308764f31ac6d3321c7daff0b9eccabb0767e06007f2b8caee290",
+    "lastmod": "2026-12-19",
+    "hash": "f67f6f83dc429544410fa84885c536b64e9b2f3e8f9e09354e36b9065cdf687e",
     "hashVersion": 3
   },
   "/troubleshooting/cabinet-filler-too-narrow/": {
-    "lastmod": "2026-07-23",
-    "hash": "3f39293fadfbf4c760c520fbefb3a9a5a29683c3dd32991edba42598bc9011bc",
+    "lastmod": "2026-12-19",
+    "hash": "fda27a1f7648476cd4bf48b8f64d5c2df6692215066812c3f9aa39544d6e3a61",
     "hashVersion": 3
   },
   "/troubleshooting/cabinet-hinges-bottom-out/": {
-    "lastmod": "2026-07-23",
-    "hash": "0984c435adc7e7b21e3945ec84883bb6ae8faf1f17d17d73ee47c2dc63a478dd",
+    "lastmod": "2026-12-19",
+    "hash": "fa0722365fb6649553e168dcb58379e8ecffaf91d83b8ddd5939e5ef5feaa566",
     "hashVersion": 3
   },
   "/troubleshooting/cabinet-reveals-change-across-run/": {
-    "lastmod": "2026-07-23",
-    "hash": "fa0f9ffb2d1dfff6bcc27eb385e9b6ff02cac3e7d762c0b0955d9a8b66ff85cb",
+    "lastmod": "2026-12-19",
+    "hash": "3c4cab8dedfa0944206bfcc0b3dddde0a976565115cdd092d4cbbc369ea94192",
     "hashVersion": 3
   },
   "/troubleshooting/cabinet-run-too-long-for-wall/": {
-    "lastmod": "2026-07-23",
-    "hash": "d74857124fd625b096c6d4322ca234e48beaba3634391d9046a5797c03a2c1af",
+    "lastmod": "2026-12-19",
+    "hash": "f4f7622140d4e45f38eea23b548ea29551b9efbc5e30382c6aace74bc363220b",
     "hashVersion": 3
   },
   "/troubleshooting/change-order-not-in-cut-list/": {
-    "lastmod": "2026-07-23",
-    "hash": "c09208f9dea9f714902e98de93406df7718b2222554ca2a1ad9759753c77af0e",
+    "lastmod": "2026-12-19",
+    "hash": "bf43fcad8b8b8cfe22293bb0a49ee7b305987bb1ceeb869da0d6748b20f8d30e",
     "hashVersion": 3
   },
   "/troubleshooting/circular-saw-cut-wanders/": {
-    "lastmod": "2026-07-23",
-    "hash": "17c02793f92500b41c0711ef920e606e615d94f0cd404ccaef519569a52f5898",
+    "lastmod": "2026-12-19",
+    "hash": "bf6b15c29d4cfce88b8663863f6ab081d05a9e0b03c5681189bee2e8e3a4b3e5",
     "hashVersion": 3
   },
   "/troubleshooting/cnc-parts-cut-wrong-size/": {
-    "lastmod": "2026-07-23",
-    "hash": "82ffbeb4a590d2fcad44600a5ca67fa07123268e3ffeef2878daaedad1536c58",
+    "lastmod": "2026-12-19",
+    "hash": "57e66fa738808413bc89f69ea211ddb2c072f92f8d5156d6a8708342ba8f0c74",
     "hashVersion": 3
   },
   "/troubleshooting/common-line-cut-assumption-fails/": {
-    "lastmod": "2026-07-23",
-    "hash": "d4d5bc5fee851ff4434a448da232c1c193d0363c8709833c1a39db26788cb380",
+    "lastmod": "2026-12-19",
+    "hash": "8102f83ef4db24fa92d1979257097d8e480e48a1878ef16cf32447c5d5924f9f",
     "hashVersion": 3
   },
   "/troubleshooting/countertop-overhang-is-uneven/": {
-    "lastmod": "2026-07-23",
-    "hash": "f6a200552910e0a808cf419b9905127c861a03cb14eb9a01d4c5f02e967b3fb3",
+    "lastmod": "2026-12-19",
+    "hash": "8fce300f0db68492e9bf22359199e1c90b479596cbd5e1711d994bbde29a0458",
     "hashVersion": 3
   },
   "/troubleshooting/csv-import-swaps-width-length/": {
-    "lastmod": "2026-07-23",
-    "hash": "78def4616644b50811fbb81be291a3cc56dcef47cf81cc1c08c34de8b1552d90",
+    "lastmod": "2026-12-19",
+    "hash": "8d6c656b8a8db4382342fb5a71ccdc70552a4378c67056cdbbc2ced30874ba7d",
     "hashVersion": 3
   },
   "/troubleshooting/cut-edge-is-bowed/": {
-    "lastmod": "2026-07-23",
-    "hash": "9eeed6718955a031e9cef07ab985a2249cee4e5b9cd0564b2a11e58efcb23af8",
+    "lastmod": "2026-12-19",
+    "hash": "9f50c39b32679970744854321149ce6c9927d7a4e32d4521c85d27db3bcd3f7a",
     "hashVersion": 3
   },
   "/troubleshooting/cut-list-missing-hardware-clearance/": {
-    "lastmod": "2026-07-23",
-    "hash": "bf790acc938a834085b5fdaca0fb21d76af10bdb4a2b01923be722ebd0700d82",
+    "lastmod": "2026-12-19",
+    "hash": "6de55ab34174c2beeff7e3ca46435d37c5208e4cd666f00bccd92be080f64a94",
     "hashVersion": 3
   },
   "/troubleshooting/cut-list-quantity-wrong/": {
-    "lastmod": "2026-07-23",
-    "hash": "82873cc19d5cc63dc3d94eb850b31a4b570a33281fafadd4242a078cedd25711",
+    "lastmod": "2026-12-19",
+    "hash": "eb74927e8743fec8b59ea8b0bd585d81c0b6ca4d62403eee3919448443fbfb0c",
     "hashVersion": 3
   },
   "/troubleshooting/cut-sequence-loses-reference-edge/": {
-    "lastmod": "2026-07-23",
-    "hash": "43b2ba530f41a70da745073bf9ba822375792e244049021ba5e27edc9afb1612",
+    "lastmod": "2026-12-19",
+    "hash": "593cf40742f61069110be279e42496f721ccc182ed4c7d79368f8b9650a84134",
     "hashVersion": 3
   },
   "/troubleshooting/dado-too-shallow-or-deep/": {
-    "lastmod": "2026-07-23",
-    "hash": "f61341c089a2f580b4b1cf746f398402eaf31f62b9826f610825191a88692dfc",
+    "lastmod": "2026-12-19",
+    "hash": "0c17cdfabb1baffd37fd9c6d391aad13eb582972179c3eae902aa60d95856212",
     "hashVersion": 3
   },
   "/troubleshooting/dado-too-wide-for-panel/": {
-    "lastmod": "2026-07-23",
-    "hash": "320003b16a384ba94c65b513b677b5b0f1928bb51d37d4b404cac7bc9431cee9",
+    "lastmod": "2026-12-19",
+    "hash": "835c8758cc5379a22e809eb509c5d11c0318f9bec5e05b4bcbd9549aed99ba96",
     "hashVersion": 3
   },
   "/troubleshooting/drawer-box-too-tight/": {
-    "lastmod": "2026-07-23",
-    "hash": "96a978fe71b0c3b0e93e2cf30c35345392ee131f31f56e84a3352a54f52aaa6b",
+    "lastmod": "2026-12-19",
+    "hash": "780e0b6d0d764b8492fcb468059b97a493c377c2d0ab5c701c871f6f2f7ffba8",
     "hashVersion": 3
   },
   "/troubleshooting/drawer-fronts-uneven/": {
-    "lastmod": "2026-07-23",
-    "hash": "1f035de04d85f76e8ee7b1ecd19605fc5ea3205da962f710b20d0a52a71e172f",
+    "lastmod": "2026-12-19",
+    "hash": "07a0d6c98fed88c4eb6c330709c89ad740396ebb41c73981045bbaf984eafa69",
     "hashVersion": 3
   },
   "/troubleshooting/drawers-rub-after-installation/": {
-    "lastmod": "2026-07-23",
-    "hash": "2cefea8581d086213ad1e4d942b1c0f512ec956c85b809c6d2c20a0af0930770",
+    "lastmod": "2026-12-19",
+    "hash": "85073b36eee151349cb47a0e780af94cdc0c92f0fc790f6f13425754a57b2ca4",
     "hashVersion": 3
   },
   "/troubleshooting/duplicate-cut-list-rows/": {
-    "lastmod": "2026-07-23",
-    "hash": "bd37a13073a7ac91b6cfc69e837324e9f4fec3da211bff9507d9e1fe590a2663",
+    "lastmod": "2026-12-19",
+    "hash": "aa96a619acbc8c0df99aefc3b7259a8056f653e0e4c286ec45ecfcfa6199085b",
     "hashVersion": 3
   },
   "/troubleshooting/duplicate-part-ids-in-project/": {
-    "lastmod": "2026-07-23",
-    "hash": "6eeebd45aaca789d7237a8a76f8fbd7817b45655178e52d5381c2b6fea4a2330",
+    "lastmod": "2026-12-19",
+    "hash": "7efab16220ee19c98322a12d68b69a51a4508356bc75dd2c83f7ec98ca1a2aa5",
     "hashVersion": 3
   },
   "/troubleshooting/edge-banding-changes-part-fit/": {
-    "lastmod": "2026-07-23",
-    "hash": "a4685fd8811b3a4e3eab4cd4731a1a5a2b5088303aaae4c949bb94cf3d1f4b51",
+    "lastmod": "2026-12-19",
+    "hash": "936058d93bd26be00d919bb2f80217d7dcfe8cbaea187b6a949ce825402d37da",
     "hashVersion": 3
   },
   "/troubleshooting/edge-trimmer-cuts-through-veneer/": {
-    "lastmod": "2026-07-23",
-    "hash": "5d3b5a967bb4e736a96ed94b16b9c60849a32497926bc614b87637f6c6f7db51",
+    "lastmod": "2026-12-19",
+    "hash": "3ce67be97c9d0edd25971e86c6465e7830b5816a3c363f21f15a7ee2fe60ba7a",
     "hashVersion": 3
   },
   "/troubleshooting/face-frame-opening-wrong-size/": {
-    "lastmod": "2026-07-23",
-    "hash": "aa6d615076a88c4b7c1ac79fe5a663dbad629883ffec270907433bedba544fc3",
+    "lastmod": "2026-12-19",
+    "hash": "d2b77356002fe95c9524a9d89dd821de4afc24cc32a64dac6672430681ebf66b",
     "hashVersion": 3
   },
   "/troubleshooting/finished-parts-chip-during-handling/": {
-    "lastmod": "2026-07-23",
-    "hash": "ab0e44f5fadfc2fa24233180a8069907650b9002827c2f7ebd853a1634bbde45",
+    "lastmod": "2026-12-19",
+    "hash": "784b83aa7a0aade18235a7dfba40b67985606f79b11089b78d2457a452abbc49",
     "hashVersion": 3
   },
   "/troubleshooting/first-cut-leaves-unusable-strip/": {
-    "lastmod": "2026-07-23",
-    "hash": "09d5c9b6c9c8d66b7006011f1f80e9449ca64c3050a7c55b8f8ab6e122ef2519",
+    "lastmod": "2026-12-19",
+    "hash": "84ce8185d39dca22ddb901eb17b5a6f49d5a8a4c23f046b43f180c5f1bc9f8de",
     "hashVersion": 3
   },
   "/troubleshooting/glue-joint-is-starved/": {
-    "lastmod": "2026-07-23",
-    "hash": "24465dcfae48d5ec22bb7fbc4f42f4faaa44de2fe261b54e4ed11bb0913948c1",
+    "lastmod": "2026-12-19",
+    "hash": "272352471f6d7438548d2e2b4e0eaaaf229eb10d855fe2ebe73019ff8d007d04",
     "hashVersion": 3
   },
   "/troubleshooting/grain-direction-wrong-after-optimization/": {
-    "lastmod": "2026-07-23",
-    "hash": "e01bfdef418ecce7b10c20d8fdcce06ff17f782cc3bdbbf1afe125cc9d2c9f07",
+    "lastmod": "2026-12-19",
+    "hash": "f08069e7a17c213d15b0cb87d60337ab57ae837914a0ac0b8bebd21841f87763",
     "hashVersion": 3
   },
   "/troubleshooting/grain-flags-missing-from-cut-list/": {
-    "lastmod": "2026-07-23",
-    "hash": "71519dcc16a80caf974284edfb03487267b792cc8c35dd104a2c82d749ab569e",
+    "lastmod": "2026-12-19",
+    "hash": "f5d9c2b9e8f9f2da9ecf11e0f8599c055917d6c8219c3ba9b511893acf18f135",
     "hashVersion": 3
   },
   "/troubleshooting/holes-mirrored-on-wrong-face/": {
-    "lastmod": "2026-07-23",
-    "hash": "4ebcc47dde88d9aee1aed94a18ebe42f4ecdcec3542efbd94949137cf443b7b8",
+    "lastmod": "2026-12-19",
+    "hash": "f907e7b5c2d2a43fbfc75575c72332352b05e2658920bb5bbed4346610f2c65c",
     "hashVersion": 3
   },
   "/troubleshooting/labels-do-not-match-parts/": {
-    "lastmod": "2026-07-23",
-    "hash": "a7ede610cd56d07302a96ec186da7d02593cded896c8df64625b3543dd3fdeb7",
+    "lastmod": "2026-12-19",
+    "hash": "aca33ed16e50e5d47d8957bca8988c84e625038ba7209c24520351a9c869e7ef",
     "hashVersion": 3
   },
   "/troubleshooting/laminate-lifts-at-edge/": {
-    "lastmod": "2026-07-23",
-    "hash": "95403de1b04c2b89426fd45f7602a22fc90b55f9133ab79b2e076c89083f27df",
+    "lastmod": "2026-12-19",
+    "hash": "f29740080d73eaa90ad23c32ac76b340ff4eacd2c1e8d67bb752f04d0b8f4777",
     "hashVersion": 3
   },
   "/troubleshooting/large-part-cannot-fit-5x5-sheet/": {
-    "lastmod": "2026-07-23",
-    "hash": "c4d5afa02e9dba058fb222945ca300f41363b038f472e38a9c0b3ada9ea1d163",
+    "lastmod": "2026-12-19",
+    "hash": "4b47f984d9c78ab260592c23b92f7e769a3751e8bc2b1ad4543ba87519cd2ffc",
     "hashVersion": 3
   },
   "/troubleshooting/layout-changes-after-part-sorting/": {
-    "lastmod": "2026-07-23",
-    "hash": "11e85353fcbdfc86a17f659c7554b02e3689e48761c9a5d10d4f554c48ae851e",
+    "lastmod": "2026-12-19",
+    "hash": "9e17e63757417f8ffbd034da28a0e845d9591275a349f1b8c9db88087c617b9a",
     "hashVersion": 3
   },
   "/troubleshooting/layout-creates-narrow-rips/": {
-    "lastmod": "2026-07-23",
-    "hash": "cbb26ac651093ff907a98e1c663a0820e22987854a2fe04a1a195cec4a9eb1d7",
+    "lastmod": "2026-12-19",
+    "hash": "88cc9373a14e3fc21ed7043c6c6b897368f4a366f4ac90289c00b1e04abb87f3",
     "hashVersion": 3
   },
   "/troubleshooting/layout-ignores-defect-zone/": {
-    "lastmod": "2026-07-23",
-    "hash": "c9e1c18a99dca45ed29fc857b021a79faa0c1c3a8f1be58fc22d1f8fc93224df",
+    "lastmod": "2026-12-19",
+    "hash": "b54b4e9e67aadcad5a47d2fd782191929441469b6d5e585a4f16f6c8ae70afe8",
     "hashVersion": 3
   },
   "/troubleshooting/layout-leaves-no-recut-margin/": {
-    "lastmod": "2026-07-23",
-    "hash": "4b510049a89b5d889e5d256bae416e983e4618a7aca9603e2b7573e4460e7b95",
+    "lastmod": "2026-12-19",
+    "hash": "bb7275f57e6465a2339e5016e91250ab109fee263e619d0e547a03cf8ca827bc",
     "hashVersion": 3
   },
   "/troubleshooting/layout-pdf-prints-at-wrong-scale/": {
-    "lastmod": "2026-07-23",
-    "hash": "dc564efd8ed34dda428ed9a554863b5366b14334a85ebdcb3035fc8f32d5c776",
+    "lastmod": "2026-12-19",
+    "hash": "9ebbd06a5612e483d69a5c05e97c40aa48bb43a9ad2b4699018cbd0c31d81905",
     "hashVersion": 3
   },
   "/troubleshooting/material-groups-missing-from-cut-list/": {
-    "lastmod": "2026-07-23",
-    "hash": "60b9544dfe339bdb0588963a6d97988b49bdbc56ba705e1c1f75d86bfafcad3a",
+    "lastmod": "2026-12-19",
+    "hash": "eb420a2759540a2adac9a1bd527a0edf2c307a7bf634f2045855791e60e35ec5",
     "hashVersion": 3
   },
   "/troubleshooting/material-order-missing-parts/": {
-    "lastmod": "2026-07-23",
-    "hash": "63fdf1f03943bcf6704f3a49dee807d64236764413f7c5a1202b451dcf330952",
+    "lastmod": "2026-12-19",
+    "hash": "2fc6521d3768844e229e64d9f678f1efa9305a3ef06ddc5281571867ed89f3b2",
     "hashVersion": 3
   },
   "/troubleshooting/mdf-edge-crumbles/": {
-    "lastmod": "2026-07-23",
-    "hash": "b84d297602c50a8c3bcb48b5140632dfa0cf05cae033ab8bd5b1c232b72cb2a3",
+    "lastmod": "2026-12-19",
+    "hash": "8b486b05e7d2218db886cbf66e5572ffca4130418bd462ba00a898faa42cc395",
     "hashVersion": 3
   },
   "/troubleshooting/melamine-chips-while-cutting/": {
-    "lastmod": "2026-07-23",
-    "hash": "64d37325addd58bafa02f1ad1a6c805f0f667092d14a4098a7161de96a37c94d",
+    "lastmod": "2026-12-19",
+    "hash": "f7b57dc633c51f7f679662c13960fc852d6c806dc9ad3e86defb67cb1274ad36",
     "hashVersion": 3
   },
   "/troubleshooting/miter-joint-will-not-close/": {
-    "lastmod": "2026-07-23",
-    "hash": "7b3dfeb8eba41eab51b9145dbd11eba8cfc20d7d2b076037f06f71f30cf74b05",
+    "lastmod": "2026-12-19",
+    "hash": "f4f104adc37b8c4ba2bd4c24f542b81723c650eb2acc993dfb8a802812e7f936",
     "hashVersion": 3
   },
   "/troubleshooting/mixed-sheet-sizes-in-one-layout/": {
-    "lastmod": "2026-07-23",
-    "hash": "45f3e786d68c9dc517799437802211f971c63e0b335fad47f4adddbf1fedb90f",
+    "lastmod": "2026-12-19",
+    "hash": "a90cce878a1200f9586983360a2ba77c7fabc6e8f003a1ffe68822c7dbd5eb77",
     "hashVersion": 3
   },
   "/troubleshooting/mixed-units-in-cut-list/": {
-    "lastmod": "2026-07-23",
-    "hash": "57fc92202ae08b0f5abc92f1bd67788f37c4a1962b003b7fb56892a98e64284a",
+    "lastmod": "2026-12-19",
+    "hash": "f5a7dee287f5718756fc982db536971296ac183b177ceacd03fba4c46173b198",
     "hashVersion": 3
   },
   "/troubleshooting/obsolete-drawing-used-in-shop/": {
-    "lastmod": "2026-07-23",
-    "hash": "9b50f50ce0d747ac0d8db5cd7042d8ae4dc73909787a693ca3ed9a612f8541f1",
+    "lastmod": "2026-12-19",
+    "hash": "b54182f5e61f2fd22a0fbffe1db67b097c37dc41a0af69fbe72eff222477e33c",
     "hashVersion": 3
   },
   "/troubleshooting/offcut-inventory-is-outdated/": {
-    "lastmod": "2026-07-23",
-    "hash": "b6e87bb50288eea3c9d22aa731e26891da2b25d3a4322d88a937ed7f83cdd17c",
+    "lastmod": "2026-12-19",
+    "hash": "48555227d15b4911018246a9ba32a231a4445bf3a8ab590d9d7d1376178f23f8",
     "hashVersion": 3
   },
   "/troubleshooting/offcuts-too-fragmented/": {
-    "lastmod": "2026-07-23",
-    "hash": "7a4d9511cbdd2bda2880b8a6e2b8cca0f65cf826fadaa21c607a1e130b6dc187",
+    "lastmod": "2026-12-19",
+    "hash": "4afb5cec97d959afe907a9035943466f20266a406f4052469a1f37969fd8fd1a",
     "hashVersion": 3
   },
   "/troubleshooting/offcuts-warp-in-storage/": {
-    "lastmod": "2026-07-23",
-    "hash": "cf3b1665141211fc37c3b3402e35e3481ffd816d55cdb6ab49a196d40b7b8da9",
+    "lastmod": "2026-12-19",
+    "hash": "da56df33c14544974d6f51d1a1add3d74a20f735e01a42faeeb354c228c1a611",
     "hashVersion": 3
   },
   "/troubleshooting/one-sheet-claim-does-not-fit/": {
-    "lastmod": "2026-07-23",
-    "hash": "35948e71d652d5d172bb70f0bed5993699bd87a893d14fd3b9aad876e0450f29",
+    "lastmod": "2026-12-19",
+    "hash": "352faf6c136336da88ce3c93fef9d5fbbbdecb1e64c255240e939ef6f6d4e551",
     "hashVersion": 3
   },
   "/troubleshooting/optimized-cut-order-is-impractical/": {
-    "lastmod": "2026-07-23",
-    "hash": "303503e2bfbeb48fd3887d9e540a052be8e5364fc146c2d62889c4bf0c685074",
+    "lastmod": "2026-12-19",
+    "hash": "5f56452eabb5464dbda4baee7976e1fb7027d1ad736fa78ea3cce47c25ab5768",
     "hashVersion": 3
   },
   "/troubleshooting/optimizer-adds-extra-sheet/": {
-    "lastmod": "2026-07-23",
-    "hash": "e2c6a52d8ae86b4b23a5cf23fd0b971613d13edc91cc2ca79d3112b5964cc3f2",
+    "lastmod": "2026-12-19",
+    "hash": "9dd1101d4c775913e844c3ea751626507494c0004e89910482d633f33b15f675",
     "hashVersion": 3
   },
   "/troubleshooting/panel-rotation-breaks-grain-match/": {
-    "lastmod": "2026-07-23",
-    "hash": "a6bc729626a4427292b3c1c7eaff554e022d6966724f272cece45e9d75f314c2",
+    "lastmod": "2026-12-19",
+    "hash": "6f622c9e8ab1cfb85b382bd1c41b92d1846d857303e3d5cfc2c714f2bf22f01e",
     "hashVersion": 3
   },
   "/troubleshooting/part-labels-fall-off/": {
-    "lastmod": "2026-07-23",
-    "hash": "3917f042e084a1b3c18794b43a3f1e6b2881892c0170049a59c3a0c36d3534ac",
+    "lastmod": "2026-12-19",
+    "hash": "16f29e5041bfed3c6002773b1385ea8bb03fc88d7e4e6d545b1e43b67c638d92",
     "hashVersion": 3
   },
   "/troubleshooting/particleboard-screw-strips/": {
-    "lastmod": "2026-07-23",
-    "hash": "9d1b475399e9204b138f00c6322c3da34313d7f0d56258c206f740357e31fb7e",
+    "lastmod": "2026-12-19",
+    "hash": "9fa3f5dedce3a8c22230e5c5774ad36fcd900dab68406d1f33e411454b77a4f7",
     "hashVersion": 3
   },
   "/troubleshooting/parts-fit-alone-not-together/": {
-    "lastmod": "2026-07-23",
-    "hash": "ea6adf9882c36e8c2f3b6e7e7ac09026c04cb5adafc36854efb58fbe807b0e13",
+    "lastmod": "2026-12-19",
+    "hash": "5301cf4eaa21647e88fd5138ab92360a6128be36bf0a7090fc8b2f21de170675",
     "hashVersion": 3
   },
   "/troubleshooting/parts-undersized-after-cutting/": {
-    "lastmod": "2026-07-23",
-    "hash": "dc508ef72ca299cfe5d5d1866e16d9698c41fa90135c6bb451ff5a71ebd586e5",
+    "lastmod": "2026-12-19",
+    "hash": "c8c18a99c7cbd4f2a347b9140135134e2a245960a6ff124c247fd23e557fd5b0",
     "hashVersion": 3
   },
   "/troubleshooting/plywood-color-varies-between-sheets/": {
-    "lastmod": "2026-07-23",
-    "hash": "7a22969ef7e046cf6b2e13147a14e97f702d4ec67bf8a2c684f1b25fcdb000a0",
+    "lastmod": "2026-12-19",
+    "hash": "321351fc9f9d1f8da7eb0eec90adb92e1beaaa04dc8f965a5bff6f2c7d48013b",
     "hashVersion": 3
   },
   "/troubleshooting/plywood-crosscut-tears-out/": {
-    "lastmod": "2026-07-23",
-    "hash": "6b84054d599867425e24196b75d770ab120ab70aa178295ffc182d844f5cd1fe",
+    "lastmod": "2026-12-19",
+    "hash": "b623fcd4079d0b1e2ecf1312e34171bb71b997fd578ffe06b2450f9734733b76",
     "hashVersion": 3
   },
   "/troubleshooting/plywood-delaminates-at-cut/": {
-    "lastmod": "2026-07-23",
-    "hash": "9bad3ce46586305fd2a5f83773ed6f1048e6a84243f93be87eb0a38b7257334d",
+    "lastmod": "2026-12-19",
+    "hash": "788212c871db92354ca821d4bed045aa8587549b58a664897a35160a8422851d",
     "hashVersion": 3
   },
   "/troubleshooting/plywood-edge-trim-removes-fit/": {
-    "lastmod": "2026-07-23",
-    "hash": "f06f49e94e62d248ba128efd1ee09edbdeeb63aab38dcd585c5885da7310312e",
+    "lastmod": "2026-12-19",
+    "hash": "b4f29a4f3234949f040557c9dccf33005fc67ec3dc6074a89dd9339057a73c9b",
     "hashVersion": 3
   },
   "/troubleshooting/plywood-layout-does-not-fit/": {
-    "lastmod": "2026-07-23",
-    "hash": "1a8e3c289e0abd11fe97d9a40e7fb287c3d6cce49108df5f758d94b64a46fe53",
+    "lastmod": "2026-12-19",
+    "hash": "47bf845fde6f91689834e1a655ccbea5df5305970378d06f2dc719ca2514e2b7",
     "hashVersion": 3
   },
   "/troubleshooting/plywood-sheet-is-bowed/": {
-    "lastmod": "2026-07-23",
-    "hash": "9a518ffc77dd37a64b398d6852433e31c3dcd99c0212c1b29c039c6c5439b8a3",
+    "lastmod": "2026-12-19",
+    "hash": "e7f07fd6d58930eef0fb4d911fba10c34b78793eb907a04635644652392ac23d",
     "hashVersion": 3
   },
   "/troubleshooting/plywood-thickness-does-not-match/": {
-    "lastmod": "2026-07-23",
-    "hash": "36103e16492e009c22bc127d22e1615648dc7f96b3299203f24a9500893da0ec",
+    "lastmod": "2026-12-19",
+    "hash": "9fba990e4a9056cb836a81254e43e728d9643441384e8ef86239636712975566",
     "hashVersion": 3
   },
   "/troubleshooting/plywood-waste-stays-high/": {
-    "lastmod": "2026-07-23",
-    "hash": "5e508a7bad7add4ef5418dd2b27635dda26aa6a125fe100ab74f65b6f520ede3",
+    "lastmod": "2026-12-19",
+    "hash": "227719efc918b2412de957ec780b8768eff13dd536365da8a66ea155962951d8",
     "hashVersion": 3
   },
   "/troubleshooting/prefinished-plywood-scratches/": {
-    "lastmod": "2026-07-23",
-    "hash": "2ed72f279e07867eae80b3f859e1a7398bd3b83865c6f942283146abf648d9ca",
+    "lastmod": "2026-12-19",
+    "hash": "f84b79c1b109824c9eaa4784287d42af08ceac256f98cd5c23c715d1e531b3bc",
     "hashVersion": 3
   },
   "/troubleshooting/purchase-total-disagrees-with-layout/": {
-    "lastmod": "2026-07-23",
-    "hash": "bcf2a04ace3506013a66a5d3cdb39dcdc220c506f5ab53f64728fc8067b18dd1",
+    "lastmod": "2026-12-19",
+    "hash": "a2a67eb17a1732dc1eac2d34067c4c08a23c0e2f43d1bb55240abc17695e7549",
     "hashVersion": 3
   },
   "/troubleshooting/remnant-cannot-fit-recut-part/": {
-    "lastmod": "2026-07-23",
-    "hash": "853b31028015b60c506a1642992320e48bfcb7c9d9c03881f9a8506b4a4c87e1",
+    "lastmod": "2026-12-19",
+    "hash": "244425949a78e020778915830939afe99baf330ed90911496ca4c29dace9332f",
     "hashVersion": 3
   },
   "/troubleshooting/repeated-parts-different-sizes/": {
-    "lastmod": "2026-07-23",
-    "hash": "9b62a3565ac20ce04abd494edb696452398b10050d80f110be3ae1e1987b863e",
+    "lastmod": "2026-12-19",
+    "hash": "9e3e61d7e28d92ea6267354e199845600b30faeeddadd3870ddc28e4409ca959",
     "hashVersion": 3
   },
   "/troubleshooting/revision-dimensions-changed/": {
-    "lastmod": "2026-07-23",
-    "hash": "d9dd1c2bef4a1ee2120dd303397813b2085bf2acd9058f84156aa02a537d8a8c",
+    "lastmod": "2026-12-19",
+    "hash": "e24c7f25e4f974957c1070c2f55a510f7ffe80bc8edecaefe340925dacff3225",
     "hashVersion": 3
   },
   "/troubleshooting/saw-blade-binds-in-plywood/": {
-    "lastmod": "2026-07-23",
-    "hash": "d9ed020317b5c109d4d059fc05495742e9d6c7490dc90f8468e301c0a918e497",
+    "lastmod": "2026-12-19",
+    "hash": "0732e420b71213e2c4642d7f196e9c8c362cfb17e891dea0342257cff7ce76a3",
     "hashVersion": 3
   },
   "/troubleshooting/saw-burns-plywood-edge/": {
-    "lastmod": "2026-07-23",
-    "hash": "69cca97f6f1f1c607692ca937fe8cb4bdfa945f3f8d2d3edb7d702c5145ce036",
+    "lastmod": "2026-12-19",
+    "hash": "ee3c0c9939491b089eec8abbaf5ded8e82faa354a6ab0d9b46f8a24257d664e1",
     "hashVersion": 3
   },
   "/troubleshooting/sheet-count-changes-with-kerf/": {
-    "lastmod": "2026-07-23",
-    "hash": "a44580002b333e2eafbcb1b3684790773c52432b222f1ff98198ad77cfd2f428",
+    "lastmod": "2026-12-19",
+    "hash": "27c7e0d378fc665fd7c355422a0a2f0454f479c0a8d4b2903c1c43119bf795e5",
     "hashVersion": 3
   },
   "/troubleshooting/sheet-goods-swell-after-storage/": {
-    "lastmod": "2026-07-23",
-    "hash": "9be8c6ab26103af4306ee9b4825ddfa756aac17a83187e7d773be781827a8386",
+    "lastmod": "2026-12-19",
+    "hash": "8650a9272ad20f733477793fe5860b45e585ed1c50bb8c2621ae50e4e8bbc91a",
     "hashVersion": 3
   },
   "/troubleshooting/shelf-pin-rows-misaligned/": {
-    "lastmod": "2026-07-23",
-    "hash": "db140ae5d09cf37ad2574706b0003c2a40dbdab7431eaa59ed1744422ab098d5",
+    "lastmod": "2026-12-19",
+    "hash": "6b9e1e476bb3c1208ea3e42046317bdf0bef37821020d19b2842c1f3fe5dc092",
     "hashVersion": 3
   },
   "/troubleshooting/shelf-sagging/": {
-    "lastmod": "2026-07-23",
-    "hash": "ce50962ac9c4b7c3c9b4f25af9fbc15d4820fa072a49983557cf3b920f7ee096",
+    "lastmod": "2026-12-19",
+    "hash": "d170cd85a43df01d68ee4ded5b13400d6cfb41be86f2d15204f0794299f1c361",
     "hashVersion": 3
   },
   "/troubleshooting/shop-site-measurements-disagree/": {
-    "lastmod": "2026-07-23",
-    "hash": "2ba822a7666d0ab680feae5836fdad1e04023560c1d8ccf0c6fd8dfdc7d6a343",
+    "lastmod": "2026-12-19",
+    "hash": "7912d74207b4f640af1719bc7ed22db3a768df48fd21bb99d4d1658d5cd3634d",
     "hashVersion": 3
   },
   "/troubleshooting/solid-wood-panel-moves-after-build/": {
-    "lastmod": "2026-07-23",
-    "hash": "04e68820702f05647395dcb408f75647d4d2940e5744360c00be05c28f3625ad",
+    "lastmod": "2026-12-19",
+    "hash": "2bbc3e2ca85c1c0c28bd1a51bdb0868d6736255684542eff11f64a57412a6cbd",
     "hashVersion": 3
   },
   "/troubleshooting/supplier-sheet-smaller-than-layout/": {
-    "lastmod": "2026-07-23",
-    "hash": "9d7a69f8d260b91d34253898417bc9f7dbc8f6a51d22e1917f5520d8d8587f71",
+    "lastmod": "2026-12-19",
+    "hash": "c1d6d0d70a7944670754d9ad0083b6c2932f5cfb12ab73aa53ded49bf4c3e4c7",
     "hashVersion": 3
   },
   "/troubleshooting/supplier-substitution-breaks-fit/": {
-    "lastmod": "2026-07-23",
-    "hash": "3f9722f063e4b7c9f34c1cf3e5912455c8888a0146f4625588b2469e76f9c822",
+    "lastmod": "2026-12-19",
+    "hash": "d93734223bb8b08d0c7fb4ee1272dd54cc0a4f73fb34bcde3324c9db423de4d9",
     "hashVersion": 3
   },
   "/troubleshooting/table-saw-repeat-cuts-drift/": {
-    "lastmod": "2026-07-23",
-    "hash": "9364be4ceffd9864372d5f597bc13a684732057272c2e820ac2704a8ee771d6b",
+    "lastmod": "2026-12-19",
+    "hash": "5332d17bcbe780d45b517f6297c15aec728624832bb0c787d140f4751df92da6",
     "hashVersion": 3
   },
   "/troubleshooting/tall-cabinet-is-out-of-plumb/": {
-    "lastmod": "2026-07-23",
-    "hash": "16bf749787856ac85d21310c18ed7f21b525b09f7b349dcee9c1c88716bed4af",
+    "lastmod": "2026-12-19",
+    "hash": "3d1967573c783cb4687221de8b3c3e2fea7a2c0f8986475fe5cf07d01916f768",
     "hashVersion": 3
   },
   "/troubleshooting/toe-kick-height-does-not-match/": {
-    "lastmod": "2026-07-23",
-    "hash": "baf87ea4b2cc655eae37f9a737bc609e865effca3885aad4c7d831118ce4dfbc",
+    "lastmod": "2026-12-19",
+    "hash": "1e8b498356ca1fa79d9cfa395bb1b71d85c5ef76fa977ad02c35714737adcbb3",
     "hashVersion": 3
   },
   "/troubleshooting/tolerance-stack-breaks-assembly/": {
-    "lastmod": "2026-07-23",
-    "hash": "5dfa3f027ccd98b0198f2bb5ea710863189419623fe9736062bc49ed79b78410",
+    "lastmod": "2026-12-19",
+    "hash": "37737baf4d6067574769b7b8ff505bd5f1af59a2169e113814e92dcf78be268d",
     "hashVersion": 3
   },
   "/troubleshooting/track-saw-cut-not-square/": {
-    "lastmod": "2026-07-23",
-    "hash": "797026845e4fac69917fd8f296acd52150b3e9c77b400c1ec3957a059013abc0",
+    "lastmod": "2026-12-19",
+    "hash": "30fd55adcaff0cc06f8381b5a410bb51132f82cb41658b0274b3208f03d67d7b",
     "hashVersion": 3
   },
   "/troubleshooting/veneer-face-damaged-before-cutting/": {
-    "lastmod": "2026-07-23",
-    "hash": "208272c98d20c78d73863b82d932d95054f3a37c034f2a8dddf34735a7082b09",
+    "lastmod": "2026-12-19",
+    "hash": "500483064545ce2f933ab5e8a25eb9367ae8d7142d0b0604a6cfc1ff0dfecda9",
     "hashVersion": 3
   },
   "/troubleshooting/void-appears-on-plywood-edge/": {
-    "lastmod": "2026-07-23",
-    "hash": "439e5a1e08cf61909b0018636b6ae84d8f47685a0d9660a95694a2013bca1799",
+    "lastmod": "2026-12-19",
+    "hash": "b4078329e39223c898e21bd3c5eb70820629b6f68669d236e2ce583444a6c270",
     "hashVersion": 3
   },
   "/troubleshooting/wall-cabinets-not-level/": {
-    "lastmod": "2026-07-23",
-    "hash": "10d0abe1a47b5ed5d7dbe2404e10faf8330be1c31dbb6cd1d2cecebaac98efcb",
+    "lastmod": "2026-12-19",
+    "hash": "1ea7e4ee05587ee6e886ca76c6a211bc40f8dc04f3239d6e4b496cf3ec5e42dd",
     "hashVersion": 3
   },
   "/troubleshooting/wood-finish-is-blotchy/": {
-    "lastmod": "2026-07-23",
-    "hash": "752a0dc94f37e36f37952be79696dfabda8fd162d8a052ecd21e2a41e33b53a1",
+    "lastmod": "2026-12-19",
+    "hash": "c60661b0c38e3c7bcbf905cb4c1c96fe5f5d351c30f2e2fdec3ca632b304e893",
     "hashVersion": 3
   },
   "/troubleshooting/wrong-sheet-material-delivered/": {
-    "lastmod": "2026-07-23",
-    "hash": "3e809441253fa324162d5edee045a09ac34ab8907b704ed6fb1bd16fb58ae621",
+    "lastmod": "2026-12-19",
+    "hash": "cb97a881315a0dcdbbe19f62addf643bb7124a10eb2e9b7c37d081a3597e78d6",
     "hashVersion": 3
   },
   "/urban-wood/": {
