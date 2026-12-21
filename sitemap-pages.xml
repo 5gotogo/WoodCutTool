@@ -10,6 +10,8 @@
   <url><loc>https://woodcuttool.com/acceptable-use-policy/</loc><lastmod>2026-07-23</lastmod><changefreq>yearly</changefreq><priority>0.5</priority></url>
   <url><loc>https://woodcuttool.com/external-links-policy/</loc><lastmod>2026-07-23</lastmod><changefreq>yearly</changefreq><priority>0.5</priority></url>
   <url><loc>https://woodcuttool.com/about/</loc><lastmod>2026-07-23</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://woodcuttool.com/legal/BidMeasure/privacy/</loc><lastmod>2026-12-21</lastmod><changefreq>yearly</changefreq><priority>0.55</priority></url>
+  <url><loc>https://woodcuttool.com/legal/BidMeasure/support/</loc><lastmod>2026-12-21</lastmod><changefreq>monthly</changefreq><priority>0.55</priority></url>
   <url><loc>https://woodcuttool.com/legal/CabinetRefit/privacy/</loc><lastmod>2026-12-16</lastmod><changefreq>yearly</changefreq><priority>0.55</priority></url>
   <url><loc>https://woodcuttool.com/legal/CabinetRefit/support/</loc><lastmod>2026-12-16</lastmod><changefreq>monthly</changefreq><priority>0.55</priority></url>
   <url><loc>https://woodcuttool.com/legal/CarpetSeamFit/privacy/</loc><lastmod>2026-12-16</lastmod><changefreq>yearly</changefreq><priority>0.55</priority></url>
@@ -50,10 +52,14 @@
   <url><loc>https://woodcuttool.com/legal/HideDraft/support/</loc><lastmod>2026-12-16</lastmod><changefreq>monthly</changefreq><priority>0.55</priority></url>
   <url><loc>https://woodcuttool.com/legal/JobPhotoLog/privacy/</loc><lastmod>2026-12-16</lastmod><changefreq>yearly</changefreq><priority>0.55</priority></url>
   <url><loc>https://woodcuttool.com/legal/JobPhotoLog/support/</loc><lastmod>2026-12-16</lastmod><changefreq>monthly</changefreq><priority>0.55</priority></url>
+  <url><loc>https://woodcuttool.com/legal/LabelCrop/privacy/</loc><lastmod>2026-12-21</lastmod><changefreq>yearly</changefreq><priority>0.55</priority></url>
+  <url><loc>https://woodcuttool.com/legal/LabelCrop/support/</loc><lastmod>2026-12-21</lastmod><changefreq>monthly</changefreq><priority>0.55</priority></url>
   <url><loc>https://woodcuttool.com/legal/LessonLoop/privacy/</loc><lastmod>2026-12-16</lastmod><changefreq>yearly</changefreq><priority>0.55</priority></url>
   <url><loc>https://woodcuttool.com/legal/LessonLoop/support/</loc><lastmod>2026-12-16</lastmod><changefreq>monthly</changefreq><priority>0.55</priority></url>
   <url><loc>https://woodcuttool.com/legal/MoodLoop/privacy/</loc><lastmod>2026-12-16</lastmod><changefreq>yearly</changefreq><priority>0.55</priority></url>
   <url><loc>https://woodcuttool.com/legal/MoodLoop/support/</loc><lastmod>2026-12-16</lastmod><changefreq>monthly</changefreq><priority>0.55</priority></url>
+  <url><loc>https://woodcuttool.com/legal/PartTag/privacy/</loc><lastmod>2026-12-21</lastmod><changefreq>yearly</changefreq><priority>0.55</priority></url>
+  <url><loc>https://woodcuttool.com/legal/PartTag/support/</loc><lastmod>2026-12-21</lastmod><changefreq>monthly</changefreq><priority>0.55</priority></url>
   <url><loc>https://woodcuttool.com/legal/PaverFit/privacy/</loc><lastmod>2026-12-16</lastmod><changefreq>yearly</changefreq><priority>0.55</priority></url>
   <url><loc>https://woodcuttool.com/legal/PaverFit/support/</loc><lastmod>2026-12-16</lastmod><changefreq>monthly</changefreq><priority>0.55</priority></url>
   <url><loc>https://woodcuttool.com/legal/PoolPilot/privacy/</loc><lastmod>2026-12-19</lastmod><changefreq>yearly</changefreq><priority>0.55</priority></url>
@@ -68,6 +74,8 @@
   <url><loc>https://woodcuttool.com/legal/RoastLab/support/</loc><lastmod>2026-12-16</lastmod><changefreq>monthly</changefreq><priority>0.55</priority></url>
   <url><loc>https://woodcuttool.com/legal/ShelfPlanner/privacy/</loc><lastmod>2026-12-16</lastmod><changefreq>yearly</changefreq><priority>0.55</priority></url>
   <url><loc>https://woodcuttool.com/legal/ShelfPlanner/support/</loc><lastmod>2026-12-16</lastmod><changefreq>monthly</changefreq><priority>0.55</priority></url>
+  <url><loc>https://woodcuttool.com/legal/ShowerFit/privacy/</loc><lastmod>2026-12-21</lastmod><changefreq>yearly</changefreq><priority>0.55</priority></url>
+  <url><loc>https://woodcuttool.com/legal/ShowerFit/support/</loc><lastmod>2026-12-21</lastmod><changefreq>monthly</changefreq><priority>0.55</priority></url>
   <url><loc>https://woodcuttool.com/legal/SlopeCab/privacy/</loc><lastmod>2026-12-16</lastmod><changefreq>yearly</changefreq><priority>0.55</priority></url>
   <url><loc>https://woodcuttool.com/legal/SlopeCab/support/</loc><lastmod>2026-12-16</lastmod><changefreq>monthly</changefreq><priority>0.55</priority></url>
   <url><loc>https://woodcuttool.com/legal/Spring/privacy/</loc><lastmod>2026-12-16</lastmod><changefreq>yearly</changefreq><priority>0.55</priority></url>
@@ -76,6 +84,8 @@
   <url><loc>https://woodcuttool.com/legal/StoneVeneerFit/support/</loc><lastmod>2026-12-16</lastmod><changefreq>monthly</changefreq><priority>0.55</priority></url>
   <url><loc>https://woodcuttool.com/legal/Stringer/privacy/</loc><lastmod>2026-12-16</lastmod><changefreq>yearly</changefreq><priority>0.55</priority></url>
   <url><loc>https://woodcuttool.com/legal/Stringer/support/</loc><lastmod>2026-12-16</lastmod><changefreq>monthly</changefreq><priority>0.55</priority></url>
+  <url><loc>https://woodcuttool.com/legal/TambourFit/privacy/</loc><lastmod>2026-12-21</lastmod><changefreq>yearly</changefreq><priority>0.55</priority></url>
+  <url><loc>https://woodcuttool.com/legal/TambourFit/support/</loc><lastmod>2026-12-21</lastmod><changefreq>monthly</changefreq><priority>0.55</priority></url>
   <url><loc>https://woodcuttool.com/legal/ThumbType/privacy/</loc><lastmod>2026-12-16</lastmod><changefreq>yearly</changefreq><priority>0.55</priority></url>
   <url><loc>https://woodcuttool.com/legal/ThumbType/support/</loc><lastmod>2026-12-16</lastmod><changefreq>monthly</changefreq><priority>0.55</priority></url>
   <url><loc>https://woodcuttool.com/legal/TileFit/privacy/</loc><lastmod>2026-12-16</lastmod><changefreq>yearly</changefreq><priority>0.55</priority></url>
@@ -84,6 +94,8 @@
   <url><loc>https://woodcuttool.com/legal/Tinnitus/support/</loc><lastmod>2026-12-16</lastmod><changefreq>monthly</changefreq><priority>0.55</priority></url>
   <url><loc>https://woodcuttool.com/legal/WatchBench/privacy/</loc><lastmod>2026-12-16</lastmod><changefreq>yearly</changefreq><priority>0.55</priority></url>
   <url><loc>https://woodcuttool.com/legal/WatchBench/support/</loc><lastmod>2026-12-16</lastmod><changefreq>monthly</changefreq><priority>0.55</priority></url>
+  <url><loc>https://woodcuttool.com/legal/WindowFit/privacy/</loc><lastmod>2026-12-21</lastmod><changefreq>yearly</changefreq><priority>0.55</priority></url>
+  <url><loc>https://woodcuttool.com/legal/WindowFit/support/</loc><lastmod>2026-12-21</lastmod><changefreq>monthly</changefreq><priority>0.55</priority></url>
   <url><loc>https://woodcuttool.com/legal/WoodCheck/privacy/</loc><lastmod>2026-12-16</lastmod><changefreq>yearly</changefreq><priority>0.55</priority></url>
   <url><loc>https://woodcuttool.com/legal/WoodCheck/support/</loc><lastmod>2026-12-16</lastmod><changefreq>monthly</changefreq><priority>0.55</priority></url>
   <url><loc>https://woodcuttool.com/legal/YarnFit/privacy/</loc><lastmod>2026-12-16</lastmod><changefreq>yearly</changefreq><priority>0.55</priority></url>

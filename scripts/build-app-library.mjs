@@ -207,7 +207,13 @@ const appSupportDirectory = [
   ["YarnFit", "/legal/YarnFit/privacy/", "/legal/YarnFit/support/"],
   ["CushionCut", "/legal/CushionCut/privacy/", "/legal/CushionCut/support/"],
   ["ReefRounds", "/legal/ReefRounds/privacy/", "/legal/ReefRounds/support/"],
-  ["CabinetRefit", "/legal/CabinetRefit/privacy/", "/legal/CabinetRefit/support/"]
+  ["CabinetRefit", "/legal/CabinetRefit/privacy/", "/legal/CabinetRefit/support/"],
+  ["BidMeasure", "/legal/BidMeasure/privacy/", "/legal/BidMeasure/support/"],
+  ["LabelCrop", "/legal/LabelCrop/privacy/", "/legal/LabelCrop/support/"],
+  ["ShowerFit", "/legal/ShowerFit/privacy/", "/legal/ShowerFit/support/"],
+  ["PartTag", "/legal/PartTag/privacy/", "/legal/PartTag/support/"],
+  ["WindowFit", "/legal/WindowFit/privacy/", "/legal/WindowFit/support/"],
+  ["TambourFit", "/legal/TambourFit/privacy/", "/legal/TambourFit/support/"]
 ];
 
 const featuredApps = [
