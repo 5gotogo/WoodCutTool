@@ -1,7 +1,8 @@
 import assert from 'node:assert/strict';
-import { readFileSync } from 'node:fs';
+import { importPanels } from '../assets/plywood-import.js';
+import { readFileSync, readdirSync } from 'node:fs';
 import vm from 'node:vm';
-import { validateProject, componentHandoff, convertProject, calculateProject, cutListCsv } from '../assets/cut-handoff-model.js';
+import { validateProject, sheetHandoff, componentHandoff, convertProject, calculateProject, cutListCsv } from '../assets/cut-handoff-model.js';
 import { pilotProjects } from './cut-handoff-data.mjs';
 import { plywoodStripHandoff, plywoodStripReservationGuide } from './learn-batch-2026-11-25.mjs';
 import { openConversionDb } from './local-conversion-db.mjs';
@@ -12,6 +13,25 @@ const app = readFileSync(new URL('../assets/app.js', import.meta.url), 'utf8');
 const context = vm.createContext({});
 vm.runInContext(app.slice(app.indexOf('function summarizeParts('), app.indexOf('function optimizeLinearCuts(')) + app.slice(app.indexOf('function packSheets('), app.indexOf('function drawSheet(')), context);
 const pack = context.packSheets;
+const stock = {sheetLength:96, sheetWidth:48, length:49, width:25, qty:3, price:65};
+const estimate = sheetHandoff(stock);
+assert.equal(calculateProject(estimate, pack).sheets * estimate.groups[0].price, 195);
+assert.throws(() => sheetHandoff({...stock, qty:501}), /500/);
+const exact = convertProject(estimate, 'mm');
+Object.assign(exact.groups[0], {sheetLength:2440, sheetWidth:1220, kerf:2, trim:0, allowRotate:false});
+Object.assign(exact.parts[0], {width:1220, qty:2});
+for (const [length, sheets] of [[1218.9,1], [1219,1], [1219.1,2]]) {
+  exact.parts[0].length = length;
+  for (const unit of ['mm', 'in']) {
+    const layout = calculateProject(convertProject(exact, unit), pack);
+    assert.ok(layout.complete);
+    assert.equal(layout.sheets, sheets, length + ' mm in ' + unit);
+  }
+}
+exact.groups[0].trim = 0.01;
+assert.equal(calculateProject(exact, pack).rejected, 2);
+assert.equal(calculateProject(exact, pack).sheets, 0);
+
 for (const pilot of pilotProjects) {
   const result = calculateProject(pilot, pack);
   assert.equal(result.complete, true, pilot.scenario);
@@ -69,6 +89,35 @@ for (const [route, expectedPayload] of handoffPages) {
   const payload = validateProject(JSON.parse(match[1]));
   assert.deepEqual(payload, expectedPayload);
 }
+// Check the actual published handoffs, including hand-authored templates.
+for (const section of ['examples', 'templates']) {
+  const root = new URL('../' + section + '/', import.meta.url);
+  const routes = readdirSync(root).filter(name => name.endsWith('-cut-list') || name === '4x8-plywood-sheet');
+  assert.ok(routes.length >= (section === 'examples' ? 75 : 120));
+  for (const route of routes) {
+    const page = readFileSync(new URL(route+'/index.html', root), 'utf8');
+    const payloads = [...page.matchAll(/<script type="application\/json" data-handoff-payload>(.*?)<\/script>/gs)];
+    assert.equal(payloads.length, 1, route);
+    const input = validateProject(JSON.parse(payloads[0][1]));
+    input.groups[0].price = 65;
+    const result = calculateProject(input,pack);
+    const shape = p => p.parts.map(({label,length,width,qty})=>[label,length,width,qty]);
+    const csv = importPanels(cutListCsv(input,result),'mm');
+    assert.deepEqual(shape(csv),shape(input),route);
+    assert.equal(csv.groups[0].price,65,route);
+    assert.equal(calculateProject(csv,pack).sheets,result.sheets,route);
+    if (section === 'examples') {
+      const download = importPanels(readFileSync(new URL('data/'+route+'.csv',root),'utf8'),'mm');
+      assert.deepEqual(shape(download),shape(input),route);
+    }
+    if (section === 'templates' && route === 'drawer-box-cut-list') assert.deepEqual(input.groups.map(g=>g.thickness),[.5,.25]);
+  }
+}
+assert.equal(importPanels('Side\t400\t300\t2','mm').parts[0].length,400);
+assert.equal(importPanels('name,length,width,qty\r\n"Side, ""A""",30,12,2','in').parts[0].label,'Side, "A"');
+for (const bad of ['Side,30,12,0','A,1,2,501','"bad,1,2,3','part,length,width,qty,unit\nA,1,2,3,in\nB,1,2,3,mm','{"version":5}']) {
+  assert.throws(()=>importPanels(bad,'in'));
+}
 const db = openConversionDb();
 const env = { CONVERSION_DB: db, CONVERSION_REPORT_TOKEN: 'test-only' };
 const today = new Date().toISOString().slice(0, 10);
@@ -104,5 +153,27 @@ assert.equal(json.summary[0].completionPerSubmit, 1);
 assert.equal(json.summary[0].exportPerCompletion, 21);
 assert.equal(json.summary[0].resultAppClickPerImpression, 1);
 assert.ok(!(await (await report('&format=csv')).text()).includes('notes'));
+for (const placement of ['home-hero','home-qr','home-calculator','home-bottom','result-cta','result-qr']) {
+  const path = placement.startsWith('home') ? '/' : '/apps/cutlist/';
+  for (const name of ['cta_impression','app_store_click']) {
+    assert.equal((await event(name, {scenario:'none', source:'cutlist', placement}, {path})).status, 204);
+  }
+}
+await event('calculator_submit', {calculator:'plywood'});
+await event('calculator_complete', {calculator:'plywood', result_class:'incomplete'});
+await event('calculator_complete', {calculator:'plywood'});
+for (const [calculator, result_class, path] of [['plywood','complete','/plywood-cut-calculator/'],['sheet','estimate','/sheet-calculator/'],['sheet','no-fit','/sheet-calculator/']]) {
+  assert.equal((await event('calculator_complete', {scenario:'sheet-estimate', calculator, result_class}, {path})).status, 204);
+}
+const {summary} = await (await report()).json();
+const group = summary.find(r => r.scenario === 'bookshelf');
+assert.deepEqual(group.outcomes, {complete:1, incomplete:1, unclassified:1});
+assert.equal(group.completeLayoutPerSubmit, 0.5);
+assert.deepEqual(summary.find(r => r.route === '/sheet-calculator/').outcomes, {estimate:1, 'no-fit':1});
+assert.deepEqual(summary.find(r => r.route === '/plywood-cut-calculator/').outcomes, {complete:1});
+const slots = Object.assign({}, ...summary.filter(r => r.scenario === 'none').map(r => r.placements));
+assert.equal(Object.keys(slots).length, 6);
+for (const slot of Object.values(slots)) assert.deepEqual(slot,{impressions:1, clicks:1, clicksPerImpression:1});
+assert.match(await (await report('&format=csv')).text(), /"incomplete"/);
 db.close();
-console.log('P0 checks passed: 3 pilots, units, groups, orientation, geometry, invalid inputs, CSV safety, daily SQL, privacy, DNT, report authentication and ratios.');
+console.log('P0 checks passed: all published examples and templates, CSV round trips, 3 pilots, units, groups, orientation, geometry, invalid inputs, CSV safety, daily SQL, privacy, DNT, report authentication and ratios.');

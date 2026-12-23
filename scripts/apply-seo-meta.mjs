@@ -87,7 +87,7 @@ const pages = {
   },
   "plywood-cut-calculator/index.html": {
     title: "Free Plywood Cut Calculator & Sheet Layout Optimizer",
-    desc: "Free plywood cut calculator. Plan sheet layouts, add saw kerf, count sheets, and cut less waste before you touch the saw. No login, works offline.",
+    desc: "Free plywood cut calculator with visual sheet layouts. Import CSV or paste Excel rows, set kerf and grain, compare cost and save projects locally.",
     bc: [["Home", "/"], ["Tools", "/tools/"], ["Plywood Cut Calculator", "/plywood-cut-calculator/"]]
   },
   "cut-list-calculator/index.html": {

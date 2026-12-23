@@ -69,7 +69,7 @@ const softwareTools = [
     name: "Plywood Cut Calculator",
     subCategory: "Plywood layout calculator",
     operatingSystem: "Any",
-    description: "Free browser-based plywood cut calculator for sheet size, part dimensions, saw kerf, rotation rules, sheet count, layout preview, and waste percentage.",
+    description: "Free plywood layout planner with CSV import, kerf and rotation settings, material groups, sheet previews and local project storage.",
     keywords: ["plywood cut calculator", "sheet cutting optimizer", "plywood layout planner", "woodworking calculator", "reduce plywood waste"],
     features: ["Plywood sheet layout", "Part quantity planning", "Kerf allowance", "Rotation setting", "Waste percentage", "Sheet count estimate"],
     audience: "DIY woodworkers, cabinet makers, garage shops, and sheet-good users",
@@ -77,12 +77,12 @@ const softwareTools = [
       ["Enter your sheet size", "Set the plywood sheet dimensions you plan to buy, such as 48 by 96 inches for a standard 4x8 sheet."],
       ["Add your parts and quantities", "List each panel with its width, length, and how many you need."],
       ["Set the saw kerf", "Enter your blade kerf (often 1/8 inch) so the layout accounts for material removed by each cut."],
-      ["Review the layout and sheet count", "Check the generated sheet layout, sheet count, and waste percentage, then adjust parts if needed before buying."]
+      ["Review the layout and sheet count", "Check each material group, sheet count and usable-area yield. Resolve unplaced parts before buying."]
     ],
     faq: [
       ...commonFaq,
       ["What is a plywood cut calculator?", "A plywood cut calculator estimates how project parts fit on plywood sheets after sheet size, part dimensions, quantity, saw kerf, and rotation settings are entered."],
-      ["Can this calculator replace CutList?", "Use the browser calculator for quick estimates. Use CutList when the project needs saved local layouts, offline access, PDF export, or repeat editing on iPhone."]
+      ["Can this calculator replace CutList?", "Save local projects and export CSV or JSON in the free browser calculator. CutList requires a subscription for offline iPhone planning and PDF export."]
     ]
   },
   {

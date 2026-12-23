@@ -189,6 +189,10 @@ for (const file of files) {
 
   const title = firstMatch(html, /<title>([^<]*)<\/title>/i);
   const description = metaContent(html, "description");
+  // Check reader-facing text and page descriptions, leaving schema and editorial metadata intact.
+  const visible = html.replace(/<(script|style)\b[^>]*>[\s\S]*?<\/\1>/gi, " ").replace(/<[^>]+>/g, " ").replace(/\s+/g, " ");
+  const internal = (visible + " " + description).match(/\b(?:target keywords|research-style SEO|SEO landing page|search intent|cluster maintenance rule|before adding another URL|why this title uses|SEO guide|for SEO|keyword variants|answer-first search results|high-intent query|canonical component page|canonical tool|thin pages|subscription funnel)\b/i);
+  if (internal) issues.push(["editorial instructions in public copy", file, internal[0]]);
   const canonical = linkHref(html, "canonical");
   const h1s = h1Texts(html);
   const titleCount = (html.match(/<title>/gi) ?? []).length;

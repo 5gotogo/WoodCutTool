@@ -311,7 +311,7 @@ ${head({ title, description, canonical })}
     </section>
 
     <section class="section">
-      <div class="section-heading compact"><p class="eyebrow">Common woods</p><h2>Start with familiar species.</h2><p>These pages are the fastest entry points for common search terms. Each page links back to calculators, CutList, and related woodworking guides.</p></div>
+      <div class="section-heading compact"><p class="eyebrow">Common woods</p><h2>Start with familiar species.</h2><p>Choose a species to check its properties and find tools for your project.</p></div>
       <div class="wood-featured-links">${featured}</div>
     </section>
 

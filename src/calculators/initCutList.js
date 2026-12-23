@@ -30,7 +30,7 @@ function initCutList() {
         <div class="metric"><strong>${plan.boards.length}</strong><span>Boards required</span></div>
         <div class="metric"><strong>${format(plan.wastePercent)}%</strong><span>Waste</span></div>
         <div class="metric"><strong>${format(plan.usedLength)} in</strong><span>Cut length</span></div>
-        <div class="metric"><strong>${format(plan.kerfLoss)} in</strong><span>Kerf loss</span></div>
+        <div class="metric"><strong>${format(plan.kerfLoss, 3)} in</strong><span>Kerf loss</span></div>
       </div>
       ${renderLinearPlan(plan, boardLength)}
       ${rejected}

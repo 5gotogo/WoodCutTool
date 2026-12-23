@@ -490,13 +490,13 @@ function pillarClusterSection(page) {
   }
 
   const cards = [
-    ...(page.slug === cluster.pillarSlug ? [] : [{ slug: cluster.pillarSlug, h1: pageTitleBySlug[cluster.pillarSlug], label: "Pillar guide" }]),
+    ...(page.slug === cluster.pillarSlug ? [] : [{ slug: cluster.pillarSlug, h1: pageTitleBySlug[cluster.pillarSlug], label: "Main guide" }]),
     ...related.map((candidate) => ({ ...candidate, label: "Cluster guide" })),
   ];
 
   return `<section class="related-tools-guides learn-cluster-links">
         <p class="eyebrow">${escapeHtml(cluster.title)}</p>
-        <h2>Continue through this Learn pillar</h2>
+        <h2>Related guides for your project</h2>
         <p>${escapeHtml(cluster.description)}</p>
         <div class="related-grid">
           ${cards.map((candidate) => `<a href="/learn/${candidate.slug}/"><span>${escapeHtml(candidate.label)}</span><strong>${escapeHtml(candidate.h1)}</strong></a>`).join("\n          ")}
@@ -534,10 +534,12 @@ function articleJsonLd(article) {
   </script>`;
 }
 
-function targetKeywords(article) {
+function practicalLinks(page) {
+  const topic = learnClusterById.get(page.slug === "plywood-cut-list-calculator" ? "layout-optimization" : learnClusterId(page));
+  const links = topic.actions.filter(([href]) => href !== `/learn/${page.slug}/`).slice(0, 2);
   return `<section class="article-application-panel">
-        <p class="eyebrow">Target keywords</p>
-        <div class="related-grid">${article.keywords.map((keyword) => `<a href="/tools/"><span>Keyword</span><strong>${escapeHtml(keyword)}</strong></a>`).join("")}</div>
+        <p class="eyebrow">Try it on your project</p>
+        <div class="related-grid">${links.map(([href, label, type]) => `<a href="${escapeHtml(href)}"><span>${escapeHtml(type)}</span><strong>${escapeHtml(label)}</strong></a>`).join("")}</div>
       </section>`;
 }
 
@@ -632,7 +634,7 @@ ${head({
       <h1>${escapeHtml(article.h1)}</h1>
       <p class="lead">${escapeHtml(article.intro)}</p>${learnWoodImageAfter(article, 0, "hero")}
       <p class="article-byline">By <a href="/about/">WoodCutTool Editorial Team</a> · Built to help readers move from a concept to a checked material or cutting plan.</p>
-      ${article.showKeywords === false ? "" : targetKeywords(article)}
+      ${practicalLinks(article)}
       ${learnArticleSections(article)}
       ${planningTransition(article)}
       ${recommendedNextStep(article)}
@@ -695,7 +697,7 @@ function faqSection(page) {
 
 function internalLinksSection(page) {
   return `<section class="related-tools-guides">
-        <p class="eyebrow">Internal links</p>
+        <p class="eyebrow">Related resources</p>
         <h2>Continue planning with WoodCutTool</h2>
         <div class="related-grid">
           ${page.links.map(([href, label]) => `<a href="${href}"><span>Recommended</span><strong>${escapeHtml(label)}</strong></a>`).join("\n          ")}
@@ -724,10 +726,10 @@ ${head({
   <main id="main" class="article-shell">
     <article class="article-body">
       ${hierarchy.visibleBreadcrumb}
-      <p class="eyebrow">SEO landing page</p>
+      <p class="eyebrow">Planning guide</p>
       <h1>${escapeHtml(page.h1)}</h1>
       <p class="lead">${escapeHtml(page.description)}</p>${learnWoodImageAfter(page, 0, "hero")}
-      ${targetKeywords(page)}
+      ${practicalLinks(page)}
       <section>
         <h2>The problem</h2>
         <p>${escapeHtml(page.problem)}</p>
@@ -760,7 +762,7 @@ function learnJsonLd() {
         "@id": `${siteUrl}/learn/#collection`,
         name: "WoodCutTool Learn",
         url: `${siteUrl}/learn/`,
-        description: `Browse ${allLearnPages.length} guides organized into 12 woodworking planning pillars for cut lists, cabinets, plywood, cutting quality, estimating, installation, and project workflows.`,
+        description: `Browse ${allLearnPages.length} guides organized into 12 woodworking topics for cut lists, cabinets, plywood, cutting quality, estimating, installation, and project workflows.`,
         mainEntity: {
           "@type": "ItemList",
           itemListElement: allLearnPages.map((article, index) => ({
@@ -859,13 +861,13 @@ ${head({
       <p class="eyebrow">Learn topic hub · ${pages.length} guides</p>
       <h1>${escapeHtml(cluster.title)} Guides</h1>
       <p class="lead">${escapeHtml(cluster.opening)}</p>
-      <div class="hero-actions"><a class="button" href="${pillarRoute}" data-conversion-event="pillar_guide_click" data-conversion-cluster="${escapeHtml(cluster.id)}" data-conversion-source-route="${sourceRoute}" data-conversion-placement="hero" data-conversion-destination-type="pillar-guide" data-conversion-destination-route="${pillarRoute}">Start with the pillar guide</a><a class="button secondary" href="#guide-directory">Browse all ${pages.length} guides</a></div>
+      <div class="hero-actions"><a class="button" href="${pillarRoute}" data-conversion-event="pillar_guide_click" data-conversion-cluster="${escapeHtml(cluster.id)}" data-conversion-source-route="${sourceRoute}" data-conversion-placement="hero" data-conversion-destination-type="pillar-guide" data-conversion-destination-route="${pillarRoute}">Read the main guide</a><a class="button secondary" href="#guide-directory">Browse all ${pages.length} guides</a></div>
     </section>
 
     <section class="section">
       <div class="research-metrics" aria-label="${escapeHtml(cluster.title)} topic summary">
         <article class="research-metric"><span>Guides</span><strong>${pages.length}</strong><small>One method or project decision per page</small></article>
-        <article class="research-metric"><span>Pillar</span><strong>1</strong><small>${escapeHtml(pageTitleBySlug[cluster.pillarSlug])}</small></article>
+        <article class="research-metric"><span>Main guide</span><strong>1</strong><small>${escapeHtml(pageTitleBySlug[cluster.pillarSlug])}</small></article>
         <article class="research-metric"><span>Workflow</span><strong>4 stages</strong><small>Input, verify, release, preserve</small></article>
         <article class="research-metric"><span>Quality gate</span><strong>Evidence</strong><small>Source, owner, revision, and stop condition</small></article>
       </div>
@@ -873,9 +875,9 @@ ${head({
 
     <section class="section">
       <div class="section-heading compact">
-        <p class="eyebrow">Search intent contract</p>
+        <p class="eyebrow">Getting started</p>
         <h2>${escapeHtml(cluster.query)}</h2>
-        <p>This hub is a navigation and decision surface. The pillar guide explains the full method, supporting guides isolate one input or workflow, Troubleshooting diagnoses failures, Checklists release irreversible work, Worksheets preserve project evidence, and calculators or apps apply the reviewed inputs.</p>
+        <p>Work through the four steps below with your own measurements. Keep a copy of the original dimensions and assumptions. If a check fails, change one input at a time and compare the result with your first version.</p>
       </div>
       <div class="steps-grid">
         ${cluster.sequence.map(([heading, body], index) => `<article class="step-card"><span>${index + 1}</span><h3>${escapeHtml(heading)}</h3><p>${escapeHtml(body)}</p></article>`).join("\n        ")}
@@ -898,8 +900,8 @@ ${head({
     <section class="section">
       <div class="section-heading compact">
         <p class="eyebrow">Apply the method</p>
-        <h2>Move from reading to a checked project action</h2>
-        <p>Choose the surface matching the next decision. Calculators and apps test inputs, Worksheets retain project values, Checklists control release, Troubleshooting isolates disagreements, and source-linked examples or research make assumptions inspectable.</p>
+        <h2>Choose your next step</h2>
+        <p>Use these resources to check your measurements, record what you tried and decide what to do next. If two results disagree, compare the units, material assumptions and allowances before making changes.</p>
       </div>
       <div class="related-grid">
         ${cluster.actions.map(([href, label, type], index) => `<a href="${href}" data-conversion-event="topic_action_click" data-conversion-cluster="${escapeHtml(cluster.id)}" data-conversion-source-route="${sourceRoute}" data-conversion-placement="topic-action-${index + 1}" data-conversion-destination-type="${escapeHtml(String(type).toLowerCase().replaceAll(/[^a-z0-9]+/g, "-"))}" data-conversion-destination-route="${escapeHtml(href)}"><span>${escapeHtml(type)}</span><strong>${escapeHtml(label)}</strong></a>`).join("\n        ")}
@@ -910,10 +912,10 @@ ${head({
       <div class="section-heading compact">
         <p class="eyebrow">Complete topic directory</p>
         <h2>${pages.length} ${escapeHtml(cluster.title)} guides</h2>
-        <p>Begin with the pillar when the workflow is unfamiliar. Open a supporting guide when the project already has a specific input, material, fit, quality, estimating, or handoff question.</p>
+        <p>Start with the main guide for an overview. If you already have measurements or a specific problem, choose a guide below that matches your next decision.</p>
       </div>
       <div class="grid tools">
-        ${orderedPages.map((page) => `<article class="card"><p class="eyebrow">${page.slug === cluster.pillarSlug ? "Pillar guide" : "Supporting guide"}</p><h3>${escapeHtml(page.h1)}</h3><p>${escapeHtml(page.description)}</p><a class="card-link" href="/learn/${page.slug}/">Read guide</a></article>`).join("\n        ")}
+        ${orderedPages.map((page) => `<article class="card"><p class="eyebrow">${page.slug === cluster.pillarSlug ? "Main guide" : "Field guide"}</p><h3>${escapeHtml(page.h1)}</h3><p>${escapeHtml(page.description)}</p><a class="card-link" href="/learn/${page.slug}/">Read guide</a></article>`).join("\n        ")}
       </div>
     </section>
 
@@ -926,9 +928,9 @@ ${head({
 
     <section class="section">
       <div class="research-note">
-        <p class="eyebrow">Cluster maintenance rule</p>
-        <h2>Improve the existing route before creating a close variant</h2>
-        <p>Use this hub to identify the page role before adding another URL. Expand the pillar when the complete method is missing, improve a supporting guide when one input or decision lacks depth, open Troubleshooting for a failure-shaped query, and use a Checklist or Worksheet when the user needs a release gate or durable record. Publish a new guide only when the question, required evidence, and next action remain distinct after that review.</p>
+        <p class="eyebrow">Project notes</p>
+        <h2>Keep a record of what changed</h2>
+        <p>Before you leave the bench, write down the units, the source of each measurement and the date. Mark any dimensions you still need to confirm. When a measurement changes, check each part or quantity that depends on it. Save the updated list with a new date and set aside the older copy so that everyone working on the project uses the same version.</p>
       </div>
     </section>
 
@@ -960,7 +962,7 @@ function learnClusterSections() {
         <span>${pages.length} guides</span>
       </div>
       <div class="grid tools">
-        ${pages.map((page) => `<article class="card"><p class="eyebrow">${page.slug === cluster.pillarSlug ? "Pillar guide" : "Supporting guide"}</p><h3>${escapeHtml(page.h1)}</h3><p>${escapeHtml(page.description)}</p><a class="card-link" href="/learn/${page.slug}/">Read guide</a></article>`).join("\n        ")}
+        ${pages.map((page) => `<article class="card"><p class="eyebrow">${page.slug === cluster.pillarSlug ? "Main guide" : "Field guide"}</p><h3>${escapeHtml(page.h1)}</h3><p>${escapeHtml(page.description)}</p><a class="card-link" href="/learn/${page.slug}/">Read guide</a></article>`).join("\n        ")}
       </div>
     </section>`;
   }).join("\n    ");
@@ -971,7 +973,7 @@ function learnIndexPage() {
 <html lang="en">
 ${head({
     title: `${allLearnPages.length} Woodworking Guides by Project | WoodCutTool`,
-    description: `Browse ${allLearnPages.length} woodworking guides in 12 pillars covering cut lists, cabinets, plywood, cutting quality, estimating, installation, stairs, tile, quilts, and shop workflow.`,
+    description: `Browse ${allLearnPages.length} woodworking guides in 12 topics covering cut lists, cabinets, plywood, cutting quality, estimating, installation, stairs, tile, quilts, and shop workflow.`,
     canonical: `${siteUrl}/learn/`,
     jsonLd: learnJsonLd(),
     extraStyles: libraryStyles

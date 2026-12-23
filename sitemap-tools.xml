@@ -7,17 +7,17 @@
     <image:image><image:loc>https://woodcuttool.com/assets/images/learn/stair-planning.webp</image:loc></image:image>
     <image:image><image:loc>https://woodcuttool.com/assets/images/tools/tools-measurement.webp</image:loc></image:image>
     <image:image><image:loc>https://woodcuttool.com/assets/images/learn/workshop-layout.webp</image:loc></image:image></url>
-  <url><loc>https://woodcuttool.com/tools/components/</loc><lastmod>2026-09-05</lastmod><changefreq>weekly</changefreq><priority>0.94</priority></url>
+  <url><loc>https://woodcuttool.com/tools/components/</loc><lastmod>2026-12-23</lastmod><changefreq>weekly</changefreq><priority>0.94</priority></url>
   <url><loc>https://woodcuttool.com/cutlist/</loc><lastmod>2026-07-23</lastmod><changefreq>weekly</changefreq><priority>0.98</priority></url>
   <url><loc>https://woodcuttool.com/quiltfit/</loc><lastmod>2026-07-23</lastmod><changefreq>weekly</changefreq><priority>0.92</priority></url>
   <url><loc>https://woodcuttool.com/tile-calculator/</loc><lastmod>2026-07-31</lastmod><changefreq>weekly</changefreq><priority>0.92</priority></url>
   <url><loc>https://woodcuttool.com/stringer/</loc><lastmod>2026-09-01</lastmod><changefreq>weekly</changefreq><priority>0.92</priority></url>
-  <url><loc>https://woodcuttool.com/cut-list-calculator/</loc><lastmod>2026-07-23</lastmod><changefreq>weekly</changefreq><priority>0.95</priority></url>
-  <url><loc>https://woodcuttool.com/plywood-cut-calculator/</loc><lastmod>2026-11-25</lastmod><changefreq>weekly</changefreq><priority>0.95</priority></url>
-  <url><loc>https://woodcuttool.com/stair-stringer-calculator/</loc><lastmod>2026-09-01</lastmod><changefreq>monthly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://woodcuttool.com/cut-list-calculator/</loc><lastmod>2026-12-23</lastmod><changefreq>weekly</changefreq><priority>0.95</priority></url>
+  <url><loc>https://woodcuttool.com/plywood-cut-calculator/</loc><lastmod>2026-12-23</lastmod><changefreq>weekly</changefreq><priority>0.95</priority></url>
+  <url><loc>https://woodcuttool.com/stair-stringer-calculator/</loc><lastmod>2026-12-23</lastmod><changefreq>monthly</changefreq><priority>0.9</priority></url>
   <url><loc>https://woodcuttool.com/board-foot-calculator/</loc><lastmod>2026-07-23</lastmod><changefreq>monthly</changefreq><priority>0.85</priority></url>
-  <url><loc>https://woodcuttool.com/wood-waste-calculator/</loc><lastmod>2026-07-23</lastmod><changefreq>monthly</changefreq><priority>0.85</priority></url>
-  <url><loc>https://woodcuttool.com/kerf-calculator/</loc><lastmod>2026-07-23</lastmod><changefreq>monthly</changefreq><priority>0.85</priority></url>
+  <url><loc>https://woodcuttool.com/wood-waste-calculator/</loc><lastmod>2026-12-23</lastmod><changefreq>monthly</changefreq><priority>0.85</priority></url>
+  <url><loc>https://woodcuttool.com/kerf-calculator/</loc><lastmod>2026-12-23</lastmod><changefreq>monthly</changefreq><priority>0.85</priority></url>
   <url><loc>https://woodcuttool.com/assembly-check/</loc><lastmod>2026-10-14</lastmod><changefreq>monthly</changefreq><priority>0.94</priority></url>
   <url><loc>https://woodcuttool.com/assembly-check/dry-fit-release/</loc><lastmod>2026-10-14</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
   <url><loc>https://woodcuttool.com/assembly-check/measure-diagonals/</loc><lastmod>2026-10-14</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
@@ -35,9 +35,9 @@
   <url><loc>https://woodcuttool.com/built-in-scribe/release-and-handoff/</loc><lastmod>2026-11-13</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
   <url><loc>https://woodcuttool.com/built-in-scribe/set-cabinet-datum/</loc><lastmod>2026-11-13</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
   <url><loc>https://woodcuttool.com/built-in-scribe/transfer-scribe-to-template/</loc><lastmod>2026-11-13</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://woodcuttool.com/cabinet-cut-list-calculator/</loc><lastmod>2026-09-16</lastmod><changefreq>monthly</changefreq><priority>0.7</priority>
+  <url><loc>https://woodcuttool.com/cabinet-cut-list-calculator/</loc><lastmod>2026-12-23</lastmod><changefreq>monthly</changefreq><priority>0.7</priority>
     <image:image><image:loc>https://woodcuttool.com/assets/images/tools/tools-cabinet-800.webp</image:loc></image:image></url>
-  <url><loc>https://woodcuttool.com/cabinet-door-calculator/</loc><lastmod>2026-09-21</lastmod><changefreq>monthly</changefreq><priority>0.7</priority>
+  <url><loc>https://woodcuttool.com/cabinet-door-calculator/</loc><lastmod>2026-12-23</lastmod><changefreq>monthly</changefreq><priority>0.7</priority>
     <image:image><image:loc>https://woodcuttool.com/assets/images/tools/tools-cabinet-800.webp</image:loc></image:image></url>
   <url><loc>https://woodcuttool.com/cabinet-refacing/</loc><lastmod>2026-11-19</lastmod><changefreq>monthly</changefreq><priority>0.94</priority></url>
   <url><loc>https://woodcuttool.com/cabinet-refacing/choose-hinges-and-check-swing/</loc><lastmod>2026-11-19</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
@@ -83,7 +83,7 @@
     <image:image><image:loc>https://woodcuttool.com/assets/images/compare/compare-construction-800.webp</image:loc></image:image></url>
   <url><loc>https://woodcuttool.com/deck-stain-calculator/</loc><lastmod>2026-09-16</lastmod><changefreq>monthly</changefreq><priority>0.7</priority>
     <image:image><image:loc>https://woodcuttool.com/assets/images/compare/compare-construction-800.webp</image:loc></image:image></url>
-  <url><loc>https://woodcuttool.com/deck-stair-calculator/</loc><lastmod>2026-09-16</lastmod><changefreq>monthly</changefreq><priority>0.7</priority>
+  <url><loc>https://woodcuttool.com/deck-stair-calculator/</loc><lastmod>2026-12-23</lastmod><changefreq>monthly</changefreq><priority>0.7</priority>
     <image:image><image:loc>https://woodcuttool.com/assets/images/compare/compare-construction-800.webp</image:loc></image:image></url>
   <url><loc>https://woodcuttool.com/door-installation/</loc><lastmod>2026-11-04</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
   <url><loc>https://woodcuttool.com/door-installation/back-face-handing/</loc><lastmod>2026-11-04</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
@@ -98,7 +98,7 @@
   <url><loc>https://woodcuttool.com/door-installation/revision-and-installation-handover/</loc><lastmod>2026-11-04</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
   <url><loc>https://woodcuttool.com/door-installation/tapered-gap-diagnosis/</loc><lastmod>2026-11-04</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
   <url><loc>https://woodcuttool.com/door-installation/units-and-print-transfer/</loc><lastmod>2026-11-04</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://woodcuttool.com/drawer-box-calculator/</loc><lastmod>2026-09-16</lastmod><changefreq>monthly</changefreq><priority>0.7</priority>
+  <url><loc>https://woodcuttool.com/drawer-box-calculator/</loc><lastmod>2026-12-23</lastmod><changefreq>monthly</changefreq><priority>0.7</priority>
     <image:image><image:loc>https://woodcuttool.com/assets/images/tools/tools-cabinet-800.webp</image:loc></image:image></url>
   <url><loc>https://woodcuttool.com/drawer-fit/</loc><lastmod>2026-12-01</lastmod><changefreq>monthly</changefreq><priority>0.94</priority></url>
   <url><loc>https://woodcuttool.com/drawer-fit/applied-versus-grooved-bottom/</loc><lastmod>2026-10-23</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
@@ -183,7 +183,7 @@
   <url><loc>https://woodcuttool.com/joist-span-calculator/</loc><lastmod>2026-09-16</lastmod><changefreq>monthly</changefreq><priority>0.7</priority>
     <image:image><image:loc>https://woodcuttool.com/assets/images/compare/compare-construction-800.webp</image:loc></image:image></url>
   <url><loc>https://woodcuttool.com/lumber-calculator/</loc><lastmod>2026-07-23</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://woodcuttool.com/material-cost-calculator/</loc><lastmod>2026-07-23</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://woodcuttool.com/material-cost-calculator/</loc><lastmod>2026-12-23</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
   <url><loc>https://woodcuttool.com/material-library/</loc><lastmod>2026-07-23</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
   <url><loc>https://woodcuttool.com/material-list-generator/</loc><lastmod>2026-07-23</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
   <url><loc>https://woodcuttool.com/offcut-planner/</loc><lastmod>2026-12-02</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
@@ -207,7 +207,7 @@
     <image:image><image:loc>https://woodcuttool.com/assets/images/compare/compare-construction-800.webp</image:loc></image:image></url>
   <url><loc>https://woodcuttool.com/rafter-length-calculator/</loc><lastmod>2026-09-16</lastmod><changefreq>monthly</changefreq><priority>0.7</priority>
     <image:image><image:loc>https://woodcuttool.com/assets/images/compare/compare-construction-800.webp</image:loc></image:image></url>
-  <url><loc>https://woodcuttool.com/rise-run-calculator/</loc><lastmod>2026-09-16</lastmod><changefreq>monthly</changefreq><priority>0.7</priority>
+  <url><loc>https://woodcuttool.com/rise-run-calculator/</loc><lastmod>2026-12-23</lastmod><changefreq>monthly</changefreq><priority>0.7</priority>
     <image:image><image:loc>https://woodcuttool.com/assets/images/compare/compare-construction-800.webp</image:loc></image:image></url>
   <url><loc>https://woodcuttool.com/roof-pitch-calculator/</loc><lastmod>2026-09-16</lastmod><changefreq>monthly</changefreq><priority>0.7</priority>
     <image:image><image:loc>https://woodcuttool.com/assets/images/compare/compare-construction-800.webp</image:loc></image:image></url>
@@ -216,7 +216,7 @@
   <url><loc>https://woodcuttool.com/roofing-calculator/</loc><lastmod>2026-09-16</lastmod><changefreq>monthly</changefreq><priority>0.7</priority>
     <image:image><image:loc>https://woodcuttool.com/assets/images/compare/compare-construction-800.webp</image:loc></image:image></url>
   <url><loc>https://woodcuttool.com/screw-size-finder/</loc><lastmod>2026-07-23</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://woodcuttool.com/sheet-calculator/</loc><lastmod>2026-11-05</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://woodcuttool.com/sheet-calculator/</loc><lastmod>2026-12-23</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
   <url><loc>https://woodcuttool.com/sheet-defect-mapper/</loc><lastmod>2026-12-02</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
   <url><loc>https://woodcuttool.com/shelf-pin-layout/</loc><lastmod>2026-10-23</lastmod><changefreq>monthly</changefreq><priority>0.94</priority></url>
   <url><loc>https://woodcuttool.com/shelf-pin-layout/32mm-grid-and-setbacks/</loc><lastmod>2026-10-23</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
@@ -241,30 +241,30 @@
   <url><loc>https://woodcuttool.com/solid-wood-milling/side-table-apron-worked-example/</loc><lastmod>2026-11-04</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
   <url><loc>https://woodcuttool.com/solid-wood-milling/staged-milling-batch/</loc><lastmod>2026-11-04</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
   <url><loc>https://woodcuttool.com/solid-wood-milling/warp-and-thickness/</loc><lastmod>2026-11-04</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://woodcuttool.com/stair-angle-calculator/</loc><lastmod>2026-09-16</lastmod><changefreq>monthly</changefreq><priority>0.7</priority>
+  <url><loc>https://woodcuttool.com/stair-angle-calculator/</loc><lastmod>2026-12-23</lastmod><changefreq>monthly</changefreq><priority>0.7</priority>
     <image:image><image:loc>https://woodcuttool.com/assets/images/compare/compare-construction-800.webp</image:loc></image:image></url>
-  <url><loc>https://woodcuttool.com/stair-calculator/</loc><lastmod>2026-09-16</lastmod><changefreq>monthly</changefreq><priority>0.7</priority>
+  <url><loc>https://woodcuttool.com/stair-calculator/</loc><lastmod>2026-12-23</lastmod><changefreq>monthly</changefreq><priority>0.7</priority>
     <image:image><image:loc>https://woodcuttool.com/assets/images/compare/compare-construction-800.webp</image:loc></image:image></url>
   <url><loc>https://woodcuttool.com/tabletop-build/</loc><lastmod>2026-12-01</lastmod><changefreq>monthly</changefreq><priority>0.94</priority></url>
   <url><loc>https://woodcuttool.com/tabletop-build/attach-to-the-base/</loc><lastmod>2026-11-29</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
   <url><loc>https://woodcuttool.com/tabletop-build/flatten-and-square/</loc><lastmod>2026-11-29</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
   <url><loc>https://woodcuttool.com/tabletop-build/select-and-match-boards/</loc><lastmod>2026-11-29</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
   <url><loc>https://woodcuttool.com/tabletop-build/size-the-glue-up-blank/</loc><lastmod>2026-11-29</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://woodcuttool.com/tools/components/adjustable-shelf-pack-calculator/</loc><lastmod>2026-09-05</lastmod><changefreq>monthly</changefreq><priority>0.84</priority></url>
-  <url><loc>https://woodcuttool.com/tools/components/applied-back-panel-calculator/</loc><lastmod>2026-09-05</lastmod><changefreq>monthly</changefreq><priority>0.84</priority></url>
-  <url><loc>https://woodcuttool.com/tools/components/cabinet-hanging-rail-calculator/</loc><lastmod>2026-09-05</lastmod><changefreq>monthly</changefreq><priority>0.84</priority></url>
-  <url><loc>https://woodcuttool.com/tools/components/cabinet-structure/</loc><lastmod>2026-07-30</lastmod><changefreq>monthly</changefreq><priority>0.84</priority></url>
-  <url><loc>https://woodcuttool.com/tools/components/captured-back-panel-calculator/</loc><lastmod>2026-09-05</lastmod><changefreq>monthly</changefreq><priority>0.84</priority></url>
-  <url><loc>https://woodcuttool.com/tools/components/divider-partition-cut-list-calculator/</loc><lastmod>2026-09-05</lastmod><changefreq>monthly</changefreq><priority>0.84</priority></url>
-  <url><loc>https://woodcuttool.com/tools/components/drawer-front-grid-calculator/</loc><lastmod>2026-09-05</lastmod><changefreq>monthly</changefreq><priority>0.84</priority></url>
-  <url><loc>https://woodcuttool.com/tools/components/face-frame-cut-list-calculator/</loc><lastmod>2026-09-05</lastmod><changefreq>monthly</changefreq><priority>0.84</priority></url>
-  <url><loc>https://woodcuttool.com/tools/components/filler-scribe-panel-calculator/</loc><lastmod>2026-09-05</lastmod><changefreq>monthly</changefreq><priority>0.84</priority></url>
-  <url><loc>https://woodcuttool.com/tools/components/finished-end-panel-calculator/</loc><lastmod>2026-09-05</lastmod><changefreq>monthly</changefreq><priority>0.84</priority></url>
-  <url><loc>https://woodcuttool.com/tools/components/fixed-shelf-cut-list-calculator/</loc><lastmod>2026-12-02</lastmod><changefreq>monthly</changefreq><priority>0.84</priority></url>
-  <url><loc>https://woodcuttool.com/tools/components/fronts-panels-installation/</loc><lastmod>2026-07-30</lastmod><changefreq>monthly</changefreq><priority>0.84</priority></url>
-  <url><loc>https://woodcuttool.com/tools/components/shelves-and-backs/</loc><lastmod>2026-07-30</lastmod><changefreq>monthly</changefreq><priority>0.84</priority></url>
-  <url><loc>https://woodcuttool.com/tools/components/stretcher-nailer-cut-list-calculator/</loc><lastmod>2026-09-05</lastmod><changefreq>monthly</changefreq><priority>0.84</priority></url>
-  <url><loc>https://woodcuttool.com/tools/components/toe-kick-platform-cut-list-calculator/</loc><lastmod>2026-09-05</lastmod><changefreq>monthly</changefreq><priority>0.84</priority></url>
+  <url><loc>https://woodcuttool.com/tools/components/adjustable-shelf-pack-calculator/</loc><lastmod>2026-12-23</lastmod><changefreq>monthly</changefreq><priority>0.84</priority></url>
+  <url><loc>https://woodcuttool.com/tools/components/applied-back-panel-calculator/</loc><lastmod>2026-12-23</lastmod><changefreq>monthly</changefreq><priority>0.84</priority></url>
+  <url><loc>https://woodcuttool.com/tools/components/cabinet-hanging-rail-calculator/</loc><lastmod>2026-12-23</lastmod><changefreq>monthly</changefreq><priority>0.84</priority></url>
+  <url><loc>https://woodcuttool.com/tools/components/cabinet-structure/</loc><lastmod>2026-12-23</lastmod><changefreq>monthly</changefreq><priority>0.84</priority></url>
+  <url><loc>https://woodcuttool.com/tools/components/captured-back-panel-calculator/</loc><lastmod>2026-12-23</lastmod><changefreq>monthly</changefreq><priority>0.84</priority></url>
+  <url><loc>https://woodcuttool.com/tools/components/divider-partition-cut-list-calculator/</loc><lastmod>2026-12-23</lastmod><changefreq>monthly</changefreq><priority>0.84</priority></url>
+  <url><loc>https://woodcuttool.com/tools/components/drawer-front-grid-calculator/</loc><lastmod>2026-12-23</lastmod><changefreq>monthly</changefreq><priority>0.84</priority></url>
+  <url><loc>https://woodcuttool.com/tools/components/face-frame-cut-list-calculator/</loc><lastmod>2026-12-23</lastmod><changefreq>monthly</changefreq><priority>0.84</priority></url>
+  <url><loc>https://woodcuttool.com/tools/components/filler-scribe-panel-calculator/</loc><lastmod>2026-12-23</lastmod><changefreq>monthly</changefreq><priority>0.84</priority></url>
+  <url><loc>https://woodcuttool.com/tools/components/finished-end-panel-calculator/</loc><lastmod>2026-12-23</lastmod><changefreq>monthly</changefreq><priority>0.84</priority></url>
+  <url><loc>https://woodcuttool.com/tools/components/fixed-shelf-cut-list-calculator/</loc><lastmod>2026-12-23</lastmod><changefreq>monthly</changefreq><priority>0.84</priority></url>
+  <url><loc>https://woodcuttool.com/tools/components/fronts-panels-installation/</loc><lastmod>2026-12-23</lastmod><changefreq>monthly</changefreq><priority>0.84</priority></url>
+  <url><loc>https://woodcuttool.com/tools/components/shelves-and-backs/</loc><lastmod>2026-12-23</lastmod><changefreq>monthly</changefreq><priority>0.84</priority></url>
+  <url><loc>https://woodcuttool.com/tools/components/stretcher-nailer-cut-list-calculator/</loc><lastmod>2026-12-23</lastmod><changefreq>monthly</changefreq><priority>0.84</priority></url>
+  <url><loc>https://woodcuttool.com/tools/components/toe-kick-platform-cut-list-calculator/</loc><lastmod>2026-12-23</lastmod><changefreq>monthly</changefreq><priority>0.84</priority></url>
   <url><loc>https://woodcuttool.com/tools/construction/</loc><lastmod>2026-09-08</lastmod><changefreq>monthly</changefreq><priority>0.7</priority>
     <image:image><image:loc>https://woodcuttool.com/assets/images/compare/compare-construction.webp</image:loc></image:image>
     <image:image><image:loc>https://woodcuttool.com/assets/images/learn/stair-planning.webp</image:loc></image:image></url>

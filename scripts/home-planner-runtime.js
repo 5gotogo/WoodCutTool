@@ -8,7 +8,6 @@
   const add = form.querySelector('[data-add-part]');
   let unit = 'mm', result = null, dependencies = null, revision = 0;
   const esc = s => String(s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
-  const pretty = n => String(Number(n.toFixed(3)));
   function load() {
     if (!dependencies) dependencies = Promise.all([
       import('/assets/cut-handoff-model.js'),
@@ -70,7 +69,7 @@
   form.elements.unit.addEventListener('change', () => {
     const next = form.elements.unit.value;
     const factor = next === 'in' ? 1/25.4 : 25.4;
-    for(const input of form.querySelectorAll('[name=sheetLength],[name=sheetWidth],[name=kerf],[name=length],[name=width]')) input.value = String(Number((Number(input.value)*factor).toFixed(6)));
+    for(const input of form.querySelectorAll('[name=sheetLength],[name=sheetWidth],[name=kerf],[name=length],[name=width]')) if (input.value) input.value = Number((input.valueAsNumber * factor).toPrecision(15));
     unit = next; invalidate();
   });
   form.addEventListener('submit', async event => {

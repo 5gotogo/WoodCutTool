@@ -4985,7 +4985,7 @@ function createLongResearchArticles() {
       ["Evidence Model", `${item.evidence} The evidence model should use stable inputs that a user can inspect: dimensions, quantities, dates, categories, page counts, part labels, workflow steps, exported files, saved records, and user-controlled sharing. Where external guidance is cited, it is used as context for the planning method rather than as a promise that one app or calculator can solve every edge case.`],
       ["Measurement Method", `${item.method} The cleanest method is to compare scenarios with the same starting assumptions. Change one variable at a time, record the output, and keep the winning scenario with the project. This makes the article useful after reading because the user can repeat the method with their own measurements instead of copying an example that may not match their shop, room, document stack, quilt, stair, or daily workflow.`],
       ["Risk And Interpretation", `${item.caveat} The interpretation step matters because many optimization tools can make a bad result look precise. Precision is not the same as truth. A realistic research workflow asks what was not measured, which assumptions could change, and whether a slightly less efficient result might be safer, more private, easier to review, or more likely to be finished.`],
-      ["Practical Workflow", `${item.action} The practical workflow is capture, review, compare, save, and export only when the result is ready. For physical projects, that means no cutting before the plan is checked. For app workflows, it means no sharing before the record is reviewed. For research-style SEO content, it means every claim should point back to a repeatable action, a measurable metric, or a clear user decision.`]
+      ["Practical Workflow", `${item.action} The practical workflow is capture, review, compare, save, and export only when the result is ready. For physical projects, that means no cutting before the plan is checked. For app workflows, it means no sharing before the record is reviewed. Keep the assumptions with the saved result so you can repeat the comparison later.`]
     ],
     charts: [
       {
@@ -5444,9 +5444,9 @@ function relatedToolsAndGuides(article) {
 
 const performanceResponseDetails = {
   "best-pdf-scanner-app-iphone-private-documents": {
-    kicker: "Updated search path",
-    title: "Private scanner workflow refreshed for document-search visitors",
-    body: "This page now gives users a clearer path from the high-intent query to the next document action: scan a page, make the file searchable, organize multi-page PDFs, and decide whether to use a scanner app instead of a camera photo. The goal is to recover discovery by strengthening internal links around private PDF scanning, OCR, scan-to-PDF, and document organization.",
+    kicker: "Document checklist",
+    title: "Check a scan before filing it",
+    body: "Check the page edges and reading order, then search for a word from the original. If the scan includes several documents, separate them before sharing a copy.",
     links: [
       ["/apps/pdf-scan-scanner-and-reader/", "PDF Scan app page", "Open the private scanner app detail page"],
       ["/blog/ocr-pdf-scanner-searchable-documents-guide/", "OCR PDF scanner guide", "Make scanned documents searchable"],
@@ -5455,9 +5455,9 @@ const performanceResponseDetails = {
     ]
   },
   "address-label-maker-envelope-printing-guide": {
-    kicker: "Rising search path",
-    title: "Mailing-label traffic gets a clearer next step",
-    body: "This page is already gaining visibility, so the response is to make the next action more obvious: choose a label format, confirm Avery-style alignment, reuse contacts for repeated mailings, and move from guide to printable output. These links help the growing page pass users into the app page and deeper label-printing guides.",
+    kicker: "Print checklist",
+    title: "Test a label sheet before printing the batch",
+    body: "Choose the label format, confirm alignment on plain paper and compare the test print with your label sheet. Check the first and last rows before printing the full list.",
     links: [
       ["/apps/address-label-maker-and-envelope/", "Address Label Maker app page", "Create labels, envelopes, and printable PDFs"],
       ["/blog/avery-label-template-iphone-printing/", "Avery template printing", "Avoid alignment waste on label sheets"],

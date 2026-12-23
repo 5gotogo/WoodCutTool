@@ -77,6 +77,8 @@ function summarizeParts(parts) {
   return expanded.filter((part) => part.length > 0);
 }
 function packSheets(parts, sheetLength, sheetWidth, kerf, allowRotate) {
+  // Coordinates are in inches. Absorb conversion/subtraction noise only.
+  const epsilon = 1e-9;
   const pieces = summarizeParts(parts)
     .filter((part) => part.width > 0)
     .sort((a, b) => {
@@ -128,7 +130,7 @@ function packSheets(parts, sheetLength, sheetWidth, kerf, allowRotate) {
     });
 
     return next
-      .filter((rect) => rect.w > 0.01 && rect.h > 0.01)
+      .filter((rect) => rect.w > epsilon && rect.h > epsilon)
       .filter((rect, index, list) => !list.some((other, otherIndex) =>
         otherIndex !== index &&
         rect.x >= other.x &&
@@ -141,7 +143,7 @@ function packSheets(parts, sheetLength, sheetWidth, kerf, allowRotate) {
     let best = null;
     sheet.freeRects.forEach((rect, rectIndex) => {
       orientationsFor(piece).forEach((o) => {
-        if (o.w > rect.w || o.h > rect.h) return;
+        if (o.w > rect.w + epsilon || o.h > rect.h + epsilon) return;
         const areaFit = rect.w * rect.h - o.w * o.h;
         const shortSideFit = Math.min(Math.abs(rect.w - o.w), Math.abs(rect.h - o.h));
         const longSideFit = Math.max(Math.abs(rect.w - o.w), Math.abs(rect.h - o.h));
@@ -157,8 +159,6 @@ function packSheets(parts, sheetLength, sheetWidth, kerf, allowRotate) {
     const best = findPlacement(sheet, piece);
     if (!best) return false;
     const { rect, orientation } = best;
-    const spacingW = orientation.w >= rect.w - 0.01 ? 0 : kerf;
-    const spacingH = orientation.h >= rect.h - 0.01 ? 0 : kerf;
     const placement = {
       ...piece,
       x: rect.x,
@@ -170,8 +170,8 @@ function packSheets(parts, sheetLength, sheetWidth, kerf, allowRotate) {
     const block = {
       x: rect.x,
       y: rect.y,
-      w: Math.min(rect.w, orientation.w + spacingW),
-      h: Math.min(rect.h, orientation.h + spacingH)
+      w: Math.min(rect.w, orientation.w + kerf),
+      h: Math.min(rect.h, orientation.h + kerf)
     };
     sheet.placements.push(placement);
     sheet.usedArea += orientation.w * orientation.h;
@@ -181,13 +181,6 @@ function packSheets(parts, sheetLength, sheetWidth, kerf, allowRotate) {
 
   const rejected = [];
   pieces.forEach((piece) => {
-    const fits = allowRotate && piece.allowRotate !== false
-      ? (piece.width <= sheetWidth && piece.length <= sheetLength) || (piece.length <= sheetWidth && piece.width <= sheetLength)
-      : piece.width <= sheetWidth && piece.length <= sheetLength;
-    if (!fits) {
-      rejected.push(piece);
-      return;
-    }
     let placed = false;
     for (const sheet of sheets) {
       if (placeOnSheet(sheet, piece)) {
@@ -197,8 +190,8 @@ function packSheets(parts, sheetLength, sheetWidth, kerf, allowRotate) {
     }
     if (!placed) {
       const sheet = newSheet();
-      placeOnSheet(sheet, piece);
-      sheets.push(sheet);
+      if (placeOnSheet(sheet, piece)) sheets.push(sheet);
+      else rejected.push(piece);
     }
   });
 

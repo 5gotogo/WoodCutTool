@@ -144,7 +144,7 @@ try{
    assert.equal(await evaluate('Math.max(0,document.documentElement.scrollWidth-innerWidth)'),0,`${route} overflow at ${width}`);
    if (width===390 || width===1440) {const shot=await send('Page.captureScreenshot',{format:'png'});writeFileSync(`${output}/${route.split('/').filter(Boolean).at(-1)}-${width}.png`,Buffer.from(shot.data,'base64'));}
    if (route==='/wood-weight-calculator/') {await click('#wood-weight-form button[type=submit]');await waitFor('document.querySelector("#wood-weight-result").textContent.includes("72 lb")');}
-   if (route==='/cabinet-door-calculator/') assert(await evaluate('document.querySelector("[data-construction-result]").textContent.includes("15.44")'));
+   if (route==='/cabinet-door-calculator/') assert(await evaluate('document.querySelector("[data-construction-result]").textContent.includes("15.4375")'));
   }
  }
  if (!baseline) {

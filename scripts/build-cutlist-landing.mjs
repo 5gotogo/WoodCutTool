@@ -219,7 +219,7 @@ const html = `<!doctype html>
       <div class="cutlist-pricing-copy">
         <p class="eyebrow">Clear before download</p>
         <h2>An active subscription is required to use CutList.</h2>
-        <p>CutList is free to download. A CutList Pro subscription covers layout generation, AI Scan, PDF export, AirPrint, unlimited projects, and additional professional tools. Subscription pricing is shown inside the App Store and the app for your region.</p>
+        <p>CutList is free to download. A CutList Pro subscription covers layout generation, AI Scan, PDF export, AirPrint, unlimited projects, and additional professional tools. Eligible subscribers may see a 7-day free trial. Check the offer and price before subscribing. The browser calculator is free.</p>
       </div>
       <div class="cutlist-plan-grid" aria-label="CutList subscription features">
         <article><span>CutList Pro</span><h3>Basic layout generation</h3><ul><li>Enter sheets and parts</li><li>Generate and review layouts</li><li>Work locally on device</li></ul></article>

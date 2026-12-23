@@ -76,3 +76,20 @@ storage, an authenticated JSON/CSV report endpoint and a reusable export command
 See [implementation, metric definitions and deployment steps](p0-implementation-2026-09-05.md).
 The production `CONVERSION_DB` binding and `CONVERSION_REPORT_TOKEN` secret must
 be configured before these counters can be collected online.
+
+### Reading layout reports
+
+The home, sheet and plywood forms record one start on first input or submission
+per active scenario. A repeat submission counts again. Ratios measure events
+and can exceed one. Missing denominators produce null. The sheet estimate
+and the imported layout keep separate route totals under `sheet-estimate`.
+
+In JSON, `outcomes` separates complete and incomplete layouts from estimates
+and parts too large for the sheet. CSV exposes `result_class`. Historical
+completions without a class remain unclassified. Use `completeLayoutPerSubmit`
+for the share of submissions that placed every panel.
+
+Each store link records an impression once when at least 35% of the link
+is visible. Compare clicks with impressions for the same placement. A QR
+link click measures a browser action. Scanning the image with a phone
+does not trigger that click. Older `other` and `result` totals stay separate.

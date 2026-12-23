@@ -279,8 +279,8 @@
     <p class="article-byline">Reviewed 2026-07-30 by <a href="/about/">WoodCutTool Editorial Team</a> · Model <code>1.0.0</code></p>
 
     <section class="component-boundary" aria-labelledby="role-boundary">
-      <h2 id="role-boundary">What this builder does—and what it deliberately does not do</h2>
-      <p>Identical fixed shelf panels that engage equal-depth side dados or grooves and use explicit front and back setbacks. The page answers the search intent “fixed cabinet shelf cut list calculator” by turning a small, declared set of measurements into named rectangular planning parts. It does not invent room measurements, choose hardware, certify structure, approve code compliance, or guarantee that the resulting rectangles can be assembled safely.</p>
+      <h2 id="role-boundary">What the cut list covers</h2>
+      <p>Identical fixed shelf panels that engage equal-depth side dados or grooves and use explicit front and back setbacks. Enter your measurements to get a list of rectangular parts. It does not invent room measurements, choose hardware, certify structure, approve code compliance, or guarantee that the resulting rectangles can be assembled safely.</p>
       <p>Use the fixed-shelf model when a horizontal shelf engages equal-depth joints in both cabinet sides and its front and rear setbacks are known separately. It should be chosen over the adjustable-shelf pack when the part contributes to a locked assembly sequence rather than resting on removable pins or clips. The formula intentionally adds side-dado engagement to the clear inside width, which makes it unsuitable for a loose shelf. Choose another model when joint depths differ, the shelf stops in blind dados, a face frame changes insertion geometry, or a shaped front, service notch, divider intersection, or torsion-box build breaks the single rectangular panel assumption.</p>
     </section>
 
@@ -288,7 +288,7 @@
       <div class="section-heading compact">
         <p class="eyebrow">Interactive builder</p>
         <h2 id="builder-title">Generate a Fixed Shelf cut list</h2>
-        <p>The default result is present in the static HTML for readers and search engines. JavaScript recalculates it locally when an input changes; entered dimensions stay in this browser page.</p>
+        <p>Replace the example dimensions with your own. The parts list updates in your browser as you edit.</p>
       </div>
       <div class="component-builder-layout">
         <form class="component-form-panel" data-component-form>
@@ -516,7 +516,7 @@
 
     <section>
       <h2>Method, versioning, and reproducibility</h2>
-      <p>Model <code>1.0.0</code>, reviewed 2026-07-30, publishes 7 bounded inputs and 1 named output formulas under the stable canonical <code>/tools/components/fixed-shelf-cut-list-calculator/</code>. The build rejects unknown expression identifiers and nonpositive default dimensions; the browser rejects live combinations that calculate a zero or negative part instead of silently substituting a token size. Entered dimensions never create another indexed URL.</p>
+      <p>Model <code>1.0.0</code>, reviewed 2026-07-30, uses 7 inputs and 1 part formulas. If a dimension comes out zero or negative, check your measurements, deductions and clearances before exporting.</p>
     </section>
 
     <section>

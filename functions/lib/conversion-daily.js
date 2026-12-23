@@ -1,14 +1,24 @@
 import { topicLinks } from './topic-links.js';
 import { conversionRoutes } from './conversion-routes.js';
 
-export const scenarios = ['none', 'bookshelf', 'garage-shelves', 'base-cabinet', 'plywood-strip-reservation'];
+export const scenarios = ['none', 'bookshelf', 'garage-shelves', 'base-cabinet', 'plywood-strip-reservation', 'sheet-estimate'];
 const devices = ['desktop', 'iphone', 'ipad', 'android', 'mobile-other'];
+const placements = new Set([
+  'hero', 'content', 'navigation', 'footer', 'app-hero', 'project-playbook',
+  'home-hero', 'home-qr', 'home-calculator', 'home-bottom',
+  ...['guide', 'example', 'template', 'troubleshooting', 'result'].flatMap(key => [key + '-cta', key + '-qr']),
+  'calculator-result', 'calculator-result-qr',
+]);
+const outcomes = new Set(['complete', 'incomplete', 'estimate', 'no-fit']);
 export function aggregateRecord(input, now = new Date()) {
   if (!conversionRoutes.has(input.path)) throw new Error('invalid-route');
   const candidate = input.details?.scenario;
   if (candidate !== undefined && !scenarios.includes(candidate)) throw new Error('invalid-scenario');
   const source = input.details?.placement || input.details?.source || '';
-  let placement = /result/.test(source) ? 'result' : ['hero', 'content', 'navigation', 'footer'].includes(source) ? source : 'other';
+  let placement = placements.has(source) ? source : /result/.test(source) ? 'result' : 'other';
+  if (input.event === 'calculator_complete' && outcomes.has(input.details?.result_class)) {
+    placement = 'outcome|' + input.details.result_class;
+  }
   // Reuse the existing primary key. Only persist bounded, published actions.
   if (['topic_action_click', 'pillar_guide_click'].includes(input.event)) {
     const d = input.details;
@@ -46,6 +56,9 @@ export function reportRange(url) {
 
 export function reportRow(row) {
   if (!row.placement.includes('|')) return row;
+  if (row.event === 'calculator_complete' && row.placement.startsWith('outcome|')) {
+    return { ...row, placement: 'other', result_class: row.placement.split('|')[1] };
+  }
   const [placement, destination_type, destination_route] = row.placement.split('|');
   return { ...row, placement, cluster: row.route.split('/')[3], destination_type, destination_route };
 }
@@ -54,22 +67,50 @@ export function summarizeDaily(rows) {
   const groups = new Map();
   for (const row of rows) {
     // A scenario spans source and calculator pages; unassigned traffic stays page-specific.
-    const key = JSON.stringify([row.date, row.scenario, row.scenario === 'none' ? row.route : 'all-scenario-routes', row.device]);
-    if (!groups.has(key)) groups.set(key, { date: row.date, scenario: row.scenario, route: row.scenario === 'none' ? row.route : 'all-scenario-routes', device: row.device, events: {}, resultCtaImpressions: 0, resultAppClicks: 0 });
+    // An area estimate and its follow-up layout have different denominators.
+    const route = ['none', 'sheet-estimate'].includes(row.scenario) ? row.route : 'all-scenario-routes';
+    const key = JSON.stringify([row.date, row.scenario, route, row.device]);
+    if (!groups.has(key)) groups.set(key, { date: row.date, scenario: row.scenario, route, device: row.device, events: {}, resultCtaImpressions: 0, resultAppClicks: 0 });
     const item = groups.get(key);
     if (row.destination_route) {
       item.actions ??= [];
       item.actions.push({ event: row.event, placement: row.placement, destination: row.destination_route, count: row.count });
     }
     item.events[row.event] = (item.events[row.event] || 0) + row.count;
-    if (row.placement === 'result' && row.event === 'cta_impression') item.resultCtaImpressions += row.count;
-    if (row.placement === 'result' && row.event === 'app_store_click') item.resultAppClicks += row.count;
+    if (row.event === 'calculator_complete') {
+      item.outcomes ??= {};
+      const outcome = row.result_class || 'unclassified';
+      item.outcomes[outcome] = (item.outcomes[outcome] || 0) + row.count;
+    }
+    if (row.event === 'cta_impression' || row.event === 'app_store_click') {
+      item.placements ??= {};
+      const slot = item.placements[row.placement] ??= { impressions: 0, clicks: 0 };
+      const click = row.event === 'app_store_click';
+      slot[click ? 'clicks' : 'impressions'] += row.count;
+      if (row.placement.includes('result')) {
+        item[click ? 'resultAppClicks' : 'resultCtaImpressions'] += row.count;
+      }
+    }
   }
   const ratio = (n, d) => d ? n / d : null;
-  return [...groups.values()].map(item => ({ ...item, completionPerSubmit: ratio(item.events.calculator_complete || 0, item.events.calculator_submit || 0), exportPerCompletion: ratio(item.events.cut_list_export || 0, item.events.calculator_complete || 0), resultAppClickPerImpression: ratio(item.resultAppClicks, item.resultCtaImpressions) }));
+  return [...groups.values()].map(item => {
+    for (const slot of Object.values(item.placements || {})) {
+      slot.clicksPerImpression = ratio(slot.clicks, slot.impressions);
+    }
+    const events = item.events;
+    return {
+      ...item,
+      submitPerStart: ratio(events.calculator_submit || 0, events.calculator_start),
+      completionPerSubmit: ratio(events.calculator_complete || 0, events.calculator_submit),
+      completeLayoutPerSubmit: item.outcomes?.complete || item.outcomes?.incomplete
+        ? ratio(item.outcomes.complete || 0, events.calculator_submit) : null,
+      exportPerCompletion: ratio(events.cut_list_export || 0, events.calculator_complete),
+      resultAppClickPerImpression: ratio(item.resultAppClicks, item.resultCtaImpressions),
+    };
+  });
 }
 
 export function dailyCsv(rows) {
-  const keys = ['date', 'route', 'scenario', 'event', 'device', 'placement', 'count', 'cluster', 'destination_type', 'destination_route'];
+  const keys = ['date', 'route', 'scenario', 'event', 'device', 'placement', 'count', 'cluster', 'destination_type', 'destination_route', 'result_class'];
   return [keys.join(','), ...rows.map(row => keys.map(key => `"${String(row[key] ?? "").replaceAll('"', '""')}"`).join(','))].join('\n') + '\n';
 }

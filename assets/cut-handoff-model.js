@@ -1,6 +1,6 @@
 export const HANDOFF_KEY = 'woodcuttool.plywood.handoff.v1';
 export const DRAFT_KEY = 'woodcuttool.plywood.draft.v1';
-export const SCENARIOS = ['none', 'bookshelf', 'garage-shelves', 'base-cabinet', 'plywood-strip-reservation'];
+export const SCENARIOS = ['none', 'bookshelf', 'garage-shelves', 'base-cabinet', 'plywood-strip-reservation', 'sheet-estimate'];
 const finite = (n, min, max) => typeof n === 'number' && Number.isFinite(n) && n >= min && n <= max;
 const text = (value, max = 100) => typeof value === 'string' && value.trim().length > 0 && value.length <= max;
 export function validateProject(value) {
@@ -49,10 +49,10 @@ export function calculateProject(project, pack) {
 }
 export function cutListCsv(project, result) {
   const complete = result.complete ? 'complete-panel-layout' : 'incomplete-panel-layout';
-  const headers = ['part', 'length', 'width', 'quantity', 'unit', 'material_group', 'material', 'thickness', 'rotation_allowed', 'sheet_length', 'sheet_width', 'kerf', 'edge_trim', 'layout_status', 'limitations'];
+  const headers = ['part', 'length', 'width', 'quantity', 'unit', 'material_group', 'material', 'thickness', 'rotation_allowed', 'sheet_length', 'sheet_width', 'kerf', 'edge_trim', 'layout_status', 'limitations', 'sheet_price'];
   const rows = project.parts.map(part => {
     const g = project.groups.find(g => g.id === part.group);
-    return [part.label, part.length, part.width, part.qty, project.unit, g.id, g.material, g.thickness, part.allowRotate && g.allowRotate, g.sheetLength, g.sheetWidth, g.kerf, g.trim, complete, project.exclusions.join(' | ')];
+    return [part.label, part.length, part.width, part.qty, project.unit, g.id, g.material, g.thickness, part.allowRotate && g.allowRotate, g.sheetLength, g.sheetWidth, g.kerf, g.trim, complete, project.exclusions.join(' | '), g.price];
   });
   const cell = value => {
     let s = String(value);
@@ -78,4 +78,18 @@ export function componentHandoff(instances) {
     parts.push({ label: part.name, length: part.length, width: part.width, qty: part.quantity, group: groupKeys.get(key), allowRotate: part.grain === 'Any' });
   }
   return validateProject({ version: 1, unit: 'in', scenario: 'none', groups, parts, exclusions: ['Transferred component rectangles only. Review component joinery, hardware and structural checks in the source planner before cutting.', 'Actual material thickness and supported grain locks are retained. Sheet size defaults to 96 × 48 inches, kerf to 1/8 inch and trim to zero; review these before calculating.'] });
+}
+
+// Area allowance affects budgeting only. Send actual parts for a separate layout check.
+export function sheetHandoff({sheetLength, sheetWidth, length, width, qty, price}) {
+  return validateProject({
+    version: 1, scenario: 'sheet-estimate', unit: 'in',
+    groups: [{ id: 'sheet', material: 'Sheet stock', thickness: 0.75, sheetLength, sheetWidth,
+      kerf: 0.125, trim: 0, price, allowRotate: true }],
+    parts: [{ label: 'Panel', length, width, qty, group: 'sheet', allowRotate: true }],
+    exclusions: [
+      'The area allowance is excluded. This layout checks the requested parts only.',
+      'Review the defaults before calculating. Thickness is 3/4 in, kerf is 1/8 in, trim is zero and rotation is allowed. Lock rotation for directional grain.'
+    ]
+  });
 }

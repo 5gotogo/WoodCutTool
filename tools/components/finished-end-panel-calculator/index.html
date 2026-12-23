@@ -279,8 +279,8 @@
     <p class="article-byline">Reviewed 2026-07-30 by <a href="/about/">WoodCutTool Editorial Team</a> · Model <code>1.0.0</code></p>
 
     <section class="component-boundary" aria-labelledby="role-boundary">
-      <h2 id="role-boundary">What this builder does—and what it deliberately does not do</h2>
-      <p>One or more rectangular finished-end panels with independent vertical extensions, a front extension, and a rear inset. The page answers the search intent “finished cabinet end panel size calculator” by turning a small, declared set of measurements into named rectangular planning parts. It does not invent room measurements, choose hardware, certify structure, approve code compliance, or guarantee that the resulting rectangles can be assembled safely.</p>
+      <h2 id="role-boundary">What the cut list covers</h2>
+      <p>One or more rectangular finished-end panels with independent vertical extensions, a front extension, and a rear inset. Enter your measurements to get a list of rectangular parts. It does not invent room measurements, choose hardware, certify structure, approve code compliance, or guarantee that the resulting rectangles can be assembled safely.</p>
       <p>Select the finished-end model when a visible cabinet side skin follows cabinet height and depth but needs explicit top, bottom, front, or rear extension decisions. This is broader than a filler-and-scribe blank: a filler closes a gap and carries removable scribe stock, while a finished end establishes a finished plane and often coordinates fronts, countertops, base, or crown. It is not an applied back because width follows cabinet depth rather than rear width. Use a custom part when the panel is waterfall-shaped, floor-scribed, notched around base or countertop, handed by machining, or divided for grain sequence and transport.</p>
     </section>
 
@@ -288,7 +288,7 @@
       <div class="section-heading compact">
         <p class="eyebrow">Interactive builder</p>
         <h2 id="builder-title">Generate a Finished End Panel cut list</h2>
-        <p>The default result is present in the static HTML for readers and search engines. JavaScript recalculates it locally when an input changes; entered dimensions stay in this browser page.</p>
+        <p>Replace the example dimensions with your own. The parts list updates in your browser as you edit.</p>
       </div>
       <div class="component-builder-layout">
         <form class="component-form-panel" data-component-form>
@@ -532,7 +532,7 @@
 
     <section>
       <h2>Method, versioning, and reproducibility</h2>
-      <p>Model <code>1.0.0</code>, reviewed 2026-07-30, publishes 8 bounded inputs and 1 named output formulas under the stable canonical <code>/tools/components/finished-end-panel-calculator/</code>. The build rejects unknown expression identifiers and nonpositive default dimensions; the browser rejects live combinations that calculate a zero or negative part instead of silently substituting a token size. Entered dimensions never create another indexed URL.</p>
+      <p>Model <code>1.0.0</code>, reviewed 2026-07-30, uses 8 inputs and 1 part formulas. If a dimension comes out zero or negative, check your measurements, deductions and clearances before exporting.</p>
     </section>
 
     <section>

@@ -34,7 +34,7 @@
     const metric = form.elements.unit?.value === "metric";
     const toInches = (name, fallback = 0) => value(form, name, fallback) * (metric ? 1 / 25.4 : 1);
     const fromInches = (number) => number * (metric ? 25.4 : 1);
-    const dimension = (number, digits = 2) => `${fixed(fromInches(number), digits)} ${metric ? "mm" : "in"}`;
+    const dimension = (number, digits = 4) => `${fixed(fromInches(number), digits)} ${metric ? "mm" : "in"}`;
     return { metric, toInches, fromInches, dimension, unit: metric ? "mm" : "in" };
   };
 
@@ -275,15 +275,15 @@
     },
     stairs(form) {
       const r = stairResult(value(form, "rise"), value(form, "run"), Math.max(value(form, "maxRiser"), 0.01));
-      return `${metrics([[r.risers, "Risers"], [r.treads, "Treads"], [`${fixed(r.riser)} in`, "Riser height"], [`${fixed(r.tread)} in`, "Tread depth"]])}${list([`Stair angle: <strong>${fixed(r.angle, 1)}°</strong>.`, `Approximate stringer length: <strong>${fixed(r.length)} in</strong>.`, `The layout uses the available run divided across ${r.treads} treads.`])}${notice("Verify all stair, guard, handrail, landing, headroom, and local building requirements before construction.")}`;
+      return `${metrics([[r.risers, "Risers"], [r.treads, "Treads"], [`${fixed(r.riser, 2)} in`, "Riser height"], [`${fixed(r.tread, 2)} in`, "Tread depth"]])}${list([`Stair angle: <strong>${fixed(r.angle, 2)}°</strong>.`, `Approximate stringer length: <strong>${fixed(r.length, 2)} in</strong>.`, `The layout uses the available run divided across ${r.treads} treads.`])}${notice("Verify all stair, guard, handrail, landing, headroom, and local building requirements before construction.")}`;
     },
     riseRun(form) {
       const rise = value(form, "rise"); const risers = Math.max(1, Math.round(value(form, "risers"))); const treads = Math.max(1, risers - 1); const tread = value(form, "tread"); const run = treads * tread; const angle = Math.atan(rise / run) * 180 / Math.PI;
-      return `${metrics([[`${fixed(rise / risers)} in`, "Riser height"], [treads, "Treads"], [`${fixed(run)} in`, "Total run"], [`${fixed(Math.hypot(rise, run))} in`, "Stringer length"]])}${list([`Stair angle: <strong>${fixed(angle, 1)}°</strong>.`, `Tread depth: <strong>${fixed(tread)} in</strong>.`, `Compare this option with your actual available run and local requirements.`])}${notice("This is preliminary geometry, not a code compliance result.")}`;
+      return `${metrics([[`${fixed(rise / risers)} in`, "Riser height"], [treads, "Treads"], [`${fixed(run)} in`, "Total run"], [`${fixed(Math.hypot(rise, run), 2)} in`, "Stringer length"]])}${list([`Stair angle: <strong>${fixed(angle, 1)}°</strong>.`, `Tread depth: <strong>${fixed(tread)} in</strong>.`, `Compare this option with your actual available run and local requirements.`])}${notice("This is preliminary geometry, not a code compliance result.")}`;
     },
     stairAngle(form) {
       const rise = value(form, "rise"); const run = Math.max(value(form, "run"), 0.01); const angle = Math.atan(rise / run) * 180 / Math.PI;
-      return `${metrics([[`${fixed(angle, 2)}°`, "Stair angle"], [`${fixed(rise / run * 100, 1)}%`, "Slope"], [`${fixed(rise * 12 / run, 2)}:12`, "Pitch"], [`${fixed(Math.hypot(rise, run))} in`, "Stringer length"]])}${list([`Total rise: <strong>${fixed(rise)} in</strong>.`, `Total run: <strong>${fixed(run)} in</strong>.`, `Use angle with a separate riser/tread layout check.`])}${notice("Verify stair code and actual site conditions before construction.")}`;
+      return `${metrics([[`${fixed(angle, 2)}°`, "Stair angle"], [`${fixed(rise / run * 100, 1)}%`, "Slope"], [`${fixed(rise * 12 / run, 2)}:12`, "Pitch"], [`${fixed(Math.hypot(rise, run), 2)} in`, "Stringer length"]])}${list([`Total rise: <strong>${fixed(rise)} in</strong>.`, `Total run: <strong>${fixed(run)} in</strong>.`, `Use angle with a separate riser/tread layout check.`])}${notice("Verify stair code and actual site conditions before construction.")}`;
     },
     deckStain(form) {
       const area = value(form, "length") * value(form, "width"); const coated = area * value(form, "coats") * (1 + value(form, "waste") / 100); const gallons = Math.ceil(coated / Math.max(value(form, "coverage"), 1));
@@ -332,7 +332,9 @@
           if (previous !== next) {
             const factor = previous === "imperial" && next === "metric" ? 25.4 : 1 / 25.4;
             form.querySelectorAll("[data-dimension-input]").forEach((input) => {
-              input.value = fixed((Number(input.value) || 0) * factor, next === "metric" ? 1 : 3).replaceAll(",", "");
+              if (!input.value) return;
+              input.step = "any";
+              input.value = Number((input.valueAsNumber * factor).toFixed(8));
             });
             unitSwitch.dataset.currentUnit = next;
           }

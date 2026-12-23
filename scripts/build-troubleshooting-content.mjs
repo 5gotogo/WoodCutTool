@@ -279,17 +279,17 @@ const hubHtml = pageShell({
       <p class="breadcrumb"><a href="/">Home</a> / Troubleshooting</p>
       <p class="eyebrow">New · Answer-first diagnostic library</p>
       <h1>Woodworking Troubleshooting: Find the Cause Before the Fix</h1>
-      <p class="lead">Start with the failure you can see, then work through a short diagnostic sequence before changing dimensions or consuming more material. These pages connect problem-shaped searches to measurable checks, safe stop conditions, and the exact WoodCutTool resource needed for the next decision.</p>
+      <p class="lead">Start with the failure you can see, then work through a short diagnostic sequence before changing dimensions or consuming more material. Each guide includes measurable checks, safe stop conditions, and the exact WoodCutTool resource needed for the next decision.</p>
       <div class="troubleshooting-category-nav" aria-label="Troubleshooting categories">${categoryNav}</div>
       <section class="research-metrics" aria-label="Troubleshooting library summary">
         ${metric("Diagnostic pages", String(troubleshootingIssues.length), "One specific symptom per page")}
         ${metric("Categories", String(categories.length), "Layouts, cutting, cabinets, materials, workflow")}
         ${metric("Minimum checks", String(Math.min(...troubleshootingIssues.map((entry) => entry.checks.length))), "Every page has a decision table")}
-        ${metric("Thin pages", "0", "Cause, test, fix, stop, and prevention")}
+        ${metric("First step", "1", "Record the symptom before changing the setup")}
       </section>
       <section class="troubleshooting-answer"><p class="eyebrow">How to use this library</p><h2>Search by symptom, not by the fix you hope will work</h2><p>Choose the page whose observed condition matches the project. Preserve the current list, layout, or setup; run the checks in order; and change one variable at a time. A specific diagnosis produces a defensible next action. A guessed fix can move the same error into assembly, finishing, installation, or the material order.</p></section>
       ${groupedSections}
-      <section><h2>Why troubleshooting deserves its own column</h2><p><a href="/learn/">Learn guides</a> explain a complete method, <a href="/templates/">templates</a> help define a project, and <a href="/examples/">cut list examples</a> publish finished inputs and layouts. Troubleshooting pages begin later: something no longer fits, matches, cuts, or reconciles. Their job is to help a reader isolate the cause and return to the correct tool or source document.</p><p>That distinction also keeps search intent clear. A reader asking “why did my optimizer add a sheet?” needs a threshold test before a general optimization lesson. A reader asking “why are my drawer fronts uneven?” needs to separate case, hardware, box, and front errors before another dimension is cut.</p></section>
+      <section><h2>Check the original plan</h2><p>Compare your project with the <a href="/templates/">template</a> or <a href="/examples/">worked example</a> you started from. If the optimizer added a sheet, check whether a longer part or a wider kerf pushed a row past the usable edge. For uneven drawer fronts, check the case, slides and boxes before trimming the fronts. The <a href="/learn/">guides</a> explain how to take those measurements.</p></section>
       <section class="research-note"><h2>Start with the planning evidence</h2><p><a class="button" href="/apps/cutlist/">Open CutList</a> <a class="button secondary" href="/examples/">Inspect cut list examples</a></p><p>Keep the current revision as a baseline, then use the matching diagnostic page to verify the next change.</p></section>
     </article>
   </main>`,

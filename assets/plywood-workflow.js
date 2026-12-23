@@ -37,7 +37,7 @@ function init() {
     catch { notice.textContent = 'Browser storage is unavailable. Keep this tab open and export CSV or JSON before leaving.'; }
   }
   function numberInput(label, name, value, min = '0', step = 'any') {
-    return `<label>${label}<input name="${name}" type="number" inputmode="${step === '1' ? 'numeric' : 'decimal'}" enterkeyhint="done" value="${pretty(value)}" min="${min}" step="${step}" required></label>`;
+    return `<label>${label}<input name="${name}" type="number" inputmode="${step === '1' ? 'numeric' : 'decimal'}" enterkeyhint="done" value="${pretty(value)}" data-exact="${value}" min="${min}" step="${step}" required></label>`;
   }
   function invalidate() {
     currentResult = null;
@@ -75,7 +75,11 @@ function init() {
   }
   function read() {
     const field = (el, name) => el.querySelector(`[name="${name}"]`).value;
-    const number = (el, name) => { const value = field(el, name); return value.trim() ? Number(value) : NaN; };
+    // A unit change rounds the display only. Reuse the exact value until edited.
+    const number = (el, name) => {
+      const input = el.querySelector(`[name="${name}"]`);
+      return input.value === input.defaultValue ? Number(input.dataset.exact) : input.valueAsNumber;
+    };
     return validateProject({ ...project,
       groups: [...form.querySelectorAll('[data-group]')].map(el => ({ id: el.dataset.group, material: field(el, 'material'), thickness: number(el, 'thickness'), sheetLength: number(el, 'sheetLength'), sheetWidth: number(el, 'sheetWidth'), kerf: number(el, 'kerf'), trim: number(el, 'trim'), price: number(el, 'price'), allowRotate: field(el, 'allowRotate') === 'yes' })),
       parts: [...form.querySelectorAll('[data-part]')].map(el => ({ label: field(el, 'label'), length: number(el, 'length'), width: number(el, 'width'), qty: number(el, 'qty'), group: field(el, 'group'), allowRotate: field(el, 'allowRotate') === 'yes' })),
@@ -87,23 +91,115 @@ function init() {
     if (message && focus) { box.focus({ preventScroll: true }); box.scrollIntoView({ behavior: 'instant', block: 'center' }); }
   }
   function commit() { project = read(); dirty = true; save(); }
+  const library = document.createElement('details');
+  library.className = 'plywood-import';
+  library.innerHTML = `<summary style="cursor:pointer;padding:.5rem 0"><strong>Import parts &amp; saved projects</strong></summary>
+    <div style="display:grid;gap:.8rem;grid-template-columns:minmax(0,1fr)"><h3>Import a cut list</h3>
+    <p>Choose a CSV or WoodCutTool project JSON, or paste Excel rows below. Files stay in this browser. Up to 100 rows and 500 panels.</p>
+    <label>File <input type="file" accept=".csv,.tsv,.txt,.json" data-list-file style="width:100%"></label>
+    <label>Part, length, width, quantity
+    <textarea data-list-text rows="4" style="width:100%;padding:.65rem" placeholder="Side,30,12,2&#10;Shelf,28.5,11,3"></textarea></label>
+    <label>Units if missing <select data-list-unit><option value="in">Inches</option><option value="mm">Millimeters</option></select></label>
+    <p>Use decimal dimensions. Plain rows assume 96 × 48 in stock, 3/4 in thickness, 1/8 in kerf and locked panels. Use JSON to restore all project settings.</p>
+    <button type="button" class="button" data-preview-list>Review import</button>
+    <p data-import-feedback role="alert" style="margin:0"></p><h3>My projects</h3>
+    <p>Save a named copy before trying another layout. Open a copy to recalculate it. Export JSON for a backup before clearing browser data.</p>
+    <label>Project name <input data-project-name maxlength="80" style="width:100%"></label>
+    <button type="button" class="button" data-save-project>Save project</button>
+    <p role="status"></p><div data-projects></div></div>`;
+  form.before(library);
+  const control = key => library.querySelector('[data-'+key+']');
+  const message = text => { library.querySelector('[role=status]').textContent = text; };
+  const nameField = control('project-name');
+  const prefix = 'woodcuttool.saved.v1.';
+  function refreshProjects() {
+    const list = control('projects');
+    list.replaceChildren();
+    try {
+      for (const key of Object.keys(localStorage).filter(k => k.startsWith(prefix)).sort()) {
+        const name = key.slice(prefix.length);
+        const row = document.createElement('p');
+        const label = document.createElement('strong');
+        label.textContent = name;
+        row.append(label,document.createElement('br'));
+        for (const action of ['Open','Rename','Delete']) {
+          const button = document.createElement('button');
+          button.type = 'button'; button.className = 'button secondary small'; button.textContent = action;
+          button.onclick = () => {
+            try {
+              const raw = localStorage.getItem(key);
+              if (!raw) return refreshProjects();
+              if (action === 'Open') return review(validateProject(JSON.parse(raw)), name);
+              if (action === 'Rename') {
+                const next = prompt('New project name',name)?.trim();
+                if (!next || next === name) return;
+                if (next.length > 80 || localStorage.getItem(prefix+next) !== null) return message('Use a unique name of up to 80 characters.');
+                localStorage.setItem(prefix+next, raw);
+                if (nameField.value === name) nameField.value = next;
+              } else if (!confirm('Delete saved project “'+name+'”? The current draft will remain.')) return;
+              localStorage.removeItem(key);
+              if (nameField.value === name) nameField.value = '';
+              refreshProjects(); message(action === 'Rename' ? 'Project renamed.' : 'Saved copy deleted.');
+            } catch { message('Could not access this saved project. Check browser storage.'); }
+          };
+          row.append(button,' ');
+        }
+        list.append(row);
+      }
+    } catch { message('Local storage unavailable. Export JSON to keep your work.'); }
+  }
+  library.ontoggle = () => { if (library.open) refreshProjects(); };
+  control('save-project').onclick = () => {
+    const name = nameField.value.trim();
+    if (!name) return message('Enter a project name first.');
+    try {
+      const snapshot = read();
+      if (localStorage.getItem(prefix+name) !== null && !confirm('Replace saved project “'+name+'”?')) return;
+      localStorage.setItem(prefix+name,JSON.stringify(snapshot));
+      refreshProjects(); message('Saved “'+name+'” in this browser.');
+    } catch (err) { message('Could not save. '+err.message); }
+  };
+  let pendingName = '';
+  function review(value,name = '') {
+    if (pending && !confirm('Replace the pending preview? Your draft will stay unchanged.')) return;
+    pending = value; pendingName = name;
+    showImport();
+    library.open = false;
+    importPanel.scrollIntoView({block:'start'});
+  }
+  const fileInput = control('list-file'), paste = control('list-text');
+  fileInput.onchange = () => { if (fileInput.files.length) paste.value = ''; };
+  paste.oninput = () => { fileInput.value = ''; };
+  control('preview-list').onclick = async event => {
+    const button = event.currentTarget;
+    button.disabled = true;
+    try {
+      const file = fileInput.files[0];
+      if (file?.size > 1000000) throw Error('Use a file under 1 MB.');
+      const {importPanels} = await import('./plywood-import.js');
+      const value = importPanels(file ? await file.text() : paste.value, control('list-unit').value);
+      control('import-feedback').textContent = ''; review(value);
+    } catch (err) { control('import-feedback').textContent = 'Import failed. '+err.message; }
+    finally { button.disabled = false; }
+  };
   function showImport() {
     if (!pending) return;
     importPanel.hidden = false;
-    importPanel.innerHTML = `<h2>Review incoming ${esc(pending.scenario === 'none' ? 'component' : pending.scenario.replaceAll('-', ' '))} list</h2>
+    importPanel.innerHTML = `<h2>Review incoming ${esc(pendingName || (pending.scenario === 'none' ? 'panel' : pending.scenario.replaceAll('-', ' ')))} list</h2>
       <p>${pending.parts.reduce((n, p) => n + p.qty, 0)} panels in ${pending.groups.length} material groups. ${dirty ? 'Your existing draft is loaded below. Replacing it requires your choice.' : 'Review these assumptions before replacing the sample inputs.'}</p>
       <ul>${pending.groups.map(g => `<li>${esc(g.material)}: ${g.thickness} ${pending.unit}; ${g.sheetLength} × ${g.sheetWidth} ${pending.unit}; rotation ${g.allowRotate ? 'allowed' : 'locked'}</li>`).join('')}${pending.exclusions.map(s => `<li>${esc(s)}</li>`).join('')}</ul>
+      <details><summary>Review ${pending.parts.length} panel rows</summary><ul>${pending.parts.map(p => `<li>${esc(p.label)} × ${p.qty} — ${p.length} × ${p.width} ${pending.unit}, ${esc(p.group)}${p.allowRotate ? '' : ', locked'}</li>`).join('')}</ul></details>
       <label><input type="checkbox" data-accept-scope> I reviewed the material assumptions and excluded items.</label>
-      <div class="row-actions"><button class="button" type="button" data-accept-import>Use incoming list${dirty ? ' and replace current draft' : ''}</button><button class="button secondary" type="button" data-cancel-import>Keep current inputs</button></div><p role="alert" data-import-error></p>`;
+      <div class="row-actions"><button class="button" type="button" data-accept-import>Calculate layout${dirty ? ' and replace current draft' : ''}</button><button class="button secondary" type="button" data-cancel-import>Keep current inputs</button></div><p role="alert" data-import-error></p>`;
     importPanel.querySelector('[data-accept-import]').addEventListener('click', () => {
       if (!importPanel.querySelector('[data-accept-scope]').checked) { importPanel.querySelector('[data-import-error]').textContent = 'Review and check the assumptions before continuing.'; return; }
-      project = pending; pending = null; dirty = true; saveAllowed = true;
+      project = pending; pending = null; dirty = true; saveAllowed = true; nameField.value = pendingName; pendingName = '';
       try { sessionStorage.removeItem(HANDOFF_KEY); } catch { /* The active list remains in memory. */ }
       importPanel.hidden = true; renderForm(); invalidate(); save(); track('calculator_import');
-      form.querySelector('input')?.focus();
+      form.requestSubmit();
     });
     importPanel.querySelector('[data-cancel-import]').addEventListener('click', () => {
-      pending = null; importPanel.hidden = true;
+      pending = null; pendingName = ''; importPanel.hidden = true;
       try { sessionStorage.removeItem(HANDOFF_KEY); } catch { /* Inputs stay unchanged. */ }
       notice.textContent = 'Kept your current inputs. The incoming list was not applied.';
     });
@@ -170,7 +266,7 @@ function init() {
       </div>
       <details class="plywood-export-options"><summary>More export options</summary><div class="row-actions"><button class="button secondary" type="button" data-export-json>Export project JSON</button><button class="button secondary" type="button" data-print-summary>Print summary</button></div></details>
       <details class="plywood-scope"><summary>Material assumptions and items outside this layout</summary>${project.exclusions.length ? `<ul>${project.exclusions.map(s => `<li>${esc(s)}</li>`).join('')}</ul>` : ''}<p>Rectangle-packing estimate; no guarantee of a globally optimal or guillotine-cuttable layout. Grain runs along the length axis. Trim is removed from all four sheet edges.</p></details>
-      ${calculation.groups.map((g, index) => `<section class="plywood-group-result"><h3>${esc(g.group.material)} — ${size(g.group.thickness)} ${project.unit}</h3><p>${g.plan.sheets.length} sheets; ${g.plan.sheets.length ? Number((100 - g.plan.wastePercent).toFixed(1)) : 0}% usable-area yield; ${g.group.price ? `$${pretty(g.plan.sheets.length * g.group.price)} sheet cost` : 'sheet price not entered'}. Usable stock: ${size(g.length)} × ${size(g.width)} ${project.unit}.</p>
+      ${calculation.groups.map((g, index) => `<section class="plywood-group-result"><h3>${esc(g.group.material)} — ${size(g.group.thickness)} ${project.unit}</h3><p>${g.plan.sheets.length} ${g.plan.sheets.length === 1 ? 'sheet' : 'sheets'}; ${g.plan.sheets.length ? Number((100 - g.plan.wastePercent).toFixed(1)) : 0}% usable-area yield; ${g.group.price ? `$${pretty(g.plan.sheets.length * g.group.price)} sheet cost` : 'sheet price not entered'}. Usable stock: ${size(g.length)} × ${size(g.width)} ${project.unit}.</p>
         ${g.plan.rejected.length ? `<p class="notice" tabindex="-1" data-unplaced><strong>Unplaced:</strong> ${g.plan.rejected.map(p => `${esc(p.label)} (${size(p.length)} × ${size(p.width)} ${project.unit})`).join(', ')}. Change stock, trim or permitted orientation; these panels are excluded from the sheet count.</p>` : ''}
         ${g.plan.sheets.length ? `<label>Preview sheet <select data-sheet-selector="${index}">${g.plan.sheets.map((_, i) => `<option value="${i}">Sheet ${i + 1} of ${g.plan.sheets.length}</option>`).join('')}</select></label><canvas class="sheet-preview" data-group-canvas="${index}" aria-label="${esc(g.group.material)} sheet preview"></canvas><button class="button secondary" type="button" data-save-image="${index}">Save selected sheet image</button>` : ''}
         <details><summary>View all placed panels (${g.plan.sheets.reduce((n, sheet) => n + sheet.placements.length, 0)})</summary><ul>${g.plan.sheets.flatMap((sheet, i) => sheet.placements.map(p => `<li>Sheet ${i + 1}: ${esc(p.label)} — ${size(p.length)} × ${size(p.width)} ${project.unit}${p.rotated ? ', rotated' : ''}</li>`)).join('')}</ul></details></section>`).join('')}

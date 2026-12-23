@@ -243,16 +243,16 @@ function makeSeoClusterArticle([
       metrics: metricsByFamily[family]
     },
     sections: [
-      [copy.headings[0], `A useful ${keyword} page has to answer a specific decision, not merely repeat a formula. For ${audience}, the decision is ${decision}. Write that decision at the top of the ${workingNoun} so every measurement and assumption can be judged by whether it changes the answer.`],
+      [copy.headings[0], `For ${audience}, the decision is ${decision}. Write that decision at the top of the ${workingNoun} so every measurement and assumption can be judged by whether it changes the answer.`],
       [copy.headings[1], `Capture the constraints before trusting the first result: ${inputs}. These inputs belong in one reviewable list. Separate measured facts from allowances and preferences, because a small change to a verified dimension can matter more than a generous percentage buffer.`],
       [copy.headings[2], `Use this practical method: ${process}. Keep units consistent, name repeated items clearly, and change one assumption at a time. That makes the ${resultNoun} easier to audit and prevents a neat output from hiding a weak input.`],
       [copy.headings[3], `Create a first version early enough to challenge it. Compare at least two reasonable scenarios, then inspect the physical sequence, visible finish, quantities, and edge conditions. The best result is the one a real person can execute and explain, not automatically the option with the smallest headline number.`],
       [copy.headings[4], `The expensive mistake is ${mistake}. Catch it before material is ordered, parts are cut, tile is mixed, or fabric is committed. A controlled sample, full-size sketch, dry layout, or one verified module is cheaper than correcting an entire batch.`],
       [copy.headings[5], `The target outcome is ${outcome}. Review the result against access, tools, handling, safety, appearance, and local requirements. If any assumption remains uncertain, label it and keep enough flexibility in the plan to verify it on site.`],
-      [copy.headings[6], `${primaryLabel} is the primary WoodCutTool page for turning this search into a calculation or saved plan. Use ${secondaryLabel} for the supporting method, then keep the final ${finalNoun} with its inputs, revision note, and the reason behind the selected option.`]
+      [copy.headings[6], `Start with ${primaryLabel} and enter your measurements. Use ${secondaryLabel} for the supporting method, then keep the final ${finalNoun} with its inputs, revision note, and the reason behind the selected option.`]
     ],
     checklist: [
-      `Define the decision behind “${keyword}.”`,
+      `Write down the decision for ${keyword}.`,
       `Record the real inputs: ${inputs}.`,
       "Keep measured facts separate from allowances and preferences.",
       `Prevent this failure: ${mistake}.`,
@@ -260,8 +260,8 @@ function makeSeoClusterArticle([
     ],
     deepDive: {
       figureTitle: `${kicker} decision path`,
-      figureCaption: `Move from search intent to verified inputs, a comparable first version, a failure-point check, and a saved ${finalNoun}.`,
-      figureStats: [["1 intent", "The decision to answer"], ["2 scenarios", "Minimum useful comparison"], ["1 review", "Before the expensive step"]],
+      figureCaption: `Check the inputs, compare two options and save the ${finalNoun} with your final measurements.`,
+      figureStats: [["1 decision", "The decision to answer"], ["2 scenarios", "Minimum useful comparison"], ["1 review", "Before the expensive step"]],
       comparisonTitle: `${title}: planning options`,
       comparisonColumns: ["Approach", "Best use", "What it can miss", "Recommended action"],
       comparisonRows: [

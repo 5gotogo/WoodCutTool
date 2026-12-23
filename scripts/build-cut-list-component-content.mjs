@@ -694,8 +694,8 @@ function detailBody(model, parts) {
     <p class="article-byline">Reviewed ${esc(model.reviewedDate)} by <a href="/about/">${editorialTeam}</a> · Model <code>${esc(model.modelVersion)}</code></p>
 
     <section class="component-boundary" aria-labelledby="role-boundary">
-      <h2 id="role-boundary">What this builder does—and what it deliberately does not do</h2>
-      <p>${esc(model.whatItBuilds)} The page answers the search intent “${esc(model.searchIntent)}” by turning a small, declared set of measurements into named rectangular planning parts. It does not invent room measurements, choose hardware, certify structure, approve code compliance, or guarantee that the resulting rectangles can be assembled safely.</p>
+      <h2 id="role-boundary">What the cut list covers</h2>
+      <p>${esc(model.whatItBuilds)} Enter your measurements to get a list of rectangular parts. It does not invent room measurements, choose hardware, certify structure, approve code compliance, or guarantee that the resulting rectangles can be assembled safely.</p>
       <p>${esc(editorial.decisionContext)}</p>
     </section>
 
@@ -703,7 +703,7 @@ function detailBody(model, parts) {
       <div class="section-heading compact">
         <p class="eyebrow">Interactive builder</p>
         <h2 id="builder-title">Generate a ${esc(model.name)} cut list</h2>
-        <p>The default result is present in the static HTML for readers and search engines. JavaScript recalculates it locally when an input changes; entered dimensions stay in this browser page.</p>
+        <p>Replace the example dimensions with your own. The parts list updates in your browser as you edit.</p>
       </div>
       <div class="component-builder-layout">
         <form class="component-form-panel" data-component-form>
@@ -785,7 +785,7 @@ function detailBody(model, parts) {
 
     <section>
       <h2>Method, versioning, and reproducibility</h2>
-      <p>Model <code>${esc(model.modelVersion)}</code>, reviewed ${esc(model.reviewedDate)}, publishes ${model.inputs.length} bounded inputs and ${model.parts.length} named output formulas under the stable canonical <code>${esc(route)}</code>. The build rejects unknown expression identifiers and nonpositive default dimensions; the browser rejects live combinations that calculate a zero or negative part instead of silently substituting a token size. Entered dimensions never create another indexed URL.</p>
+      <p>Model <code>${esc(model.modelVersion)}</code>, reviewed ${esc(model.reviewedDate)}, uses ${model.inputs.length} inputs and ${model.parts.length} part formulas. If a dimension comes out zero or negative, check your measurements, deductions and clearances before exporting.</p>
     </section>
 
     <section>
@@ -877,9 +877,9 @@ function categoryBody(category) {
     </section>
 
     <section>
-      <h2>How the four pages remain distinct</h2>
-      <p>All four models share a category because they participate in one assembly workflow, not because their formulas are interchangeable. Each URL has its own input contract, named part output, assumptions, validation checks, stop conditions, FAQ, related components, and versioned JSON. The category hub maps those choices without repeating their complete formula content.</p>
-      <p>If two models eventually answer the same decision with the same evidence and output, they should be consolidated rather than kept as keyword variants. Conversely, components that share words can remain separate when they calculate different physical parts or require different measurements and release checks.</p>
+      <h2>Compare the cut lists before combining parts</h2>
+      <p>Match the drawing to the part names and dimensions. Two panels can have the same length and width but different jobs. Check the grain direction, finished face, edge treatment and hole pattern before combining quantities. Keep mirrored parts separate when the left and right faces need different operations.</p>
+      <p>When you use more than one model, check shared parts against the assembly drawing. A divider or rail may appear in two lists even though the finished assembly needs only one. Mark each physical part on the drawing as you add it to the project and compare the total with the parts list before ordering stock.</p>
     </section>
 
     <section>
@@ -946,9 +946,9 @@ function hubBody() {
     <p class="lead">Turn verified component dimensions into named rectangular parts, downloadable CSV and JSON, and one browser-local project bill of materials. Browse 12 versioned models across three practical categories.</p>
 
     <section class="component-boundary">
-      <h2>A component calculator, not a project-plan page factory</h2>
-      <p>Each model owns one stable calculation: declared dimensions go in, named parts come out. The library does not generate indexed pages for dimension combinations, promise a complete build, approve structure or code, choose hardware, or guarantee an optimized sheet count. User-entered values remain browser-side and canonical URLs stay fixed.</p>
-      <p>This role is deliberately different from the site's other columns. Templates supply static project starting points. Examples publish complete static inputs and modeled layouts. Learn explains methods. Checklists release irreversible steps, Worksheets retain evidence, and Troubleshooting isolates failures. Component builders expose the formula boundary between verified measurements and confirmed cut-list rows.</p>
+      <h2>Turn measured dimensions into a parts list</h2>
+      <p>Choose a component, enter its dimensions and review the parts it produces. Your inputs stay in this browser. Verify hardware, structural requirements and cut layouts separately.</p>
+      <p>For a new assembly, start with a project template. For an existing drawing, work through one component at a time and compare the output with the drawing before combining the lists.</p>
     </section>
 
     <section>
@@ -957,7 +957,7 @@ function hubBody() {
     </section>
 
     <section>
-      <div class="section-heading compact"><p class="eyebrow">All 12 models</p><h2>Choose a model by the parts it calculates</h2><p>Do not choose by a familiar keyword alone. Open the model whose input definitions, assumptions, and output rows match the approved construction.</p></div>
+      <div class="section-heading compact"><p class="eyebrow">All 12 models</p><h2>Choose a model by the parts it calculates</h2><p>Open the model whose input definitions, assumptions, and output rows match the approved construction.</p></div>
       <div class="component-card-grid">${componentModels.map(modelCard).join("")}</div>
     </section>
 
@@ -985,8 +985,8 @@ function hubBody() {
     </section>
 
     <section>
-      <div class="section-heading compact"><p class="eyebrow">Existing focused tools</p><h2>Keep established calculator intents on their canonical pages</h2></div>
-      <div class="component-card-grid">${existingTools.map((tool) => `<a class="component-card" href="${tool.href}"><span>Existing canonical tool</span><strong>${esc(tool.title)}</strong><em>${esc(tool.description)}</em><b>Open tool →</b></a>`).join("")}</div>
+      <div class="section-heading compact"><p class="eyebrow">More calculations</p><h2>Plan the rest of your project</h2></div>
+      <div class="component-card-grid">${existingTools.map((tool) => `<a class="component-card" href="${tool.href}"><span>Calculator</span><strong>${esc(tool.title)}</strong><em>${esc(tool.description)}</em><b>Open tool →</b></a>`).join("")}</div>
       <p>The library complements these calculators instead of cloning them under new slugs. Use an existing tool when its focused answer is sufficient. Use a component model when its distinct construction formula, versioned model data, static example export, and project-tray integration match the decision.</p>
     </section>
 
@@ -994,14 +994,14 @@ function hubBody() {
       <h2>Method, verification, and source policy</h2>
       <p>Every model declares numeric inputs, readable arithmetic expressions, named part rows, assumptions, measurement steps, validation checks, stop conditions, common mistakes, related components, and reviewed sources. Before generation, the build asserts 12 unique model slugs, three unique categories, four models per category, valid related targets, allowed expression tokens, and positive default output dimensions.</p>
       <p>The default output is pre-rendered into each page and repeated in a downloadable example CSV and model JSON. Live changes run locally through the same declared model. A model version and reviewed date travel with the exports so a later revision can be compared rather than silently replacing the basis of an earlier project.</p>
-      <p>External sources are linked directly without <code>nofollow</code>. A source note states what the reference supports and does not imply that a manufacturer detail applies to another product. Readers should verify the current source revision, exact hardware, real material, and local requirements before an irreversible step.</p>
+      <p>A source note states what the reference supports and does not imply that a manufacturer detail applies to another product. Readers should verify the current source revision, exact hardware, real material, and local requirements before an irreversible step.</p>
       ${sourceMarkup(sources)}
     </section>
 
     <section class="research-note">
-      <h2>Why dimensions never create new indexed URLs</h2>
-      <p>A width, height, thickness, overlay, or clearance changes the result, not the search intent. The same canonical component page handles those values in the browser. The site does not create query-string canonicals, parameter landing pages, or prebuilt pages for every numeric combination. That keeps the library maintainable and prevents thousands of near-duplicate URLs from competing with the one reviewed model.</p>
-      <p>A genuinely new URL requires a different physical component, input contract, formula, evidence, and next action. If two proposed pages would generate the same parts from the same inputs, they belong in one model with explicit options or should be rejected as duplicates.</p>
+      <h2>Keep a copy of your measurements</h2>
+      <p>Sharing a link opens the component calculator with its example values. Export your current list if someone else needs to review the dimensions you entered.</p>
+      <p>Give the export a project name and date. After changing a thickness, overlay or clearance, compare the revised rows with the earlier copy before sending the list to the shop.</p>
     </section>
 
     <section>

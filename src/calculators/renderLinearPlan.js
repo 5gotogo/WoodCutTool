@@ -39,13 +39,13 @@ function renderLinearPlan(result, boardLength) {
             </div>
             <div class="cut-board">
               ${segments}
-              ${wasteWidth > 0 ? `<span class="waste-segment" style="--waste-width:${wasteWidth}%;">Waste<br><small>${format(waste)} in</small></span>` : ""}
+              ${wasteWidth > 0 ? `<span class="waste-segment" style="--waste-width:${wasteWidth}%;">Waste<br><small>${format(waste, 3)} in</small></span>` : ""}
             </div>
             <div class="cut-board-scale">
               <span>0 in</span>
               <span>${format(boardLength)} in</span>
             </div>
-            <small>${format(waste)} in remaining after kerf.</small>
+            <small>${format(waste, 3)} in remaining after kerf.</small>
           </article>
         `;
       }).join("")}

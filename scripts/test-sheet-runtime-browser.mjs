@@ -72,6 +72,12 @@ try {
     assert.equal(await evaluate('performance.getEntriesByType("resource").some(e => new URL(e.name).pathname === "/assets/app.js")'), false);
     assert.equal(await evaluate('Math.max(0,document.documentElement.scrollWidth-innerWidth)'), 0);
     await submit({sheetLength:96,sheetWidth:48,partLength:30,partWidth:18,qty:8,wastePercent:15,sheetPrice:50}, ["2","30 ft²","34 ft²","$100"]);
+    await submit({partLength:49, partWidth:25, qty:3, sheetPrice:65}, ["3","25.52 ft²","70.48 ft²","$195"]);
+    assert(await evaluate('!!document.querySelector("#sheet-result [data-check-fit]")'));
+    await evaluate('document.querySelector("#sheet-form [name=qty]").dispatchEvent(new Event("input",{bubbles:true}))');
+    assert(await evaluate('!document.querySelector("#sheet-result [data-check-fit]")'));
+    await submit({partLength:97}, []);
+    assert(await evaluate('document.querySelector("#sheet-result").textContent.includes("Part too large")'));
     await submit({sheetLength:12,sheetWidth:12,partLength:12,partWidth:12,qty:1,wastePercent:0,sheetPrice:12.5}, ["1","1 ft²","0 ft²","$12.5"]);
     assert(await evaluate('[...document.querySelectorAll("#sheet-form input, .tool-panel, #sheet-result")].every(e => { const r=e.getBoundingClientRect();return r.left >= 0 && r.right <= innerWidth; })'), "Form and results must remain visible, even when body hides overflow");
     await evaluate(`document.querySelector(${JSON.stringify(width < 980 ? ".mobile-nav-toggle" : ".nav-menu-toggle")}).click()`);

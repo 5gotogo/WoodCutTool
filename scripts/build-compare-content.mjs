@@ -510,7 +510,7 @@ ${freshDetail ? `      <section class="comparison-section">
       </section>
 
       <section class="comparison-section">
-        <div class="section-heading compact"><p class="eyebrow">Internal links</p><h2>Related calculators and articles</h2></div>
+        <div class="section-heading compact"><p class="eyebrow">Next steps</p><h2>Related calculators and articles</h2></div>
         <div class="related-grid">
           <a href="${article.relatedB}"><span>Calculator</span><strong>Related calculator or app</strong><em>Use your own dimensions after comparing.</em></a>
           <a href="${article.relatedA}"><span>Article</span><strong>Related planning article</strong><em>Read the supporting guide for this decision.</em></a>

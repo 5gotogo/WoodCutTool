@@ -53,8 +53,8 @@
 
   function track(event, details = {}) {
     if (navigator.doNotTrack === "1" || window.doNotTrack === "1") return;
-    const scenario = document.getElementById("plywood-form")?.dataset.scenario || document.querySelector("[data-cut-handoff]")?.dataset.scenario;
-    if (["bookshelf", "garage-shelves", "base-cabinet", "plywood-strip-reservation"].includes(scenario)) details = { ...details, scenario };
+    const scenario = document.querySelector("#plywood-form, #sheet-form")?.dataset.scenario || document.querySelector("[data-cut-handoff]")?.dataset.scenario;
+    if (["bookshelf", "garage-shelves", "base-cabinet", "plywood-strip-reservation", "sheet-estimate"].includes(scenario)) details = { ...details, scenario };
     const payload = JSON.stringify({
       event: cleanToken(event, "event"),
       source: cleanToken(details.source || routeSource()),
@@ -102,7 +102,7 @@
 
   function isCutListStoreLink(link) {
     const href = link.getAttribute("href") || "";
-    return href.includes(`/id${APP_ID}`) || href.startsWith(APP_PATH);
+    return (href.includes(`/id${APP_ID}`) && !href.includes("see-all=reviews")) || href.startsWith(APP_PATH);
   }
 
   function prepareLink(link) {
@@ -116,6 +116,7 @@
     link.dataset.conversionSource = source;
     link.dataset.conversionPlacement = placement;
     link.rel = "nofollow noopener";
+    observeCta(link);
     if (link.hasAttribute("data-platform-label")) {
       const label = link.querySelector("[data-platform-label-text]");
       link.dataset.originalLabel ||= (label || link).textContent.trim();
@@ -134,29 +135,42 @@
     root.querySelectorAll?.("a").forEach(prepareLink);
   }
 
-  function observeCta(cta) {
-    if (!(cta instanceof Element) || seenImpressions.has(cta) || observingImpressions.has(cta)) return;
-    observingImpressions.add(cta);
-    if (!("IntersectionObserver" in window)) {
-      seenImpressions.add(cta);
-      track("cta_impression", { source: cta.dataset.conversionSource || routeSource() });
-      return;
-    }
-    const observer = new IntersectionObserver((entries) => {
-      if (!entries.some((entry) => entry.isIntersecting)) return;
-      seenImpressions.add(cta);
+  // Measure the visible store link itself, including independent QR and text links.
+  // A container impression would also count hidden controls on mobile.
+  const impressions = "IntersectionObserver" in window ? new IntersectionObserver(entries => {
+    for (const { target, isIntersecting, intersectionRatio } of entries) {
+      if (!isIntersecting || intersectionRatio < 0.35 || seenImpressions.has(target)) continue;
+      seenImpressions.add(target);
+      impressions.unobserve(target);
       track("cta_impression", {
-        source: cta.dataset.conversionSource || routeSource(),
-        variant: cta.className,
+        source: target.dataset.conversionSource,
+        placement: target.dataset.conversionPlacement,
       });
-      observer.disconnect();
-    }, { threshold: 0.35 });
-    observer.observe(cta);
+    }
+  }, { threshold: 0.35 }) : null;
+
+  function observeCta(link) {
+    if (!impressions || observingImpressions.has(link)) return;
+    observingImpressions.add(link);
+    impressions.observe(link);
   }
 
-  function prepareCtas(root = document) {
-    root.querySelectorAll?.("[data-conversion-cta]").forEach(observeCta);
+  // First interaction per form and scenario, including an unchanged sample submitted by hand.
+  const started = new WeakMap();
+  const calculators = new Map([
+    ["home-cut-form", "home-plywood"], ["plywood-form", "plywood"], ["sheet-form", "sheet"],
+  ]);
+  function startCalculator(event) {
+    const form = event.target.form || event.target;
+    const calculator = calculators.get(form.id);
+    if (!calculator) return;
+    const scenario = form.dataset.scenario || "none";
+    if (started.get(form) === scenario) return;
+    started.set(form, scenario);
+    track("calculator_start", { calculator, cluster: "layout-optimization", source_route: location.pathname, scenario });
   }
+  document.addEventListener("input", startCalculator, true);
+  document.addEventListener("submit", startCalculator, true);
 
   function trackedLinkDetails(link) {
     const details = {};
@@ -210,8 +224,6 @@
         if (!(node instanceof Element)) continue;
         if (node.matches("a")) prepareLink(node);
         prepareLinks(node);
-        if (node.matches("[data-conversion-cta]")) observeCta(node);
-        prepareCtas(node);
       }
     }
   });
@@ -219,7 +231,6 @@
   function init() {
     document.documentElement.dataset.conversionDevice = deviceClass();
     prepareLinks();
-    prepareCtas();
     observer.observe(document.body, { childList: true, subtree: true });
   }
 
