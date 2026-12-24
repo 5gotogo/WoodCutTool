@@ -501,13 +501,14 @@
     let scrollFrame = 0;
     const updatePageProgress = () => {
       scrollFrame = 0;
+      if (!mobileQuery.matches) return;
       const scrollable = Math.max(1, document.documentElement.scrollHeight - window.innerHeight);
       const ratio = Math.min(1, Math.max(0, window.scrollY / scrollable));
       progress.style.setProperty("--reading-progress", ratio.toFixed(4));
       header.classList.toggle("is-page-scrolled", window.scrollY > 12);
     };
     const requestPageProgress = () => {
-      if (scrollFrame) return;
+      if (scrollFrame || !mobileQuery.matches) return;
       scrollFrame = window.requestAnimationFrame(updatePageProgress);
     };
 
@@ -538,10 +539,13 @@
         });
         return activeIndex;
       };
+      let lastIndex = -1;
       const updateRail = () => {
         railFrame = 0;
         if (!mobileQuery.matches) return;
         const activeIndex = getActiveIndex();
+        if (activeIndex === lastIndex) return;
+        lastIndex = activeIndex;
         const ratio = items.length > 1 ? activeIndex / (items.length - 1) : 0;
         status.style.setProperty("--mobile-rail-progress", ratio.toFixed(4));
         const count = status.querySelector(".mobile-rail-count");
@@ -566,13 +570,12 @@
         const reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
         rail.scrollBy({ left: targetRect.left - railRect.left - inset, behavior: reduceMotion ? "auto" : "smooth" });
       });
-      updateRail();
-      return { update: updateRail };
+      return requestRailUpdate;
     }).filter(Boolean);
 
     const sync = () => {
-      updatePageProgress();
-      rails.forEach(({ update }) => update());
+      requestPageProgress();
+      rails.forEach(requestUpdate => requestUpdate());
     };
     window.addEventListener("scroll", requestPageProgress, { passive: true });
     window.addEventListener("resize", sync, { passive: true });

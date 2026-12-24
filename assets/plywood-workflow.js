@@ -45,6 +45,52 @@ function init() {
     needsCalculation = true;
     result.innerHTML = '<h2>Layout needs calculation</h2><p>Inputs changed. Calculate again to preview and export the current list.</p>';
   }
+  const groupLabel = (g, j) => `${j + 1}: ${g.material} — ${pretty(g.thickness)} ${project.unit}`;
+  function panelRow(p, i) {
+    return `<div class="plywood-part" data-part="${i}"><strong>Panel row ${i + 1}</strong><div class="plywood-fields">
+        <label>Panel name<input name="label" value="${esc(p.label)}" maxlength="100" required></label>
+        ${numberInput(`Length (${project.unit})`, 'length', p.length, '0.01')}${numberInput(`Width (${project.unit})`, 'width', p.width, '0.01')}${numberInput('Quantity', 'qty', p.qty, '1', '1')}
+        <label>Material group<select name="group">${project.groups.map((g, j) => `<option value="${esc(g.id)}" ${p.group === g.id ? 'selected' : ''}>${esc(groupLabel(g, j))}</option>`).join('')}</select></label>
+        <label>Allow panel rotation<select name="allowRotate"><option value="yes" ${p.allowRotate ? 'selected' : ''}>Yes, if group allows</option><option value="no" ${!p.allowRotate ? 'selected' : ''}>No — lock grain</option></select></label>
+        </div><button class="button secondary small" type="button" data-remove-part="${i}" ${project.parts.length === 1 ? 'disabled' : ''}>Remove panel row</button></div>`;
+  }
+  // Preserve existing controls (including unrounded dimensions) on single-row edits.
+  function editPanel(button) {
+    const rows = form.querySelector('#plywood-rows');
+    if (button.id === 'add-plywood-row') {
+      const index = project.parts.length;
+      if (index >= 100) throw new Error('Maximum 100 panel rows.');
+      const part = { label: 'Panel', length: project.unit === 'mm' ? 762 : 30, width: project.unit === 'mm' ? 304.8 : 12, qty: 1, group: project.groups[0].id, allowRotate: true };
+      project = validateProject({ ...project, parts: [...project.parts, part] });
+      rows.insertAdjacentHTML('beforeend', panelRow(part, index));
+      if (index === 1) rows.querySelector('[data-remove-part]').disabled = false;
+    } else {
+      const index = Number(button.dataset.removePart);
+      const focused = document.activeElement === button;
+      project.parts.splice(index, 1);
+      rows.children[index].remove();
+      for (let i = index; i < rows.children.length; i++) {
+        const row = rows.children[i];
+        row.dataset.part = i;
+        row.querySelector('strong').textContent = `Panel row ${i + 1}`;
+        row.querySelector('[data-remove-part]').dataset.removePart = i;
+      }
+      if (rows.children.length === 1) rows.querySelector('[data-remove-part]').disabled = true;
+      if (focused) {
+        const adjacent = rows.children[index] || rows.lastElementChild;
+        const next = adjacent.querySelector('[data-remove-part]:enabled') || form.querySelector('#add-plywood-row');
+        next.focus({ preventScroll: true });
+      }
+    }
+    // Material names and thickness can change without a full form rebuild.
+    const labels = project.groups.map(groupLabel);
+    for (const select of rows.querySelectorAll('select[name=group]')) {
+      labels.forEach((label, i) => {
+        if (select.options[i].textContent !== label) select.options[i].textContent = label;
+      });
+    }
+    error('');
+  }
   function renderForm() {
     form.dataset.scenario = project.scenario;
     form.innerHTML = `
@@ -62,12 +108,7 @@ function init() {
         <label>Allow group rotation<select name="allowRotate"><option value="yes" ${g.allowRotate ? 'selected' : ''}>Yes</option><option value="no" ${!g.allowRotate ? 'selected' : ''}>No — grain along length</option></select></label>
       </div><button class="button secondary small" type="button" data-remove-group="${esc(g.id)}" ${project.groups.length === 1 ? 'disabled' : ''}>Remove empty group</button></fieldset>`).join('')}</div>
       <button class="button secondary" type="button" data-add-group>Add material group</button>
-      <fieldset><legend>Panels</legend><div id="plywood-rows">${project.parts.map((p, i) => `<div class="plywood-part" data-part="${i}"><strong>Panel row ${i + 1}</strong><div class="plywood-fields">
-        <label>Panel name<input name="label" value="${esc(p.label)}" maxlength="100" required></label>
-        ${numberInput(`Length (${project.unit})`, 'length', p.length, '0.01')}${numberInput(`Width (${project.unit})`, 'width', p.width, '0.01')}${numberInput('Quantity', 'qty', p.qty, '1', '1')}
-        <label>Material group<select name="group">${project.groups.map((g, j) => `<option value="${esc(g.id)}" ${p.group === g.id ? 'selected' : ''}>${j + 1}: ${esc(g.material)} — ${pretty(g.thickness)} ${project.unit}</option>`).join('')}</select></label>
-        <label>Allow panel rotation<select name="allowRotate"><option value="yes" ${p.allowRotate ? 'selected' : ''}>Yes, if group allows</option><option value="no" ${!p.allowRotate ? 'selected' : ''}>No — lock grain</option></select></label>
-        </div><button class="button secondary small" type="button" data-remove-part="${i}" ${project.parts.length === 1 ? 'disabled' : ''}>Remove panel row</button></div>`).join('')}</div>
+      <fieldset><legend>Panels</legend><div id="plywood-rows">${project.parts.map(panelRow).join('')}</div>
         <button class="button secondary" type="button" id="add-plywood-row">Add panel</button>
       </fieldset>
       ${project.exclusions.length ? `<aside class="notice"><strong>Scope to review</strong><ul>${project.exclusions.map(s => `<li>${esc(s)}</li>`).join('')}</ul><a href="/cut-list-calculator/">Plan separate lumber cuts</a></aside>` : ''}
@@ -237,16 +278,16 @@ function init() {
         const next = material(`material-${id}`);
         if (project.unit === 'mm') for (const key of ['thickness', 'sheetLength', 'sheetWidth', 'kerf', 'trim']) next[key] *= 25.4;
         project.groups.push(next);
+        renderForm();
       } else if (button.hasAttribute('data-remove-group')) {
         const id = button.dataset.removeGroup;
         if (project.parts.some(p => p.group === id)) throw new Error('Move or remove this group’s panel rows before removing the group.');
         project.groups = project.groups.filter(g => g.id !== id);
-      } else if (button.id === 'add-plywood-row') {
-        if (project.parts.length >= 100) throw new Error('Maximum 100 panel rows.');
-        project.parts.push({ label: 'Panel', length: project.unit === 'mm' ? 762 : 30, width: project.unit === 'mm' ? 304.8 : 12, qty: 1, group: project.groups[0].id, allowRotate: true });
-      } else if (button.hasAttribute('data-remove-part')) project.parts.splice(Number(button.dataset.removePart), 1);
-      else return;
-      dirty = true; save(); renderForm(); invalidate();
+        renderForm();
+      } else if (button.id === 'add-plywood-row' || button.hasAttribute('data-remove-part')) {
+        editPanel(button);
+      } else return;
+      dirty = true; save(); invalidate();
     } catch (err) { error(err.message); }
   });
   function download(name, content, type) {

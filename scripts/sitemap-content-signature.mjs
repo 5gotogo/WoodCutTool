@@ -15,7 +15,7 @@ export function sitemapSignificantContent(html) {
     .replace(/<img\b[^>]*>/gi, tag => tag.replace(/\s(?:srcset|sizes|width|height)="[^"]*"/gi, ""))
     // These generated hints insert their own leading newline, including in
     // otherwise compact heads. Remove that wrapper without changing lastmod.
-    .replace(/\s*<link rel="preload" data-site-bootstrap[^>]*>/gi, "")
+    .replace(/\s*<link rel="(?:module)?preload" data-site-bootstrap[^>]*>/gi, "")
     .replace(/<!--([\s\S]*?)-->/g, " ")
     .replace(/<script\b[\s\S]*?<\/script>/gi, " ")
     .replace(/<style\b[\s\S]*?<\/style>/gi, " ")

@@ -25,6 +25,39 @@ try {
   await send('Page.setDownloadBehavior', { behavior: 'allow', downloadPath: output });
   await navigate('/plywood-cut-calculator/'); await wait('document.querySelector("#plywood-form[data-workflow-ready]")');
   await evaluate('localStorage.clear(); sessionStorage.clear()');
+  await navigate('/plywood-cut-calculator/'); await wait('document.querySelector("#plywood-form[data-workflow-ready]")');
+  // Single-row edits should leave all unaffected inputs, precision and group choices intact.
+  const editChecks = await evaluate(`(() => {
+    const rows = document.querySelector('#plywood-rows');
+    const add = document.querySelector('#add-plywood-row');
+    const first = rows.firstElementChild;
+    first.querySelector('[name=length]').value = '30.0123456789';
+    document.querySelector('[name=material]').value = 'Oak & birch';
+    add.click();
+    const removable = !first.querySelector('[data-remove-part]').disabled;
+    add.click();
+    const last = rows.lastElementChild;
+    last.querySelector('[name=label]').value = 'Door';
+    last.querySelector('[name=allowRotate]').value = 'no';
+    const button = rows.querySelector('[data-remove-part="1"]');
+    button.focus();
+    button.click();
+    const draft = JSON.parse(localStorage.getItem('woodcuttool.plywood.draft.v1'));
+    const preserved = rows.firstElementChild === first && rows.lastElementChild === last;
+    const renumbered = last.dataset.part === '1' && last.querySelector('strong').textContent === 'Panel row 2'
+      && document.activeElement === last.querySelector('[data-remove-part="1"]');
+    const labels = [...rows.querySelectorAll('option:checked')].filter(o => o.textContent.includes('Oak & birch')).length;
+    last.querySelector('[data-remove-part]').click();
+    first.querySelector('[name=qty]').value = '500';
+    add.click();
+    return { preserved, removable, renumbered, labels, length: draft.parts[0].length,
+      part: draft.parts[1].label, rotate: draft.parts[1].allowRotate,
+      limit: rows.children.length === 1 && first.querySelector('[data-remove-part]').disabled
+        && document.querySelector('[data-input-error]').textContent.includes('500') };
+  })()`);
+  assert.deepEqual(editChecks, { preserved: true, removable: true, renumbered: true, labels: 2,
+    length: 30.0123456789, part: 'Door', rotate: false, limit: true });
+  await evaluate('localStorage.removeItem("woodcuttool.plywood.draft.v1")');
   const pilots = [['bookshelf', '/examples/bookshelf-cut-list/'], ['garage-shelves', '/templates/garage-shelving-cut-list/'], ['base-cabinet', '/examples/base-cabinet-cut-list/']];
   for (const [scenario, path] of pilots) {
     await navigate(path); await wait('document.querySelector("[data-send-cut-list]")'); await click('[data-send-cut-list]');

@@ -2,9 +2,12 @@ import { createHash, randomUUID } from "node:crypto";
 import { readFileSync, writeFileSync, renameSync } from "node:fs";
 import { join, resolve } from "node:path";
 import { tmpdir } from "node:os";
+import { initialDependencies } from "./loading-hints.mjs";
 
 const root = resolve(import.meta.dirname, "..");
 const hash = value => createHash("sha256").update(value).digest("hex");
+// A module can change its static imports without changing the script tag.
+const pageHash = html => hash(html + initialDependencies(html).join("\n"));
 
 // Only skip HTML normalization. Style extraction always sees the complete
 // current site, so changing a single card can still update its entire family.
@@ -29,11 +32,11 @@ export function postprocessCache(token) {
   const pages = Object.create(null);
   return {
     hit(file, html) {
-      if (previous[file] !== hash(html)) return false;
+      if (previous[file] !== pageHash(html)) return false;
       hits++;
       return true;
     },
-    record(file, html) { pages[file] = hash(html); },
+    record(file, html) { pages[file] = pageHash(html); },
     save() {
       if (!process.env.CI) {
         try {

@@ -236,7 +236,8 @@ for (const file of files) {
 
   // These generated guides still put several KB of JSON before their heading.
   // Keep the existing schema ownership/markers on other page families.
-  if (["/assets/planning.css", "/assets/learn.css"].includes(profile.stylesheet)) {
+  if (["/assets/planning.css", "/assets/learn.css"].includes(profile.stylesheet) ||
+      /^(?:timber-dictionary|glossary|apps|tools|compare|templates)\/index\.html$/.test(file)) {
     next = deferStructuredData(next);
   } else if (file === "index.html" || file === "blog/index.html") {
     const schemas = [];

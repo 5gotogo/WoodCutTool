@@ -15,6 +15,8 @@
   const shortlistLinks = root.querySelector("[data-one-sheet-shortlist-links]");
   const storageKey = "woodcuttool:one-sheet-projects:saved:v1";
   const originalOrder = new Map(cards.map((card, index) => [card.dataset.slug, index]));
+  // The generated grid already uses featured order. Filtering only changes visibility.
+  let renderedSort = "featured";
   let storageAvailable = true;
   let saved = new Set();
 
@@ -38,8 +40,10 @@
     cards.forEach((card) => {
       const button = card.querySelector("[data-one-sheet-save]");
       const active = saved.has(card.dataset.slug);
-      button.setAttribute("aria-pressed", String(active));
-      button.textContent = active ? "Saved to shortlist" : "Save to shortlist";
+      if (button.getAttribute("aria-pressed") !== String(active)) {
+        button.setAttribute("aria-pressed", String(active));
+        button.textContent = active ? "Saved to shortlist" : "Save to shortlist";
+      }
       button.disabled = !storageAvailable;
       if (!storageAvailable) button.title = "Local storage is unavailable in this browser.";
     });
@@ -74,6 +78,7 @@
   }
 
   function sortCards() {
+    if (sort.value === renderedSort) return;
     const sorted = [...cards].sort((a, b) => {
       if (sort.value === "yield-desc") return Number(b.dataset.yield) - Number(a.dataset.yield);
       if (sort.value === "yield-asc") return Number(a.dataset.yield) - Number(b.dataset.yield);
@@ -82,23 +87,28 @@
       return originalOrder.get(a.dataset.slug) - originalOrder.get(b.dataset.slug);
     });
     sorted.forEach((card) => grid.append(card));
+    renderedSort = sort.value;
   }
 
   function applyFilters() {
     const query = search.value.trim().toLowerCase();
+    let count = 0;
     cards.forEach((card) => {
-      card.hidden = Boolean(
+      const hidden = Boolean(
         (query && !card.dataset.search.includes(query)) ||
         (category.value && card.dataset.category !== category.value) ||
         (yieldBand.value && card.dataset.yieldBand !== yieldBand.value) ||
         (partBand.value && card.dataset.partBand !== partBand.value)
       );
+      if (card.hidden !== hidden) card.hidden = hidden;
+      if (!hidden) count++;
     });
     sortCards();
-    const count = visibleCards().length;
-    status.textContent = count === cards.length ? `Showing all ${cards.length} projects.` : `Showing ${count} of ${cards.length} projects.`;
-    empty.hidden = count !== 0;
-    grid.hidden = count === 0;
+    const message = count === cards.length ? `Showing all ${cards.length} projects.` : `Showing ${count} of ${cards.length} projects.`;
+    if (status.textContent !== message) status.textContent = message;
+    const noMatches = count === 0;
+    if (empty.hidden === noMatches) empty.hidden = !noMatches;
+    if (grid.hidden !== noMatches) grid.hidden = noMatches;
     updateUrl();
   }
 

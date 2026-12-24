@@ -18,18 +18,20 @@ function packSheets(parts, sheetLength, sheetWidth, kerf, allowRotate) {
     usedArea: 0
   });
   const orientationsFor = (piece) => {
-    const orientations = allowRotate && piece.allowRotate !== false
-      ? [
-          { w: piece.width, h: piece.length, rotated: false },
-          { w: piece.length, h: piece.width, rotated: true }
-        ]
-      : [{ w: piece.width, h: piece.length, rotated: false }];
-    return orientations.filter((o, index, list) =>
-      index === list.findIndex((candidate) => candidate.w === o.w && candidate.h === o.h)
-    );
+    const orientations = [{ w: piece.width, h: piece.length, rotated: false }];
+    if (allowRotate && piece.allowRotate !== false && piece.width !== piece.length) {
+      orientations.push({ w: piece.length, h: piece.width, rotated: true });
+    }
+    return orientations;
   };
   const splitFreeRects = (freeRects, block) => {
     const next = [];
+    const fragments = [];
+    const addFragment = rect => {
+      if (rect.w <= epsilon || rect.h <= epsilon) return;
+      next.push(rect);
+      fragments.push(rect);
+    };
     freeRects.forEach((rect) => {
       const separated =
         block.x >= rect.x + rect.w ||
@@ -45,40 +47,46 @@ function packSheets(parts, sheetLength, sheetWidth, kerf, allowRotate) {
       const blockRight = block.x + block.w;
       const blockBottom = block.y + block.h;
 
-      if (block.x > rect.x) next.push({ x: rect.x, y: rect.y, w: block.x - rect.x, h: rect.h });
-      if (blockRight < rectRight) next.push({ x: blockRight, y: rect.y, w: rectRight - blockRight, h: rect.h });
-      if (block.y > rect.y) next.push({ x: rect.x, y: rect.y, w: rect.w, h: block.y - rect.y });
-      if (blockBottom < rectBottom) next.push({ x: rect.x, y: blockBottom, w: rect.w, h: rectBottom - blockBottom });
+      if (block.x > rect.x) addFragment({ x: rect.x, y: rect.y, w: block.x - rect.x, h: rect.h });
+      if (blockRight < rectRight) addFragment({ x: blockRight, y: rect.y, w: rectRight - blockRight, h: rect.h });
+      if (block.y > rect.y) addFragment({ x: rect.x, y: rect.y, w: rect.w, h: block.y - rect.y });
+      if (blockBottom < rectBottom) addFragment({ x: rect.x, y: blockBottom, w: rect.w, h: rectBottom - blockBottom });
     });
 
-    return next
-      .filter((rect) => rect.w > epsilon && rect.h > epsilon)
-      .filter((rect, index, list) => !list.some((other, otherIndex) =>
-        otherIndex !== index &&
-        rect.x >= other.x &&
-        rect.y >= other.y &&
-        rect.x + rect.w <= other.x + other.w &&
-        rect.y + rect.h <= other.y + other.h
-      ));
+    // Unchanged rectangles passed containment checks in the previous iteration.
+    // Only new fragments need to be compared with every remaining rectangle.
+    return next.filter(rect => {
+      const candidates = fragments.includes(rect) ? next : fragments;
+      for (const other of candidates) {
+        if (rect !== other && rect.x >= other.x && rect.y >= other.y &&
+            rect.x + rect.w <= other.x + other.w && rect.y + rect.h <= other.y + other.h) return false;
+      }
+      return true;
+    });
   };
-  const findPlacement = (sheet, piece) => {
+  const betterScore = (score, previous) => {
+    for (let i = 0; i < score.length; i++) {
+      if (score[i] !== previous[i]) return score[i] < previous[i];
+    }
+    return false; // Retain the first matching rectangle on an exact tie.
+  };
+  const findPlacement = (sheet, orientations) => {
     let best = null;
-    sheet.freeRects.forEach((rect, rectIndex) => {
-      orientationsFor(piece).forEach((o) => {
-        if (o.w > rect.w + epsilon || o.h > rect.h + epsilon) return;
+    for (const rect of sheet.freeRects) {
+      if (best && rect.y > best.rect.y) continue;
+      for (const o of orientations) {
+        if (o.w > rect.w + epsilon || o.h > rect.h + epsilon) continue;
         const areaFit = rect.w * rect.h - o.w * o.h;
         const shortSideFit = Math.min(Math.abs(rect.w - o.w), Math.abs(rect.h - o.h));
         const longSideFit = Math.max(Math.abs(rect.w - o.w), Math.abs(rect.h - o.h));
         const score = [rect.y, rect.x, o.rotated ? 1 : 0, shortSideFit, areaFit, longSideFit];
-        if (!best || score.some((value, index) => value < best.score[index] && score.slice(0, index).every((prior, priorIndex) => prior === best.score[priorIndex]))) {
-          best = { rect, rectIndex, orientation: o, score };
-        }
-      });
-    });
+        if (!best || betterScore(score, best.score)) best = { rect, orientation: o, score };
+      }
+    }
     return best;
   };
-  const placeOnSheet = (sheet, piece) => {
-    const best = findPlacement(sheet, piece);
+  const placeOnSheet = (sheet, piece, orientations) => {
+    const best = findPlacement(sheet, orientations);
     if (!best) return false;
     const { rect, orientation } = best;
     const placement = {
@@ -103,16 +111,17 @@ function packSheets(parts, sheetLength, sheetWidth, kerf, allowRotate) {
 
   const rejected = [];
   pieces.forEach((piece) => {
+    const orientations = orientationsFor(piece);
     let placed = false;
     for (const sheet of sheets) {
-      if (placeOnSheet(sheet, piece)) {
+      if (placeOnSheet(sheet, piece, orientations)) {
         placed = true;
         break;
       }
     }
     if (!placed) {
       const sheet = newSheet();
-      if (placeOnSheet(sheet, piece)) sheets.push(sheet);
+      if (placeOnSheet(sheet, piece, orientations)) sheets.push(sheet);
       else rejected.push(piece);
     }
   });

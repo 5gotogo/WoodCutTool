@@ -6,20 +6,21 @@ function optimizeLinearCuts(parts, boardLength, boardWidth, kerf) {
   const rejected = allPieces.filter((part) => (boardWidth > 0 && part.width > boardWidth) || part.length + kerf > boardLength);
   const boards = [];
 
+  // Equal lengths are consecutive. Earlier boards that already failed this
+  // cut cannot regain space. Restart from the first board for shorter cuts.
+  let previousLength = 0, firstCandidate = 0;
   pieces.forEach((piece) => {
-    let placed = false;
     const cutLength = piece.length + kerf;
-    for (const board of boards) {
-      if (board.remaining >= cutLength) {
-        board.cuts.push(piece);
-        board.used += piece.length;
-        board.kerf += kerf;
-        board.remaining -= cutLength;
-        placed = true;
-        break;
-      }
-    }
-    if (!placed) {
+    if (cutLength !== previousLength) firstCandidate = 0;
+    previousLength = cutLength;
+    while (firstCandidate < boards.length && boards[firstCandidate].remaining < cutLength) firstCandidate++;
+    const board = boards[firstCandidate];
+    if (board) {
+      board.cuts.push(piece);
+      board.used += piece.length;
+      board.kerf += kerf;
+      board.remaining -= cutLength;
+    } else {
       boards.push({
         cuts: [piece],
         used: piece.length,

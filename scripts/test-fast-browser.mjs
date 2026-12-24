@@ -39,7 +39,8 @@ async function waitFor(expression) {
 }
 async function navigate(route) {
   await send("Page.navigate", { url: origin + route });
-  await waitFor('document.readyState === "complete" && !!document.querySelector(".site-header")');
+  await send("Page.bringToFront");
+  await waitFor('location.pathname === ' + JSON.stringify(route) + ' && document.readyState === "complete" && !!document.querySelector(".site-header")');
 }
 
 // Compare the isolated calculator with the original implementation, including
@@ -101,6 +102,30 @@ try {
     await evaluate(snapshot);
   }
   console.log("Matched 17 calculator pages, two input states, single submit after Chinese translation");
+  await navigate("/cut-list-calculator/");
+  const submitCuts = count => evaluate(`(() => {
+    document.querySelector('#cut-rows input[name=qty]').value = ${count};
+    document.querySelector('#cut-list-form').requestSubmit();
+    return !!document.querySelector('#cut-list-result[aria-busy=true]');
+  })()`);
+  const totals = () => evaluate(`[
+    document.querySelectorAll('.cut-board-card').length, document.querySelectorAll('.cut-segment').length,
+    document.querySelectorAll('.cut-guide li').length, document.querySelector('.cut-guide li:last-child strong').textContent
+  ]`);
+  assert(await submitCuts(500));
+  await waitFor('!document.querySelector("#cut-list-result[aria-busy]")');
+  assert.deepEqual(await totals(), [250,503,503,"Board 250, cut 2"]);
+  await evaluate('document.querySelector(".cut-board-card:nth-child(50)").scrollIntoView({behavior:"instant",block:"center"})');
+  await waitFor('getComputedStyle(document.querySelector(".cut-board-card:nth-child(50) .cut-board")).contentVisibility === "visible"');
+  assert(await submitCuts(500));
+  assert(!await submitCuts(2));
+  await evaluate('new Promise(resolve => requestAnimationFrame(() => requestAnimationFrame(() => resolve(true))))');
+  assert.deepEqual(await totals(), [2,5,5,"Board 2, cut 2"]);
+  assert(await submitCuts(500));
+  await evaluate('window.dispatchEvent(new Event("beforeprint"))');
+  assert.deepEqual(await totals(), [250,503,503,"Board 250, cut 2"]);
+  assert(await evaluate('[...document.querySelectorAll(".cut-board")].every(board => !board.style.contentVisibility)'));
+  console.log("Complete large cut lists, resubmission and immediate print passed");
   await navigate("/");
   assert(!await evaluate('performance.getEntriesByType("resource").some(r=>r.name.includes("plywood-core"))'));
   await evaluate('document.querySelector("#home-cut-rows input").focus()');

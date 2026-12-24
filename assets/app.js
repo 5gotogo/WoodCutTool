@@ -4023,20 +4023,21 @@ function optimizeLinearCuts(parts, boardLength, boardWidth, kerf) {
   const rejected = allPieces.filter((part) => (boardWidth > 0 && part.width > boardWidth) || part.length + kerf > boardLength);
   const boards = [];
 
+  // Equal lengths are consecutive. Earlier boards that already failed this
+  // cut cannot regain space. Restart from the first board for shorter cuts.
+  let previousLength = 0, firstCandidate = 0;
   pieces.forEach((piece) => {
-    let placed = false;
     const cutLength = piece.length + kerf;
-    for (const board of boards) {
-      if (board.remaining >= cutLength) {
-        board.cuts.push(piece);
-        board.used += piece.length;
-        board.kerf += kerf;
-        board.remaining -= cutLength;
-        placed = true;
-        break;
-      }
-    }
-    if (!placed) {
+    if (cutLength !== previousLength) firstCandidate = 0;
+    previousLength = cutLength;
+    while (firstCandidate < boards.length && boards[firstCandidate].remaining < cutLength) firstCandidate++;
+    const board = boards[firstCandidate];
+    if (board) {
+      board.cuts.push(piece);
+      board.used += piece.length;
+      board.kerf += kerf;
+      board.remaining -= cutLength;
+    } else {
       boards.push({
         cuts: [piece],
         used: piece.length,
@@ -4054,63 +4055,55 @@ function optimizeLinearCuts(parts, boardLength, boardWidth, kerf) {
   return { boards, rejected, usedLength, kerfLoss, wasteLength, wastePercent };
 }
 
-function renderLinearPlan(result, boardLength) {
-  if (!result.boards.length) return "<p class=\"notice\">No valid cuts fit the selected board width.</p>";
-  const guide = result.boards.flatMap((board, boardIndex) =>
+function renderLinearPlan(boards, boardLength, offset) {
+  const guide = boards.flatMap((board, boardIndex) =>
     board.cuts.map((cut, cutIndex) => `
       <li>
-        <strong>Board ${boardIndex + 1}, cut ${cutIndex + 1}</strong>
+        <strong>Board ${offset + boardIndex + 1}, cut ${cutIndex + 1}</strong>
         ${escapeHtml(cut.label)} at ${format(cut.length)} in.
       </li>
     `)
   ).join("");
 
-  return `
-    <div class="cut-visuals" aria-label="Visual cut layout">
-      ${result.boards.map((board, index) => {
-        const waste = Math.max(0, board.remaining);
-        const cutText = board.cuts.map((cut) => `${escapeHtml(cut.label)} ${format(cut.length)} in`).join(", ");
-        const segments = board.cuts.map((cut, cutIndex) => {
-          const width = Math.max(2.4, (cut.length / boardLength) * 100);
-          const color = cutColors[cutIndex % cutColors.length];
-          const kerfWidth = Math.max(0.6, (result.boards.length ? result.boards[index].kerf / Math.max(board.cuts.length, 1) : 0) / boardLength * 100);
-          return `
-            <span class="cut-segment" style="--segment-width:${width}%; --segment-color:${color};">
-              <b>${cutIndex + 1}</b>
-              <span>${escapeHtml(cut.label)}</span>
-              <small>${format(cut.length)} in</small>
-            </span>
-            <span class="kerf-segment" style="--kerf-width:${kerfWidth}%;" title="Saw kerf"></span>
-          `;
-        }).join("");
-        const wasteWidth = Math.max(0, (waste / boardLength) * 100);
-        return `
-          <article class="cut-board-card">
-            <div class="cut-board-header">
-              <div>
-                <strong>Board ${index + 1}</strong>
-                <p>${cutText}</p>
-              </div>
-              <span>${format(boardLength)} in stock</span>
-            </div>
-            <div class="cut-board">
-              ${segments}
-              ${wasteWidth > 0 ? `<span class="waste-segment" style="--waste-width:${wasteWidth}%;">Waste<br><small>${format(waste, 3)} in</small></span>` : ""}
-            </div>
-            <div class="cut-board-scale">
-              <span>0 in</span>
-              <span>${format(boardLength)} in</span>
-            </div>
-            <small>${format(waste, 3)} in remaining after kerf.</small>
-          </article>
-        `;
-      }).join("")}
-    </div>
-    <div class="cut-guide">
-      <h3>Step-by-step cutting guide</h3>
-      <ol>${guide}</ol>
-    </div>
-  `;
+  const cards = boards.map((board, index) => {
+    const waste = Math.max(0, board.remaining);
+    const cutText = board.cuts.map((cut) => `${escapeHtml(cut.label)} ${format(cut.length)} in`).join(", ");
+    const segments = board.cuts.map((cut, cutIndex) => {
+      const width = Math.max(2.4, (cut.length / boardLength) * 100);
+      const color = cutColors[cutIndex % cutColors.length];
+      const kerfWidth = Math.max(0.6, (board.kerf / board.cuts.length) / boardLength * 100);
+      return `
+        <span class="cut-segment" style="--segment-width:${width}%; --segment-color:${color};">
+          <b>${cutIndex + 1}</b>
+          <span>${escapeHtml(cut.label)}</span>
+          <small>${format(cut.length)} in</small>
+        </span>
+        <span class="kerf-segment" style="--kerf-width:${kerfWidth}%;" title="Saw kerf"></span>
+      `;
+    }).join("");
+    const wasteWidth = Math.max(0, (waste / boardLength) * 100);
+    return `
+      <article class="cut-board-card">
+        <div class="cut-board-header">
+          <div>
+            <strong>Board ${offset + index + 1}</strong>
+            <p>${cutText}</p>
+          </div>
+          <span>${format(boardLength)} in stock</span>
+        </div>
+        <div class="cut-board">
+          ${segments}
+          ${wasteWidth > 0 ? `<span class="waste-segment" style="--waste-width:${wasteWidth}%;">Waste<br><small>${format(waste, 3)} in</small></span>` : ""}
+        </div>
+        <div class="cut-board-scale">
+          <span>0 in</span>
+          <span>${format(boardLength)} in</span>
+        </div>
+        <small>${format(waste, 3)} in remaining after kerf.</small>
+      </article>
+    `;
+  }).join("");
+  return { cards, guide };
 }
 
 function initCutList() {
@@ -4128,8 +4121,31 @@ function initCutList() {
     </div>
   `);
 
+  // Only defer distant drawings. Remove containment before they enter view
+  // so text and segment edges use the same pixel rounding as a small plan.
+  const nearby = typeof IntersectionObserver !== "undefined" && window.CSS?.supports("content-visibility", "auto")
+    ? new IntersectionObserver(entries => {
+        for (const { target, isIntersecting } of entries) {
+          if (!isIntersecting) continue;
+          nearby.unobserve(target);
+          target.style.removeProperty("content-visibility");
+        }
+      }, { rootMargin: "1200px 0px" })
+    : null;
+  let pendingFrame = 0, finishForPrint;
+  window.addEventListener("beforeprint", () => {
+    finishForPrint?.();
+    nearby?.disconnect();
+    for (const board of result.querySelectorAll(".cut-board[style]")) board.style.removeProperty("content-visibility");
+  });
+
   form.addEventListener("submit", (event) => {
     event.preventDefault();
+    nearby?.disconnect();
+    if (pendingFrame) cancelAnimationFrame(pendingFrame);
+    pendingFrame = 0;
+    finishForPrint = null;
+    result.removeAttribute("aria-busy");
     const boardLength = numberValue(form, "boardLength", 96);
     const boardWidth = numberValue(form, "boardWidth", 8);
     const kerf = numberValue(form, "kerf", 0.125);
@@ -4139,6 +4155,21 @@ function initCutList() {
       ? `<p class="notice">${plan.rejected.length} pieces are too large for the selected board and were excluded.</p>`
       : "";
 
+    // Show totals and the first screen immediately. Use larger follow-up
+    // batches to avoid laying out the growing grid on every few rows.
+    let offset = 0;
+    function nextBatch(all = false) {
+      const start = offset;
+      const boardLimit = start ? 260 : 12;
+      const cutLimit = start ? 640 : 48;
+      let cuts = 0;
+      while (offset < plan.boards.length && (all || (offset - start < boardLimit && cuts < cutLimit))) {
+        cuts += plan.boards[offset++].cuts.length;
+      }
+      return renderLinearPlan(plan.boards.slice(start, offset), boardLength, start);
+    }
+    const first = nextBatch();
+    if (offset < plan.boards.length) result.setAttribute("aria-busy", "true");
     result.innerHTML = `
       <h2>Optimized cutting plan</h2>
       <div class="metric-grid">
@@ -4147,11 +4178,50 @@ function initCutList() {
         <div class="metric"><strong>${format(plan.usedLength)} in</strong><span>Cut length</span></div>
         <div class="metric"><strong>${format(plan.kerfLoss, 3)} in</strong><span>Kerf loss</span></div>
       </div>
-      ${renderLinearPlan(plan, boardLength)}
+      ${plan.boards.length ? `
+        <div class="cut-visuals" aria-label="Visual cut layout">${first.cards}</div>
+        <div class="cut-guide">
+          <h3>Step-by-step cutting guide</h3>
+          <ol>${first.guide}</ol>
+        </div>
+      ` : '<p class="notice">No valid cuts fit the selected board width.</p>'}
       ${rejected}
       ${appCta({ mode: "board" })}
     `;
     translateElement(result, getActiveLang());
+    if (offset < plan.boards.length) {
+      const visuals = result.querySelector(".cut-visuals");
+      const list = result.querySelector(".cut-guide ol");
+      const append = (all = false) => {
+        const start = offset;
+        const batch = nextBatch(all);
+        visuals.insertAdjacentHTML("beforeend", batch.cards);
+        if (nearby && !all) {
+          for (let i = start; i < offset; i++) {
+            const diagram = visuals.children[i].querySelector(".cut-board");
+            diagram.style.contentVisibility = "auto";
+            nearby.observe(diagram);
+          }
+        }
+        list.insertAdjacentHTML("beforeend", batch.guide);
+        if (offset < plan.boards.length) {
+          pendingFrame = requestAnimationFrame(() => append());
+        } else {
+          pendingFrame = 0;
+          finishForPrint = null;
+          result.removeAttribute("aria-busy");
+        }
+      };
+      finishForPrint = () => {
+        cancelAnimationFrame(pendingFrame);
+        append(true);
+      };
+      // The first callback runs before paint. Give the summary a frame
+      // before appending anything below the fold.
+      pendingFrame = requestAnimationFrame(() => {
+        pendingFrame = requestAnimationFrame(() => append());
+      });
+    }
     window.WCTConversion?.track("calculator_complete", {
       source: "linear-calculator",
       calculator: "cut-list",
@@ -4182,18 +4252,20 @@ function packSheets(parts, sheetLength, sheetWidth, kerf, allowRotate) {
     usedArea: 0
   });
   const orientationsFor = (piece) => {
-    const orientations = allowRotate && piece.allowRotate !== false
-      ? [
-          { w: piece.width, h: piece.length, rotated: false },
-          { w: piece.length, h: piece.width, rotated: true }
-        ]
-      : [{ w: piece.width, h: piece.length, rotated: false }];
-    return orientations.filter((o, index, list) =>
-      index === list.findIndex((candidate) => candidate.w === o.w && candidate.h === o.h)
-    );
+    const orientations = [{ w: piece.width, h: piece.length, rotated: false }];
+    if (allowRotate && piece.allowRotate !== false && piece.width !== piece.length) {
+      orientations.push({ w: piece.length, h: piece.width, rotated: true });
+    }
+    return orientations;
   };
   const splitFreeRects = (freeRects, block) => {
     const next = [];
+    const fragments = [];
+    const addFragment = rect => {
+      if (rect.w <= epsilon || rect.h <= epsilon) return;
+      next.push(rect);
+      fragments.push(rect);
+    };
     freeRects.forEach((rect) => {
       const separated =
         block.x >= rect.x + rect.w ||
@@ -4209,40 +4281,46 @@ function packSheets(parts, sheetLength, sheetWidth, kerf, allowRotate) {
       const blockRight = block.x + block.w;
       const blockBottom = block.y + block.h;
 
-      if (block.x > rect.x) next.push({ x: rect.x, y: rect.y, w: block.x - rect.x, h: rect.h });
-      if (blockRight < rectRight) next.push({ x: blockRight, y: rect.y, w: rectRight - blockRight, h: rect.h });
-      if (block.y > rect.y) next.push({ x: rect.x, y: rect.y, w: rect.w, h: block.y - rect.y });
-      if (blockBottom < rectBottom) next.push({ x: rect.x, y: blockBottom, w: rect.w, h: rectBottom - blockBottom });
+      if (block.x > rect.x) addFragment({ x: rect.x, y: rect.y, w: block.x - rect.x, h: rect.h });
+      if (blockRight < rectRight) addFragment({ x: blockRight, y: rect.y, w: rectRight - blockRight, h: rect.h });
+      if (block.y > rect.y) addFragment({ x: rect.x, y: rect.y, w: rect.w, h: block.y - rect.y });
+      if (blockBottom < rectBottom) addFragment({ x: rect.x, y: blockBottom, w: rect.w, h: rectBottom - blockBottom });
     });
 
-    return next
-      .filter((rect) => rect.w > epsilon && rect.h > epsilon)
-      .filter((rect, index, list) => !list.some((other, otherIndex) =>
-        otherIndex !== index &&
-        rect.x >= other.x &&
-        rect.y >= other.y &&
-        rect.x + rect.w <= other.x + other.w &&
-        rect.y + rect.h <= other.y + other.h
-      ));
+    // Unchanged rectangles passed containment checks in the previous iteration.
+    // Only new fragments need to be compared with every remaining rectangle.
+    return next.filter(rect => {
+      const candidates = fragments.includes(rect) ? next : fragments;
+      for (const other of candidates) {
+        if (rect !== other && rect.x >= other.x && rect.y >= other.y &&
+            rect.x + rect.w <= other.x + other.w && rect.y + rect.h <= other.y + other.h) return false;
+      }
+      return true;
+    });
   };
-  const findPlacement = (sheet, piece) => {
+  const betterScore = (score, previous) => {
+    for (let i = 0; i < score.length; i++) {
+      if (score[i] !== previous[i]) return score[i] < previous[i];
+    }
+    return false; // Retain the first matching rectangle on an exact tie.
+  };
+  const findPlacement = (sheet, orientations) => {
     let best = null;
-    sheet.freeRects.forEach((rect, rectIndex) => {
-      orientationsFor(piece).forEach((o) => {
-        if (o.w > rect.w + epsilon || o.h > rect.h + epsilon) return;
+    for (const rect of sheet.freeRects) {
+      if (best && rect.y > best.rect.y) continue;
+      for (const o of orientations) {
+        if (o.w > rect.w + epsilon || o.h > rect.h + epsilon) continue;
         const areaFit = rect.w * rect.h - o.w * o.h;
         const shortSideFit = Math.min(Math.abs(rect.w - o.w), Math.abs(rect.h - o.h));
         const longSideFit = Math.max(Math.abs(rect.w - o.w), Math.abs(rect.h - o.h));
         const score = [rect.y, rect.x, o.rotated ? 1 : 0, shortSideFit, areaFit, longSideFit];
-        if (!best || score.some((value, index) => value < best.score[index] && score.slice(0, index).every((prior, priorIndex) => prior === best.score[priorIndex]))) {
-          best = { rect, rectIndex, orientation: o, score };
-        }
-      });
-    });
+        if (!best || betterScore(score, best.score)) best = { rect, orientation: o, score };
+      }
+    }
     return best;
   };
-  const placeOnSheet = (sheet, piece) => {
-    const best = findPlacement(sheet, piece);
+  const placeOnSheet = (sheet, piece, orientations) => {
+    const best = findPlacement(sheet, orientations);
     if (!best) return false;
     const { rect, orientation } = best;
     const placement = {
@@ -4267,16 +4345,17 @@ function packSheets(parts, sheetLength, sheetWidth, kerf, allowRotate) {
 
   const rejected = [];
   pieces.forEach((piece) => {
+    const orientations = orientationsFor(piece);
     let placed = false;
     for (const sheet of sheets) {
-      if (placeOnSheet(sheet, piece)) {
+      if (placeOnSheet(sheet, piece, orientations)) {
         placed = true;
         break;
       }
     }
     if (!placed) {
       const sheet = newSheet();
-      if (placeOnSheet(sheet, piece)) sheets.push(sheet);
+      if (placeOnSheet(sheet, piece, orientations)) sheets.push(sheet);
       else rejected.push(piece);
     }
   });
