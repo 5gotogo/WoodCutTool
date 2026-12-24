@@ -26,10 +26,18 @@ function init() {
     if (raw) pending = validateProject(JSON.parse(raw));
     else if (location.hash === '#import-cut-list') savedError += ' No pending list was found in this tab. Return to the source page and try again.';
   } catch { savedError += ' The incoming list could not be read. Existing inputs are unchanged.'; }
-  form.insertAdjacentHTML('beforebegin', '<section class="plywood-import" id="import-cut-list" aria-label="Incoming cut list" hidden></section>');
+  // Reuse the initial layout, including when scripts arrive after the first paint.
+  // Older cached HTML has neither the status nor the library.
+  const notice = document.querySelector('[data-plywood-notice]') || document.createElement('p');
+  if (!notice.isConnected) {
+    notice.className = 'notice';
+    notice.setAttribute('role', 'status');
+    notice.textContent = 'Your draft stays in this browser. No login or upload. Use CSV or JSON to keep a separate copy.';
+    form.before(notice);
+  }
+  if (savedError) notice.textContent = savedError;
+  notice.insertAdjacentHTML('beforebegin', '<section class="plywood-import" id="import-cut-list" aria-label="Incoming cut list" hidden></section>');
   const importPanel = document.getElementById('import-cut-list');
-  const notice = document.createElement('p'); notice.className = 'notice'; notice.setAttribute('role', 'status'); form.before(notice);
-  notice.textContent = savedError || 'Your draft stays in this browser. No login or upload. Use CSV or JSON to keep a separate copy.';
   const track = (event, details = {}) => window.WCTConversion?.track(event, { ...details, scenario: project.scenario });
   function save() {
     if (!saveAllowed) { notice.textContent = 'The unreadable saved draft is preserved. Export your current list before leaving.'; return; }
@@ -132,9 +140,13 @@ function init() {
     if (message && focus) { box.focus({ preventScroll: true }); box.scrollIntoView({ behavior: 'instant', block: 'center' }); }
   }
   function commit() { project = read(); dirty = true; save(); }
-  const library = document.createElement('details');
-  library.className = 'plywood-import';
-  library.innerHTML = `<summary style="cursor:pointer;padding:.5rem 0"><strong>Import parts &amp; saved projects</strong></summary>
+  const library = document.querySelector('[data-plywood-library]') || document.createElement('details');
+  if (!library.isConnected) {
+    library.className = 'plywood-import';
+    library.innerHTML = '<summary style="cursor:pointer;padding:.5rem 0"><strong>Import parts &amp; saved projects</strong></summary>';
+    form.before(library);
+  }
+  library.insertAdjacentHTML('beforeend', `
     <div style="display:grid;gap:.8rem;grid-template-columns:minmax(0,1fr)"><h3>Import a cut list</h3>
     <p>Choose a CSV or WoodCutTool project JSON, or paste Excel rows below. Files stay in this browser. Up to 100 rows and 500 panels.</p>
     <label>File <input type="file" accept=".csv,.tsv,.txt,.json" data-list-file style="width:100%"></label>
@@ -147,8 +159,8 @@ function init() {
     <p>Save a named copy before trying another layout. Open a copy to recalculate it. Export JSON for a backup before clearing browser data.</p>
     <label>Project name <input data-project-name maxlength="80" style="width:100%"></label>
     <button type="button" class="button" data-save-project>Save project</button>
-    <p role="status"></p><div data-projects></div></div>`;
-  form.before(library);
+    <p role="status"></p><div data-projects></div></div>`);
+  library.removeAttribute('inert');
   const control = key => library.querySelector('[data-'+key+']');
   const message = text => { library.querySelector('[role=status]').textContent = text; };
   const nameField = control('project-name');

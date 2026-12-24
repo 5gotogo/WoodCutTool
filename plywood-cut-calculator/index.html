@@ -69,7 +69,8 @@
   <script defer src="/assets/site-navigation.js"></script>
   <script defer fetchpriority="low" src="/assets/content-page.js"></script>
   <script defer fetchpriority="low" src="/assets/conversion.js"></script>
-  <script type="module" src="/assets/plywood-workflow.js"></script>
+  <noscript><style>[data-plywood-notice], [data-plywood-library] { display: none; }</style></noscript>
+  <script type="module" src="/assets/plywood-workflow.js?v=initial-layout"></script>
   <link rel="preload" data-site-brand as="image" href="/assets/icons/brand-icon.webp" fetchpriority="low">
 </head>
 <body>
@@ -84,6 +85,10 @@
     </section>
     <section class="section tool-layout">
       <div class="tool-panel">
+        <p class="notice" role="status" data-plywood-notice>Your draft stays in this browser. No login or upload. Use CSV or JSON to keep a separate copy.</p>
+        <details class="plywood-import" data-plywood-library inert>
+          <summary style="cursor:pointer;padding:.5rem 0"><strong>Import parts &amp; saved projects</strong></summary>
+        </details>
         <form id="plywood-form">
           <fieldset>
             <legend>Sheet setup</legend>

@@ -26,6 +26,22 @@ try {
   const results = [];
   for (const width of [360, 390, 430, 1440]) {
     await send('Emulation.setDeviceMetricsOverride', { width, height: 844, deviceScaleFactor: 1, mobile: width < 600 });
+    // A late workflow module must not push an already painted form down the page.
+    const formTop = 'document.querySelector("#plywood-form").getBoundingClientRect().top';
+    let initialTop;
+    await send('Network.setBlockedURLs', { urls: ['*/assets/plywood-workflow.js*'] });
+    try {
+      await navigate('/plywood-cut-calculator/');
+      await wait('document.querySelector(".site-header") && document.querySelector("[data-plywood-library][inert]")');
+      initialTop = await evaluate(formTop);
+    } finally {
+      await send('Network.setBlockedURLs', { urls: [] });
+    }
+    await navigate('/plywood-cut-calculator/');
+    await wait('document.querySelector("#plywood-form[data-workflow-ready]")');
+    assert.equal(await evaluate(formTop), initialTop, `Plywood form moved at ${width}px`);
+    assert.equal(await evaluate('document.querySelectorAll("details.plywood-import:not([inert])").length'), 1);
+    assert.equal(await evaluate('document.querySelectorAll(".tool-panel > .notice").length'), 1);
     await navigate('/');
     await wait('document.querySelector("#home-cut-form")');
     await evaluate('document.querySelector("#home-cut-form").requestSubmit()');
