@@ -48,6 +48,11 @@ function compileGroup(stylesheet) {
   const runtimePaths = new Set(["assets/site-chrome.js", "assets/conversion.js"]);
   // Retain all legacy dynamically rendered result selectors during splitting.
   if (stylesheet === "/assets/interactive.css") runtimePaths.add("assets/app.js");
+  // Scanned script tags cover the project's controls and the hashed cut list
+  // bundle (including its result CTA). The language engine loads via import().
+  if (stylesheet === "/assets/projects.css" || stylesheet === "/assets/cut-list.css") {
+    runtimePaths.add("src/runtime/language.js");
+  }
   for (const source of html) {
     for (const match of source.matchAll(/<script\b[^>]*\bsrc=["']\/(assets\/[^"'?]+\.js)(?:\?[^"']*)?["']/g)) {
       runtimePaths.add(match[1]);
@@ -87,6 +92,8 @@ export function compileContentStyles() {
   return compile("/assets/content.css");
 }
 
+export function compileProjectStyles() { return compile("/assets/projects.css"); }
+export function compileCutListStyles() { return compile("/assets/cut-list.css"); }
 export function compileLearnStyles() { return compile("/assets/learn.css"); }
 export function compileHomeStyles() { return compile("/assets/home.css"); }
 
@@ -123,6 +130,8 @@ export function inlineScreenshotRouteStyles() {
     ["plywood", compilePlywoodStyles()],
     ["checklists", compileChecklistStyles()],
     ["content", compileContentStyles()],
+    ["projects", compileProjectStyles()],
+    ["cut-list", compileCutListStyles()],
     ["interactive", compileInteractiveStyles()],
     ["planning", compilePlanningStyles()],
     ["templates", compileTemplateStyles()],
@@ -137,7 +146,9 @@ export function inlineScreenshotRouteStyles() {
       const css = result.css + (custom ? readFileSync(join(root, "assets", `${custom}.css`), "utf8") : "");
       const markup = `<style data-${marker}-styles>${css}</style>`;
       const stylesheet = marker === "workflow" ? "workflow-shell" : marker;
-      let next = html.replace(new RegExp(`<style data-${marker}-styles>[\\s\\S]*?<\\/style>|<link rel="stylesheet" href="/assets/${stylesheet}\\.css">`, "g"), () => markup);
+      // Existing generated pages may still contain the former shared bundle.
+      const markers = marker === "projects" ? "(?:projects|content)" : marker === "cut-list" ? "(?:cut-list|interactive)" : marker;
+      let next = html.replace(new RegExp(`<style data-${markers}-styles>[\\s\\S]*?<\\/style>|<link rel="stylesheet" href="/assets/${stylesheet}\\.css">`, "g"), () => markup);
       if (custom) next = next.replace(new RegExp(`[ \\t]*<link rel="stylesheet" href="/assets/${custom}\\.css">\\r?\\n?`), "");
       if (marker === "home") next = next.replace(/\s*<style>\s*:root\{[\s\S]*?<\/style>/g, "");
       next = next.replace(/^[ \t]+$/gm, "");
@@ -165,6 +176,8 @@ export function inlineWoodStyles() {
 export function buildSiteStyles() {
   for (const [name, result] of [
     ["content.css", compileContentStyles()],
+    ["projects.css", compileProjectStyles()],
+    ["cut-list.css", compileCutListStyles()],
     ["learn.css", compileLearnStyles()],
     ["home.css", compileHomeStyles()],
     ["interactive.css", compileInteractiveStyles()],

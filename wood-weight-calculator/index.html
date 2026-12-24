@@ -32,7 +32,41 @@
   <script defer src="/assets/content-page.js"></script>
   <script defer data-calculator src="/assets/fast/calc-wood-weight.12840c04febec685.js"></script>
   <script defer src="/assets/conversion.js"></script>
-<script type="application/ld+json">
+  <link rel="preload" data-site-brand as="image" href="/assets/icons/brand-icon.webp" fetchpriority="low">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div data-site-header></div>
+  <main id="main">
+    <section class="section"><p class="breadcrumb"><a href="/">Home</a> / <a href="/tools/">Tools</a> / Wood Weight Calculator</p><p class="eyebrow">Weight estimator</p><h1>Wood Weight Calculator</h1><p class="lead">Estimate board or sheet weight from actual dimensions and density. Enter inches and lb/ft³ to get pounds, kilograms, volume, and weight per piece. For plywood and MDF, use the panel maker’s density rather than the face-veneer species.</p></section>
+    <section class="section tool-layout">
+      <div class="tool-panel"><form id="wood-weight-form">
+        <fieldset><legend>Part dimensions</legend><div class="input-grid four">
+          <label>Length (in) <input name="length" type="number" min="0.01" step="0.01" value="96"></label>
+          <label>Width (in) <input name="width" type="number" min="0.01" step="0.01" value="48"></label>
+          <label>Thickness (in) <input name="thickness" type="number" min="0.01" step="0.01" value="0.75"></label>
+          <label>Quantity <input name="qty" type="number" min="1" step="1" value="1"></label>
+        </div></fieldset>
+        <fieldset><legend>Material density</legend><div class="input-grid two">
+          <label>Density (lb/ft³) <input name="density" type="number" min="1" step="0.1" value="36"></label>
+        </div></fieldset>
+        <button class="button" type="submit">Calculate weight</button>
+      </form></div>
+      <aside class="result-panel" id="wood-weight-result" aria-live="polite"><h2>Weight result</h2><p class="placeholder">Run the calculator to see total weight, metric weight, volume, and weight per piece.</p></aside>
+    </section>
+    <section class="section" aria-labelledby="weight-formula">
+      <h2 id="weight-formula">How to calculate wood weight</h2>
+      <p>Weight (lb) = length (in) × width (in) × thickness (in) ÷ 1,728 × density (lb/ft³) × quantity. Divide pounds by 2.20462 for kilograms. Use finished dimensions; nominal lumber sizes can overstate volume.</p>
+      <h3>Worked example: a 4 × 8 foot sheet</h3>
+      <p>A 96 × 48 × 0.75 inch sheet has a volume of 2 ft³. At an assumed density of 36 lb/ft³, one sheet weighs 72 lb (about 32.66 kg); three sheets weigh 216 lb (about 97.98 kg). These are the calculator’s starting dimensions and an example density, not a universal plywood weight.</p>
+      <h3>Which density should I enter?</h3>
+      <p>Use a supplier value for the exact material and moisture condition, or divide a sample’s measured weight by its volume. Green lumber, dry boards, plywood cores, and MDF are different materials. A species name alone cannot tell you the exact weight of a veneered panel.</p>
+      <p>For solid lumber, review the <a href="/wood/maple/">hard and soft maple notes</a> or the <a href="/wood/red-oak/">red oak moisture and weight example</a>. For a sheet purchase, use the <a href="/plywood-cut-calculator/">plywood layout calculator</a> to check the sheet count separately.</p>
+      <h3>Does this check a shelf or vehicle load limit?</h3>
+      <p>No. It estimates material weight only. It does not include hardware, packaging, finishes, or a structural capacity calculation. Compare the complete load with the relevant manufacturer’s limits.</p>
+    </section>
+  </main>
+  <script type="application/ld+json">
   {
   "@context": "https://schema.org",
   "@graph": [
@@ -149,44 +183,8 @@
   ]
 }
   </script>
-  <link rel="preload" data-site-brand as="image" href="/assets/icons/brand-icon.webp" fetchpriority="low">
-</head>
-<body>
   <!-- breadcrumb:start -->
-
-  <!-- breadcrumb:end -->
-  <a class="skip-link" href="#main">Skip to content</a>
-  <div data-site-header></div>
-  <main id="main">
-    <section class="section"><p class="breadcrumb"><a href="/">Home</a> / <a href="/tools/">Tools</a> / Wood Weight Calculator</p><p class="eyebrow">Weight estimator</p><h1>Wood Weight Calculator</h1><p class="lead">Estimate board or sheet weight from actual dimensions and density. Enter inches and lb/ft³ to get pounds, kilograms, volume, and weight per piece. For plywood and MDF, use the panel maker’s density rather than the face-veneer species.</p></section>
-    <section class="section tool-layout">
-      <div class="tool-panel"><form id="wood-weight-form">
-        <fieldset><legend>Part dimensions</legend><div class="input-grid four">
-          <label>Length (in) <input name="length" type="number" min="0.01" step="0.01" value="96"></label>
-          <label>Width (in) <input name="width" type="number" min="0.01" step="0.01" value="48"></label>
-          <label>Thickness (in) <input name="thickness" type="number" min="0.01" step="0.01" value="0.75"></label>
-          <label>Quantity <input name="qty" type="number" min="1" step="1" value="1"></label>
-        </div></fieldset>
-        <fieldset><legend>Material density</legend><div class="input-grid two">
-          <label>Density (lb/ft³) <input name="density" type="number" min="1" step="0.1" value="36"></label>
-        </div></fieldset>
-        <button class="button" type="submit">Calculate weight</button>
-      </form></div>
-      <aside class="result-panel" id="wood-weight-result" aria-live="polite"><h2>Weight result</h2><p class="placeholder">Run the calculator to see total weight, metric weight, volume, and weight per piece.</p></aside>
-    </section>
-    <section class="section" aria-labelledby="weight-formula">
-      <h2 id="weight-formula">How to calculate wood weight</h2>
-      <p>Weight (lb) = length (in) × width (in) × thickness (in) ÷ 1,728 × density (lb/ft³) × quantity. Divide pounds by 2.20462 for kilograms. Use finished dimensions; nominal lumber sizes can overstate volume.</p>
-      <h3>Worked example: a 4 × 8 foot sheet</h3>
-      <p>A 96 × 48 × 0.75 inch sheet has a volume of 2 ft³. At an assumed density of 36 lb/ft³, one sheet weighs 72 lb (about 32.66 kg); three sheets weigh 216 lb (about 97.98 kg). These are the calculator’s starting dimensions and an example density, not a universal plywood weight.</p>
-      <h3>Which density should I enter?</h3>
-      <p>Use a supplier value for the exact material and moisture condition, or divide a sample’s measured weight by its volume. Green lumber, dry boards, plywood cores, and MDF are different materials. A species name alone cannot tell you the exact weight of a veneered panel.</p>
-      <p>For solid lumber, review the <a href="/wood/maple/">hard and soft maple notes</a> or the <a href="/wood/red-oak/">red oak moisture and weight example</a>. For a sheet purchase, use the <a href="/plywood-cut-calculator/">plywood layout calculator</a> to check the sheet count separately.</p>
-      <h3>Does this check a shelf or vehicle load limit?</h3>
-      <p>No. It estimates material weight only. It does not include hardware, packaging, finishes, or a structural capacity calculation. Compare the complete load with the relevant manufacturer’s limits.</p>
-    </section>
-  </main>
-<script type="application/ld+json">
+  <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
@@ -212,6 +210,7 @@
   ]
 }
 </script>
+  <!-- breadcrumb:end -->
 
 
   <div data-site-footer></div>

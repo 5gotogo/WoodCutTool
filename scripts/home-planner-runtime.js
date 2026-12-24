@@ -1,4 +1,3 @@
-// Homepage entry point. Load the existing calculator engine only when needed.
 (function () {
   const form = document.getElementById('home-cut-form');
   if (!form) return;
@@ -30,7 +29,15 @@
     if (parts.reduce((n,p) => n+p.qty,0) > 100) throw new Error('Use at most 100 pieces for this quick preview. Open the full calculator for a larger list.');
     return { version: 1, scenario: 'none', unit, groups: [{ id: 'panels', material: 'Plywood', thickness: unit === 'mm' ? 18 : 18/25.4, sheetLength: val('sheetLength'), sheetWidth: val('sheetWidth'), kerf: val('kerf'), trim: 0, price: 0, allowRotate: form.elements.rotate.checked }], parts, exclusions: ['Panel rectangles only; no joinery, hardware or structural validation. Review actual thickness and edge trim in the full calculator.'] };
   }
-  function invalidate() { revision++; result = null; error.textContent = ''; output.innerHTML = '<p>Inputs changed. Generate the layout again to see the current result.</p>'; }
+  let staleNotice;
+  function invalidate() {
+    revision++;
+    result = null;
+    if (error.textContent) error.textContent = '';
+    if (staleNotice?.parentNode === output) return;
+    output.innerHTML = '<p>Inputs changed. Generate the layout again to see the current result.</p>';
+    staleNotice = output.firstElementChild;
+  }
   function samplePlan(parts, length, width, kerf, mmPerUnit) {
     const sample = [[1100,520,0,0],[700,300,1103.2,0],[400,520,1806.4,0],[700,217,1103.2,303.2],[650,690,0,523.2],[1550,690,653.2,523.2]];
     const near = (a,b) => Math.abs(a*mmPerUnit-b)<0.001;

@@ -1,6 +1,8 @@
 (function () {
   const APP_ID = "6768171871";
   const APP_PATH = "/go/cutlist/";
+  // Match the raw href cheaply, then check the resolved path on candidates only.
+  const storeLinks = `a[href*="id${APP_ID}"], a[href*="${APP_PATH.slice(1, -1)}"]`;
   const EVENT_ENDPOINT = "/api/conversion-event";
   const seenImpressions = new WeakSet();
   const observingImpressions = new WeakSet();
@@ -101,12 +103,14 @@
   }
 
   function isCutListStoreLink(link) {
-    const href = link.getAttribute("href") || "";
-    return (href.includes(`/id${APP_ID}`) && !href.includes("see-all=reviews")) || href.startsWith(APP_PATH);
+    if (!(link instanceof HTMLAnchorElement) || link.search.includes("see-all=reviews")) return false;
+    const path = link.pathname;
+    if (path === APP_PATH || path === APP_PATH.slice(0, -1)) return link.origin === location.origin;
+    return path.endsWith(`/id${APP_ID}`) || path.endsWith(`/id${APP_ID}/`);
   }
 
   function prepareLink(link) {
-    if (!(link instanceof HTMLAnchorElement) || !isCutListStoreLink(link)) return;
+    if (!isCutListStoreLink(link)) return;
     const placement = placementFor(link);
     const source = cleanToken(
       link.closest("[data-conversion-cta]")?.dataset.conversionSource || routeSource(),
@@ -129,10 +133,11 @@
         link.setAttribute("aria-label", "Get CutList on the App Store");
       }
     }
+    return true;
   }
 
   function prepareLinks(root = document) {
-    root.querySelectorAll?.("a").forEach(prepareLink);
+    root.querySelectorAll(storeLinks).forEach(prepareLink);
   }
 
   // Measure the visible store link itself, including independent QR and text links.
@@ -200,9 +205,8 @@
   }, true);
 
   document.addEventListener("click", (event) => {
-    const link = event.target.closest?.("a");
-    if (!link || !isCutListStoreLink(link)) return;
-    prepareLink(link);
+    const link = event.target.closest?.(storeLinks);
+    if (!link || !prepareLink(link)) return;
     track("app_store_click", {
       source: link.dataset.conversionSource || routeSource(),
       placement: link.dataset.conversionPlacement || placementFor(link),
@@ -221,9 +225,9 @@
   const observer = new MutationObserver((mutations) => {
     for (const mutation of mutations) {
       for (const node of mutation.addedNodes) {
-        if (!(node instanceof Element)) continue;
-        if (node.matches("a")) prepareLink(node);
-        prepareLinks(node);
+        if (!(node instanceof Element) || !node.isConnected) continue;
+        if (node instanceof HTMLAnchorElement && node.matches(storeLinks)) prepareLink(node);
+        if (node.firstElementChild) prepareLinks(node);
       }
     }
   });

@@ -46,7 +46,7 @@ function collectHtmlFiles(dir = root, prefix = "") {
 
 function applyStylesVersion(html, stylesheet) {
   if (!stylesheet) return html;
-  return html.replace(/\/assets\/(?:styles|apps|editorial|compare|blog-article|content|learn|home|interactive|wood|wood-species|wood-database|planning|templates|construction|plywood|checklists|legal|glossary|workflow-shell)\.css(?:\?v=[^"]+)?/g, stylesheet);
+  return html.replace(/\/assets\/(?:styles|apps|editorial|compare|blog-article|content|learn|home|interactive|cut-list|projects|wood|wood-species|wood-database|planning|templates|construction|plywood|checklists|legal|glossary|workflow-shell)\.css(?:\?v=[^"]+)?/g, stylesheet);
 }
 
 function applyAppVersion(html) {
@@ -234,9 +234,10 @@ for (const file of files) {
       .replace(footerMount, chrome.footer);
   }
 
-  // These generated guides still put several KB of JSON before their heading.
-  // Keep the existing schema ownership/markers on other page families.
-  if (["/assets/planning.css", "/assets/learn.css"].includes(profile.stylesheet) ||
+  // Avoid pushing the heading out of the first response chunk with JSON-LD.
+  if (["/assets/planning.css", "/assets/learn.css", "/assets/projects.css", "/assets/checklists.css",
+       "/assets/interactive.css", "/assets/cut-list.css", "/assets/plywood.css"].includes(profile.stylesheet) ||
+      file.startsWith("furniture-anatomy/") ||
       /^(?:timber-dictionary|glossary|apps|tools|compare|templates)\/index\.html$/.test(file)) {
     next = deferStructuredData(next);
   } else if (file === "index.html" || file === "blog/index.html") {

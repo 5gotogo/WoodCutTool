@@ -50,6 +50,10 @@ function pageBundle(file, html) {
     return { stylesheet: "/assets/apps.css", runtimes: ["/assets/content-page.js"] };
   }
 
+  if (file.startsWith("projects/")) {
+    return { stylesheet: "/assets/projects.css", runtimes: ["/assets/content-page.js"] };
+  }
+
   if (file === "plywood-cut-calculator/index.html") {
     return { stylesheet: "/assets/plywood.css", runtimes: ["/assets/content-page.js"] };
   }
@@ -108,7 +112,8 @@ function pageBundle(file, html) {
     if (calculators.has(id)) entries.add(calculators.get(id));
   }
   if (entries.size) {
-    return { stylesheet: "/assets/interactive.css", runtimes: ["/assets/content-page.js", ...entries] };
+    const stylesheet = file === "cut-list-calculator/index.html" ? "/assets/cut-list.css" : "/assets/interactive.css";
+    return { stylesheet, runtimes: ["/assets/content-page.js", ...entries] };
   }
 
   if (needsFullAppRuntime(markup)) {
@@ -147,7 +152,7 @@ function pageBundle(file, html) {
 export function performanceProfile(file, html) {
   const bundle = pageBundle(file, html);
   const css = bundle.stylesheet;
-  const deferExtras = css && !["/assets/interactive.css", "/assets/content.css"].includes(css)
+  const deferExtras = css && !["/assets/interactive.css", "/assets/cut-list.css", "/assets/content.css", "/assets/projects.css"].includes(css)
     && file !== "blog/archive/index.html";
   const nearby = file === "index.html" || /^furniture-anatomy\//.test(file)
     || /^(?:apps(?:\/cutlist)?|compare|tools|projects)\/index\.html$/.test(file);

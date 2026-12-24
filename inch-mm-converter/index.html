@@ -32,7 +32,26 @@
   <script defer src="/assets/content-page.js"></script>
   <script defer data-calculator src="/assets/fast/calc-inch-mm.976ea59d2d454ca0.js"></script>
   <script defer src="/assets/conversion.js"></script>
-<script type="application/ld+json">
+  <link rel="preload" data-site-brand as="image" href="/assets/icons/brand-icon.webp" fetchpriority="low">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div data-site-header></div>
+  <main id="main">
+    <section class="section"><p class="breadcrumb"><a href="/">Home</a> / <a href="/tools/">Tools</a> / Inch mm Converter</p><p class="eyebrow">Unit converter</p><h1>Inch ↔ mm Converter</h1><p class="lead">Switch between imperial and metric measurements when plans, hardware, or sheet sizes mix inches and millimeters.</p></section>
+    <section class="section tool-layout">
+      <div class="tool-panel"><form id="inch-mm-form">
+        <fieldset><legend>Conversion</legend><div class="input-grid three">
+          <label>Convert from <select name="source"><option value="inches">Inches to mm</option><option value="mm">Millimeters to inches</option></select></label>
+          <label>Inches <input name="inches" type="number" min="0" step="0.0001" value="1"></label>
+          <label>Millimeters <input name="millimeters" type="number" min="0" step="0.01" value="25.4"></label>
+        </div></fieldset>
+        <button class="button" type="submit">Convert</button>
+      </form></div>
+      <aside class="result-panel" id="inch-mm-result" aria-live="polite"><h2>Conversion result</h2><p class="placeholder">Run the converter to see inches, millimeters, feet, and 64ths.</p></aside>
+    </section>
+  </main>
+  <script type="application/ld+json">
   {
   "@context": "https://schema.org",
   "@graph": [
@@ -148,29 +167,8 @@
   ]
 }
   </script>
-  <link rel="preload" data-site-brand as="image" href="/assets/icons/brand-icon.webp" fetchpriority="low">
-</head>
-<body>
   <!-- breadcrumb:start -->
-
-  <!-- breadcrumb:end -->
-  <a class="skip-link" href="#main">Skip to content</a>
-  <div data-site-header></div>
-  <main id="main">
-    <section class="section"><p class="breadcrumb"><a href="/">Home</a> / <a href="/tools/">Tools</a> / Inch mm Converter</p><p class="eyebrow">Unit converter</p><h1>Inch ↔ mm Converter</h1><p class="lead">Switch between imperial and metric measurements when plans, hardware, or sheet sizes mix inches and millimeters.</p></section>
-    <section class="section tool-layout">
-      <div class="tool-panel"><form id="inch-mm-form">
-        <fieldset><legend>Conversion</legend><div class="input-grid three">
-          <label>Convert from <select name="source"><option value="inches">Inches to mm</option><option value="mm">Millimeters to inches</option></select></label>
-          <label>Inches <input name="inches" type="number" min="0" step="0.0001" value="1"></label>
-          <label>Millimeters <input name="millimeters" type="number" min="0" step="0.01" value="25.4"></label>
-        </div></fieldset>
-        <button class="button" type="submit">Convert</button>
-      </form></div>
-      <aside class="result-panel" id="inch-mm-result" aria-live="polite"><h2>Conversion result</h2><p class="placeholder">Run the converter to see inches, millimeters, feet, and 64ths.</p></aside>
-    </section>
-  </main>
-<script type="application/ld+json">
+  <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
@@ -196,6 +194,7 @@
   ]
 }
 </script>
+  <!-- breadcrumb:end -->
 
 
   <div data-site-footer></div>

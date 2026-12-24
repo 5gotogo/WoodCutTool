@@ -54,6 +54,12 @@
 /assets/interactive.css
   Cache-Control: public, max-age=3600, stale-while-revalidate=86400
 
+/assets/cut-list.css
+  Cache-Control: public, max-age=3600, stale-while-revalidate=86400
+
+/assets/projects.css
+  Cache-Control: public, max-age=3600, stale-while-revalidate=86400
+
 /assets/wood.css
   Cache-Control: public, max-age=3600, stale-while-revalidate=86400
 

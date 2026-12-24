@@ -37,7 +37,63 @@
   <script defer src="/assets/content-page.js"></script>
   <script defer data-calculator src="/assets/fast/calc-kerf.ee5261ec9beed328.js"></script>
   <script defer src="/assets/conversion.js"></script>
-<script type="application/ld+json">
+  <link rel="preload" data-site-brand as="image" href="/assets/icons/brand-icon.webp" fetchpriority="low">
+</head>
+<body>
+  <!-- breadcrumb:start -->
+
+  <!-- breadcrumb:end -->
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div data-site-header></div>
+
+  <main id="main">
+    <section class="section">
+      <p class="breadcrumb"><a href="/">Home</a> / Kerf Calculator</p>
+      <p class="eyebrow">Saw kerf calculator</p>
+      <h1>Kerf Calculator</h1>
+      <p class="lead">Estimate how much material the saw blade removes from repeated cuts, then check the remaining usable board length before you cut.</p>
+    </section>
+
+    <section class="section tool-layout">
+      <div class="tool-panel">
+        <form id="kerf-form">
+          <fieldset>
+            <legend>Kerf inputs</legend>
+            <div class="input-grid three">
+              <label>Blade width (in) <input name="bladeWidth" type="number" min="0" step="0.001" value="0.125"></label>
+              <label>Cuts <input name="cuts" type="number" min="0" step="1" value="8"></label>
+              <label>Board length (in) <input name="boardLength" type="number" min="0.01" step="0.01" value="96"></label>
+            </div>
+          </fieldset>
+          <button class="button" type="submit">Calculate kerf</button>
+        </form>
+      </div>
+
+      <aside class="result-panel" id="kerf-result" aria-live="polite">
+        <h2>Kerf results</h2>
+        <p class="placeholder">Run the calculator to see material lost, remaining length, and waste percentage.</p>
+        <div class="cta-panel">
+          <h3>Continue with CutList</h3>
+          <p>Move from a quick kerf check into saved cut lists, plywood layouts, PDF exports, and offline project planning.</p>
+          <a class="button" href="https://apps.apple.com/us/app/cutlist-plywood-optimizer/id6768171871" rel="nofollow noopener">Download CutList iOS</a>
+        </div>
+      </aside>
+    </section><!-- worked-check:start --><section data-worked-check class="section"><div style="padding:clamp(1rem,3vw,2rem);background:#f1f5ee;border-left:4px solid #2f6f4e;border-radius:6px;color:#1e2a23;overflow-wrap:anywhere">
+    <p style="font-weight:700;font-size:.8rem;letter-spacing:.08em;margin:0 0 .5rem">WORKED EXAMPLE</p>
+    <h2 style="font-size:clamp(1.25rem,2vw,1.7rem);line-height:1.25;margin:0">Eight cuts cost an inch</h2>
+    <p style="max-width:76ch;line-height:1.65;margin:.75rem 0 .25rem">A 0.125 in blade removes 1 in across eight passes. From a 96 in board that leaves 95 in before subtracting part lengths. If the last piece uses a finished end and you only make seven cuts, the loss falls to 0.875 in. Count the actual passes.</p>
+    <div style="display:flex;flex-wrap:wrap;column-gap:1.5rem"><a href="/cut-list-calculator/" style="display:inline-block;padding:.6rem 0;text-decoration:underline;text-underline-offset:.2em;font-weight:650">Apply kerf to a board list →</a><a href="/learn/kerf-allowance-for-table-saw-and-track-saw/" style="display:inline-block;padding:.6rem 0;text-decoration:underline;text-underline-offset:.2em;font-weight:650">Measure the kerf for your saw →</a></div><div style="border-top:1px solid #d7d2c5;margin-top:.55rem;padding-top:.5rem"><a href="/apps/cutlist/" style="display:inline-block;padding:.6rem 0;text-decoration:underline;text-underline-offset:.2em;font-weight:650">Keep plywood layouts and export a PDF in CutList →</a> <small>Subscription required. Enter your measurements in the app separately.</small></div>
+  </div></section><!-- worked-check:end -->
+
+    <section class="section">
+      <div class="grid tools">
+        <article class="card"><h2>Cut list calculator</h2><p>Use kerf in a board-by-board cutting plan.</p><a class="card-link" href="/cut-list-calculator/">Open cut list calculator</a></article>
+        <article class="card"><h2>Plywood cut calculator</h2><p>Apply saw kerf to sheet layouts and panel parts.</p><a class="card-link" href="/plywood-cut-calculator/">Open plywood calculator</a></article>
+        <article class="card"><h2>Saw kerf explained</h2><p>Learn what kerf means before entering blade width.</p><a class="card-link" href="/learn/saw-kerf-explained/">Read the kerf guide</a></article>
+      </div>
+    </section>
+  </main>
+  <script type="application/ld+json">
   {
   "@context": "https://schema.org",
   "@graph": [
@@ -178,62 +234,6 @@
   ]
 }
   </script>
-  <link rel="preload" data-site-brand as="image" href="/assets/icons/brand-icon.webp" fetchpriority="low">
-</head>
-<body>
-  <!-- breadcrumb:start -->
-
-  <!-- breadcrumb:end -->
-  <a class="skip-link" href="#main">Skip to content</a>
-  <div data-site-header></div>
-
-  <main id="main">
-    <section class="section">
-      <p class="breadcrumb"><a href="/">Home</a> / Kerf Calculator</p>
-      <p class="eyebrow">Saw kerf calculator</p>
-      <h1>Kerf Calculator</h1>
-      <p class="lead">Estimate how much material the saw blade removes from repeated cuts, then check the remaining usable board length before you cut.</p>
-    </section>
-
-    <section class="section tool-layout">
-      <div class="tool-panel">
-        <form id="kerf-form">
-          <fieldset>
-            <legend>Kerf inputs</legend>
-            <div class="input-grid three">
-              <label>Blade width (in) <input name="bladeWidth" type="number" min="0" step="0.001" value="0.125"></label>
-              <label>Cuts <input name="cuts" type="number" min="0" step="1" value="8"></label>
-              <label>Board length (in) <input name="boardLength" type="number" min="0.01" step="0.01" value="96"></label>
-            </div>
-          </fieldset>
-          <button class="button" type="submit">Calculate kerf</button>
-        </form>
-      </div>
-
-      <aside class="result-panel" id="kerf-result" aria-live="polite">
-        <h2>Kerf results</h2>
-        <p class="placeholder">Run the calculator to see material lost, remaining length, and waste percentage.</p>
-        <div class="cta-panel">
-          <h3>Continue with CutList</h3>
-          <p>Move from a quick kerf check into saved cut lists, plywood layouts, PDF exports, and offline project planning.</p>
-          <a class="button" href="https://apps.apple.com/us/app/cutlist-plywood-optimizer/id6768171871" rel="nofollow noopener">Download CutList iOS</a>
-        </div>
-      </aside>
-    </section><!-- worked-check:start --><section data-worked-check class="section"><div style="padding:clamp(1rem,3vw,2rem);background:#f1f5ee;border-left:4px solid #2f6f4e;border-radius:6px;color:#1e2a23;overflow-wrap:anywhere">
-    <p style="font-weight:700;font-size:.8rem;letter-spacing:.08em;margin:0 0 .5rem">WORKED EXAMPLE</p>
-    <h2 style="font-size:clamp(1.25rem,2vw,1.7rem);line-height:1.25;margin:0">Eight cuts cost an inch</h2>
-    <p style="max-width:76ch;line-height:1.65;margin:.75rem 0 .25rem">A 0.125 in blade removes 1 in across eight passes. From a 96 in board that leaves 95 in before subtracting part lengths. If the last piece uses a finished end and you only make seven cuts, the loss falls to 0.875 in. Count the actual passes.</p>
-    <div style="display:flex;flex-wrap:wrap;column-gap:1.5rem"><a href="/cut-list-calculator/" style="display:inline-block;padding:.6rem 0;text-decoration:underline;text-underline-offset:.2em;font-weight:650">Apply kerf to a board list →</a><a href="/learn/kerf-allowance-for-table-saw-and-track-saw/" style="display:inline-block;padding:.6rem 0;text-decoration:underline;text-underline-offset:.2em;font-weight:650">Measure the kerf for your saw →</a></div><div style="border-top:1px solid #d7d2c5;margin-top:.55rem;padding-top:.5rem"><a href="/apps/cutlist/" style="display:inline-block;padding:.6rem 0;text-decoration:underline;text-underline-offset:.2em;font-weight:650">Keep plywood layouts and export a PDF in CutList →</a> <small>Subscription required. Enter your measurements in the app separately.</small></div>
-  </div></section><!-- worked-check:end -->
-
-    <section class="section">
-      <div class="grid tools">
-        <article class="card"><h2>Cut list calculator</h2><p>Use kerf in a board-by-board cutting plan.</p><a class="card-link" href="/cut-list-calculator/">Open cut list calculator</a></article>
-        <article class="card"><h2>Plywood cut calculator</h2><p>Apply saw kerf to sheet layouts and panel parts.</p><a class="card-link" href="/plywood-cut-calculator/">Open plywood calculator</a></article>
-        <article class="card"><h2>Saw kerf explained</h2><p>Learn what kerf means before entering blade width.</p><a class="card-link" href="/learn/saw-kerf-explained/">Read the kerf guide</a></article>
-      </div>
-    </section>
-  </main>
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",

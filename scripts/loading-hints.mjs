@@ -56,7 +56,17 @@ export function applyBootstrapHints(html, profile) {
     const hints = [heroHint(next), ...paths.map(path =>
       '<link rel="preload" data-site-bootstrap as="script" href="' + path + '" fetchpriority="low">'),
       ...dependencyHints(next)];
-    next = next.replace(/<meta\s+name="viewport"[^>]*>/, viewport => [viewport, ...hints.filter(Boolean)].join("\n  "));
+    // The homepage has two media-qualified candidates, and the atlas uses
+    // srcset. Let the browser select its image before enqueueing background JS.
+    const earlyHead = next.split("<style", 1)[0].slice(0, 2048);
+    const image = profile.nearby && [...earlyHead.matchAll(
+      /<link rel="preload" as="image"(?:[^">]|"[^"]*")*fetchpriority="high">/g
+    )].at(-1);
+    const anchor = image || next.match(/<meta\s+name="viewport"[^>]*>/);
+    if (anchor) {
+      const end = anchor.index + anchor[0].length;
+      next = next.slice(0, end) + "\n  " + hints.filter(Boolean).join("\n  ") + next.slice(end);
+    }
   }
   return next;
 }
@@ -70,5 +80,16 @@ export function deferStructuredData(html) {
     /<script\b(?=[^>]*\btype=["']application\/ld\+json["'])[^>]*>[\s\S]*?<\/script>/gi,
     schema => { schemas.push(schema); return ""; }
   ));
-  return schemas.length ? next.replace("</main>", `</main>\n  ${schemas.join("\n  ")}`) : html;
+  if (!schemas.length) return html;
+  // apply-tool-schemas updates the first schema. Preserve its position relative
+  // to SEO-owned breadcrumbs, including their markers, on subsequent builds.
+  const ordered = next.replace(
+    /<!-- breadcrumb:start -->\s*<script type="application\/ld\+json">[^<]*<\/script>\s*<!-- breadcrumb:end -->/,
+    (block, index) => {
+      if (index > next.indexOf("</main>")) return block;
+      schemas.push(block);
+      return "";
+    }
+  );
+  return ordered.replace("</main>", () => `</main>\n  ${schemas.join("\n  ")}`);
 }

@@ -15,6 +15,12 @@ assert(result.indexOf(executable) < result.indexOf("</head>"));
 assert.equal(deferStructuredData(result), result, "Reruns must not duplicate schemas");
 assert.equal(sitemapContentSignature(result), sitemapContentSignature(html));
 assert.equal(deferStructuredData(html.replace("</main>", "")), html.replace("</main>", ""));
+const crumb = '<!-- breadcrumb:start -->\n  <script type="application/ld+json">{"@type":"BreadcrumbList"}</script>\n  <!-- breadcrumb:end -->';
+const pageWithCrumb = html.replace("<body>", "<body>" + crumb);
+const deferred = deferStructuredData(pageWithCrumb);
+assert(deferred.includes(crumb) && deferred.indexOf(crumb) > deferred.indexOf(second));
+assert.equal(deferStructuredData(deferred), deferred);
+assert.equal(sitemapContentSignature(pageWithCrumb), sitemapContentSignature(deferred));
 console.log("Structured data loading guards passed: exact objects, attributes, order, idempotence and editorial signature.");
 
 const profile = { stylesheet: "/assets/content.css", runtimes: [] };
@@ -39,3 +45,15 @@ for (const path of ["templates/bookshelf-cut-list", "furniture-anatomy/screens",
   assert.equal(new Set(modules).size, modules.length, file);
 }
 console.log("Verified early responsive images, static imports, exclusions, stale hints and deduplication.");
+
+for (const file of ["index.html", "furniture-anatomy/screens/index.html"]) {
+  const source = readFileSync(new URL("../" + file, import.meta.url), "utf8");
+  const early = source.split("<style", 1)[0];
+  assert(early.includes('fetchpriority="high"') && early.lastIndexOf('fetchpriority="high"') <
+    early.indexOf('data-site-bootstrap as="script"'), file + " must prioritize the hero over the navigation");
+  assert.equal(applyBootstrapHints(source, performanceProfile(file, source)), source);
+}
+for (const file of ["projects/base-cabinet", "checklists", "cut-list-calculator", "plywood-cut-calculator", "furniture-anatomy/screens"]) {
+  const source = readFileSync(new URL("../" + file + "/index.html", import.meta.url), "utf8");
+  assert(source.indexOf('type="application/ld+json"') > source.indexOf("</main>"), file);
+}

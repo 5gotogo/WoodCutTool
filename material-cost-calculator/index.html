@@ -32,7 +32,38 @@
   <script defer src="/assets/content-page.js"></script>
   <script defer data-calculator src="/assets/fast/calc-material-cost.291305a5a128e615.js"></script>
   <script defer src="/assets/conversion.js"></script>
-<script type="application/ld+json">
+  <link rel="preload" data-site-brand as="image" href="/assets/icons/brand-icon.webp" fetchpriority="low">
+</head>
+<body>
+
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div data-site-header></div>
+  <main id="main">
+    <section class="section"><p class="breadcrumb"><a href="/">Home</a> / <a href="/tools/">Tools</a> / Material Cost Calculator</p><p class="eyebrow">Budget estimator</p><h1>Material Cost Calculator</h1><p class="lead">Estimate a project budget from material, hardware, finish, waste, tax, and optional labor before buying stock.</p></section>
+    <section class="section tool-layout">
+      <div class="tool-panel"><form id="material-cost-form">
+        <fieldset><legend>Direct costs</legend><div class="input-grid three">
+          <label>Wood and sheet goods ($) <input name="material" type="number" min="0" step="0.01" value="220"></label>
+          <label>Hardware ($) <input name="hardware" type="number" min="0" step="0.01" value="45"></label>
+          <label>Finish and supplies ($) <input name="finish" type="number" min="0" step="0.01" value="30"></label>
+        </div></fieldset>
+        <fieldset><legend>Allowances</legend><div class="input-grid four">
+          <label>Waste allowance (%) <input name="wastePercent" type="number" min="0" step="0.1" value="12"></label>
+          <label>Tax (%) <input name="taxPercent" type="number" min="0" step="0.1" value="8"></label>
+          <label>Labor hours <input name="laborHours" type="number" min="0" step="0.1" value="0"></label>
+          <label>Labor rate ($/hr) <input name="laborRate" type="number" min="0" step="0.01" value="0"></label>
+        </div></fieldset>
+        <button class="button" type="submit">Calculate cost</button>
+      </form></div>
+      <aside class="result-panel" id="material-cost-result" aria-live="polite"><h2>Cost result</h2><p class="placeholder">Run the calculator to see total estimate, waste allowance, tax, and labor.</p></aside>
+    </section><!-- worked-check:start --><section data-worked-check class="section"><div style="padding:clamp(1rem,3vw,2rem);background:#f1f5ee;border-left:4px solid #2f6f4e;border-radius:6px;color:#1e2a23;overflow-wrap:anywhere">
+    <p style="font-weight:700;font-size:.8rem;letter-spacing:.08em;margin:0 0 .5rem">WORKED EXAMPLE</p>
+    <h2 style="font-size:clamp(1.25rem,2vw,1.7rem);line-height:1.25;margin:0">Where the $347.11 comes from</h2>
+    <p style="max-width:76ch;line-height:1.65;margin:.75rem 0 .25rem">On $220 of material, 12% adds $26.40. Add $45 of hardware and $30 of finish for $321.40. The example applies 8% to that amount and adds zero labor. If the material price already includes a spare sheet, check whether a second allowance is justified.</p>
+    <div style="display:flex;flex-wrap:wrap;column-gap:1.5rem"><a href="/sheet-calculator/" style="display:inline-block;padding:.6rem 0;text-decoration:underline;text-underline-offset:.2em;font-weight:650">Estimate the sheet purchase →</a><a href="/wood-waste-calculator/" style="display:inline-block;padding:.6rem 0;text-decoration:underline;text-underline-offset:.2em;font-weight:650">Check the unused material cost →</a></div><div style="border-top:1px solid #d7d2c5;margin-top:.55rem;padding-top:.5rem"><a href="/apps/cutlist/" style="display:inline-block;padding:.6rem 0;text-decoration:underline;text-underline-offset:.2em;font-weight:650">Keep plywood layouts and export a PDF in CutList →</a> <small>Subscription required. Enter your measurements in the app separately.</small></div>
+  </div></section><!-- worked-check:end -->
+  </main>
+  <script type="application/ld+json">
   {
   "@context": "https://schema.org",
   "@graph": [
@@ -149,9 +180,6 @@
   ]
 }
   </script>
-  <link rel="preload" data-site-brand as="image" href="/assets/icons/brand-icon.webp" fetchpriority="low">
-</head>
-<body>
   <!-- breadcrumb:start -->
   <script type="application/ld+json">
 {
@@ -180,33 +208,6 @@
 }
 </script>
   <!-- breadcrumb:end -->
-  <a class="skip-link" href="#main">Skip to content</a>
-  <div data-site-header></div>
-  <main id="main">
-    <section class="section"><p class="breadcrumb"><a href="/">Home</a> / <a href="/tools/">Tools</a> / Material Cost Calculator</p><p class="eyebrow">Budget estimator</p><h1>Material Cost Calculator</h1><p class="lead">Estimate a project budget from material, hardware, finish, waste, tax, and optional labor before buying stock.</p></section>
-    <section class="section tool-layout">
-      <div class="tool-panel"><form id="material-cost-form">
-        <fieldset><legend>Direct costs</legend><div class="input-grid three">
-          <label>Wood and sheet goods ($) <input name="material" type="number" min="0" step="0.01" value="220"></label>
-          <label>Hardware ($) <input name="hardware" type="number" min="0" step="0.01" value="45"></label>
-          <label>Finish and supplies ($) <input name="finish" type="number" min="0" step="0.01" value="30"></label>
-        </div></fieldset>
-        <fieldset><legend>Allowances</legend><div class="input-grid four">
-          <label>Waste allowance (%) <input name="wastePercent" type="number" min="0" step="0.1" value="12"></label>
-          <label>Tax (%) <input name="taxPercent" type="number" min="0" step="0.1" value="8"></label>
-          <label>Labor hours <input name="laborHours" type="number" min="0" step="0.1" value="0"></label>
-          <label>Labor rate ($/hr) <input name="laborRate" type="number" min="0" step="0.01" value="0"></label>
-        </div></fieldset>
-        <button class="button" type="submit">Calculate cost</button>
-      </form></div>
-      <aside class="result-panel" id="material-cost-result" aria-live="polite"><h2>Cost result</h2><p class="placeholder">Run the calculator to see total estimate, waste allowance, tax, and labor.</p></aside>
-    </section><!-- worked-check:start --><section data-worked-check class="section"><div style="padding:clamp(1rem,3vw,2rem);background:#f1f5ee;border-left:4px solid #2f6f4e;border-radius:6px;color:#1e2a23;overflow-wrap:anywhere">
-    <p style="font-weight:700;font-size:.8rem;letter-spacing:.08em;margin:0 0 .5rem">WORKED EXAMPLE</p>
-    <h2 style="font-size:clamp(1.25rem,2vw,1.7rem);line-height:1.25;margin:0">Where the $347.11 comes from</h2>
-    <p style="max-width:76ch;line-height:1.65;margin:.75rem 0 .25rem">On $220 of material, 12% adds $26.40. Add $45 of hardware and $30 of finish for $321.40. The example applies 8% to that amount and adds zero labor. If the material price already includes a spare sheet, check whether a second allowance is justified.</p>
-    <div style="display:flex;flex-wrap:wrap;column-gap:1.5rem"><a href="/sheet-calculator/" style="display:inline-block;padding:.6rem 0;text-decoration:underline;text-underline-offset:.2em;font-weight:650">Estimate the sheet purchase →</a><a href="/wood-waste-calculator/" style="display:inline-block;padding:.6rem 0;text-decoration:underline;text-underline-offset:.2em;font-weight:650">Check the unused material cost →</a></div><div style="border-top:1px solid #d7d2c5;margin-top:.55rem;padding-top:.5rem"><a href="/apps/cutlist/" style="display:inline-block;padding:.6rem 0;text-decoration:underline;text-underline-offset:.2em;font-weight:650">Keep plywood layouts and export a PDF in CutList →</a> <small>Subscription required. Enter your measurements in the app separately.</small></div>
-  </div></section><!-- worked-check:end -->
-  </main>
 
 
 

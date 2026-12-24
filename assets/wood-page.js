@@ -25,9 +25,10 @@
     if (!items.length) return;
 
     const updateMenuTop = () => {
+      if (!mobileQuery.matches) return;
       const header = nav.closest(".site-header");
       const bottom = header ? header.getBoundingClientRect().bottom : nav.getBoundingClientRect().bottom;
-      document.documentElement.style.setProperty("--mega-menu-top", `${Math.max(0, Math.round(bottom))}px`);
+      navLinks.style.setProperty("--mega-menu-top", `${Math.max(0, Math.round(bottom))}px`);
     };
 
     const closeSubmenus = () => {
@@ -48,6 +49,7 @@
 
     const setMobileNavigation = (isOpen) => {
       if (!mobileQuery.matches) isOpen = false;
+      if (isOpen) updateMenuTop();
       nav.classList.toggle("nav-mobile-open", isOpen);
       document.body.classList.toggle("mobile-navigation-open", isOpen);
       mobileToggle?.setAttribute("aria-expanded", String(isOpen));
@@ -55,17 +57,10 @@
       if (mobileToggle?.querySelector(".visually-hidden")) {
         mobileToggle.querySelector(".visually-hidden").textContent = `${isOpen ? "Close" : "Open"} menu`;
       }
-      if (isOpen) {
-        updateMenuTop();
-      } else {
-        closeSubmenus();
-      }
+      if (!isOpen) closeSubmenus();
     };
 
-    const closeMenus = () => {
-      closeSubmenus();
-      setMobileNavigation(false);
-    };
+    const closeMenus = () => setMobileNavigation(false);
 
     const ensureMenu = async (item) => {
       if (item.querySelector(".mega-menu")) return;
@@ -166,7 +161,9 @@
       button.hidden = !nextVisible;
     };
     const requestVisibilityUpdate = () => {
-      if (!updateFrame) updateFrame = window.requestAnimationFrame(updateVisibility);
+      if (!updateFrame && isVisible !== (window.scrollY >= 1100)) {
+        updateFrame = window.requestAnimationFrame(updateVisibility);
+      }
     };
 
     button.addEventListener("click", () => {
@@ -188,17 +185,26 @@
     progress.innerHTML = "<span></span>";
     header.append(progress);
 
-    let scrollFrame = 0;
+    // Keep the original transform and rounding. Only remeasure the document
+    // when its contents or the viewport resize, not on every scroll frame.
+    let scrollFrame = 0, range = 0, lastProgress = "0.0000";
+    const observeSize = typeof ResizeObserver === "function";
     const updatePageProgress = () => {
       scrollFrame = 0;
       if (!mobileQuery.matches) return;
-      const scrollable = Math.max(1, document.documentElement.scrollHeight - window.innerHeight);
-      const ratio = Math.min(1, Math.max(0, window.scrollY / scrollable));
-      progress.style.setProperty("--reading-progress", ratio.toFixed(4));
-      header.classList.toggle("is-page-scrolled", window.scrollY > 12);
+      if (!range || !observeSize) range = Math.max(1, document.documentElement.scrollHeight - window.innerHeight);
+      const top = window.scrollY;
+      const value = Math.min(1, Math.max(0, top / range)).toFixed(4);
+      if (lastProgress !== value) {
+        progress.style.setProperty("--reading-progress", value);
+        lastProgress = value;
+      }
+      header.classList.toggle("is-page-scrolled", top > 12);
     };
     const requestPageProgress = () => {
       if (scrollFrame || !mobileQuery.matches) return;
+      // The initial CSS already displays zero. No layout read on a cold load.
+      if (!window.scrollY && lastProgress === "0.0000" && !header.classList.contains("is-page-scrolled")) return;
       scrollFrame = window.requestAnimationFrame(updatePageProgress);
     };
 
@@ -264,9 +270,14 @@
     }).filter(Boolean);
 
     const sync = () => {
+      range = 0;
       requestPageProgress();
       rails.forEach(requestUpdate => requestUpdate());
     };
+    if (observeSize) new ResizeObserver(() => {
+      range = 0;
+      if (window.scrollY) requestPageProgress();
+    }).observe(document.documentElement);
     window.addEventListener("scroll", requestPageProgress, { passive: true });
     window.addEventListener("resize", sync, { passive: true });
     mobileQuery.addEventListener?.("change", sync);
@@ -277,7 +288,7 @@
     if (typeof HTMLScriptElement === "undefined" || !HTMLScriptElement.supports?.("speculationrules")) return;
     const connection = navigator.connection;
     if (connection?.saveData || /(^|-)2g$/.test(connection?.effectiveType || "")) return;
-    const install = () => requestAnimationFrame(() => requestAnimationFrame(() => {
+    const install = () => {
       if (document.querySelector("script[data-navigation-prefetch]")) return;
       const rules = document.createElement("script");
       rules.type = "speculationrules";
@@ -291,11 +302,17 @@
         eagerness: "moderate",
       }] });
       document.body.appendChild(rules);
+    };
+    // Wait for paint and idle time before matching links.
+    const schedule = () => requestAnimationFrame(() => requestAnimationFrame(() => {
+      if (typeof window.requestIdleCallback === "function") {
+        window.requestIdleCallback(install, { timeout: 1000 });
+      } else {
+        setTimeout(install, 0);
+      }
     }));
-    // Let this page's images and first paint finish before another document
-    // can compete for bandwidth. Only a subsequent hover/press triggers work.
-    if (document.readyState === "complete") install();
-    else window.addEventListener("load", install, { once: true });
+    if (document.readyState === "complete") schedule();
+    else window.addEventListener("load", schedule, { once: true });
   }
   initMegaNavigation();
   initNavigationPrefetch();

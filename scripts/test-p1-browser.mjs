@@ -33,6 +33,21 @@ try {
     await evaluate('document.querySelector("#home-cut-form").scrollIntoView({behavior:"instant",block:"center"})');
     assert.ok((await overflow()).scroll <= width);
     if (width < 600) {
+      await wait('document.querySelector(".reading-progress")');
+      assert(await evaluate(`(async () => {
+        const bar = document.querySelector(".reading-progress");
+        const spacer = document.createElement("div");
+        spacer.style.height = "1200px";
+        const check = async () => {
+          for (let i = 0; i < 4; i++) await new Promise(resolve => requestAnimationFrame(resolve));
+          const ratio = scrollY / Math.max(1, document.documentElement.scrollHeight - innerHeight);
+          return bar.style.getPropertyValue("--reading-progress") === ratio.toFixed(4);
+        };
+        document.body.append(spacer);
+        const extended = await check();
+        spacer.remove();
+        return await check() && extended;
+      })()`), 'Scroll progress must follow changes to the page height');
       assert.equal(await evaluate('getComputedStyle(document.querySelector(".home-cut-workspace")).gridTemplateColumns.split(" ").length'), 1);
       await click('.mobile-nav-toggle');
       assert.equal(await evaluate('document.querySelector(".mobile-nav-toggle").getAttribute("aria-expanded")'), 'true');
@@ -96,6 +111,37 @@ try {
   await wait('window.WCTAppInitialized === true');
   await click('[data-add-part]');
   assert.equal(await evaluate('document.querySelectorAll("#home-cut-rows .home-cut-row").length'), 7);
+  assert(await evaluate(`(() => {
+    const result = document.querySelector('#home-cut-result');
+    const notice = result.firstElementChild;
+    const input = document.querySelector('#home-cut-rows input');
+    for (const value of ['A1', 'A12', 'A123']) {
+      input.value = value;
+      input.dispatchEvent(new Event('input', { bubbles: true }));
+    }
+    return notice?.matches('p') && notice === result.firstElementChild;
+  })()`), 'Continuous edits must reuse the live region notice');
+  await evaluate('document.querySelector("#home-cut-form").requestSubmit()');
+  await wait('document.querySelector("#home-cut-result svg")');
+  assert.deepEqual(await evaluate(`(async () => {
+    const group = document.createElement('div');
+    group.hidden = true;
+    group.dataset.conversionCta = '';
+    group.dataset.conversionSource = 'home';
+    const url = 'https://apps.apple.com/us/app/cutlist-plywood-optimizer/id6768171871';
+    group.innerHTML = '<a href="' + url + '"></a><a href="' + url + '?see-all=reviews"></a><a href="/learn/"></a>';
+    document.body.append(group);
+    await Promise.resolve();
+    for (const href of ['/go/cutlist/', location.origin + '/go/cutlist/']) {
+      const link = document.createElement('a');
+      link.href = href;
+      group.append(link);
+    }
+    await Promise.resolve();
+    const prepared = [...group.children].map(link => link.hasAttribute('data-app-store-link'));
+    group.remove();
+    return prepared;
+  })()`), [true, false, false, true, true]);
   assert.equal(await evaluate('performance.getEntriesByType("resource").filter(r=>new URL(r.name).pathname.startsWith("/assets/fast/lang-zh-CN.")).length'), 1);
   await evaluate('const select=document.querySelector(".language-picker select");select.value="en";select.dispatchEvent(new Event("change",{bubbles:true}))');
   assert.deepEqual(errors, []);

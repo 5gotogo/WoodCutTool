@@ -32,7 +32,25 @@
   <script defer src="/assets/content-page.js"></script>
   <script defer data-calculator src="/assets/fast/calc-drill-bit.3ea03bcb31006060.js"></script>
   <script defer src="/assets/conversion.js"></script>
-<script type="application/ld+json">
+  <link rel="preload" data-site-brand as="image" href="/assets/icons/brand-icon.webp" fetchpriority="low">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div data-site-header></div>
+  <main id="main">
+    <section class="section"><p class="breadcrumb"><a href="/">Home</a> / <a href="/tools/">Tools</a> / Drill Bit Finder</p><p class="eyebrow">Pilot hole helper</p><h1>Drill Bit Finder</h1><p class="lead">Match a screw diameter to a nearby fractional drill bit for pilot holes or clearance holes.</p></section>
+    <section class="section tool-layout">
+      <div class="tool-panel"><form id="drill-bit-form">
+        <fieldset><legend>Hole setup</legend><div class="input-grid two">
+          <label>Screw diameter (in) <input name="screwDiameter" type="number" min="0.01" step="0.001" value="0.164"></label>
+          <label>Material / hole type <select name="material"><option value="softwood">Softwood pilot</option><option value="hardwood">Hardwood pilot</option><option value="clearance">Clearance hole</option></select></label>
+        </div></fieldset>
+        <button class="button" type="submit">Find drill bit</button>
+      </form></div>
+      <aside class="result-panel" id="drill-bit-result" aria-live="polite"><h2>Drill bit result</h2><p class="placeholder">Run the finder to see nearest bit, decimal size, metric size, and target hole.</p></aside>
+    </section>
+  </main>
+  <script type="application/ld+json">
   {
   "@context": "https://schema.org",
   "@graph": [
@@ -149,28 +167,8 @@
   ]
 }
   </script>
-  <link rel="preload" data-site-brand as="image" href="/assets/icons/brand-icon.webp" fetchpriority="low">
-</head>
-<body>
   <!-- breadcrumb:start -->
-
-  <!-- breadcrumb:end -->
-  <a class="skip-link" href="#main">Skip to content</a>
-  <div data-site-header></div>
-  <main id="main">
-    <section class="section"><p class="breadcrumb"><a href="/">Home</a> / <a href="/tools/">Tools</a> / Drill Bit Finder</p><p class="eyebrow">Pilot hole helper</p><h1>Drill Bit Finder</h1><p class="lead">Match a screw diameter to a nearby fractional drill bit for pilot holes or clearance holes.</p></section>
-    <section class="section tool-layout">
-      <div class="tool-panel"><form id="drill-bit-form">
-        <fieldset><legend>Hole setup</legend><div class="input-grid two">
-          <label>Screw diameter (in) <input name="screwDiameter" type="number" min="0.01" step="0.001" value="0.164"></label>
-          <label>Material / hole type <select name="material"><option value="softwood">Softwood pilot</option><option value="hardwood">Hardwood pilot</option><option value="clearance">Clearance hole</option></select></label>
-        </div></fieldset>
-        <button class="button" type="submit">Find drill bit</button>
-      </form></div>
-      <aside class="result-panel" id="drill-bit-result" aria-live="polite"><h2>Drill bit result</h2><p class="placeholder">Run the finder to see nearest bit, decimal size, metric size, and target hole.</p></aside>
-    </section>
-  </main>
-<script type="application/ld+json">
+  <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
@@ -196,6 +194,7 @@
   ]
 }
 </script>
+  <!-- breadcrumb:end -->
 
 
   <div data-site-footer></div>

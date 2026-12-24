@@ -2,7 +2,7 @@ import { existsSync, readFileSync, readdirSync, statSync } from "node:fs";
 import { join, resolve } from "node:path";
 import { appHtmlFiles, compileAppStyles } from "./build-app-styles.mjs";
 import { blogArticleHtmlFiles, compileBlogArticleStyles, compileBlogIndexStyles, compileCompareStyles, compileEditorialStyles, editorialHtmlFiles } from "./build-editorial-styles.mjs";
-import { compileContentStyles, compileHomeStyles, compileLearnStyles, compileInteractiveStyles, compileWoodStyles, compileWoodSpeciesStyles, compileWoodDatabaseStyles, compilePlanningStyles, compileTemplateStyles, compileConstructionStyles, compilePlywoodStyles, compileChecklistStyles, compileLegalStyles, compileGlossaryStyles, compileWorkflowStyles } from "./build-site-styles.mjs";
+import { compileContentStyles, compileProjectStyles, compileCutListStyles, compileHomeStyles, compileLearnStyles, compileInteractiveStyles, compileWoodStyles, compileWoodSpeciesStyles, compileWoodDatabaseStyles, compilePlanningStyles, compileTemplateStyles, compileConstructionStyles, compilePlywoodStyles, compileChecklistStyles, compileLegalStyles, compileGlossaryStyles, compileWorkflowStyles } from "./build-site-styles.mjs";
 import { performanceProfile } from "./site-performance-profile.mjs";
 import assert from "node:assert/strict";
 import { appStoreThumbnail, appStoreScreenshotSources } from "./app-store-images.mjs";
@@ -227,8 +227,13 @@ for (const file of appHtmlFiles()) {
   }
 }
 
+assert.deepEqual(compileCutListStyles().pages, ["cut-list-calculator/index.html"]);
+assert(compileProjectStyles().pages.includes("projects/index.html"));
+assert(compileProjectStyles().pages.includes("projects/base-cabinet/index.html"));
 for (const [name, output, compiled, limit] of [
   ["content", join(root, "assets/content.css"), compileContentStyles(), 90_000],
+  ["projects", join(root, "assets/projects.css"), compileProjectStyles(), 24_000],
+  ["cut-list", join(root, "assets/cut-list.css"), compileCutListStyles(), 32_000],
   ["home", join(root, "assets/home.css"), compileHomeStyles(), 60_000],
   ["learn", join(root, "assets/learn.css"), compileLearnStyles(), 55_000],
   ["interactive", join(root, "assets/interactive.css"), compileInteractiveStyles(), 90_000],
@@ -247,6 +252,15 @@ for (const [name, output, compiled, limit] of [
   const css = readFileSync(output, "utf8");
   if (css !== compiled.css) failures.push(`${name} stylesheet is stale; run npm run apply:nav-cta`);
   if (Buffer.byteLength(css) > limit) failures.push(`${name} stylesheet exceeds the ${limit} byte budget`);
+  if (name === "projects" || name === "cut-list") {
+    const required = name === "projects" ? [".project-table-wrap"] : [
+      ".piece-row", ".remove-row", ".metric-grid", ".cut-board-card", ".cut-guide", ".cut-segment",
+      ".kerf-segment", ".waste-segment", ".conversion-cta", ".conversion-qr", ".conversion-proof-list"
+    ];
+    for (const token of [...required, ".site-header", ".mega-menu", ".site-footer", ".language-picker", "[dir=rtl]", "@media print", "prefers-reduced-motion"]) {
+      if (!css.includes(token)) failures.push(`${name} stylesheet misses ${token}`);
+    }
+  }
   for (const file of compiled.pages) {
     const html = readFileSync(join(root, file), "utf8");
     const profile = performanceProfile(file, html);
@@ -274,7 +288,7 @@ for (const [name, output, compiled, limit] of [
     if (!hasStyles || html.includes('href="/assets/styles.css"')) {
       failures.push(`${file}: must load the scoped ${name} stylesheet`);
     }
-    if ((["content", "learn", "planning", "templates", "construction", "plywood", "checklists", "legal"].includes(name)) && (!html.includes('src="/assets/content-page.js"') || html.includes('src="/assets/app.js"'))) {
+    if ((["content", "projects", "learn", "planning", "templates", "construction", "plywood", "checklists", "legal"].includes(name)) && (!html.includes('src="/assets/content-page.js"') || html.includes('src="/assets/app.js"'))) {
       failures.push(`${file}: static content must not eagerly load the full app runtime`);
     }
     if (["wood", "wood-species"].includes(name)) {
@@ -284,7 +298,7 @@ for (const [name, output, compiled, limit] of [
       if (/<script type="application\/ld\+json">/.test(html.slice(0, html.indexOf("<h1>")))) failures.push(`${file}: structured data must follow visible Wood content`);
     }
     if (name === "interactive" && profile.runtimes.includes("/assets/app.js") && !html.includes('src="/assets/app.js"')) failures.push(`${file}: interactive page is missing the full app runtime`);
-    if (name === "interactive" && profile.runtimes.includes("/assets/content-page.js") && (!html.includes('src="/assets/content-page.js"') || html.includes('src="/assets/app.js"'))) failures.push(`${file}: specialized calculator must use its lightweight runtime`);
+    if ((name === "interactive" || name === "cut-list") && profile.runtimes.includes("/assets/content-page.js") && (!html.includes('src="/assets/content-page.js"') || html.includes('src="/assets/app.js"'))) failures.push(`${file}: specialized calculator must use its lightweight runtime`);
   }
 }
 
@@ -302,6 +316,8 @@ const allProfiledPages = [
   ...editorialHtmlFiles(),
   ...blogArticleHtmlFiles(),
   ...compileContentStyles().pages,
+  ...compileProjectStyles().pages,
+  ...compileCutListStyles().pages,
   ...compileHomeStyles().pages,
   ...compileLearnStyles().pages,
   ...compileInteractiveStyles().pages,

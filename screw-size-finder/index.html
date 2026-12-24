@@ -32,7 +32,26 @@
   <script defer src="/assets/content-page.js"></script>
   <script defer data-calculator src="/assets/fast/calc-screw-size.88442b690c149431.js"></script>
   <script defer src="/assets/conversion.js"></script>
-<script type="application/ld+json">
+  <link rel="preload" data-site-brand as="image" href="/assets/icons/brand-icon.webp" fetchpriority="low">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div data-site-header></div>
+  <main id="main">
+    <section class="section"><p class="breadcrumb"><a href="/">Home</a> / <a href="/tools/">Tools</a> / Screw Size Finder</p><p class="eyebrow">Fastener helper</p><h1>Screw Size Finder</h1><p class="lead">Estimate a practical screw gauge, length, and pilot bit for everyday woodworking joints.</p></section>
+    <section class="section tool-layout">
+      <div class="tool-panel"><form id="screw-size-form">
+        <fieldset><legend>Joint details</legend><div class="input-grid three">
+          <label>Material thickness (in) <input name="materialThickness" type="number" min="0.125" step="0.01" value="0.75"></label>
+          <label>Joint type <select name="joint"><option value="face">Face joint</option><option value="edge">Edge/end joint</option></select></label>
+          <label>Load <select name="load"><option value="medium">Medium</option><option value="light">Light</option><option value="heavy">Heavy</option></select></label>
+        </div></fieldset>
+        <button class="button" type="submit">Find screw size</button>
+      </form></div>
+      <aside class="result-panel" id="screw-size-result" aria-live="polite"><h2>Screw result</h2><p class="placeholder">Run the finder to see screw gauge, length, and pilot bit estimate.</p></aside>
+    </section>
+  </main>
+  <script type="application/ld+json">
   {
   "@context": "https://schema.org",
   "@graph": [
@@ -149,29 +168,8 @@
   ]
 }
   </script>
-  <link rel="preload" data-site-brand as="image" href="/assets/icons/brand-icon.webp" fetchpriority="low">
-</head>
-<body>
   <!-- breadcrumb:start -->
-
-  <!-- breadcrumb:end -->
-  <a class="skip-link" href="#main">Skip to content</a>
-  <div data-site-header></div>
-  <main id="main">
-    <section class="section"><p class="breadcrumb"><a href="/">Home</a> / <a href="/tools/">Tools</a> / Screw Size Finder</p><p class="eyebrow">Fastener helper</p><h1>Screw Size Finder</h1><p class="lead">Estimate a practical screw gauge, length, and pilot bit for everyday woodworking joints.</p></section>
-    <section class="section tool-layout">
-      <div class="tool-panel"><form id="screw-size-form">
-        <fieldset><legend>Joint details</legend><div class="input-grid three">
-          <label>Material thickness (in) <input name="materialThickness" type="number" min="0.125" step="0.01" value="0.75"></label>
-          <label>Joint type <select name="joint"><option value="face">Face joint</option><option value="edge">Edge/end joint</option></select></label>
-          <label>Load <select name="load"><option value="medium">Medium</option><option value="light">Light</option><option value="heavy">Heavy</option></select></label>
-        </div></fieldset>
-        <button class="button" type="submit">Find screw size</button>
-      </form></div>
-      <aside class="result-panel" id="screw-size-result" aria-live="polite"><h2>Screw result</h2><p class="placeholder">Run the finder to see screw gauge, length, and pilot bit estimate.</p></aside>
-    </section>
-  </main>
-<script type="application/ld+json">
+  <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
@@ -197,6 +195,7 @@
   ]
 }
 </script>
+  <!-- breadcrumb:end -->
 
 
   <div data-site-footer></div>

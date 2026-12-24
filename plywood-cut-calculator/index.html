@@ -70,7 +70,145 @@
   <script defer fetchpriority="low" src="/assets/content-page.js"></script>
   <script defer fetchpriority="low" src="/assets/conversion.js"></script>
   <script type="module" src="/assets/plywood-workflow.js"></script>
-<script type="application/ld+json">
+  <link rel="preload" data-site-brand as="image" href="/assets/icons/brand-icon.webp" fetchpriority="low">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div data-site-header></div>
+  <main id="main">
+    <section class="section">
+      <p class="breadcrumb"><a href="/">Home</a> / Plywood Cut Calculator</p>
+      <p class="eyebrow">Sheet goods optimizer</p>
+      <h1>Plywood Cut Calculator</h1>
+      <p class="lead">Enter panel sizes or import a cut list. Check the sheet count, placement and cost for each material, then save the project in this browser or export CSV or JSON. Use inches or millimeters. No sign-in required.</p>
+    </section>
+    <section class="section tool-layout">
+      <div class="tool-panel">
+        <form id="plywood-form">
+          <fieldset>
+            <legend>Sheet setup</legend>
+            <div class="input-grid five">
+              <label>Sheet length (in) <input name="sheetLength" type="number" min="1" step="0.01" value="100"></label>
+              <label>Sheet width (in) <input name="sheetWidth" type="number" min="1" step="0.01" value="100"></label>
+              <label>Saw kerf (in) <input name="kerf" type="number" min="0" step="0.001" value="0.125"></label>
+              <label>Price / sheet ($) <input name="sheetPrice" type="number" min="0" step="0.01" value="42"></label>
+              <label>Allow rotation <select name="rotate"><option value="yes">Yes</option><option value="no">No</option></select></label>
+            </div>
+          </fieldset>
+          <fieldset>
+            <legend>Panels</legend>
+            <div class="rows" id="plywood-rows">
+              <div class="piece-row four">
+                <label>Panel name <input name="label" value="Door"></label>
+                <label>Length (in) <input name="length" type="number" min="0.01" step="0.01" value="50"></label>
+                <label>Width (in) <input name="width" type="number" min="0.01" step="0.01" value="43"></label>
+                <label>Qty <input name="qty" type="number" min="1" step="1" value="2"></label>
+                <button class="button secondary remove-row" type="button">Remove</button>
+              </div>
+              <div class="piece-row four">
+                <label>Panel name <input name="label" value="Cubby"></label>
+                <label>Length (in) <input name="length" type="number" min="0.01" step="0.01" value="48"></label>
+                <label>Width (in) <input name="width" type="number" min="0.01" step="0.01" value="24"></label>
+                <label>Qty <input name="qty" type="number" min="1" step="1" value="4"></label>
+                <button class="button secondary remove-row" type="button">Remove</button>
+              </div>
+              <div class="piece-row four">
+                <label>Panel name <input name="label" value="Rail"></label>
+                <label>Length (in) <input name="length" type="number" min="0.01" step="0.01" value="30"></label>
+                <label>Width (in) <input name="width" type="number" min="0.01" step="0.01" value="12"></label>
+                <label>Qty <input name="qty" type="number" min="1" step="1" value="1"></label>
+                <button class="button secondary remove-row" type="button">Remove</button>
+              </div>
+            </div>
+            <div class="row-actions"><button class="button secondary" id="add-plywood-row" type="button">Add panel</button></div>
+          </fieldset>
+          <button class="button" type="submit">Optimize plywood layout</button>
+        </form>
+      </div>
+      <aside class="result-panel" id="plywood-result" aria-live="polite">
+        <h2>Sheet layout results</h2>
+        <p class="placeholder">Check sheet count, yield and a preview for each material.</p>
+        <div class="cta-panel"><h3>Export sheet layouts in CutList</h3><p>CutList for iPhone saves projects offline and exports PDF cut plans for the shop.</p><a class="button" href="https://apps.apple.com/us/app/cutlist-plywood-optimizer/id6768171871" rel="nofollow noopener">Download CutList</a></div>
+      </aside>
+    </section><!-- worked-check:start --><section data-worked-check class="section"><div style="padding:clamp(1rem,3vw,2rem);background:#f1f5ee;border-left:4px solid #2f6f4e;border-radius:6px;color:#1e2a23;overflow-wrap:anywhere">
+    <p style="font-weight:700;font-size:.8rem;letter-spacing:.08em;margin:0 0 .5rem">WORKED EXAMPLE</p>
+    <h2 style="font-size:clamp(1.25rem,2vw,1.7rem);line-height:1.25;margin:0">A 2 mm kerf decides whether the second panel fits</h2>
+    <p style="max-width:76ch;line-height:1.65;margin:.75rem 0 .25rem">Set stock to 2440 × 1220 mm with zero trim. Lock rotation and enter two 1219 × 1220 mm panels. The lengths plus one kerf use exactly 2440 mm. Increase each length to 1219.1 mm and the layout needs two sheets. At $65 each, that changes the estimate from $65 to $130.</p>
+    <div style="display:flex;flex-wrap:wrap;column-gap:1.5rem"><a href="/learn/plywood-cut-calculator/" style="display:inline-block;padding:.6rem 0;text-decoration:underline;text-underline-offset:.2em;font-weight:650">Check usable dimensions before layout →</a><a href="/examples/wall-cabinet-cut-list/" style="display:inline-block;padding:.6rem 0;text-decoration:underline;text-underline-offset:.2em;font-weight:650">Try a cabinet parts list →</a></div><div style="border-top:1px solid #d7d2c5;margin-top:.55rem;padding-top:.5rem"><a href="/apps/cutlist/" style="display:inline-block;padding:.6rem 0;text-decoration:underline;text-underline-offset:.2em;font-weight:650">Keep plywood layouts and export a PDF in CutList →</a> <small>Subscription required. Enter your measurements in the app separately.</small></div>
+  </div></section><!-- worked-check:end -->
+    <section class="section plywood-content-section">
+      <div class="plywood-content-inner">
+      <h2>How to use this plywood cutting calculator</h2>
+      <h3>1. Enter your plywood sheet size</h3>
+      <p>Start with the actual sheet size you plan to buy, not a nominal size from memory. A common plywood sheet is 96 by 48 inches, but imported panels, prefinished sheets, MDF, melamine, and home-center project panels can vary. Accurate stock dimensions make the plywood sheet calculator useful for real cabinet making and DIY woodworking decisions.</p>
+      <h3>2. Add your parts list</h3>
+      <p>Add every rectangular part with a clear label, finished length, finished width, and quantity. Include cabinet shelves, drawer boxes, side panels, back panels, closet organizer parts, garage shelving pieces, workbench top layers, and shop cabinet components. A cut list calculator is only as reliable as the parts list you give it.</p>
+      <h3>3. Set saw kerf</h3>
+      <p>Enter the saw kerf for the blade you will use. Kerf is the material removed by each cut line, and ignoring it can make a layout look possible on screen while the real panel comes out short. Treat this page as a saw kerf calculator whenever you are comparing tight layouts.</p>
+      <h3>4. Allow or disable rotation</h3>
+      <p>Rotation can improve material yield, but it is not always correct. Allow rotation for utility panels, hidden supports, and rough shop fixtures. Disable rotation when plywood grain direction, finished faces, or edge orientation must stay consistent.</p>
+      <h3>5. Preview the sheet layout</h3>
+      <p>After running the calculator, review sheet count before the waste number. Then check the first-sheet preview, unplaced parts and offcut shape. Thin strips, awkward long rips, and unusable scraps are signs that the sheet layout optimizer may need a different stock size or a cleaner material group.</p>
+
+      <h2>Example: seven wall cabinet panels</h2>
+      <p>The <a href="/examples/wall-cabinet-cut-list/">wall cabinet example</a> fits seven parts on one 96 × 48 in sheet at 60.84% yield with a ⅛ in kerf and rotation allowed. Move the 30 × 30 in back to a separate ¼ in stock group and the plan needs a second sheet. Compare the cost per group before ordering.</p>
+
+      <h2>What is saw kerf and why it matters</h2>
+      <p>Saw kerf is the width of plywood removed by the blade during each cut. If your blade removes 0.125 inches, every cut line consumes that width. Ignoring kerf can make a digital sheet layout look possible while the final part is short in the shop. For clean cabinet work, enter the blade you will actually use and include any trim cut needed to square a rough factory edge.</p>
+
+      <h2>How to reduce plywood waste</h2>
+      <p>Reducing waste is not only about packing rectangles tightly. Group parts by material, lock rotation where grain matters, batch repeated cabinet shelves, and decide which offcuts are worth saving. A useful offcut should have enough size and a clear label; otherwise it becomes clutter. Use the calculator to compare layout choices before buying material, then move serious projects into CutList when you need saved layouts and PDF output.</p>
+
+      <h2>Common plywood sheet sizes</h2>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>Sheet size</th><th>Typical use</th><th>Planning note</th></tr></thead>
+          <tbody>
+            <tr><td>4 x 8 ft / 48 x 96 in</td><td>Cabinets, shelves, furniture</td><td>Default size for most sheet layout estimates.</td></tr>
+            <tr><td>5 x 5 ft / 60 x 60 in</td><td>Baltic birch style panels</td><td>Useful for drawer boxes, jigs, and smaller parts.</td></tr>
+            <tr><td>4 x 10 ft / 48 x 120 in</td><td>Tall panels and long built-ins</td><td>Can reduce seams but may be harder to handle.</td></tr>
+            <tr><td>2 x 4 ft / 24 x 48 in</td><td>Home-center project panels</td><td>Good for quick DIY woodworking checks.</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <h2>Plywood cut calculator vs spreadsheet</h2>
+      <p>A spreadsheet is useful for totals, prices, and repeated formulas, but it is weak at spatial layout. A spreadsheet may prove that your parts use less area than a sheet, but it will not show whether long side panels block cabinet shelves, whether saw kerf changes the fit, or whether rotation breaks the grain direction. A visual plywood layout optimizer is better for checking shape, cut order, and waste before cutting.</p>
+
+      <h2>When to use CutList for iPhone</h2>
+      <p>Save a named copy in this browser to compare layouts. Export JSON to keep a backup with thickness, kerf and prices. For offline iPhone planning, PDF export or AirPrint, review the <a href="/apps/cutlist/">CutList subscription</a>. Browser projects do not transfer automatically.</p>
+
+      <h2 id="faq">FAQ</h2>
+      <section class="faq-list" aria-label="Plywood cut calculator FAQ">
+        <h3>What is a plywood cut calculator?</h3>
+        <p>A plywood cut calculator converts sheet size, part dimensions, quantities, and saw kerf into an estimated sheet layout, sheet count and usable-area yield.</p>
+        <h3>How do I calculate plywood cuts?</h3>
+        <p>Enter the plywood sheet size, each part length and width, quantity, saw kerf, and rotation setting. The calculator estimates a cutting layout and sheet count from those inputs.</p>
+        <h3>How do I know how many plywood sheets I need?</h3>
+        <p>Run the parts list against your stock sheet size. The result estimates required sheets after layout constraints, kerf, part dimensions, and quantities are considered.</p>
+        <h3>What is saw kerf?</h3>
+        <p>Saw kerf is the blade width removed during cutting. It must be included so parts do not end up too small.</p>
+        <h3>Can I rotate parts in the cutting layout?</h3>
+        <p>Yes. Use the rotation setting when grain direction and face orientation do not matter. Turn it off for visible cabinet parts.</p>
+        <h3>Can this calculator reduce plywood waste?</h3>
+        <p>Yes. It helps reduce waste by previewing how parts fit on each sheet before cutting, so you can adjust part rotation, stock size, or material groups earlier.</p>
+        <h3>Can I use this for MDF or melamine?</h3>
+        <p>Yes. Use the same workflow for MDF, melamine, plywood, and similar sheet goods by entering the correct stock size and saw kerf.</p>
+        <h3>Is this calculator private?</h3>
+        <p>The calculator runs in the browser and does not require an account or upload for the visible planning workflow.</p>
+        <h3>Can I save my cut list?</h3>
+        <p>The free browser tool saves projects locally. The <a href="/apps/cutlist/">CutList app</a> adds PDF output and offline iPhone planning with a subscription.</p>
+        <h3>When should I use the CutList iPhone app?</h3>
+        <p>Use the app when you need offline project storage, PDF export, AirPrint, repeat edits, and cut plans available at the saw.</p>
+      </section>
+      </div>
+    </section>
+    <section class="section"><div class="grid tools"><article class="card"><h2>Cut list boards</h2><p>Need solid lumber optimization instead of sheet goods?</p><a class="card-link" href="/cut-list-calculator/">Open the board cut list calculator</a></article><article class="card"><h2>Plywood benchmark data</h2><p>Compare sheet yield, saw kerf, and grain-direction effects using published project inputs.</p><a class="card-link" href="/research/">Explore the research datasets</a></article><article class="card"><h2>CutList iPhone app</h2><p>Save local projects and export PDF cut plans.</p><a class="card-link" href="/apps/cutlist/">Open the CutList iPhone cut list app</a></article></div></section>
+  <!-- related-guides:start -->
+    <section class="section"><div class="section-heading compact"><p class="eyebrow">Related guides</p><h2>Learn the method behind this calculator.</h2></div><div class="grid tools"><article class="card"><h2>Plywood cutting optimization guide</h2><a class="card-link" href="/learn/plywood-cutting-optimization/">Read the plywood cutting optimization guide guide</a></article><article class="card"><h2>How many sheets of plywood do I need?</h2><a class="card-link" href="/learn/how-many-sheets-of-plywood-do-i-need/">Read the how many sheets of plywood do i need? guide</a></article><article class="card"><h2>Sheet layout optimization</h2><a class="card-link" href="/learn/sheet-layout-optimization/">Read the sheet layout optimization guide</a></article><article class="card"><h2>Reserve a full-length plywood strip</h2><a class="card-link" href="/learn/reserve-plywood-strip-before-cutting/">Read the reserve a full-length plywood strip guide</a></article></div></section>
+  <!-- related-guides:end -->
+  </main>
+  <script type="application/ld+json">
   {
   "@context": "https://schema.org",
   "@graph": [
@@ -211,148 +349,8 @@
   ]
 }
   </script>
-  <link rel="preload" data-site-brand as="image" href="/assets/icons/brand-icon.webp" fetchpriority="low">
-</head>
-<body>
   <!-- breadcrumb:start -->
-
-  <!-- breadcrumb:end -->
-  <a class="skip-link" href="#main">Skip to content</a>
-  <div data-site-header></div>
-  <main id="main">
-    <section class="section">
-      <p class="breadcrumb"><a href="/">Home</a> / Plywood Cut Calculator</p>
-      <p class="eyebrow">Sheet goods optimizer</p>
-      <h1>Plywood Cut Calculator</h1>
-      <p class="lead">Enter panel sizes or import a cut list. Check the sheet count, placement and cost for each material, then save the project in this browser or export CSV or JSON. Use inches or millimeters. No sign-in required.</p>
-    </section>
-    <section class="section tool-layout">
-      <div class="tool-panel">
-        <form id="plywood-form">
-          <fieldset>
-            <legend>Sheet setup</legend>
-            <div class="input-grid five">
-              <label>Sheet length (in) <input name="sheetLength" type="number" min="1" step="0.01" value="100"></label>
-              <label>Sheet width (in) <input name="sheetWidth" type="number" min="1" step="0.01" value="100"></label>
-              <label>Saw kerf (in) <input name="kerf" type="number" min="0" step="0.001" value="0.125"></label>
-              <label>Price / sheet ($) <input name="sheetPrice" type="number" min="0" step="0.01" value="42"></label>
-              <label>Allow rotation <select name="rotate"><option value="yes">Yes</option><option value="no">No</option></select></label>
-            </div>
-          </fieldset>
-          <fieldset>
-            <legend>Panels</legend>
-            <div class="rows" id="plywood-rows">
-              <div class="piece-row four">
-                <label>Panel name <input name="label" value="Door"></label>
-                <label>Length (in) <input name="length" type="number" min="0.01" step="0.01" value="50"></label>
-                <label>Width (in) <input name="width" type="number" min="0.01" step="0.01" value="43"></label>
-                <label>Qty <input name="qty" type="number" min="1" step="1" value="2"></label>
-                <button class="button secondary remove-row" type="button">Remove</button>
-              </div>
-              <div class="piece-row four">
-                <label>Panel name <input name="label" value="Cubby"></label>
-                <label>Length (in) <input name="length" type="number" min="0.01" step="0.01" value="48"></label>
-                <label>Width (in) <input name="width" type="number" min="0.01" step="0.01" value="24"></label>
-                <label>Qty <input name="qty" type="number" min="1" step="1" value="4"></label>
-                <button class="button secondary remove-row" type="button">Remove</button>
-              </div>
-              <div class="piece-row four">
-                <label>Panel name <input name="label" value="Rail"></label>
-                <label>Length (in) <input name="length" type="number" min="0.01" step="0.01" value="30"></label>
-                <label>Width (in) <input name="width" type="number" min="0.01" step="0.01" value="12"></label>
-                <label>Qty <input name="qty" type="number" min="1" step="1" value="1"></label>
-                <button class="button secondary remove-row" type="button">Remove</button>
-              </div>
-            </div>
-            <div class="row-actions"><button class="button secondary" id="add-plywood-row" type="button">Add panel</button></div>
-          </fieldset>
-          <button class="button" type="submit">Optimize plywood layout</button>
-        </form>
-      </div>
-      <aside class="result-panel" id="plywood-result" aria-live="polite">
-        <h2>Sheet layout results</h2>
-        <p class="placeholder">Check sheet count, yield and a preview for each material.</p>
-        <div class="cta-panel"><h3>Export sheet layouts in CutList</h3><p>CutList for iPhone saves projects offline and exports PDF cut plans for the shop.</p><a class="button" href="https://apps.apple.com/us/app/cutlist-plywood-optimizer/id6768171871" rel="nofollow noopener">Download CutList</a></div>
-      </aside>
-    </section><!-- worked-check:start --><section data-worked-check class="section"><div style="padding:clamp(1rem,3vw,2rem);background:#f1f5ee;border-left:4px solid #2f6f4e;border-radius:6px;color:#1e2a23;overflow-wrap:anywhere">
-    <p style="font-weight:700;font-size:.8rem;letter-spacing:.08em;margin:0 0 .5rem">WORKED EXAMPLE</p>
-    <h2 style="font-size:clamp(1.25rem,2vw,1.7rem);line-height:1.25;margin:0">A 2 mm kerf decides whether the second panel fits</h2>
-    <p style="max-width:76ch;line-height:1.65;margin:.75rem 0 .25rem">Set stock to 2440 × 1220 mm with zero trim. Lock rotation and enter two 1219 × 1220 mm panels. The lengths plus one kerf use exactly 2440 mm. Increase each length to 1219.1 mm and the layout needs two sheets. At $65 each, that changes the estimate from $65 to $130.</p>
-    <div style="display:flex;flex-wrap:wrap;column-gap:1.5rem"><a href="/learn/plywood-cut-calculator/" style="display:inline-block;padding:.6rem 0;text-decoration:underline;text-underline-offset:.2em;font-weight:650">Check usable dimensions before layout →</a><a href="/examples/wall-cabinet-cut-list/" style="display:inline-block;padding:.6rem 0;text-decoration:underline;text-underline-offset:.2em;font-weight:650">Try a cabinet parts list →</a></div><div style="border-top:1px solid #d7d2c5;margin-top:.55rem;padding-top:.5rem"><a href="/apps/cutlist/" style="display:inline-block;padding:.6rem 0;text-decoration:underline;text-underline-offset:.2em;font-weight:650">Keep plywood layouts and export a PDF in CutList →</a> <small>Subscription required. Enter your measurements in the app separately.</small></div>
-  </div></section><!-- worked-check:end -->
-    <section class="section plywood-content-section">
-      <div class="plywood-content-inner">
-      <h2>How to use this plywood cutting calculator</h2>
-      <h3>1. Enter your plywood sheet size</h3>
-      <p>Start with the actual sheet size you plan to buy, not a nominal size from memory. A common plywood sheet is 96 by 48 inches, but imported panels, prefinished sheets, MDF, melamine, and home-center project panels can vary. Accurate stock dimensions make the plywood sheet calculator useful for real cabinet making and DIY woodworking decisions.</p>
-      <h3>2. Add your parts list</h3>
-      <p>Add every rectangular part with a clear label, finished length, finished width, and quantity. Include cabinet shelves, drawer boxes, side panels, back panels, closet organizer parts, garage shelving pieces, workbench top layers, and shop cabinet components. A cut list calculator is only as reliable as the parts list you give it.</p>
-      <h3>3. Set saw kerf</h3>
-      <p>Enter the saw kerf for the blade you will use. Kerf is the material removed by each cut line, and ignoring it can make a layout look possible on screen while the real panel comes out short. Treat this page as a saw kerf calculator whenever you are comparing tight layouts.</p>
-      <h3>4. Allow or disable rotation</h3>
-      <p>Rotation can improve material yield, but it is not always correct. Allow rotation for utility panels, hidden supports, and rough shop fixtures. Disable rotation when plywood grain direction, finished faces, or edge orientation must stay consistent.</p>
-      <h3>5. Preview the sheet layout</h3>
-      <p>After running the calculator, review sheet count before the waste number. Then check the first-sheet preview, unplaced parts and offcut shape. Thin strips, awkward long rips, and unusable scraps are signs that the sheet layout optimizer may need a different stock size or a cleaner material group.</p>
-
-      <h2>Example: seven wall cabinet panels</h2>
-      <p>The <a href="/examples/wall-cabinet-cut-list/">wall cabinet example</a> fits seven parts on one 96 × 48 in sheet at 60.84% yield with a ⅛ in kerf and rotation allowed. Move the 30 × 30 in back to a separate ¼ in stock group and the plan needs a second sheet. Compare the cost per group before ordering.</p>
-
-      <h2>What is saw kerf and why it matters</h2>
-      <p>Saw kerf is the width of plywood removed by the blade during each cut. If your blade removes 0.125 inches, every cut line consumes that width. Ignoring kerf can make a digital sheet layout look possible while the final part is short in the shop. For clean cabinet work, enter the blade you will actually use and include any trim cut needed to square a rough factory edge.</p>
-
-      <h2>How to reduce plywood waste</h2>
-      <p>Reducing waste is not only about packing rectangles tightly. Group parts by material, lock rotation where grain matters, batch repeated cabinet shelves, and decide which offcuts are worth saving. A useful offcut should have enough size and a clear label; otherwise it becomes clutter. Use the calculator to compare layout choices before buying material, then move serious projects into CutList when you need saved layouts and PDF output.</p>
-
-      <h2>Common plywood sheet sizes</h2>
-      <div class="table-wrap">
-        <table>
-          <thead><tr><th>Sheet size</th><th>Typical use</th><th>Planning note</th></tr></thead>
-          <tbody>
-            <tr><td>4 x 8 ft / 48 x 96 in</td><td>Cabinets, shelves, furniture</td><td>Default size for most sheet layout estimates.</td></tr>
-            <tr><td>5 x 5 ft / 60 x 60 in</td><td>Baltic birch style panels</td><td>Useful for drawer boxes, jigs, and smaller parts.</td></tr>
-            <tr><td>4 x 10 ft / 48 x 120 in</td><td>Tall panels and long built-ins</td><td>Can reduce seams but may be harder to handle.</td></tr>
-            <tr><td>2 x 4 ft / 24 x 48 in</td><td>Home-center project panels</td><td>Good for quick DIY woodworking checks.</td></tr>
-          </tbody>
-        </table>
-      </div>
-
-      <h2>Plywood cut calculator vs spreadsheet</h2>
-      <p>A spreadsheet is useful for totals, prices, and repeated formulas, but it is weak at spatial layout. A spreadsheet may prove that your parts use less area than a sheet, but it will not show whether long side panels block cabinet shelves, whether saw kerf changes the fit, or whether rotation breaks the grain direction. A visual plywood layout optimizer is better for checking shape, cut order, and waste before cutting.</p>
-
-      <h2>When to use CutList for iPhone</h2>
-      <p>Save a named copy in this browser to compare layouts. Export JSON to keep a backup with thickness, kerf and prices. For offline iPhone planning, PDF export or AirPrint, review the <a href="/apps/cutlist/">CutList subscription</a>. Browser projects do not transfer automatically.</p>
-
-      <h2 id="faq">FAQ</h2>
-      <section class="faq-list" aria-label="Plywood cut calculator FAQ">
-        <h3>What is a plywood cut calculator?</h3>
-        <p>A plywood cut calculator converts sheet size, part dimensions, quantities, and saw kerf into an estimated sheet layout, sheet count and usable-area yield.</p>
-        <h3>How do I calculate plywood cuts?</h3>
-        <p>Enter the plywood sheet size, each part length and width, quantity, saw kerf, and rotation setting. The calculator estimates a cutting layout and sheet count from those inputs.</p>
-        <h3>How do I know how many plywood sheets I need?</h3>
-        <p>Run the parts list against your stock sheet size. The result estimates required sheets after layout constraints, kerf, part dimensions, and quantities are considered.</p>
-        <h3>What is saw kerf?</h3>
-        <p>Saw kerf is the blade width removed during cutting. It must be included so parts do not end up too small.</p>
-        <h3>Can I rotate parts in the cutting layout?</h3>
-        <p>Yes. Use the rotation setting when grain direction and face orientation do not matter. Turn it off for visible cabinet parts.</p>
-        <h3>Can this calculator reduce plywood waste?</h3>
-        <p>Yes. It helps reduce waste by previewing how parts fit on each sheet before cutting, so you can adjust part rotation, stock size, or material groups earlier.</p>
-        <h3>Can I use this for MDF or melamine?</h3>
-        <p>Yes. Use the same workflow for MDF, melamine, plywood, and similar sheet goods by entering the correct stock size and saw kerf.</p>
-        <h3>Is this calculator private?</h3>
-        <p>The calculator runs in the browser and does not require an account or upload for the visible planning workflow.</p>
-        <h3>Can I save my cut list?</h3>
-        <p>The free browser tool saves projects locally. The <a href="/apps/cutlist/">CutList app</a> adds PDF output and offline iPhone planning with a subscription.</p>
-        <h3>When should I use the CutList iPhone app?</h3>
-        <p>Use the app when you need offline project storage, PDF export, AirPrint, repeat edits, and cut plans available at the saw.</p>
-      </section>
-      </div>
-    </section>
-    <section class="section"><div class="grid tools"><article class="card"><h2>Cut list boards</h2><p>Need solid lumber optimization instead of sheet goods?</p><a class="card-link" href="/cut-list-calculator/">Open the board cut list calculator</a></article><article class="card"><h2>Plywood benchmark data</h2><p>Compare sheet yield, saw kerf, and grain-direction effects using published project inputs.</p><a class="card-link" href="/research/">Explore the research datasets</a></article><article class="card"><h2>CutList iPhone app</h2><p>Save local projects and export PDF cut plans.</p><a class="card-link" href="/apps/cutlist/">Open the CutList iPhone cut list app</a></article></div></section>
-  <!-- related-guides:start -->
-    <section class="section"><div class="section-heading compact"><p class="eyebrow">Related guides</p><h2>Learn the method behind this calculator.</h2></div><div class="grid tools"><article class="card"><h2>Plywood cutting optimization guide</h2><a class="card-link" href="/learn/plywood-cutting-optimization/">Read the plywood cutting optimization guide guide</a></article><article class="card"><h2>How many sheets of plywood do I need?</h2><a class="card-link" href="/learn/how-many-sheets-of-plywood-do-i-need/">Read the how many sheets of plywood do i need? guide</a></article><article class="card"><h2>Sheet layout optimization</h2><a class="card-link" href="/learn/sheet-layout-optimization/">Read the sheet layout optimization guide</a></article><article class="card"><h2>Reserve a full-length plywood strip</h2><a class="card-link" href="/learn/reserve-plywood-strip-before-cutting/">Read the reserve a full-length plywood strip guide</a></article></div></section>
-  <!-- related-guides:end -->
-  </main>
-<script type="application/ld+json">
+  <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
@@ -378,6 +376,7 @@
   ]
 }
 </script>
+  <!-- breadcrumb:end -->
 
 
   <div data-site-footer></div>

@@ -41,6 +41,8 @@ async function navigate(route) {
   await send("Page.navigate", { url: "about:blank" });
   await send("Page.navigate", { url: origin + route }); await send("Page.bringToFront");
   await waitFor('location.pathname === ' + JSON.stringify(route) + ' && document.readyState === "complete" && document.querySelector(".nav-links-mega")?.dataset.boundMegaNavigation === "true"');
+  // Snapshot both headers after idle initialization, including the progress bar.
+  await waitFor('!!document.querySelector(".site-header .reading-progress")');
 }
 const snapshot = `(() => ({header:document.querySelector('.site-header').outerHTML, footer:document.querySelector('.site-footer').outerHTML}))()`;
 const requestCount = `performance.getEntriesByType('resource').filter(e=>new URL(e.name).pathname==='/assets/site-menus.js').length`;

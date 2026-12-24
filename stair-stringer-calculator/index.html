@@ -36,7 +36,45 @@
   <script defer src="/assets/site-navigation.js"></script>
   <script defer src="/assets/content-page.js"></script>
   <script defer src="/assets/conversion.js"></script>
-<script type="application/ld+json">
+  <link rel="preload" data-site-brand as="image" href="/assets/icons/brand-icon.webp" fetchpriority="low">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div data-site-header></div>
+  <main id="main">
+    <section class="section"><p class="breadcrumb"><a href="/">Home</a> / Stair Stringer Calculator</p><p class="eyebrow">Stair layout tool</p><h1>Stair Stringer Calculator</h1><p class="lead">Calculate riser count, riser height, tread depth, stair angle, plumb cut angle, and approximate stringer length from total rise and run.</p><p class="lead">Want building-code checks and a printable cut sheet on your phone? Get the <a href="/apps/stringer/">Stringer app for iPhone</a>.</p></section>
+    <section class="section tool-layout">
+      <div class="tool-panel">
+        <form id="stair-form">
+          <fieldset>
+            <legend>Stair dimensions</legend>
+            <div class="input-grid four">
+              <label>Total rise (in) <input name="totalRise" type="number" min="1" step="0.01" value="108"></label>
+              <label>Total run (in) <input name="totalRun" type="number" min="0" step="0.01" value="120"></label>
+              <label>Max riser (in) <input name="maxRiser" type="number" min="1" step="0.01" value="7.75"></label>
+              <label>Target tread (in) <input name="targetTread" type="number" min="1" step="0.01" value="10"></label>
+            </div>
+          </fieldset>
+          <button class="button" type="submit">Calculate stair stringer</button>
+        </form>
+      </div>
+      <aside class="result-panel" id="stair-result" aria-live="polite">
+        <h2>Stringer results</h2>
+        <p class="placeholder">Run the calculator to get riser height, tread depth, number of steps, and cutting angles.</p>
+        <div class="cta-panel"><h3>Save stair projects in Stringer</h3><p>Keep stair measurements offline, compare code-checked riser options, and export printable cut sheets from your iPhone.</p><a class="button" href="https://apps.apple.com/us/app/stringer-stair-layout/id6784882437?uo=4" rel="nofollow noopener">Download Stringer</a></div>
+      </aside>
+    </section><!-- worked-check:start --><section data-worked-check class="section"><div style="padding:clamp(1rem,3vw,2rem);background:#f1f5ee;border-left:4px solid #2f6f4e;border-radius:6px;color:#1e2a23;overflow-wrap:anywhere">
+    <p style="font-weight:700;font-size:.8rem;letter-spacing:.08em;margin:0 0 .5rem">WORKED EXAMPLE</p>
+    <h2 style="font-size:clamp(1.25rem,2vw,1.7rem);line-height:1.25;margin:0">Check the diagonal separately from the step pitch</h2>
+    <p style="max-width:76ch;line-height:1.65;margin:.75rem 0 .25rem">A 108 in rise and 120 in run give a corner-to-corner diagonal of about 161.44 in. The sample step pitch uses 108 ÷ 14 for rise and 120 ÷ 13 for depth. The diagonal alone excludes end details and stock allowances. Confirm the finished levels before marking a board.</p>
+    <div style="display:flex;flex-wrap:wrap;column-gap:1.5rem"><a href="/stair-angle-calculator/" style="display:inline-block;padding:.6rem 0;text-decoration:underline;text-underline-offset:.2em;font-weight:650">Compare the overall angle →</a><a href="/deck-stair-calculator/" style="display:inline-block;padding:.6rem 0;text-decoration:underline;text-underline-offset:.2em;font-weight:650">Model a deck landing →</a></div><div style="border-top:1px solid #d7d2c5;margin-top:.55rem;padding-top:.5rem"><a href="/apps/stringer/" style="display:inline-block;padding:.6rem 0;text-decoration:underline;text-underline-offset:.2em;font-weight:650">Compare stair layouts in Stringer →</a> <small>Subscription required. Enter your measurements in the app separately.</small></div>
+  </div></section><!-- worked-check:end -->
+    <section class="section"><div class="grid tools"><article class="card"><h2>Stringer guide</h2><p>Learn how total rise, tread count, and stair angle work together.</p><a class="card-link" href="/stair-stringer-calculator/">Read guide</a></article><article class="card"><h2>Board feet</h2><p>Estimate lumber volume for stair framing materials.</p><a class="card-link" href="/board-foot-calculator/">Open board foot calculator</a></article><article class="card"><h2>Waste planning</h2><p>Estimate leftover material after stair parts are cut.</p><a class="card-link" href="/wood-waste-calculator/">Open waste calculator</a></article></div></section>
+  <!-- related-guides:start -->
+    <section class="section"><div class="section-heading compact"><p class="eyebrow">Related guides</p><h2>Learn the method behind this calculator.</h2></div><div class="grid tools"><article class="card"><h2>DIY workshop planning guide</h2><a class="card-link" href="/learn/diy-workshop-planning-guide/">Read the diy workshop planning guide guide</a></article><article class="card"><h2>Material estimation for carpentry</h2><a class="card-link" href="/learn/material-estimation-for-carpentry/">Read the material estimation for carpentry guide</a></article></div></section>
+  <!-- related-guides:end -->
+  </main>
+  <script type="application/ld+json">
   {
   "@context": "https://schema.org",
   "@graph": [
@@ -160,48 +198,8 @@
   ]
 }
   </script>
-  <link rel="preload" data-site-brand as="image" href="/assets/icons/brand-icon.webp" fetchpriority="low">
-</head>
-<body>
   <!-- breadcrumb:start -->
-
-  <!-- breadcrumb:end -->
-  <a class="skip-link" href="#main">Skip to content</a>
-  <div data-site-header></div>
-  <main id="main">
-    <section class="section"><p class="breadcrumb"><a href="/">Home</a> / Stair Stringer Calculator</p><p class="eyebrow">Stair layout tool</p><h1>Stair Stringer Calculator</h1><p class="lead">Calculate riser count, riser height, tread depth, stair angle, plumb cut angle, and approximate stringer length from total rise and run.</p><p class="lead">Want building-code checks and a printable cut sheet on your phone? Get the <a href="/apps/stringer/">Stringer app for iPhone</a>.</p></section>
-    <section class="section tool-layout">
-      <div class="tool-panel">
-        <form id="stair-form">
-          <fieldset>
-            <legend>Stair dimensions</legend>
-            <div class="input-grid four">
-              <label>Total rise (in) <input name="totalRise" type="number" min="1" step="0.01" value="108"></label>
-              <label>Total run (in) <input name="totalRun" type="number" min="0" step="0.01" value="120"></label>
-              <label>Max riser (in) <input name="maxRiser" type="number" min="1" step="0.01" value="7.75"></label>
-              <label>Target tread (in) <input name="targetTread" type="number" min="1" step="0.01" value="10"></label>
-            </div>
-          </fieldset>
-          <button class="button" type="submit">Calculate stair stringer</button>
-        </form>
-      </div>
-      <aside class="result-panel" id="stair-result" aria-live="polite">
-        <h2>Stringer results</h2>
-        <p class="placeholder">Run the calculator to get riser height, tread depth, number of steps, and cutting angles.</p>
-        <div class="cta-panel"><h3>Save stair projects in Stringer</h3><p>Keep stair measurements offline, compare code-checked riser options, and export printable cut sheets from your iPhone.</p><a class="button" href="https://apps.apple.com/us/app/stringer-stair-layout/id6784882437?uo=4" rel="nofollow noopener">Download Stringer</a></div>
-      </aside>
-    </section><!-- worked-check:start --><section data-worked-check class="section"><div style="padding:clamp(1rem,3vw,2rem);background:#f1f5ee;border-left:4px solid #2f6f4e;border-radius:6px;color:#1e2a23;overflow-wrap:anywhere">
-    <p style="font-weight:700;font-size:.8rem;letter-spacing:.08em;margin:0 0 .5rem">WORKED EXAMPLE</p>
-    <h2 style="font-size:clamp(1.25rem,2vw,1.7rem);line-height:1.25;margin:0">Check the diagonal separately from the step pitch</h2>
-    <p style="max-width:76ch;line-height:1.65;margin:.75rem 0 .25rem">A 108 in rise and 120 in run give a corner-to-corner diagonal of about 161.44 in. The sample step pitch uses 108 ÷ 14 for rise and 120 ÷ 13 for depth. The diagonal alone excludes end details and stock allowances. Confirm the finished levels before marking a board.</p>
-    <div style="display:flex;flex-wrap:wrap;column-gap:1.5rem"><a href="/stair-angle-calculator/" style="display:inline-block;padding:.6rem 0;text-decoration:underline;text-underline-offset:.2em;font-weight:650">Compare the overall angle →</a><a href="/deck-stair-calculator/" style="display:inline-block;padding:.6rem 0;text-decoration:underline;text-underline-offset:.2em;font-weight:650">Model a deck landing →</a></div><div style="border-top:1px solid #d7d2c5;margin-top:.55rem;padding-top:.5rem"><a href="/apps/stringer/" style="display:inline-block;padding:.6rem 0;text-decoration:underline;text-underline-offset:.2em;font-weight:650">Compare stair layouts in Stringer →</a> <small>Subscription required. Enter your measurements in the app separately.</small></div>
-  </div></section><!-- worked-check:end -->
-    <section class="section"><div class="grid tools"><article class="card"><h2>Stringer guide</h2><p>Learn how total rise, tread count, and stair angle work together.</p><a class="card-link" href="/stair-stringer-calculator/">Read guide</a></article><article class="card"><h2>Board feet</h2><p>Estimate lumber volume for stair framing materials.</p><a class="card-link" href="/board-foot-calculator/">Open board foot calculator</a></article><article class="card"><h2>Waste planning</h2><p>Estimate leftover material after stair parts are cut.</p><a class="card-link" href="/wood-waste-calculator/">Open waste calculator</a></article></div></section>
-  <!-- related-guides:start -->
-    <section class="section"><div class="section-heading compact"><p class="eyebrow">Related guides</p><h2>Learn the method behind this calculator.</h2></div><div class="grid tools"><article class="card"><h2>DIY workshop planning guide</h2><a class="card-link" href="/learn/diy-workshop-planning-guide/">Read the diy workshop planning guide guide</a></article><article class="card"><h2>Material estimation for carpentry</h2><a class="card-link" href="/learn/material-estimation-for-carpentry/">Read the material estimation for carpentry guide</a></article></div></section>
-  <!-- related-guides:end -->
-  </main>
-<script type="application/ld+json">
+  <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
@@ -227,6 +225,7 @@
   ]
 }
 </script>
+  <!-- breadcrumb:end -->
 
 
   <div data-site-footer></div>

@@ -37,7 +37,59 @@
   <script defer src="/assets/content-page.js"></script>
   <script defer data-calculator src="/assets/fast/calc-waste.bfd876864a7e6417.js"></script>
   <script defer src="/assets/conversion.js"></script>
-<script type="application/ld+json">
+  <link rel="preload" data-site-brand as="image" href="/assets/icons/brand-icon.webp" fetchpriority="low">
+</head>
+<body>
+
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div data-site-header></div>
+  <main id="main">
+    <section class="section"><p class="breadcrumb"><a href="/">Home</a> / Wood Waste Calculator</p><p class="eyebrow">Scrap and cost estimator</p><h1>Wood Waste Calculator</h1><p class="lead">Estimate how much board or sheet material becomes scrap by comparing stock dimensions against your project part list.</p></section>
+    <section class="section tool-layout">
+      <div class="tool-panel">
+        <form id="waste-form">
+          <fieldset>
+            <legend>Stock material</legend>
+            <div class="input-grid four">
+              <label>Stock length (in) <input name="stockLength" type="number" min="1" step="0.01" value="96"></label>
+              <label>Stock width (in) <input name="stockWidth" type="number" min="1" step="0.01" value="48"></label>
+              <label>Stock quantity <input name="stockQty" type="number" min="1" step="1" value="1"></label>
+              <label>Total material cost <input name="cost" type="number" min="0" step="0.01" value="65"></label>
+            </div>
+          </fieldset>
+          <fieldset>
+            <legend>Project parts</legend>
+            <div class="rows" id="waste-rows">
+              <div class="piece-row four">
+                <label>Part name <input name="label" value="Panel"></label>
+                <label>Length (in) <input name="length" type="number" min="0.01" step="0.01" value="30"></label>
+                <label>Width (in) <input name="width" type="number" min="0.01" step="0.01" value="18"></label>
+                <label>Qty <input name="qty" type="number" min="1" step="1" value="4"></label>
+                <button class="button secondary remove-row" type="button">Remove</button>
+              </div>
+            </div>
+            <div class="row-actions"><button class="button secondary" id="add-waste-row" type="button">Add part</button></div>
+          </fieldset>
+          <button class="button" type="submit">Calculate waste</button>
+        </form>
+      </div>
+      <aside class="result-panel" id="waste-result" aria-live="polite">
+        <h2>Waste results</h2>
+        <p class="placeholder">Run the calculator to see waste percentage, used area, scrap area, and estimated waste cost.</p>
+        <div class="cta-panel"><h3>Save waste estimates in CutList</h3><p>Keep project material lists offline, export PDF summaries, and compare plans over time.</p><a class="button" href="https://apps.apple.com/us/app/cutlist-plywood-optimizer/id6768171871" rel="nofollow noopener">Download CutList iOS</a></div>
+      </aside>
+    </section><!-- worked-check:start --><section data-worked-check class="section"><div style="padding:clamp(1rem,3vw,2rem);background:#f1f5ee;border-left:4px solid #2f6f4e;border-radius:6px;color:#1e2a23;overflow-wrap:anywhere">
+    <p style="font-weight:700;font-size:.8rem;letter-spacing:.08em;margin:0 0 .5rem">WORKED EXAMPLE</p>
+    <h2 style="font-size:clamp(1.25rem,2vw,1.7rem);line-height:1.25;margin:0">Is the unused area really scrap?</h2>
+    <p style="max-width:76ch;line-height:1.65;margin:.75rem 0 .25rem">Four 30 × 18 in panels use 15 ft² of a 32 ft² sheet. The remaining 17 ft² represents 53.13% of the sheet and $34.53 of a $65 purchase. A single usable strip and a pile of narrow pieces have different value. Check the shape before discarding the remainder.</p>
+    <div style="display:flex;flex-wrap:wrap;column-gap:1.5rem"><a href="/plywood-cut-calculator/" style="display:inline-block;padding:.6rem 0;text-decoration:underline;text-underline-offset:.2em;font-weight:650">See the remaining shapes →</a><a href="/offcut-planner/" style="display:inline-block;padding:.6rem 0;text-decoration:underline;text-underline-offset:.2em;font-weight:650">Check a leftover against the next part →</a></div><div style="border-top:1px solid #d7d2c5;margin-top:.55rem;padding-top:.5rem"><a href="/apps/cutlist/" style="display:inline-block;padding:.6rem 0;text-decoration:underline;text-underline-offset:.2em;font-weight:650">Keep plywood layouts and export a PDF in CutList →</a> <small>Subscription required. Enter your measurements in the app separately.</small></div>
+  </div></section><!-- worked-check:end -->
+    <section class="section"><div class="grid tools"><article class="card"><h2>Plywood cut calculator</h2><p>Optimize sheet layout before waste is calculated.</p><a class="card-link" href="/plywood-cut-calculator/">Open plywood calculator</a></article><article class="card"><h2>Cut list calculator</h2><p>Plan solid board cuts and estimate board-level waste.</p><a class="card-link" href="/cut-list-calculator/">Open cut list calculator</a></article><article class="card"><h2>Board foot calculator</h2><p>Estimate lumber volume and cost before purchasing stock.</p><a class="card-link" href="/board-foot-calculator/">Open board foot calculator</a></article></div></section>
+  <!-- related-guides:start -->
+    <section class="section"><div class="section-heading compact"><p class="eyebrow">Related guides</p><h2>Learn the method behind this calculator.</h2></div><div class="grid tools"><article class="card"><h2>How to reduce plywood waste</h2><a class="card-link" href="/learn/how-to-reduce-plywood-waste/">Read the how to reduce plywood waste guide</a></article><article class="card"><h2>Saw kerf explained</h2><a class="card-link" href="/learn/saw-kerf-explained/">Read the saw kerf explained guide</a></article><article class="card"><h2>Sheet layout optimization</h2><a class="card-link" href="/learn/sheet-layout-optimization/">Read the sheet layout optimization guide</a></article></div></section>
+  <!-- related-guides:end -->
+  </main>
+  <script type="application/ld+json">
   {
   "@context": "https://schema.org",
   "@graph": [
@@ -177,9 +229,6 @@
   ]
 }
   </script>
-  <link rel="preload" data-site-brand as="image" href="/assets/icons/brand-icon.webp" fetchpriority="low">
-</head>
-<body>
   <!-- breadcrumb:start -->
   <script type="application/ld+json">
 {
@@ -208,54 +257,6 @@
 }
 </script>
   <!-- breadcrumb:end -->
-  <a class="skip-link" href="#main">Skip to content</a>
-  <div data-site-header></div>
-  <main id="main">
-    <section class="section"><p class="breadcrumb"><a href="/">Home</a> / Wood Waste Calculator</p><p class="eyebrow">Scrap and cost estimator</p><h1>Wood Waste Calculator</h1><p class="lead">Estimate how much board or sheet material becomes scrap by comparing stock dimensions against your project part list.</p></section>
-    <section class="section tool-layout">
-      <div class="tool-panel">
-        <form id="waste-form">
-          <fieldset>
-            <legend>Stock material</legend>
-            <div class="input-grid four">
-              <label>Stock length (in) <input name="stockLength" type="number" min="1" step="0.01" value="96"></label>
-              <label>Stock width (in) <input name="stockWidth" type="number" min="1" step="0.01" value="48"></label>
-              <label>Stock quantity <input name="stockQty" type="number" min="1" step="1" value="1"></label>
-              <label>Total material cost <input name="cost" type="number" min="0" step="0.01" value="65"></label>
-            </div>
-          </fieldset>
-          <fieldset>
-            <legend>Project parts</legend>
-            <div class="rows" id="waste-rows">
-              <div class="piece-row four">
-                <label>Part name <input name="label" value="Panel"></label>
-                <label>Length (in) <input name="length" type="number" min="0.01" step="0.01" value="30"></label>
-                <label>Width (in) <input name="width" type="number" min="0.01" step="0.01" value="18"></label>
-                <label>Qty <input name="qty" type="number" min="1" step="1" value="4"></label>
-                <button class="button secondary remove-row" type="button">Remove</button>
-              </div>
-            </div>
-            <div class="row-actions"><button class="button secondary" id="add-waste-row" type="button">Add part</button></div>
-          </fieldset>
-          <button class="button" type="submit">Calculate waste</button>
-        </form>
-      </div>
-      <aside class="result-panel" id="waste-result" aria-live="polite">
-        <h2>Waste results</h2>
-        <p class="placeholder">Run the calculator to see waste percentage, used area, scrap area, and estimated waste cost.</p>
-        <div class="cta-panel"><h3>Save waste estimates in CutList</h3><p>Keep project material lists offline, export PDF summaries, and compare plans over time.</p><a class="button" href="https://apps.apple.com/us/app/cutlist-plywood-optimizer/id6768171871" rel="nofollow noopener">Download CutList iOS</a></div>
-      </aside>
-    </section><!-- worked-check:start --><section data-worked-check class="section"><div style="padding:clamp(1rem,3vw,2rem);background:#f1f5ee;border-left:4px solid #2f6f4e;border-radius:6px;color:#1e2a23;overflow-wrap:anywhere">
-    <p style="font-weight:700;font-size:.8rem;letter-spacing:.08em;margin:0 0 .5rem">WORKED EXAMPLE</p>
-    <h2 style="font-size:clamp(1.25rem,2vw,1.7rem);line-height:1.25;margin:0">Is the unused area really scrap?</h2>
-    <p style="max-width:76ch;line-height:1.65;margin:.75rem 0 .25rem">Four 30 × 18 in panels use 15 ft² of a 32 ft² sheet. The remaining 17 ft² represents 53.13% of the sheet and $34.53 of a $65 purchase. A single usable strip and a pile of narrow pieces have different value. Check the shape before discarding the remainder.</p>
-    <div style="display:flex;flex-wrap:wrap;column-gap:1.5rem"><a href="/plywood-cut-calculator/" style="display:inline-block;padding:.6rem 0;text-decoration:underline;text-underline-offset:.2em;font-weight:650">See the remaining shapes →</a><a href="/offcut-planner/" style="display:inline-block;padding:.6rem 0;text-decoration:underline;text-underline-offset:.2em;font-weight:650">Check a leftover against the next part →</a></div><div style="border-top:1px solid #d7d2c5;margin-top:.55rem;padding-top:.5rem"><a href="/apps/cutlist/" style="display:inline-block;padding:.6rem 0;text-decoration:underline;text-underline-offset:.2em;font-weight:650">Keep plywood layouts and export a PDF in CutList →</a> <small>Subscription required. Enter your measurements in the app separately.</small></div>
-  </div></section><!-- worked-check:end -->
-    <section class="section"><div class="grid tools"><article class="card"><h2>Plywood cut calculator</h2><p>Optimize sheet layout before waste is calculated.</p><a class="card-link" href="/plywood-cut-calculator/">Open plywood calculator</a></article><article class="card"><h2>Cut list calculator</h2><p>Plan solid board cuts and estimate board-level waste.</p><a class="card-link" href="/cut-list-calculator/">Open cut list calculator</a></article><article class="card"><h2>Board foot calculator</h2><p>Estimate lumber volume and cost before purchasing stock.</p><a class="card-link" href="/board-foot-calculator/">Open board foot calculator</a></article></div></section>
-  <!-- related-guides:start -->
-    <section class="section"><div class="section-heading compact"><p class="eyebrow">Related guides</p><h2>Learn the method behind this calculator.</h2></div><div class="grid tools"><article class="card"><h2>How to reduce plywood waste</h2><a class="card-link" href="/learn/how-to-reduce-plywood-waste/">Read the how to reduce plywood waste guide</a></article><article class="card"><h2>Saw kerf explained</h2><a class="card-link" href="/learn/saw-kerf-explained/">Read the saw kerf explained guide</a></article><article class="card"><h2>Sheet layout optimization</h2><a class="card-link" href="/learn/sheet-layout-optimization/">Read the sheet layout optimization guide</a></article></div></section>
-  <!-- related-guides:end -->
-  </main>
 
 
 
