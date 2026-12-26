@@ -1,0 +1,109 @@
+.tr {
+  width: min(var(--max), calc(100% - 32px));
+  margin: 0 auto;
+  overflow-wrap: anywhere;
+  --rule: 1px solid var(--line);
+  --pine: #205741;
+  font-variant-numeric: tabular-nums;
+}
+.tr h1,.tr h2,.tr h3,.tr p,.tr figure,.tr dd,.tr dl { margin: 0; }
+.tr h1 { font-size: clamp(1.9rem,4vw,3rem); line-height: 1.09; letter-spacing: -.035em; max-width: none; }
+.tr h2 { font-size: 1.32rem; line-height: 1.25; letter-spacing: -.02em; }
+.tr h3 { font-size: 1.05rem; margin: 22px 0 4px; }
+.tr-intro { padding: 26px 0; }
+.tr-intro nav { color: var(--muted); font-size: .87rem; margin-bottom: 14px; }
+.tr-intro p { margin: 12px 0 6px; max-width: 82ch; color: #48564e; }
+.tr a { color: var(--pine); font-weight: 690; }
+.tr-intro > a { font-size: .88rem; }
+.tr-bench {
+  display: grid;
+  grid-template-columns: minmax(0, 41fr) minmax(0, 59fr);
+  gap: clamp(18px,3vw,40px);
+  align-items: start;
+  padding: clamp(16px,2.3vw,32px);
+  border: var(--rule);
+  border-top: 4px solid var(--pine);
+  background: var(--surface);
+  border-radius: var(--radius);
+}
+.tr-bench :is(fieldset, label, form, section, select, input) { min-width: 0; }
+.tr-bench :is(input,select) { font-size: 16px; font-weight: 550; padding: 8px; height: 44px; }
+.tr-head,.tr-actions,.tr-next { display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:10px; }
+.tr-head { margin-bottom: 16px; min-height: 44px; }
+.tr-head label { display:flex; align-items:center; }
+.tr-head select { width:auto; }
+.tr button { cursor:pointer; font:inherit; font-size:.94rem; font-weight:720; min-height:44px; }
+.tr button:not(.button) { background:transparent; border:0; padding:0; color:var(--pine); text-decoration:underline; text-underline-offset:4px; }
+.tr :is(form,section,input,[role=alert]) { scroll-margin-top: calc(var(--site-header-height) + 16px); }
+.tr :focus-visible { outline:3px solid var(--accent-3); outline-offset:2px; }
+.tr fieldset fieldset { margin: 0 0 20px; }
+.tr legend { padding: 0 0 6px; color:var(--pine); border-bottom:var(--rule); width:100%; font-size:.95rem; }
+.tr-fields { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:13px; }
+.tr-fields label { align-content:start; gap:5px; line-height:1.38; font-size:.88rem; }
+.tr-fields label:last-child:nth-child(odd),
+.tr-fields label:has(select),.tr-fields:has(select) label:has(input[type=number][step="1"]) { grid-column: 1/-1; }
+.tr-fields small,.tr-fields em { font-weight: 500; color:var(--muted); font-size:.81rem; font-style:normal; }
+.tr-fields input[aria-invalid] { border:2px solid var(--danger); }
+.tr .tr-warning { border-left:4px solid #b05622; color:#6a3212; padding:10px 14px; background:#fff3df; margin:14px 0; }
+.tr .tr-totals { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:14px; background:var(--surface-2); padding:16px 20px; border-radius:var(--radius); }
+.tr-totals dt { color:#445749; font-size:.86rem; }
+.tr-totals dd { font-size:clamp(1.15rem,2.2vw,1.55rem); font-weight:750; color:var(--pine); line-height:1.25; }
+.tr-totals div:first-child dd { color:#8b4d1d; }
+.tr figure { padding:10px 0 16px; }
+.tr figure svg { width:100%; max-width:490px; display:block; margin:auto; }
+.tr figcaption { font-size:.89rem; color:#536257; }
+.tr .tr-note { font-size:.97rem; margin-bottom:16px; }
+.tr-scroll { max-height:390px; overflow:auto; border-block:var(--rule); }
+.tr table { width:100%; text-align:left; font-size:.88rem; border-collapse:collapse; }
+.tr :is(th,td) { padding:10px 8px; border:0; border-bottom:var(--rule); text-align:left; }
+.tr th { position:sticky; top:0; background:var(--surface-2); font-weight:700; color:var(--ink); }
+.tr tr:last-child td { border-bottom:0; }
+.tr-next { background:var(--pine); color:white; padding:24px 28px; border-radius:var(--radius); margin-top:24px; }
+.tr-next div { flex:1 1 440px; max-width:78ch; }
+.tr-next p { margin:6px 0; color:white; }
+.tr-next small { color:#daeadd; }
+.tr-next a { color:#203e38; background:#faf6eb; padding:11px 18px; border-radius:var(--radius); }
+.tr-method,.tr-links { display:grid; grid-template-columns:minmax(0,2fr) minmax(0,3fr); gap:clamp(24px,5vw,72px); padding:46px 0; }
+.tr-method p { color:#405045; line-height:1.7; }
+.tr-method div:first-child p { margin:15px 0; }
+.tr-method h2 { font-size:1.6rem; }
+.tr-links { border-top:var(--rule); row-gap:22px; }
+.tr-links div > a { display:block; padding-top:12px; text-decoration:underline; text-underline-offset:3px; }
+.tr-links p { grid-column:1/-1; color:var(--muted); font-size:.9rem; }
+.tr-return { display:none; }
+@media screen and (max-width:979px) {
+  /* Leave the rightmost measurements visible while scrolling the schedule. */
+  body:has(main.tr) .back-to-top { display:none; }
+  .tr-return { display:inline-block; padding:14px 0; }
+  .tr :is(form,section,input,[role=alert]) { scroll-margin-top: 10px; }
+}
+@media (max-width:850px) {
+  .tr-bench,.tr-method,.tr-links { grid-template-columns:minmax(0,1fr); }
+  .tr-intro { padding:20px 0; }
+  .tr-bench { gap:22px; }
+  .tr-bench section { border-top:var(--rule); padding-top:12px; }
+  .tr-method,.tr-links { padding:30px 0; }
+  .tr-next { padding:20px; }
+}
+@media (max-width:520px) {
+  .tr-bench { padding:12px; }
+  .tr-fields { gap:12px 10px; }
+  .tr-fields label > span { min-height:2.76em; display:block; }
+  .tr-fields label:last-child:nth-child(odd) > span,
+  .tr-fields label:has(select) > span,.tr-fields:has(select) label:has(input[step="1"]) > span { min-height:0; }
+  .tr .tr-totals { padding:14px; gap:12px; }
+  .tr-scroll { max-height:465px; }
+  .tr table,.tr tbody { display:block; }
+  .tr thead { position:absolute; clip-path:inset(50%); width:1px; height:1px; overflow:hidden; }
+  .tr tr { display:block; padding:6px 0; }
+  .tr tr + tr { border-top:var(--rule); }
+  .tr td { display:flex; justify-content:space-between; gap:8px; border:0; padding:3px 6px; text-align:right; font-weight:650; }
+  .tr td::before { content:attr(data-label); font-weight:500; text-align:left; color:var(--muted); }
+}
+@media print {
+  .tr-bench { display:block; padding:0; border:none; }
+  .tr figure,.tr tr,.tr-totals { break-inside:avoid; }
+  .tr-scroll { overflow:visible; max-height:none; }
+  .tr button,.tr-next,.tr-intro a,.tr-actions,.tr-method,.tr-links { display:none; }
+  .tr input { border:0; min-height:1em; height:auto; padding:0; }
+}

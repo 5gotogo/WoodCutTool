@@ -5,8 +5,8 @@
     "hashVersion": 3
   },
   "/tools/": {
-    "lastmod": "2026-12-02",
-    "hash": "b4e1ef0cac0bc15f205d5864b1c03aeff60713f4c20a8bb5f0ec19e2866da39e",
+    "lastmod": "2026-12-26",
+    "hash": "730bd57c810a88f2438de803a064e96707864bd26a7dc79dcbd1206e4d18382b",
     "hashVersion": 3
   },
   "/tools/components/": {
@@ -6289,6 +6289,11 @@
     "hash": "f4e5e5b1727e7e2b952b2ed53e1d319e53dca60b376000c38e81dfd3d30ab0b1",
     "hashVersion": 3
   },
+  "/cabinet-pull-hole-calculator/": {
+    "lastmod": "2026-12-26",
+    "hash": "e6966b34ec6c158038b7326122f5c03f685633f61000baaa293102a2f6e9e599",
+    "hashVersion": 3
+  },
   "/cabinet-refacing/": {
     "lastmod": "2026-11-19",
     "hash": "30dbf9f8f4a4aab8b1cf4cb08693d20e31682324b411647ec9310c092882a8b7",
@@ -6687,6 +6692,11 @@
   "/checklists/wall-cabinet-installation/": {
     "lastmod": "2026-09-19",
     "hash": "9d8d131fb3452e8af7d6d10aa4492e74e0a8b7ede81dd290b90a5c15793fe985",
+    "hashVersion": 3
+  },
+  "/circular-arch-calculator/": {
+    "lastmod": "2026-12-26",
+    "hash": "1049a729f038d8170d61b1b3e86ff92be3dcd049cd10f0d3fd710fabd17dad4a",
     "hashVersion": 3
   },
   "/closet-layout/": {
@@ -9789,6 +9799,11 @@
     "hash": "8e7612ff4632ed073d05b0f2bafccd96326dbd5dd36bde084195f35799be4b50",
     "hashVersion": 3
   },
+  "/l-shaped-tile-calculator/": {
+    "lastmod": "2026-12-26",
+    "hash": "fde4afe406c756e24248cc78053dfa6a8af2b076676902797231115ee53aef37",
+    "hashVersion": 3
+  },
   "/learn/actual-lumber-size-vs-nominal-size/": {
     "lastmod": "2026-12-23",
     "hash": "eaaf1a0bb0cc5d6146eb972a2df0d474f61e527dfbab51efa132aa0ac9c5a1a9",
@@ -11214,6 +11229,11 @@
     "hash": "7ba7ac730c6819accb8b6acc190d93526203e0c19ae9c28747f3553f14f63008",
     "hashVersion": 3
   },
+  "/plank-flooring-calculator/": {
+    "lastmod": "2026-12-26",
+    "hash": "bcba4e6683f1df3afb45e6a694ddf24cb57028d25cd7a99f37c16973fed41e65",
+    "hashVersion": 3
+  },
   "/post-hole-concrete-calculator/": {
     "lastmod": "2026-09-16",
     "hash": "8f6ecd7c8527a8ba0e52e3e6cf36f67a547a78a3a102b96adb7961108e4e4535",
@@ -11314,6 +11334,11 @@
     "hash": "eb8255bca2157a925b0f7b33133f3118b6f27994e9a4ead80b4eb2e65fa26c59",
     "hashVersion": 3
   },
+  "/rectangular-duct-transition-calculator/": {
+    "lastmod": "2026-12-26",
+    "hash": "e21bad81951d476dd49c429741a68b6986c603855ca7275e25b2fe120f0b0389",
+    "hashVersion": 3
+  },
   "/research/": {
     "lastmod": "2026-07-25",
     "hash": "2386f844834ae0c8a99f4be583bff2f19bcc7b520e0abc5162c13b8bf0d3d2f2",
@@ -11379,9 +11404,19 @@
     "hash": "99a2acbbd6a1b61e1f0e7f39cd42986d40473b3c52e15d1a99e26310e4d43bef",
     "hashVersion": 3
   },
+  "/round-reducer-calculator/": {
+    "lastmod": "2026-12-26",
+    "hash": "9bdf4eee4d4941d3a26673b6da4c0c974a383f808c76e50950977b63cbf3b386",
+    "hashVersion": 3
+  },
   "/screw-size-finder/": {
     "lastmod": "2026-07-23",
     "hash": "0e30b3c83b4d02de0ab8650dc5cba3dba3c9a4e6bbdfa7d892238e8c120c3e28",
+    "hashVersion": 3
+  },
+  "/segmented-ring-calculator/": {
+    "lastmod": "2026-12-26",
+    "hash": "fbc96452ff7ebc59c7769db8c9cf6938926ff425721ef70ea8f3c8eaf59868c1",
     "hashVersion": 3
   },
   "/sheet-calculator/": {
@@ -11392,6 +11427,11 @@
   "/sheet-defect-mapper/": {
     "lastmod": "2026-12-02",
     "hash": "c7fae774474d8f62f60870010128c2f348857055d01eaa1d3c024e494f0308f7",
+    "hashVersion": 3
+  },
+  "/sheet-stock-cost-calculator/": {
+    "lastmod": "2026-12-26",
+    "hash": "8c318456bfd4e18b2486f2a5c276450e6637b2940d6f81757a07d655100f5486",
     "hashVersion": 3
   },
   "/shelf-pin-layout/": {
@@ -12280,13 +12320,13 @@
     "hashVersion": 3
   },
   "/tools/construction/": {
-    "lastmod": "2026-09-08",
-    "hash": "8d28bb74f29bb254e6783345ac9e5861ab1fd07d4385d775a5dfbb93787ec5d6",
+    "lastmod": "2026-12-26",
+    "hash": "b44b52c20a3c3ee1ce76ff7ee9399d701c0f81b107fe2640f8c0de35be518e4a",
     "hashVersion": 3
   },
   "/tools/woodworking/": {
-    "lastmod": "2026-12-02",
-    "hash": "4e111913bac4186e052fceefd529390eaaf4837f79b9485f156e8b294272737b",
+    "lastmod": "2026-12-26",
+    "hash": "7808afd8d7847f142ea417d51b2721b3591cec6c588f64196ce67735e8b7dbc0",
     "hashVersion": 3
   },
   "/troubleshooting/adjustable-shelves-are-not-level/": {
@@ -12789,6 +12829,11 @@
     "hash": "cb97a881315a0dcdbbe19f62addf643bb7124a10eb2e9b7c37d081a3597e78d6",
     "hashVersion": 3
   },
+  "/u-channel-flat-pattern-calculator/": {
+    "lastmod": "2026-12-26",
+    "hash": "aae20b48134df0ec809ac8228663cd33d7652c7bd6931ded77bce171407ac53d",
+    "hashVersion": 3
+  },
   "/urban-wood/": {
     "lastmod": "2026-11-28",
     "hash": "4f3bd0b0531fed39586b6a8c6d18d4e836ecbb4bf08b74f58fd723d4f4a0e989",
@@ -12842,6 +12887,11 @@
   "/veneer-layout/prepare-a-balanced-press-stack/": {
     "lastmod": "2026-11-29",
     "hash": "9ffb65f31f1eac6e9174fd9111bea1546d08fdd0a3341aed0827f8b9624660dc",
+    "hashVersion": 3
+  },
+  "/wallpaper-roll-calculator/": {
+    "lastmod": "2026-12-26",
+    "hash": "bc88c59a029e27af46cec60c6969d06996fd1ab7faf9ce3929ef8b6fdba27f0d",
     "hashVersion": 3
   },
   "/wood-anatomy/growth-rings-earlywood-latewood/": {

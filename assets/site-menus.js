@@ -147,6 +147,16 @@ function route() { return window.location.pathname || "/"; }
 
     // Keep newest additions first and limit the dropdown to four recent tools.
     const latestTools = [
+      { href: "/sheet-stock-cost-calculator/", title: "Sheet Stock Costs", description: "Compare two sheet sizes" },
+      { href: "/cabinet-pull-hole-calculator/", title: "Cabinet Pulls", description: "Map mirrored hole positions" },
+      { href: "/plank-flooring-calculator/", title: "Plank Flooring", description: "Stagger plank joints" },
+      { href: "/round-reducer-calculator/", title: "Round Reducer", description: "Develop a duct pattern" },
+      { href: "/l-shaped-tile-calculator/", title: "L-Shaped Tile" },
+      { href: "/wallpaper-roll-calculator/", title: "Wallpaper Rolls" },
+      { href: "/segmented-ring-calculator/", title: "Segmented Rings" },
+      { href: "/circular-arch-calculator/", title: "Circular Arch" },
+      { href: "/rectangular-duct-transition-calculator/", title: "Duct Transitions" },
+      { href: "/u-channel-flat-pattern-calculator/", title: "U-Channel" },
       { href: "/veneer-layout/", title: "Veneer Layout Studio", description: "Match leaves and plan seams" },
       { href: "/tabletop-build/", title: "Tabletop Build", description: "Arrange boards and check trim" },
       { href: "/closet-layout/", title: "Closet Layout", description: "Size uprights and shelf bays" },
@@ -181,7 +191,7 @@ function route() { return window.location.pathname || "/"; }
       { title: "Fabrication & comparisons", links: fabricationApps }
     ] });
 
-    return `<div class="nav-links nav-links-mega" id="site-navigation">${navMenuItem({ href: "/tools/", label: "Tools", aliases: [...[cutListTool, quiltTool, tileTool, stairTool, kerfTool, boardFootTool].map((item) => item.href), "/wood-weight-calculator/", "/screw-size-finder/", "/veneer-layout/", "/tabletop-build/", "/closet-layout/", "/picture-framing/", "/cabinet-refacing/", "/built-in-scribe/", "/furniture-fit/", "/door-installation/", "/drawer-fit/", "/cabinet-studio/", "/solid-wood-milling/", "/joinery-lab/", "/shelf-pin-layout/", "/glue-up/", "/edge-banding/", "/assembly-check/", "/finishing-planner/", "/wood-movement/"], menu: toolsMenu })}${resourceNavMenu(projectsMenu)}${resourceNavMenu(learnMenu)}${resourceNavMenu(resourcesMenu)}${navMenuItem({ href: "/apps/", label: "Apps", menu: appsMenu })}</div>`;
+    return `<div class="nav-links nav-links-mega" id="site-navigation">${navMenuItem({ href: "/tools/", label: "Tools", aliases: [...[cutListTool, quiltTool, tileTool, stairTool, kerfTool, boardFootTool, ...latestTools].map((item) => item.href), "/wood-weight-calculator/", "/screw-size-finder/", "/cabinet-studio/", "/edge-banding/", "/finishing-planner/"], menu: toolsMenu })}${resourceNavMenu(projectsMenu)}${resourceNavMenu(learnMenu)}${resourceNavMenu(resourcesMenu)}${navMenuItem({ href: "/apps/", label: "Apps", menu: appsMenu })}</div>`;
   }
 
 

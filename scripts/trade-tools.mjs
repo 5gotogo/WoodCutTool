@@ -1,0 +1,17 @@
+import { tools as panels } from "../assets/trade/panels.js";
+import { tools as woodwork } from "../assets/trade/woodwork.js";
+import { tools as interiors } from "../assets/trade/interiors.js";
+import { tools as metal } from "../assets/trade/metal.js";
+
+const groups = [
+  ["panels", "woodworking", "Panels & cabinet hardware", panels],
+  ["woodwork", "woodworking", "Turning & curved work", woodwork],
+  ["interiors", "construction", "Floors & wall coverings", interiors],
+  ["metal", "construction", "HVAC & sheet metal", metal]
+];
+export const tradeTools = groups.flatMap(([family, section, category, tools]) =>
+  tools.map(tool => ({ ...tool, family, section, category, route: "/" + tool.slug + "/" })));
+
+export const tradeGroups = groups.map(([family, section, category]) => ({
+  section, category, tools: tradeTools.filter(tool => tool.family === family)
+}));

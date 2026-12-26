@@ -3,6 +3,7 @@ import { createHash } from "node:crypto";
 import { dirname, join, resolve } from "node:path";
 import { fileURLToPath } from "node:url";
 import { sitemapRoute, extractImages } from "./sitemap-page.mjs";
+import { tradeTools } from "./trade-tools.mjs";
 import { constructionTools } from "./construction-tool-data.mjs";
 import { SITEMAP_SIGNATURE_VERSION, sitemapContentSignature } from "./sitemap-content-signature.mjs";
 
@@ -387,6 +388,7 @@ const entries = urls.map((route) => {
 });
 
 const explicitToolRoutes = new Set([
+  ...tradeTools.map(tool => tool.route),
   "/tools/", "/tools/woodworking/", "/tools/construction/", "/cabinet-studio/",
   "/plywood-cut-calculator/", "/cut-list-calculator/", "/wood-waste-calculator/", "/board-foot-calculator/", "/kerf-calculator/",
   "/stair-stringer-calculator/", "/tile-calculator/", "/stringer/", "/cutlist/", "/quiltfit/", "/lumber-calculator/", "/sheet-calculator/",

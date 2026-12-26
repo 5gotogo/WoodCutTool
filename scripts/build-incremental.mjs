@@ -4,6 +4,7 @@ import { readFileSync } from "node:fs";
 const { scripts } = JSON.parse(readFileSync(new URL("../package.json", import.meta.url)));
 const requested = new Set(process.argv.slice(2));
 if (requested.has("templates") || requested.has("examples")) requested.add("handoffs");
+if (requested.has("trade")) requested.add("tools");
 if (requested.has("apps")) requested.add("app-compare");
 const run = name => execFileSync(process.execPath, [process.env.npm_execpath, "run", name], {stdio:"inherit"});
 

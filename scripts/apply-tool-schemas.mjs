@@ -1,6 +1,7 @@
 import { readFileSync, writeFileSync } from "node:fs";
 import { dirname, join, resolve } from "node:path";
 import { fileURLToPath } from "node:url";
+import { tradeTools } from "./trade-tools.mjs";
 import { constructionTools } from "./construction-tool-data.mjs";
 
 const root = resolve(dirname(fileURLToPath(import.meta.url)), "..");
@@ -503,6 +504,7 @@ function pageGraph(tool) {
 function toolsHubGraph() {
   const browserTools = softwareTools.filter((tool) => !tool.path.startsWith("/apps/"));
   const referenceTools = [
+    ...tradeTools.map(({ route, name }) => ({ path: route, name })),
     { path: "/joinery-lab/", name: "Joinery Lab" },
     { path: "/shelf-pin-layout/", name: "Shelf Pin Studio" },
     { path: "/tabletop-build/", name: "Tabletop Build" },
