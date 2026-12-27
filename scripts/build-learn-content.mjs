@@ -1,3 +1,5 @@
+import { calculatorArticles } from "./learn-calculator-examples.mjs";
+import { guideActions, makerByRoute } from "./maker-workflows.mjs";
 import { articles, landingPages } from "./content/learn-pages.mjs";
 import { libraryCover, libraryStyles } from "./learn-library.mjs";
 import { mkdirSync, writeFileSync } from "node:fs";
@@ -248,6 +250,7 @@ const learnOpeningOverrides = new Map([
 ]);
 
 for (const article of articles) {
+  if (calculatorArticles[article.slug]) Object.assign(article, calculatorArticles[article.slug], { dateModified: "2026-12-27" });
   if (learnOpeningOverrides.has(article.slug)) article.intro = learnOpeningOverrides.get(article.slug);
 }
 
@@ -311,6 +314,7 @@ const learnClusterMatchPriority = [
 ];
 
 const learnClusterIntentOverrides = [
+  { id: "cabinet-planning", match: /^(cabinet-box-cut-list-basics|cabinet-door-cut-list-planning|wall-cabinet-plywood-layout-guide|face-frame-material-estimate-guide) / },
   {
     id: "layout-optimization",
     match: /what-is-cut-list-optimization|cut-list-optimizer|plywood-cutting-optimization|sheet-layout-optimization|how-to-reduce-plywood-waste|how-many-sheets-of-plywood|best-plywood-sheet-size|can-you-rotate-plywood|plywood-yield|should-you-buy-an-extra-sheet|sheet-cutting-calculator|best-woodworking-calculator-workflow|choosing-between-calculator-template-and-app|why-plywood-cut-layout/,
@@ -611,6 +615,13 @@ function landingToolRecommendation(page) {
 
 function articlePage(article) {
   const hierarchy = learnPageHierarchy(article);
+  const maker = makerByRoute.get(`/learn/${article.slug}/`);
+  const followUp = [
+    ...(maker ? [] : [planningTransition(article), recommendedNextStep(article), learnConversionSection(article)]),
+    pillarClusterSection(article),
+    relatedGuidesSection(article.slug),
+    ...(maker ? [] : [toolLinks(article)])
+  ].join("\n      ");
   return `<!doctype html>
 <html lang="en">
 ${head({
@@ -634,14 +645,9 @@ ${head({
       <h1>${escapeHtml(article.h1)}</h1>
       <p class="lead">${escapeHtml(article.intro)}</p>${learnWoodImageAfter(article, 0, "hero")}
       <p class="article-byline">By <a href="/about/">WoodCutTool Editorial Team</a> · Built to help readers move from a concept to a checked material or cutting plan.</p>
-      ${practicalLinks(article)}
+      ${maker ? guideActions(maker.key) : practicalLinks(article)}
       ${learnArticleSections(article)}
-      ${planningTransition(article)}
-      ${recommendedNextStep(article)}
-      ${learnConversionSection(article)}
-      ${pillarClusterSection(article)}
-      ${relatedGuidesSection(article.slug)}
-      ${toolLinks(article)}
+      ${followUp}
     </article>
   </main>
   ${footer()}

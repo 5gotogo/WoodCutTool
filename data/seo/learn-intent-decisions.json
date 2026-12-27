@@ -7,17 +7,17 @@
       "decision": "differentiate-existing",
       "reason": "Both pages cover controlled cut-list change, but the workflow page should own impact tracing while the version-control page should own naming, release history, and retained exports. Clarify those boundaries before any performance review."
     },
-    "deck-stair-material-estimate|stair-headroom-measurement-checklist|stair-landing-material-estimate|stair-rise-run-comfort-guide|stair-stringer-calculator-inputs-explained": {
+    "deck-stair-material-estimate|stair-headroom-measurement-checklist|stair-landing-material-estimate|stair-rise-run-comfort-guide": {
       "decision": "keep",
-      "reason": "The five stair pages answer different field decisions: calculator inputs, comfort geometry, deck-stair purchasing, landing purchasing, and headroom verification. Their shared calculator destination does not make the intents interchangeable."
+      "reason": "Keep separate guides for deck stair stock, headroom measurements, landing materials and rise versus run. The worked stringer input example now has a distinct opening."
     },
-    "backsplash-tile-measuring-guide|bathroom-tile-layout-measurement-guide|large-format-tile-waste-planning|tile-calculator-inputs-explained|tile-waste-allowance-guide": {
+    "backsplash-tile-measuring-guide|bathroom-tile-layout-measurement-guide|large-format-tile-waste-planning|tile-waste-allowance-guide": {
       "decision": "keep",
-      "reason": "Tile calculator inputs, general waste allowance, backsplash measurement, bathroom layout measurement, and large-format risk each require different measurements and purchasing decisions despite sharing the tile calculator."
+      "reason": "Backsplashes, bathroom layouts, large formats and spare quantities each need different measurements. The separate box calculation now opens with a priced order."
     },
-    "quilt-backing-binding-batting-estimate|quilt-border-yardage-planning|quilt-precut-bundle-planning-guide|quilt-yardage-calculator-inputs": {
+    "quilt-backing-binding-batting-estimate|quilt-border-yardage-planning|quilt-precut-bundle-planning-guide": {
       "decision": "keep",
-      "reason": "Quilt input setup, finishing materials, border yardage, and precut-bundle planning have separate fabric roles and evidence requirements. QuiltFit is a common action rather than a duplicate intent."
+      "reason": "Finishing materials, border yardage and precut bundles require different measurements. The separate yardage walkthrough now calculates an order for a specific quilt."
     },
     "offcut-storage-system-for-sheet-goods|plywood-offcut-inventory-workflow|plywood-offcut-size-guide": {
       "decision": "keep",
@@ -43,17 +43,17 @@
       "decision": "keep",
       "reason": "A mobile workbench caster decision, router-table system, and general workbench material plan produce different parts and verification checks. The shared workbench template is an intentional handoff."
     },
-    "cabinet-door-overlay-and-inset-guide|closet-shelving-cut-list-workflow|drawer-box-cut-list-basics|edge-banding-allowance-in-cut-lists|kitchen-cabinet-sheet-count-estimate|laundry-room-cabinet-planning-guide|material-list-before-hardware-shopping|melamine-cutting-plan-for-clean-edges|multi-room-plywood-planning-guide|plywood-cut-plan-for-built-ins|plywood-grade-selection-for-cabinets|record-cabinet-shelf-span-guide|toe-kick-cut-list-planning|woodworking-hardware-allowance-guide": {
+    "cabinet-box-cut-list-basics|cabinet-door-cut-list-planning|cabinet-door-overlay-and-inset-guide|closet-shelving-cut-list-workflow|drawer-box-cut-list-basics|edge-banding-allowance-in-cut-lists|kitchen-cabinet-sheet-count-estimate|laundry-room-cabinet-planning-guide|material-list-before-hardware-shopping|melamine-cutting-plan-for-clean-edges|multi-room-plywood-planning-guide|plywood-cut-plan-for-built-ins|plywood-grade-selection-for-cabinets|record-cabinet-shelf-span-guide|toe-kick-cut-list-planning|woodworking-hardware-allowance-guide": {
       "decision": "keep",
-      "reason": "The cabinet cluster spans grades, part types, hardware, edge treatment, project scopes, and purchasing decisions. Page-specific inputs remain distinct; similarity is driven by a shared generated opening and calculator route."
+      "reason": "Keep the case dimensions, door sizing and overlay guides separate from stock choice, hardware, edging and room estimates. Each answers a different measurement or purchasing question despite a shared opening structure."
     },
     "cut-list-review-before-cutting-guide|table-saw-cut-sequence-planning|table-saw-repeat-cut-workflow": {
       "decision": "keep",
       "reason": "Pre-cut release review, table-saw sequence planning, and repeated-cut control occur at different shop checkpoints and have different observable failure conditions."
     },
-    "kitchen-island-plywood-planning-guide|plywood-grain-matching-guide": {
+    "kitchen-island-plywood-planning-guide|plywood-grain-matching-guide|wall-cabinet-plywood-layout-guide": {
       "decision": "keep",
-      "reason": "Kitchen-island material grouping and cross-panel grain matching are separate decisions; the former plans the assembly while the latter constrains visible-face orientation."
+      "reason": "An island material list, panel grain matching and a wall cabinet sheet layout solve separate problems. Their inputs cover different assemblies and orientation constraints."
     },
     "built-in-bookcase-measurement-guide|under-stair-storage-measurement-guide": {
       "decision": "keep",

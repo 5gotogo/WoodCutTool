@@ -4,7 +4,8 @@ import { fileURLToPath } from "node:url";
 import { ogTags } from "./seo-meta.mjs";
 import { compareData } from "./app-compare-data.mjs";
 import { appStoreThumbnail, appStoreScreenshotSources } from "./app-store-images.mjs";
-import { ductLabLead, ductLabSlug, ductLabStylesheet, fittingOverview, squareToRoundLinkText, squareToRoundPage, squareToRoundPath } from "./ductlab-square-to-round.mjs";
+import { makerByRoute, makers } from "./maker-workflows.mjs";
+import { ductLabLead, ductLabSlug, ductLabStylesheet, fittingOverview, squareToRoundPage, squareToRoundPath } from "./ductlab-square-to-round.mjs";
 
 const root = resolve(dirname(fileURLToPath(import.meta.url)), "..");
 const version = "20260701-nav";
@@ -588,7 +589,7 @@ ${faqSection()}
 `;
 }
 
-function detailVisual(app, index) {
+function detailVisual(app, index, maker) {
   const screenshots = (app.screenshotUrls || []).slice(0, 3);
   if (screenshots.length) {
     return `<div class="app-screenshot-strip" data-mobile-rail aria-label="${escapeHtml(app.name)} screenshots">${screenshots.map((url, screenshotIndex) => {
@@ -613,7 +614,7 @@ function detailVisual(app, index) {
             </div>
             <div class="mock-notes">
               <span>${escapeHtml(app.genre)}</span>
-              <strong>${escapeHtml(excerpt(app.description, 120))}</strong>
+              <strong>${escapeHtml(maker?.upgrade || excerpt(app.description, 120))}</strong>
             </div>
           </div>`;
 }
@@ -780,35 +781,46 @@ function relatedAppDetailsSection(app) {
 </section>`;
 }
 
-const websiteWorkflowsByApp = {
-  "woodcheck-carpentry-checklist": {
-    title: "Use WoodCheck with the website checklist library",
-    description: "Start with a WoodCutTool release checklist, then use WoodCheck when the job needs saved inspection status, measurements, photo evidence, issue closure, and a dated PDF record.",
-    links: [
-      ["/checklists/", "70 woodworking checklists", "Choose the release gate that matches the next irreversible workshop or site decision."],
-      ["/checklists/final-design-release/", "Final design release", "Confirm scope, dimensions, materials, interfaces, and responsibilities before production."],
-      ["/checklists/assembly-release/", "Final assembly release", "Inspect geometry, function, finish readiness, labels, and installation interfaces."],
-      ["/checklists/project-closeout/", "Project closeout", "Reconcile final records, photos, warranties, lessons, and outstanding responsibilities."]
-    ]
-  },
-  "shelf-planner-cabinet-shelves": {
-    title: "Connect the shelf plan to a release checklist",
-    description: "Use Shelf Planner for spacing, 32mm positions, sag comparisons, saved variations, and a workshop PDF, then verify the real cabinet, hardware, drilling setup, and installation before release.",
-    links: [
-      ["/checklists/shelf-pin-boring/", "Shelf pin boring", "Check the datum, row spacing, front and back offsets, drilling depth, and paired cabinet sides."],
-      ["/checklists/opening-clearance-verification/", "Opening and clearance", "Verify the finished opening and the full movement or removal path before relying on the plan."],
-      ["/checklists/built-in-bookcase-installation/", "Built-in bookcase installation", "Coordinate the cases, adjustable shelves, trim, anchors, walls, floor, and ceiling."],
-      ["/checklists/floating-shelf-installation/", "Floating shelf installation", "Confirm the structure, wall, brackets, level, projection, and fit before drilling."]
-    ]
-  }
+const checklistsByApp = {
+  "woodcheck-carpentry-checklist": [
+    ["/checklists/", "70 woodworking checklists", "Choose the release gate that matches the next irreversible workshop or site decision."],
+    ["/checklists/final-design-release/", "Final design release", "Confirm scope, dimensions, materials, interfaces, and responsibilities before production."],
+    ["/checklists/assembly-release/", "Final assembly release", "Inspect geometry, function, finish readiness, labels, and installation interfaces."],
+    ["/checklists/project-closeout/", "Project closeout", "Reconcile final records, photos, warranties, lessons, and outstanding responsibilities."]
+  ],
+  "shelf-planner-cabinet-shelves": [
+    ["/checklists/shelf-pin-boring/", "Shelf pin boring", "Check the datum, row spacing, front and back offsets, drilling depth, and paired cabinet sides."],
+    ["/checklists/opening-clearance-verification/", "Opening and clearance", "Verify the finished opening and the full movement or removal path before relying on the plan."],
+    ["/checklists/built-in-bookcase-installation/", "Built-in bookcase installation", "Coordinate the cases, adjustable shelves, trim, anchors, walls, floor, and ceiling."],
+    ["/checklists/floating-shelf-installation/", "Floating shelf installation", "Confirm the structure, wall, brackets, level, projection, and fit before drilling."]
+  ]
 };
+
+// Every listed maker app must offer both an ungated calculation and a worked guide.
+const makerSlugs = categorySections.find(category => category.id === "maker-calculator-apps").slugs;
+for (const slug of makerSlugs) {
+  const app = appBySlug.get(slug);
+  if (!app || makerByRoute.get(detailHref(app))?.slug !== slug) throw Error("Missing maker workflow for " + slug);
+}
+const websiteWorkflowsByApp = {};
+for (const m of Object.values(makers)) {
+  websiteWorkflowsByApp[m.slug] = {
+    title: "Try a calculation before subscribing",
+    description: m.upgrade + " The calculator and guide below are free. Enter your measurements separately in the app.",
+    links: [
+      [m.tool, m.task, "Try the example or enter your own measurements.", "Free browser tool"],
+      [m.guide, m.lesson, "See the method and check the result step by step.", "Practical guide"],
+      ...(checklistsByApp[m.slug] || [])
+    ]
+  };
+}
 
 function websiteWorkflowSection(app) {
   const workflow = websiteWorkflowsByApp[app.slug];
   if (!workflow) return "";
 
-  const cards = workflow.links.map(([href, title, description]) => `<a href="${escapeHtml(href)}">
-          <span>WoodCutTool checklist</span>
+  const cards = workflow.links.map(([href, title, description, kind = "WoodCutTool checklist"]) => `<a href="${escapeHtml(href)}">
+          <span>${escapeHtml(kind)}</span>
           <strong>${escapeHtml(title)}</strong>
           <em>${escapeHtml(description)}</em>
         </a>`).join("\n        ");
@@ -838,7 +850,7 @@ function appOffer(app) {
   };
 }
 
-function appDetailJsonLd(app, canonical) {
+function appDetailJsonLd(app, canonical, description) {
   const release = app.currentVersionReleaseDate || app.releaseDate || "";
   const graph = {
     "@context": "https://schema.org",
@@ -850,7 +862,7 @@ function appDetailJsonLd(app, canonical) {
         alternateName: app.alternateName,
         url: canonical,
         sameAs: app.url,
-        description: excerpt(app.description, 220),
+        description,
         image: app.artworkUrl512,
         applicationCategory: app.genre,
         operatingSystem: app.minimumOsVersion ? `iOS ${app.minimumOsVersion}+` : "iOS",
@@ -890,8 +902,15 @@ function appDetailPage(app, index) {
   const isAlias = detailHref(app) !== `/apps/${app.slug}/`;
   const legalLinks = legalLinksBySlug[app.slug];
   const isDuctLab = app.slug === ductLabSlug;
-  const secondaryAction = isDuctLab
-    ? `<a class="button secondary" href="${squareToRoundPath}">${squareToRoundLinkText}</a>`
+  const maker = makerByRoute.get(detailHref(app));
+  // Keep complete, project-specific sentences in the hero, snippets and software schema.
+  const summary = isDuctLab ? ductLabLead
+    : maker === makers.stringer ? "Calculate stair rise, tread depth and stringer length. Compare layouts, save projects and export a printable cut sheet with Stringer."
+    : maker && directoryDescriptions.get(app.slug);
+  const lead = summary || excerpt(app.description, 220);
+  const category = maker && appTags[app.slug]?.[0];
+  const secondaryAction = maker
+    ? `<a class="button secondary" href="${maker.tool}">Try the free calculator</a>`
     : app.slug === "tinnitus-relief-sound-masking"
     ? '<a class="button secondary" href="/tinnitus/">Explore the sound masking guide</a>'
     : '<a class="button secondary" href="/apps/">Back to apps</a>';
@@ -899,9 +918,9 @@ function appDetailPage(app, index) {
 <html lang="en">
 ${head({
     title: seoTitle(app.name),
-    description: isDuctLab ? ductLabLead : excerpt(app.description, 155),
+    description: summary || excerpt(app.description, 155),
     canonical,
-    jsonLd: appDetailJsonLd(app, canonical)
+    jsonLd: appDetailJsonLd(app, canonical, lead)
   }).replace("</head>", isDuctLab ? `  ${ductLabStylesheet}\n</head>` : "</head>")}
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
@@ -913,18 +932,18 @@ ${head({
         <div class="app-title-row">
           <img class="app-detail-icon" src="${escapeHtml(appStoreThumbnail(app.artworkUrl512, 160))}" width="76" height="76" alt="${escapeHtml(app.name)} app icon" decoding="async">
           <div>
-            <p class="eyebrow">${isDuctLab ? "HVAC sheet-metal fabrication" : escapeHtml(app.genre)}</p>
+            <p class="eyebrow">${isDuctLab ? "HVAC sheet-metal fabrication" : escapeHtml(category || app.genre)}</p>
             <h1>${escapeHtml(app.name)}</h1>
           </div>
         </div>
-        <p class="lead">${escapeHtml(isDuctLab ? ductLabLead : excerpt(app.description, 220))}</p>
+        <p class="lead">${escapeHtml(lead)}</p>
         ${app.storeNameNote ? `<p>${escapeHtml(app.storeNameNote)}</p>\n        ` : ""}<div class="app-detail-actions">
           <a class="button" href="${escapeHtml(app.url)}" rel="noopener noreferrer">Download on App Store</a>
           ${secondaryAction}
         </div>
         <p class="subscription-note">An active subscription is required to use the app.</p>
       </div>
-      ${detailVisual(app, index)}
+      ${detailVisual(app, index, maker)}
     </section>
 ${isDuctLab ? `${fittingOverview()}\n` : ""}    <section class="app-detail-layout">
       <article class="app-description-panel">

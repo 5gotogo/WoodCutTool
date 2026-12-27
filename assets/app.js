@@ -3882,7 +3882,7 @@ const kerfCta = () => `
 const quiltFitCta = () => `
   <div class="cta-panel" id="download-quiltfit">
     <h3>Design the full quilt in QuiltFit for iPhone</h3>
-    <p>Move from this quick estimate into the app to design patterns, build fabric shopping lists, track cut pieces, and follow step-by-step sewing.</p>
+    <p>Design patterns, build fabric shopping lists and track sewing in <a href="/apps/quiltfit/">QuiltFit</a>. Subscription required.</p>
     <div class="cta-row">
       <a class="button" href="${QUILTFIT_APP_STORE_URL}" rel="nofollow">Download QuiltFit iOS</a>
     </div>
@@ -3898,7 +3898,7 @@ const quiltFitCta = () => `
 const stringerCta = () => `
   <div class="cta-panel" id="download-stringer">
     <h3>Take this stair layout to the job site with Stringer for iPhone</h3>
-    <p>Save stair projects offline, compare code-checked riser options, and export a printable stair cut sheet before you cut.</p>
+    <p>Save projects and export a printable PDF in <a href="/apps/stringer/">Stringer</a>. Subscription required. Enter your measurements separately.</p>
     <div class="cta-row">
       <a class="button" href="${STRINGER_APP_STORE_URL}" rel="nofollow">Download Stringer</a>
     </div>
@@ -4452,7 +4452,11 @@ function initStairs() {
     const totalRun = numberValue(form, "totalRun", 120);
     const maxRiser = numberValue(form, "maxRiser", 7.75);
     const targetTread = numberValue(form, "targetTread", 10);
-    const risers = Math.max(1, Math.ceil(totalRise / maxRiser));
+    const risers = Math.ceil(totalRise / maxRiser);
+    if (!Number.isFinite(risers) || risers < 2 || risers > 500) {
+      result.textContent = "Check the total rise and maximum riser. This flight preview supports 2 to 500 risers.";
+      return;
+    }
     const treads = Math.max(1, risers - 1);
     const riserHeight = totalRise / risers;
     const treadDepth = totalRun > 0 ? totalRun / treads : targetTread;
@@ -4468,7 +4472,7 @@ function initStairs() {
       .map((count) => {
         const optionTreads = count - 1;
         const optionRiser = totalRise / count;
-        const optionTread = totalRun / optionTreads;
+        const optionTread = totalRun > 0 ? totalRun / optionTreads : targetTread;
         const comfort = 2 * optionRiser + optionTread;
         const status = optionRiser <= maxRiser ? "Within target riser" : "Above target riser";
         return `<article class="card"><h3>${count} risers</h3><p><strong>${format(optionRiser)} in</strong> riser · <strong>${format(optionTread)} in</strong> tread</p><p>Comfort check: 2R + T = ${format(comfort)} in · ${status}</p></article>`;
@@ -5378,17 +5382,22 @@ function initTileCalculator() {
     const pricePerBox = numberValue(form, "pricePerBox", 0);
 
     const roomArea = roomLength * roomWidth;
-    const moduleLength = (tileLength + grout) / 12;
-    const moduleWidth = (tileWidth + grout) / 12;
+    // n tiles have n−1 internal joints. Exclude phantom joints at the walls.
+    const roundUp = n => Math.ceil(n - 8 * Number.EPSILON * n);
+    const positions = (feet, inches) => Math.max(1, roundUp((feet * 12 + grout) / (inches + grout)));
     const tileArea = (tileLength * tileWidth) / 144;
-    const tilesLong = Math.max(1, Math.ceil(roomLength / moduleLength));
-    const tilesWide = Math.max(1, Math.ceil(roomWidth / moduleWidth));
+    const tilesLong = positions(roomLength, tileLength);
+    const tilesWide = positions(roomWidth, tileWidth);
     const fieldTiles = tilesLong * tilesWide;
-    const totalTiles = Math.ceil(fieldTiles * (1 + wastePercent / 100));
+    const totalTiles = roundUp(fieldTiles * (1 + wastePercent / 100));
     const coverageNeeded = totalTiles * tileArea;
-    const boxes = boxCoverage > 0 ? Math.ceil(coverageNeeded / boxCoverage) : 0;
+    const boxes = boxCoverage > 0 ? roundUp(coverageNeeded / boxCoverage) : 0;
     const estimatedCost = boxes * pricePerBox;
-    const cutRows = Math.max(0, tilesLong * 2 + tilesWide * 2 - 4);
+    if (![fieldTiles, totalTiles, boxes].every(Number.isSafeInteger) || !Number.isFinite(estimatedCost)) {
+      result.textContent = "Check room dimensions, tile sizes and box details before calculating.";
+      return;
+    }
+    const cutRows = fieldTiles - Math.max(0, tilesLong - 2) * Math.max(0, tilesWide - 2);
 
     const previewCells = Array.from({ length: Math.min(fieldTiles, 96) }, (_, index) => {
       const edge = index < tilesWide || index >= fieldTiles - tilesWide || index % tilesWide === 0 || index % tilesWide === tilesWide - 1;

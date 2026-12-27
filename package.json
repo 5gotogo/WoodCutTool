@@ -21,8 +21,8 @@
     "generate:sheet-defect-mapper": "node scripts/build-sheet-defect-mapper.mjs",
     "test:sheet-defect-mapper": "node scripts/test-sheet-defect-mapper.mjs",
     "generate:shop-drawing-lab": "node scripts/build-shop-drawing-lab.mjs",
-    "generate:trade": "node scripts/build-trade-tools.mjs",
-    "test:trade": "node scripts/test-trade.mjs && node scripts/test-trade-metal.mjs && node scripts/test-trade-woodwork.mjs && node scripts/test-trade-interiors.mjs",
+    "generate:trade": "node scripts/build-trade-tools.mjs && node scripts/build-maker-guides.mjs && node scripts/build-duct-size-guide.mjs",
+    "test:trade": "node scripts/test-trade.mjs && node scripts/test-trade-metal.mjs && node scripts/test-trade-woodwork.mjs && node scripts/test-trade-interiors.mjs && node scripts/test-trade-airflow.mjs && node scripts/test-trade-ceiling.mjs && node scripts/test-trade-textiles.mjs && node scripts/test-crown-angles.mjs && node scripts/test-tile-stair-examples.mjs",
     "test:trade-browser": "node scripts/test-trade-browser.mjs",
     "generate:tools": "node scripts/build-tools-hub.mjs",
     "generate:components": "node scripts/build-cut-list-component-content.mjs",
@@ -133,7 +133,7 @@
     "test:preview": "node scripts/dev-server.mjs --smoke",
     "preview": "npm run pages:build && node scripts/dev-server.mjs --dist",
     "rollback": "node scripts/pages-rollback.mjs",
-    "test:topic-conversions": "node scripts/test-topic-conversions.mjs",
+    "test:topic-conversions": "node scripts/test-topic-conversions.mjs && node scripts/test-maker-workflows.mjs",
     "generate:sources": "node scripts/source-assets.mjs"
   },
   "devDependencies": {

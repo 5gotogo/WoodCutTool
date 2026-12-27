@@ -56,11 +56,18 @@
       return { angle: Math.atan(rise / safeRun) * 180 / Math.PI, length: Math.hypot(rise, run), slopePercent: rise / safeRun * 100 };
     },
     compoundCrown(cornerDegrees, springDegrees) {
-      const corner = cornerDegrees * Math.PI / 180;
+      if (!Number.isFinite(cornerDegrees) || cornerDegrees <= 0 || cornerDegrees >= 180) {
+        return { field: "corner", error: "Enter the included angle between the walls, greater than 0° and less than 180°." };
+      }
+      if (!Number.isFinite(springDegrees) || springDegrees <= 0 || springDegrees >= 90) {
+        return { field: "spring", error: "Enter the wall-side spring angle, greater than 0° and less than 90°." };
+      }
+      // Matching profiles laid flat. The included wall angle is measured in plan.
+      const halfCorner = cornerDegrees * Math.PI / 360;
       const spring = springDegrees * Math.PI / 180;
       return {
-        miter: Math.asin(Math.cos(spring) * Math.sin(corner / 2)) * 180 / Math.PI,
-        bevel: Math.acos(Math.sin(spring) * Math.cos(corner / 2)) * 180 / Math.PI
+        miter: Math.atan(Math.sin(spring) / Math.tan(halfCorner)) * 180 / Math.PI,
+        bevel: Math.asin(Math.cos(spring) * Math.cos(halfCorner)) * 180 / Math.PI
       };
     },
     polygonMiter(sides) { return 180 / Math.max(3, sides); }
@@ -80,6 +87,7 @@
     equalParts({ opening, partWidth, maxGap }) { return spacing(opening, partWidth, maxGap); }
   };
 
+  const caseworkAction = `<p>For a full cabinet order, enter the dimensions in <a href="/apps/casework-cabinet-cut-lists/">Casework</a> to plan sheet layouts and purchases. Subscription required.</p>`;
   const CutListGenerator = {
     cabinet({ width, height, depth, thickness, backThickness, shelfCount, preset, waste }) {
       const insideWidth = Math.max(0, width - 2 * thickness);
@@ -249,18 +257,18 @@
       const units = unitContext(form); const shelfCount = Math.max(0, Math.round(value(form, "shelves")));
       const project = CutListGenerator.cabinet({ width: units.toInches("width"), height: units.toInches("height"), depth: units.toInches("depth"), thickness: units.toInches("thickness"), backThickness: units.toInches("backThickness"), shelfCount, preset: read(form).cabinetType || "base", waste: value(form, "waste") });
       const shelfPositions = Array.from({ length: shelfCount }, (_, index) => units.toInches("height") * (index + 1) / (shelfCount + 1));
-      return `${metrics([[project.parts.reduce((sum, part) => sum + part.qty, 0), "Total parts"], [`${fixed(project.material.areaSquareFeet, 2)} ft²`, "Panel area"], [project.material.sheets, "4×8 sheet estimate"], [`${fixed(value(form, "waste"), 0)}%`, "Waste allowance"]])}${cabinetSvg({ width: units.toInches("width"), height: units.toInches("height"), shelves: shelfPositions, label: "Cabinet" }, units)}${partsOutput(project.parts, units, "Cabinet carcass")}${list([`Inside width: <strong>${units.dimension(project.insideWidth)}</strong>.`, `Shelf depth allowance: <strong>${units.dimension(project.shelfDepth)}</strong>.`, `Preset: <strong>${project.preset}</strong>.`])}<div class="cta-row"><a class="button" href="/apps/cutlist/">Optimize this cut list in CutList</a></div>${notice("Confirm joinery, clearances, toe kick, face frame, doors, drawers, hardware, and finished dimensions before cutting.")}`;
+      return `${metrics([[project.parts.reduce((sum, part) => sum + part.qty, 0), "Total parts"], [`${fixed(project.material.areaSquareFeet, 2)} ft²`, "Panel area"], [project.material.sheets, "4×8 sheet estimate"], [`${fixed(value(form, "waste"), 0)}%`, "Waste allowance"]])}${cabinetSvg({ width: units.toInches("width"), height: units.toInches("height"), shelves: shelfPositions, label: "Cabinet" }, units)}${partsOutput(project.parts, units, "Cabinet carcass")}${list([`Inside width: <strong>${units.dimension(project.insideWidth)}</strong>.`, `Shelf depth allowance: <strong>${units.dimension(project.shelfDepth)}</strong>.`, `Preset: <strong>${project.preset}</strong>.`])}${caseworkAction}${notice("Confirm joinery, clearances, toe kick, face frame, doors, drawers, hardware, and finished dimensions before cutting.")}`;
     },
     drawerBox(form) {
       const units = unitContext(form);
       const project = CutListGenerator.drawerBox({ openingWidth: units.toInches("openingWidth"), openingHeight: units.toInches("openingHeight"), cabinetDepth: units.toInches("cabinetDepth"), clearance: units.toInches("clearance"), thickness: units.toInches("thickness"), bottomThickness: units.toInches("bottomThickness"), bottomStyle: read(form).bottomStyle || "captured", qty: value(form, "qty"), waste: value(form, "waste") });
-      return `${metrics([[units.dimension(project.boxWidth), "Finished box width"], [units.dimension(project.boxHeight), "Finished box height"], [`${fixed(project.material.areaSquareFeet, 2)} ft²`, "Total part area"], [project.material.sheets, "4×8 sheet estimate"]])}${cabinetSvg({ width: project.boxWidth, height: project.boxHeight, shelves: [], label: "Drawer box" }, units)}${partsOutput(project.parts, units, "Drawer box")}${list([`Finished depth: <strong>${units.dimension(project.boxDepth)}</strong>.`, `Slide choice: <strong>${read(form).slideType}</strong>.`, `Total side clearance: <strong>${units.dimension(units.toInches("clearance"))}</strong>.`, `Bottom method: <strong>${read(form).bottomStyle}</strong>.`, `Waste allowance: <strong>${fixed(value(form, "waste"), 0)}%</strong>.`])}<div class="cta-row"><a class="button" href="/apps/cutlist/">Optimize these drawer parts in CutList</a></div>${notice("Use the exact slide manufacturer's clearance, depth, notch, and locking-device requirements before cutting repeated boxes.")}`;
+      return `${metrics([[units.dimension(project.boxWidth), "Finished box width"], [units.dimension(project.boxHeight), "Finished box height"], [`${fixed(project.material.areaSquareFeet, 2)} ft²`, "Total part area"], [project.material.sheets, "4×8 sheet estimate"]])}${cabinetSvg({ width: project.boxWidth, height: project.boxHeight, shelves: [], label: "Drawer box" }, units)}${partsOutput(project.parts, units, "Drawer box")}${list([`Finished depth: <strong>${units.dimension(project.boxDepth)}</strong>.`, `Slide choice: <strong>${read(form).slideType}</strong>.`, `Total side clearance: <strong>${units.dimension(units.toInches("clearance"))}</strong>.`, `Bottom method: <strong>${read(form).bottomStyle}</strong>.`, `Waste allowance: <strong>${fixed(value(form, "waste"), 0)}%</strong>.`])}${caseworkAction}${notice("Use the exact slide manufacturer's clearance, depth, notch, and locking-device requirements before cutting repeated boxes.")}`;
     },
     cabinetDoor(form) {
       const units = unitContext(form);
       const project = CutListGenerator.cabinetDoor({ openingWidth: units.toInches("openingWidth"), openingHeight: units.toInches("openingHeight"), style: read(form).doorStyle || "full", doorCount: Number(read(form).doorCount) || 1, edge: units.toInches("edge"), centerGap: units.toInches("centerGap"), railWidth: units.toInches("railWidth"), stileWidth: units.toInches("stileWidth"), groove: units.toInches("groove"), waste: value(form, "waste") });
       const diagramShelves = [units.toInches("railWidth"), Math.max(0, project.doorHeight - units.toInches("railWidth"))];
-      return `${metrics([[project.count, "Door count"], [`${units.dimension(project.doorWidth)} × ${units.dimension(project.doorHeight)}`, "Finished door size"], [`${fixed(project.material.areaSquareFeet, 2)} ft²`, "Total part area"], [project.material.sheets, "4×8 sheet equivalent"]])}${cabinetSvg({ width: project.doorWidth, height: project.doorHeight, shelves: diagramShelves, label: "Cabinet door" }, units)}${partsOutput(project.parts, units, "Cabinet door")}${list([`Rail length: <strong>${units.dimension(project.railLength)}</strong>.`, `Panel size: <strong>${units.dimension(project.panelWidth)} × ${units.dimension(project.panelHeight)}</strong>.`, `Door style: <strong>${read(form).doorStyle}</strong>.`, `Waste allowance: <strong>${fixed(value(form, "waste"), 0)}%</strong>.`])}<div class="cta-row"><a class="button" href="/apps/cutlist/">Optimize these door parts in CutList</a></div>${notice("The sheet equivalent combines frame and panel area for planning only; solid-wood rails and stiles require a separate board takeoff. Verify hinge overlay, reveals, profile depth, panel expansion, and a test assembly before batching doors.")}`;
+      return `${metrics([[project.count, "Door count"], [`${units.dimension(project.doorWidth)} × ${units.dimension(project.doorHeight)}`, "Finished door size"], [`${fixed(project.material.areaSquareFeet, 2)} ft²`, "Total part area"], [project.material.sheets, "4×8 sheet equivalent"]])}${cabinetSvg({ width: project.doorWidth, height: project.doorHeight, shelves: diagramShelves, label: "Cabinet door" }, units)}${partsOutput(project.parts, units, "Cabinet door")}${list([`Rail length: <strong>${units.dimension(project.railLength)}</strong>.`, `Panel size: <strong>${units.dimension(project.panelWidth)} × ${units.dimension(project.panelHeight)}</strong>.`, `Door style: <strong>${read(form).doorStyle}</strong>.`, `Waste allowance: <strong>${fixed(value(form, "waste"), 0)}%</strong>.`])}${caseworkAction}${notice("The sheet equivalent combines frame and panel area for planning only; solid-wood rails and stiles require a separate board takeoff. Verify hinge overlay, reveals, profile depth, panel expansion, and a test assembly before batching doors.")}`;
     },
     shelfSpacing(form) {
       const units = unitContext(form); const insideHeight = units.toInches("insideHeight"); const thickness = units.toInches("thickness");
@@ -270,8 +278,30 @@
       return `${metrics([[units.dimension(project.gap), "Equal clear opening"], [project.shelves.length, "Shelves"], [units.dimension(project.usableHeight), "Clear space total"], [system32, "Nearest 32mm centers"]])}${cabinetSvg({ width: insideHeight * 0.58, height: insideHeight, shelves: project.shelves.map((shelf) => shelf.bottom), label: "Shelf layout" }, units)}<div class="cut-list-output"><div class="cut-list-output-head"><h3>Copyable shelf positions</h3><button class="button secondary small" type="button" data-copy-cut-list>Copy positions</button></div><pre data-cut-list>${positions.join("\n")}</pre></div>${notice("Set the 32mm drilling datum from your cabinet system and verify fixed-shelf joinery, real material thickness, and top/bottom obstructions.")}`;
     },
     crown(form) {
-      const angles = AngleEngine.compoundCrown(value(form, "corner"), value(form, "spring"));
-      return `${metrics([[`${fixed(angles.miter, 2)}°`, "Miter setting"], [`${fixed(angles.bevel, 2)}°`, "Bevel setting"], [`${fixed(value(form, "corner") / 2, 2)}°`, "Corner half-angle"], [`${fixed(value(form, "face"))} in`, "Molding face"]])}${list([`Set up scrap at the measured <strong>${fixed(value(form, "spring"))}°</strong> spring angle.`, `Use the calculated settings for a test cut, then label inside/outside and left/right cuts.`, `Out-of-square corners need field adjustment.`])}${notice("Test on scrap before cutting finished molding. Saw scales and molding orientation can differ by tool and method.")}`;
+      const corner = value(form, "corner");
+      const spring = value(form, "spring");
+      const face = value(form, "face");
+      const angles = AngleEngine.compoundCrown(corner, spring);
+      const faceError = face > 0 ? "" : "Enter a molding face width greater than zero.";
+      for (const name of ["corner", "spring"]) {
+        form.elements[name].setCustomValidity(angles.field === name ? angles.error : "");
+      }
+      form.elements.face.setCustomValidity(faceError);
+      if (angles.error || faceError) return notice(angles.error || faceError);
+      if (form.elements.corner.validity.stepMismatch || form.elements.spring.validity.stepMismatch) {
+        return notice("Enter angles to at most two decimal places.");
+      }
+      if (form.elements.face.validity.stepMismatch) return notice("Enter the face width to at most three decimal places.");
+
+      return metrics([
+        [`${fixed(angles.miter, 2)}°`, "Miter setting"],
+        [`${fixed(angles.bevel, 2)}°`, "Bevel setting"],
+        [`${fixed(corner, 2)}°`, "Included wall angle"],
+        [`${fixed(spring, 2)}°`, "Wall-side spring angle"]
+      ]) + list([
+        "These are angle magnitudes for crown laid flat with its broad back on the saw table.",
+        `The ${fixed(face, 3)} in face width is a reference for checking saw capacity. It does not change either angle.`
+      ]) + notice("Check your saw manual for capacity, orientation and left or right settings. Test the joint on matching scrap.");
     },
     stairs(form) {
       const r = stairResult(value(form, "rise"), value(form, "run"), Math.max(value(form, "maxRiser"), 0.01));

@@ -3,6 +3,7 @@ import { dirname, join, resolve } from "node:path";
 import { fileURLToPath } from "node:url";
 import { constructionHubs, constructionTools } from "./construction-tool-data.mjs";
 
+import { makers } from "./maker-workflows.mjs";
 import { tradeGroups, tradeTools } from "./trade-tools.mjs";
 import { escape as e } from "../assets/trade/shared.js";
 
@@ -10,11 +11,11 @@ const searchIndex = new Map();
 function indexTool(name, href, description) {
   if (!href.startsWith("/learn/") && !searchIndex.has(href)) searchIndex.set(href, [name, href, description]);
 }
-for (const tool of tradeTools) indexTool(tool.name, tool.route, [tool.category, tool.description, ...tool.fields.map(f => f.label)].join(" "));
+for (const tool of tradeTools) indexTool(tool.name, tool.route, [tool.category, tool.app[0], tool.description, ...tool.fields.map(f => f.label)].join(" "));
 
 function tradeDirectory(section) {
   const groups = tradeGroups.filter(group => !section || group.section === section);
-  return `<section class="section trade-directory" id="trade-tools"><h2>Shop and jobsite calculators</h2>
+  return `<section class="section trade-directory" id="trade-tools"><h2>${section === "textiles" ? "Fabric and yarn calculators" : "Shop and jobsite calculators"}</h2>
   ${groups.map(group => `<div><h3>${e(group.category)}</h3><div>${group.tools.map(t =>
     `<a href="${t.route}"><strong>${e(t.name)} →</strong><span>${e(t.description)}</span></a>`).join("")}</div></div>`).join("")}</section>`;
 }
@@ -57,12 +58,12 @@ const html = `<!doctype html>
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Woodworking & Construction Calculators | WoodCutTool</title>
-  <meta name="description" content="Free calculators for woodworking, cabinet hardware, sheet costs, flooring, HVAC duct patterns, decks, stairs and construction estimates.">
+  <title>Woodworking, Construction &amp; Fabric Calculators | WoodCutTool</title>
+  <meta name="description" content="Free calculators for woodworking, cabinet hardware, sheet costs, flooring, HVAC duct sizes, tiles, stairs, sewing and knitting.">
   <meta name="robots" content="index,follow">
   <link rel="canonical" href="https://woodcuttool.com/tools/">
-  <meta property="og:type" content="website"><meta property="og:site_name" content="WoodCutTool"><meta property="og:title" content="Woodworking & Construction Calculators | WoodCutTool"><meta property="og:description" content="Free calculators for woodworking, cabinet hardware, sheet costs, flooring, HVAC duct patterns, decks, stairs and construction estimates."><meta property="og:url" content="https://woodcuttool.com/tools/"><meta property="og:image" content="https://woodcuttool.com/assets/og/woodcuttool-og.png">
-  <meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="Woodworking & Construction Calculators | WoodCutTool"><meta name="twitter:description" content="Free calculators for woodworking, cabinet hardware, sheet costs, flooring, HVAC duct patterns, decks, stairs and construction estimates."><meta name="twitter:image" content="https://woodcuttool.com/assets/og/woodcuttool-og.png">
+  <meta property="og:type" content="website"><meta property="og:site_name" content="WoodCutTool"><meta property="og:title" content="Woodworking, Construction &amp; Fabric Calculators | WoodCutTool"><meta property="og:description" content="Free calculators for woodworking, cabinet hardware, sheet costs, flooring, HVAC duct sizes, tiles, stairs, sewing and knitting."><meta property="og:url" content="https://woodcuttool.com/tools/"><meta property="og:image" content="https://woodcuttool.com/assets/og/woodcuttool-og.png">
+  <meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="Woodworking, Construction &amp; Fabric Calculators | WoodCutTool"><meta name="twitter:description" content="Free calculators for woodworking, cabinet hardware, sheet costs, flooring, HVAC duct sizes, tiles, stairs, sewing and knitting."><meta name="twitter:image" content="https://woodcuttool.com/assets/og/woodcuttool-og.png">
   <link rel="icon" href="/favicon.ico?v=rounded-mask-20260619" sizes="any"><link rel="icon" type="image/png" sizes="32x32" href="/assets/icons/favicon-32x32.png?v=rounded-mask-20260619"><link rel="apple-touch-icon" sizes="180x180" href="/assets/icons/apple-touch-icon.png?v=rounded-mask-20260619"><link rel="manifest" href="/site.webmanifest?v=rounded-mask-20260619"><meta name="theme-color" content="#e8d9b4">
   ${directoryStyle}<script defer src="/assets/trade/search.js"></script>
   <link rel="preload" as="image" href="/assets/images/tools/tools-hero-800.webp" imagesrcset="/assets/images/tools/tools-hero-800.webp 800w, /assets/images/tools/tools-hero.webp 1600w" imagesizes="(max-width: 820px) calc(100vw - 32px), 760px" fetchpriority="high"><style>.mega-menu{display:none}</style><link rel="stylesheet" href="/assets/styles.css"><script defer src="/assets/site-chrome.js"></script><script defer src="/assets/app.js"></script>
@@ -71,14 +72,17 @@ const html = `<!doctype html>
 <body>
   <a class="skip-link" href="#main">Skip to content</a><div data-site-header></div>
   <main id="main">
-    <section class="page-hero visual-hub-hero"><div class="visual-hub-copy"><p class="breadcrumb"><a href="/">Home</a> / Tools</p><p class="eyebrow">Calculator hub</p><h1>Woodworking and Construction Calculators</h1><p class="lead">Search by material or task, from sizing cabinet parts to estimating floors and laying out sheet metal. Every result is a starting point to verify before you buy or build.</p></div>${visualFigure("/assets/images/tools/tools-hero.webp", "Woodworking calculators represented by measured boards, plywood parts, hand tools, and a digital cut plan", { wide: true, eager: true })}</section>
+    <section class="page-hero visual-hub-hero"><div class="visual-hub-copy"><p class="breadcrumb"><a href="/">Home</a> / Tools</p><p class="eyebrow">Calculator hub</p><h1>Woodworking, Construction and Fabric Calculators</h1><p class="lead">Search by material, task or app. Run a free calculation, then follow a worked example to check your quantities before buying supplies.</p></div>${visualFigure("/assets/images/tools/tools-hero.webp", "Woodworking calculators represented by measured boards, plywood parts, hand tools, and a digital cut plan", { wide: true, eager: true })}</section>
     <section class="section" aria-labelledby="tools-task-title">
       <div class="section-heading compact"><h2 id="tools-task-title">Find a tool for your task</h2></div>
       <div class="tool-finder"><label for="tool-search">Search calculators by task or material</label>
-        <input type="search" id="tool-search" placeholder="Try plywood, cabinet pulls, flooring or HVAC" disabled aria-controls="tool-matches">
+        <input type="search" id="tool-search" placeholder="Try plywood, tile, HVAC or fabric" disabled aria-controls="tool-matches">
         <div id="tool-matches" aria-live="polite" hidden></div>
       </div>
       <div class="related-grid">
+        <a href="/duct-size-calculator/"><strong>Size an HVAC duct</strong><em>Check round and rectangular sizes from CFM.</em></a>
+        <a href="/tile-calculator/"><strong>Estimate tile quantities</strong><em>Calculate boxes, waste and cost.</em></a>
+        <a href="/stair-stringer-calculator/"><strong>Lay out a stair flight</strong><em>Compare risers and tread depths.</em></a>
         <a href="#trade-tools"><strong>Shop and jobsite calculators</strong><em>Compare sheet costs, lay out floors and develop duct patterns.</em></a>
         <a href="/plywood-cut-calculator/"><strong>Lay out plywood parts</strong><em>See how panels fit on sheets.</em></a>
         <a href="/cut-list-calculator/"><strong>Plan cuts along boards</strong><em>Fit part lengths into your stock.</em></a>
@@ -87,10 +91,17 @@ const html = `<!doctype html>
         <a href="/furniture-fit/"><strong>Check a furniture delivery route</strong><em>Compare the piece with doors, lifts, and recesses.</em></a>
         <a href="/estimating/"><strong>Estimate material and cost</strong><em>Budget for panels and purchase allowances.</em></a>
         <a href="/tools/woodworking/"><strong>Browse woodworking tools</strong><em>Joinery, drawers, shelves, and shop measurements.</em></a>
+        <a href="/tools/textiles/"><strong>Plan a sewing or knitting project</strong><em>Fabric yardage, cushions, quilting and stitch counts.</em></a>
         <a href="/tools/construction/"><strong>Browse construction tools</strong><em>Decks, fences, stairs, roofing, and more.</em></a>
       </div>
     </section>
     ${tradeDirectory()}
+    <section class="section" id="project-guides">
+      <div class="section-heading compact"><p class="eyebrow">Worked examples</p><h2>Check a calculation step by step</h2>
+        <p>Try the example with your measurements in a free browser tool. For saved project work, each guide also links to a subscription app.</p></div>
+      <div class="related-grid">${Object.values(makers).map(m => `<a href="${m.guide}"><span>${e(m.task)}</span><strong>${e(m.lesson)} →</strong></a>`).join("")}</div>
+      <p><a href="/quiltfit/">Estimate quilt yardage →</a></p>
+    </section>
     <section class="section">${visualHeading("Woodworking", "Cut lists, plywood, cabinets, lumber, and shop math.", "Start here when the material will be cut in the shop. Use the quick calculators for a first estimate, then move confirmed part dimensions into a sheet layout.", "/assets/images/tools/tools-cut-layout.webp", "Plywood sheets and cabinet parts organized around an efficient cutting layout")}<div class="grid tools">
       ${card("Closet Layout", "Size shared uprights and shelf blanks, arrange hanging and shelf bays, and check four worked layouts.", "/closet-layout/", "Plan a closet run")}
       ${card("Picture Framing", "Calculate long-point, rabbet and sight dimensions for four mitered parts and export a moulding cut list.", "/picture-framing/", "Plan a mitered frame")}
@@ -150,10 +161,12 @@ function subHubPage({ slug, title, description, eyebrow, groups }) {
     { "@type": "CollectionPage", "@id": canonical, name: title, url: canonical, description, mainEntity: { "@type": "ItemList", itemListElement: cards.map((item, index) => ({ "@type": "ListItem", position: index + 1, name: item.name, url: `https://woodcuttool.com${item.href}` })) } },
     { "@type": "BreadcrumbList", itemListElement: [{ "@type": "ListItem", position: 1, name: "Home", item: "https://woodcuttool.com/" }, { "@type": "ListItem", position: 2, name: "Tools", item: "https://woodcuttool.com/tools/" }, { "@type": "ListItem", position: 3, name: title, item: canonical }] }
   ] };
-  const [heroSrc, heroAlt] = slug === "woodworking"
+  const [heroSrc, heroAlt] = slug === "textiles"
+    ? ["/assets/images/learn/quilt-planning.webp", "Planning fabric pieces for a quilt"]
+    : slug === "woodworking"
     ? ["/assets/images/tools/tools-cut-layout.webp", "Sheet goods and cabinet parts arranged around a measured cutting plan"]
     : ["/assets/images/compare/compare-construction.webp", "Deck framing and stair layout prepared for construction calculations"];
-  return `<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>${title} | WoodCutTool</title>${directoryStyle}<meta name="description" content="${description}"><meta name="robots" content="index,follow"><link rel="canonical" href="${canonical}"><meta property="og:type" content="website"><meta property="og:site_name" content="WoodCutTool"><meta property="og:title" content="${title} | WoodCutTool"><meta property="og:description" content="${description}"><meta property="og:url" content="${canonical}"><meta property="og:image" content="https://woodcuttool.com/assets/og/woodcuttool-og.png"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="${title} | WoodCutTool"><meta name="twitter:description" content="${description}"><meta name="twitter:image" content="https://woodcuttool.com/assets/og/woodcuttool-og.png"><link rel="icon" href="/favicon.ico?v=rounded-mask-20260619" sizes="any"><link rel="preload" as="image" href="${responsiveSrc(heroSrc)}" imagesrcset="${responsiveSrc(heroSrc)} 800w, ${heroSrc} 1200w" imagesizes="(max-width: 820px) calc(100vw - 32px), 520px" fetchpriority="high"><style>.mega-menu{display:none}</style><link rel="stylesheet" href="/assets/styles.css"><script defer src="/assets/site-chrome.js"></script><script defer src="/assets/app.js"></script><script type="application/ld+json">${JSON.stringify(schema)}</script></head><body><a class="skip-link" href="#main">Skip to content</a><div data-site-header></div><main id="main"><section class="page-hero visual-hub-hero"><div class="visual-hub-copy"><p class="breadcrumb"><a href="/">Home</a> / <a href="/tools/">Tools</a> / ${title}</p><p class="eyebrow">${eyebrow}</p><h1>${title}</h1><p class="lead">${description}</p></div>${visualFigure(heroSrc, heroAlt, { eager: true })}</section>${tradeDirectory(slug)}${groups.map((group) => { const [src, alt] = groupVisual(group.eyebrow); return `<section class="section">${visualHeading(group.eyebrow, group.title, group.description, src, alt)}<div class="grid tools">${group.cards.map((item) => card(item.name, item.description, item.href)).join("")}</div></section>`; }).join("")}</main><div data-site-footer></div></body></html>`;
+  return `<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>${title} | WoodCutTool</title>${directoryStyle}<meta name="description" content="${description}"><meta name="robots" content="index,follow"><link rel="canonical" href="${canonical}"><meta property="og:type" content="website"><meta property="og:site_name" content="WoodCutTool"><meta property="og:title" content="${title} | WoodCutTool"><meta property="og:description" content="${description}"><meta property="og:url" content="${canonical}"><meta property="og:image" content="https://woodcuttool.com/assets/og/woodcuttool-og.png"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="${title} | WoodCutTool"><meta name="twitter:description" content="${description}"><meta name="twitter:image" content="https://woodcuttool.com/assets/og/woodcuttool-og.png"><link rel="icon" href="/favicon.ico?v=rounded-mask-20260619" sizes="any"><link rel="preload" as="image" href="${responsiveSrc(heroSrc)}" imagesrcset="${responsiveSrc(heroSrc)} 800w, ${heroSrc} 1200w" imagesizes="(max-width: 820px) calc(100vw - 32px), 520px" fetchpriority="high"><style>.mega-menu{display:none}</style><link rel="stylesheet" href="/assets/styles.css"><script defer src="/assets/site-chrome.js"></script><script defer src="/assets/app.js"></script><script type="application/ld+json">${JSON.stringify(schema)}</script></head><body><a class="skip-link" href="#main">Skip to content</a><div data-site-header></div><main id="main"><section class="page-hero visual-hub-hero"><div class="visual-hub-copy"><p class="breadcrumb"><a href="/">Home</a> / <a href="/tools/">Tools</a> / ${title}</p><p class="eyebrow">${eyebrow}</p><h1>${title}</h1><p class="lead">${description}</p></div>${visualFigure(heroSrc, heroAlt, { eager: true })}</section>${tradeDirectory(slug)}${groups.map((group) => { const [src, alt] = slug === "textiles" ? [heroSrc, heroAlt] : groupVisual(group.eyebrow); return `<section class="section">${slug === "textiles" ? `<h2>${group.title}</h2>` : visualHeading(group.eyebrow, group.title, group.description, src, alt)}<div class="grid tools">${group.cards.map((item) => card(item.name, item.description, item.href)).join("")}</div></section>`; }).join("")}</main><div data-site-footer></div></body></html>`;
 }
 
 const asCard = (item) => ({ name: item.name, description: item.description, href: item.route });
@@ -215,14 +228,24 @@ const constructionGroups = [
 ];
 
 for (const hub of [
+  { slug: "textiles", title: "Fabric and Yarn Calculators", description: "Free fabric yardage, box cushion, knitting gauge and quilt calculators. Check how seam allowances, layout direction and pattern repeats change a project.", eyebrow: "Sewing, quilting and knitting", groups: [
+    { title: "Quilt planning", cards: [{ name: "Quilt Yardage Calculator", description: "Plan block rows, backing, batting and binding for a finished quilt top.", href: "/quiltfit/" }] }
+  ] },
   { slug: "woodworking", title: "Woodworking Tools", description: "Woodworking calculators for cut and layout planning, cabinets and furniture, lumber, plywood, materials, and accurate shop measurements.", eyebrow: "Cut, cabinet, and material planning", groups: woodworkingGroups },
-  { slug: "construction", title: "Construction Tools", description: "Construction calculators for floors, wallpaper, HVAC duct transitions, sheet metal bends, stairs, decks, fences, roofs and concrete.", eyebrow: "Stairs, tile, deck, fence, and wall", groups: constructionGroups }
+  { slug: "construction", title: "Construction Tools", description: "Construction calculators for ceiling tiles, floors, wallpaper, HVAC duct sizing and transitions, sheet metal bends, stairs, decks, fences, roofs and concrete.", eyebrow: "Stairs, tile, deck, fence, and wall", groups: constructionGroups }
 ]) {
   const hubTarget = join(root, "tools", hub.slug, "index.html");
   mkdirSync(dirname(hubTarget), { recursive: true });
   writeFileSync(hubTarget, subHubPage(hub));
 }
 
+// Preserve existing material and task keywords when adding app-name searches.
+for (const m of Object.values(makers)) {
+  const entry = searchIndex.get(m.tool);
+  if (!entry) throw Error("Missing calculator in Tools directory: " + m.tool);
+  entry[2] += " " + [m.name, m.task, m.lesson].join(" ");
+}
+
 const index = JSON.stringify([...searchIndex.values()]).replaceAll("<", "\\u003c");
 writeFileSync(target, html.replace("</main>", `<script type="application/json" id="tool-index">${index}</script></main>`));
-console.log("Generated focused tools hub plus woodworking and construction sub-hubs.");
+console.log("Generated focused tools hub plus woodworking, construction and textiles sub-hubs.");

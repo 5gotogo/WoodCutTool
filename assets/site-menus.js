@@ -147,6 +147,9 @@ function route() { return window.location.pathname || "/"; }
 
     // Keep newest additions first and limit the dropdown to four recent tools.
     const latestTools = [
+      { href: "/duct-size-calculator/", title: "HVAC Duct Size", description: "Compare openings from CFM" },
+      { href: "/drop-ceiling-tile-calculator/", title: "Drop Ceiling Tiles", description: "Plan panels and borders" },
+      { href: "/tools/textiles/", title: "Fabric and Yarn", description: "Yardage, cushions and gauge" },
       { href: "/sheet-stock-cost-calculator/", title: "Sheet Stock Costs", description: "Compare two sheet sizes" },
       { href: "/cabinet-pull-hole-calculator/", title: "Cabinet Pulls", description: "Map mirrored hole positions" },
       { href: "/plank-flooring-calculator/", title: "Plank Flooring", description: "Stagger plank joints" },

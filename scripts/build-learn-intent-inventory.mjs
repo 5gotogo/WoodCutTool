@@ -1,6 +1,7 @@
 import { existsSync, mkdirSync, readFileSync, readdirSync, writeFileSync } from "node:fs";
 import { dirname, join, resolve } from "node:path";
 import { fileURLToPath } from "node:url";
+import { makerByRoute } from "./maker-workflows.mjs";
 import { allLearnPages, learnClusters, learnClusterId } from "./build-learn-content.mjs";
 
 const root = resolve(dirname(fileURLToPath(import.meta.url)), "..");
@@ -114,6 +115,8 @@ function explicitActions(page) {
 }
 
 function primaryAction(page, cluster) {
+  const maker = makerByRoute.get(`/learn/${page.slug}/`);
+  if (maker && Array.isArray(page.sections)) return { route: maker.tool, label: maker.task, type: "calculator" };
   const preferredTypes = ["calculator", "app", "template", "worksheet", "example", "research", "troubleshooting", "resource", "guide", "article"];
   const explicit = explicitActions(page);
   const embedded = localRoutesFrom(page).map((route) => ({ route, label: route, type: actionType(route) }));
@@ -311,6 +314,11 @@ export function buildLearnIntentInventory() {
       ...localRoutesFrom(page),
       ...explicitActions(page).map((candidate) => candidate.route),
     ]);
+    const maker = makerByRoute.get(route);
+    if (maker && Array.isArray(page.sections)) {
+      relatedRoutes.add(maker.tool);
+      relatedRoutes.add(maker.landing);
+    }
     relatedRoutes.delete(route);
     return {
       slug: page.slug,

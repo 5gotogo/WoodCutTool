@@ -4,8 +4,8 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <link rel="preload" data-site-bootstrap as="script" href="/assets/site-navigation.js" fetchpriority="low">
-  <link rel="preload" data-site-bootstrap as="script" href="/assets/fast/calc-tile.e0151558651afb71.js" fetchpriority="low">
-  <meta name="apple-itunes-app" content="app-id=6792627022, affiliate-data=ct=smart-tilefit-calculator, app-argument=https://woodcuttool.com/tile-calculator/">
+  <link rel="preload" data-site-bootstrap as="script" href="/assets/fast/calc-tile.21cdda600a45e5f5.js" fetchpriority="low">
+  <meta name="apple-itunes-app" content="app-id=6792627022, affiliate-data=ct=smart-tilefit-calculator, app-argument=https://woodcuttool.com/tile-calculator/" data-maker="tilefit" data-name="TileFit" data-app="/apps/tilefit-tile-layout-planner/" data-guide="/learn/tile-calculator-inputs-explained/" data-calculator="/tile-calculator/" data-store-id="6792627022">
   <title>Free Tile Calculator — Tiles, Boxes, Waste &amp; Cost</title>
   <meta name="description" content="Free tile calculator for floors and walls. Estimate tile count, waste allowance, boxes required, coverage, and total material cost before you buy.">
   <meta name="robots" content="index,follow">
@@ -36,7 +36,7 @@
 </style>
   <script defer src="/assets/site-navigation.js"></script>
   <script defer src="/assets/content-page.js"></script>
-  <script defer data-calculator src="/assets/fast/calc-tile.e0151558651afb71.js"></script>
+  <script defer data-calculator src="/assets/fast/calc-tile.21cdda600a45e5f5.js"></script>
   <script defer src="/assets/conversion.js"></script>
   <link rel="preload" data-site-brand as="image" href="/assets/icons/brand-icon.webp" fetchpriority="low">
 </head>
@@ -44,7 +44,7 @@
   <a class="skip-link" href="#main">Skip to content</a>
   <div data-site-header></div>
   <main id="main">
-    <section class="section"><p class="breadcrumb"><a href="/">Home</a> / Tile Calculator</p><p class="eyebrow">Floor and wall tile estimator</p><h1>Tile Calculator</h1><p class="lead">Estimate how many tiles and boxes to buy from room size, tile size, grout joint, waste allowance, box coverage, and price per box.</p></section>
+    <section class="section"><p class="breadcrumb"><a href="/">Home</a> / Tile Calculator</p><p class="eyebrow">Floor and wall tile estimator</p><h1>Tile Calculator</h1><p class="lead">Estimate how many tiles and boxes to buy from room size, tile size, grout joint, waste allowance, box coverage, and price per box. <a href="/l-shaped-tile-calculator/">Use the L-shaped room calculator</a> for a missing corner.</p></section>
 
     <section class="section tool-layout">
       <div class="tool-panel">
@@ -52,24 +52,24 @@
           <fieldset>
             <legend>Room size</legend>
             <div class="input-grid two">
-              <label>Room length (ft) <input name="roomLength" type="number" min="0.01" step="0.01" value="12"></label>
-              <label>Room width (ft) <input name="roomWidth" type="number" min="0.01" step="0.01" value="10"></label>
+              <label>Room length (ft) <input name="roomLength" type="number" required min="0.01" step="0.01" value="12"></label>
+              <label>Room width (ft) <input name="roomWidth" type="number" required min="0.01" step="0.01" value="10"></label>
             </div>
           </fieldset>
           <fieldset>
             <legend>Tile setup</legend>
             <div class="input-grid four">
-              <label>Tile length (in) <input name="tileLength" type="number" min="0.01" step="0.01" value="12"></label>
-              <label>Tile width (in) <input name="tileWidth" type="number" min="0.01" step="0.01" value="12"></label>
-              <label>Grout joint (in) <input name="grout" type="number" min="0" step="0.001" value="0.125"></label>
-              <label>Waste allowance (%) <input name="wastePercent" type="number" min="0" step="0.1" value="10"></label>
+              <label>Tile length (in) <input name="tileLength" type="number" required min="0.01" step="0.01" value="12"></label>
+              <label>Tile width (in) <input name="tileWidth" type="number" required min="0.01" step="0.01" value="12"></label>
+              <label>Grout joint (in) <input name="grout" type="number" required min="0" step="0.001" value="0.125"></label>
+              <label>Waste allowance (%) <input name="wastePercent" type="number" required min="0" step="0.1" value="10"></label>
             </div>
           </fieldset>
           <fieldset>
             <legend>Box and cost</legend>
             <div class="input-grid two">
-              <label>Box coverage (ft²) <input name="boxCoverage" type="number" min="0.01" step="0.01" value="15"></label>
-              <label>Price per box <input name="pricePerBox" type="number" min="0" step="0.01" value="42"></label>
+              <label>Box coverage (ft²) <input name="boxCoverage" type="number" required min="0.01" step="0.01" value="15"></label>
+              <label>Price per box <input name="pricePerBox" type="number" required min="0" step="0.01" value="42"></label>
             </div>
           </fieldset>
           <button class="button" type="submit">Calculate tile</button>
@@ -79,14 +79,19 @@
         <h2>Tile results</h2>
         <p class="placeholder">Run the calculator to see tiles to buy, boxes required, material coverage, cost, and a simple layout preview.</p>
       </aside>
-    </section>
+    </section><!-- worked-check:start --><section data-worked-check class="section"><div style="padding:clamp(1rem,3vw,2rem);background:#f1f5ee;border-left:4px solid #2f6f4e;border-radius:6px;color:#1e2a23;overflow-wrap:anywhere">
+    <p style="font-weight:700;font-size:.8rem;letter-spacing:.08em;margin:0 0 .5rem">WORKED EXAMPLE</p>
+    <h2 style="font-size:clamp(1.25rem,2vw,1.7rem);line-height:1.25;margin:0">How many boxes cover a 12 × 10 ft room?</h2>
+    <p style="max-width:76ch;line-height:1.65;margin:.75rem 0 .25rem">For 12 in square tiles with a ⅛ in joint, the sample grid has 120 positions. Add 10% to get 132 tiles. At 15 ft² per box, the order rounds up to nine boxes costing $378. Change the allowance to 13% and 136 tiles require a tenth box.</p>
+    <div style="display:flex;flex-wrap:wrap;column-gap:1.5rem"><a href="/learn/tile-calculator-inputs-explained/" style="display:inline-block;padding:.6rem 0;text-decoration:underline;text-underline-offset:.2em;font-weight:650">Check the box calculation →</a><a href="/l-shaped-tile-calculator/" style="display:inline-block;padding:.6rem 0;text-decoration:underline;text-underline-offset:.2em;font-weight:650">Estimate an L-shaped room →</a></div>
+  </div></section><!-- worked-check:end -->
 
     <section class="section">
       <div class="cta-panel cutlist-app-cta">
         <div>
           <p class="eyebrow">Continue on iPhone</p>
           <h2>Turn the estimate into a visual TileFit plan.</h2>
-          <p>Save local projects, compare six tile patterns, inspect full and cut tiles, group matching cuts, follow the installation order, and export an A4 or US Letter PDF—all without a TileFit account or automatic cloud upload.</p>
+          <p>Compare six layouts, group matching cuts and export an installation PDF. TileFit requires a subscription. Enter your measurements separately in the app.</p>
         </div>
         <div class="button-row">
           <a class="button secondary" href="/apps/tilefit-tile-layout-planner/">See TileFit details</a>
@@ -95,9 +100,8 @@
       </div>
     </section>
 
-    <section class="section"><div class="grid tools"><article class="card"><h2>TileFit</h2><p>Save visual tile layouts, box and cost estimates, grouped cuts, and installation PDFs on iPhone.</p><a class="card-link" href="/apps/tilefit-tile-layout-planner/">Explore TileFit</a></article><article class="card"><h2>CutList</h2><p>Plan board cuts and waste before cutting material.</p><a class="card-link" href="/cutlist/">Open CutList</a></article><article class="card"><h2>Stringer</h2><p>Calculate stair risers, treads, angles, and stringer length.</p><a class="card-link" href="/stringer/">Open stringer</a></article></div></section>
   <!-- related-guides:start -->
-    <section class="section"><div class="section-heading compact"><p class="eyebrow">Related guides</p><h2>Learn the method behind this calculator.</h2></div><div class="grid tools"><article class="card"><h2>Material estimation for carpentry</h2><a class="card-link" href="/learn/material-estimation-for-carpentry/">Read the material estimation for carpentry guide</a></article><article class="card"><h2>DIY wood project estimation</h2><a class="card-link" href="/learn/diy-wood-project-estimation/">Read the diy wood project estimation guide</a></article></div></section>
+    <section class="section"><div class="section-heading compact"><p class="eyebrow">Related guides</p><h2>Learn the method behind this calculator.</h2></div><div class="grid tools"><article class="card"><h2>Tile quantities and boxes</h2><a class="card-link" href="/learn/tile-calculator-inputs-explained/">Read the tile quantities and boxes guide</a></article><article class="card"><h2>Tile waste allowance</h2><a class="card-link" href="/learn/tile-waste-allowance-guide/">Read the tile waste allowance guide</a></article><article class="card"><h2>Measuring a backsplash</h2><a class="card-link" href="/learn/backsplash-tile-measuring-guide/">Read the measuring a backsplash guide</a></article></div></section>
   <!-- related-guides:end -->
   </main>
   <script type="application/ld+json">

@@ -35,10 +35,42 @@
   <script defer src="/assets/site-navigation.js"></script>
   <script defer fetchpriority="low" src="/assets/content-page.js"></script>
   <script defer fetchpriority="low" src="/assets/conversion.js"></script>
+
   <link rel="preload" data-site-brand as="image" href="/assets/icons/brand-icon.webp" fetchpriority="low">
 </head>
 <body>
-
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Home",
+      "item": "https://woodcuttool.com/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Learn",
+      "item": "https://woodcuttool.com/learn/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "Cabinet Planning Guides",
+      "item": "https://woodcuttool.com/learn/topics/cabinet-planning/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 4,
+      "name": "Drawer Box Cut List Basics",
+      "item": "https://woodcuttool.com/learn/drawer-box-cut-list-basics/"
+    }
+  ]
+}
+</script>
   <a class="skip-link" href="#main">Skip to content</a>
   <div data-site-header></div>
   <main id="main" class="article-shell">
@@ -94,8 +126,8 @@
         <div class="related-grid">
           <a href="/learn/cabinet-box-cut-list-basics/"><span>Main guide</span><strong>Cabinet Box Cut List Basics</strong></a>
           <a href="/learn/edge-banding-allowance-in-cut-lists/"><span>Cluster guide</span><strong>Edgebanding Allowance In Cut Lists</strong></a>
-          <a href="/learn/melamine-cutting-plan-for-clean-edges/"><span>Cluster guide</span><strong>Melamine Cutting Plan For Clean Edges</strong></a>
           <a href="/learn/closet-shelving-cut-list-workflow/"><span>Cluster guide</span><strong>Closet Shelving Cut List Workflow</strong></a>
+          <a href="/learn/melamine-cutting-plan-for-clean-edges/"><span>Cluster guide</span><strong>Melamine Cutting Plan For Clean Edges</strong></a>
           <a href="/learn/topics/cabinet-planning/"><span>Topic hub</span><strong>Browse all Cabinet Planning guides</strong></a>
         </div>
       </section>
@@ -146,39 +178,6 @@
   "image": "https://woodcuttool.com/assets/images/woodworking/wood-06-drawer-assembly.webp"
 }
   </script>
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "BreadcrumbList",
-  "itemListElement": [
-    {
-      "@type": "ListItem",
-      "position": 1,
-      "name": "Home",
-      "item": "https://woodcuttool.com/"
-    },
-    {
-      "@type": "ListItem",
-      "position": 2,
-      "name": "Learn",
-      "item": "https://woodcuttool.com/learn/"
-    },
-    {
-      "@type": "ListItem",
-      "position": 3,
-      "name": "Cabinet Planning Guides",
-      "item": "https://woodcuttool.com/learn/topics/cabinet-planning/"
-    },
-    {
-      "@type": "ListItem",
-      "position": 4,
-      "name": "Drawer Box Cut List Basics",
-      "item": "https://woodcuttool.com/learn/drawer-box-cut-list-basics/"
-    }
-  ]
-}
-</script>
-
   <div data-site-footer></div>
 </body>
 </html>

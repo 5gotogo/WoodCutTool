@@ -1,5 +1,6 @@
 import { readdirSync, readFileSync, writeFileSync } from "node:fs";
 import { join, resolve } from "node:path";
+import { makerByRoute } from "./maker-workflows.mjs";
 import { cutlistConversionCta } from "./conversion-components.mjs";
 
 const root = resolve(new URL("..", import.meta.url).pathname);
@@ -45,6 +46,7 @@ function ctaFor(file, html) {
     });
   }
   if (surface === "learn") {
+    if (makerByRoute.has("/" + file.replace(/index\.html$/, ""))) return "";
     const unrelated = /(tile|quilt|fabric|yardage|batting|binding|stair|stringer|roof|deck|fence|concrete)/i.test(`${slug} ${html.slice(0, 2200)}`);
     if (unrelated || !html.includes("/apps/cutlist/")) return "";
     return cutlistConversionCta({

@@ -2,6 +2,7 @@ import assert from "node:assert/strict";
 import { readFileSync, readdirSync } from "node:fs";
 import { join, resolve } from "node:path";
 import vm from "node:vm";
+import { makerByRoute } from "./maker-workflows.mjs";
 import { siteNavigationSource, siteMenuSource } from "./build-site-navigation.mjs";
 import { woodRuntimeSource } from "./build-wood-runtime.mjs";
 import { performanceProfile } from "./site-performance-profile.mjs";
@@ -13,6 +14,7 @@ const boundary = source.lastIndexOf("\n  renderSiteChrome();");
 assert(boundary >= 0, "Shared chrome initialization boundary is missing");
 const context = vm.createContext({ window: { location: { pathname: "/" } } });
 vm.runInContext(source.slice(0, boundary) + `
+  globalThis.pageAction = pageAction;
   globalThis.renderHeader = pathname => {
     window.location.pathname = pathname;
     deferredMenus.clear();
@@ -40,6 +42,7 @@ const files = collect().sort();
 const summary = {
   htmlPages: files.length,
   navigationPages: 0,
+  contextualActions: 0,
   sharedRuntimePages: 0,
   woodRuntimePages: 0,
   redirectPages: 0,
@@ -68,6 +71,24 @@ for (const file of files) {
   assert(anchor.includes(`href="${summary.cta.href}"`), `${route}: wrong download destination`);
   assert.equal(contents.replace(/<[^>]*>/g, "").trim(), summary.cta.label, `${route}: wrong CTA copy`);
   assert(!anchor.includes("data-app-store-link"), `${route}: landing link must not be rewritten to the store`);
+  const marker = html.match(/<meta name="apple-itunes-app"[^>]+data-maker=[^>]*>/)?.[0];
+  const workflow = marker && Object.fromEntries([...marker.matchAll(/data-(\w+)="([^"]+)"/g)].map(([, key, value]) => [key, value]));
+  const action = context.pageAction(workflow);
+  const maker = makerByRoute.get(route);
+  if (maker) {
+    const expected = route === maker.landing ? ["Free calculator", maker.tool] : [maker.name + " app", maker.landing];
+    assert.deepEqual(Array.from(action || []), expected, route + ": wrong app or calculator");
+  } else if (route === "/tools/") {
+    assert.equal(action?.[1], "#project-guides");
+    assert(html.includes('id="project-guides"'));
+  } else if (["/tools/woodworking/", "/tools/construction/", "/tools/textiles/"].includes(route)) {
+    assert.equal(action?.[1], "/tools/");
+  } else if (route === "/") {
+    assert.equal(action?.[1], summary.cta.href);
+  } else {
+    assert.equal(action, null, route + ": unexpected contextual link");
+  }
+  if (action) summary.contextualActions += 1;
   summary.navigationPages += 1;
   summary[isWood ? "woodRuntimePages" : "sharedRuntimePages"] += 1;
   const section = file === "index.html" ? "home" : file.split("/")[0];

@@ -1,6 +1,7 @@
 import { readdirSync, readFileSync, writeFileSync } from "node:fs";
 import { dirname, join, resolve } from "node:path";
 import { fileURLToPath } from "node:url";
+import { makerByRoute, makers } from "./maker-workflows.mjs";
 import { plywoodCoreSource } from "./build-plywood-core.mjs";
 import { homeRuntimeSource } from "./build-home-runtime.mjs";
 import { sheetRuntimeSource } from "./build-sheet-runtime.mjs";
@@ -25,8 +26,7 @@ const FOOTER_END = "<!-- shared-footer:end -->";
 const headerMount = "<div data-site-header></div>";
 const footerMount = "<div data-site-footer></div>";
 const siteChromeScript = '  <script defer src="/assets/site-navigation.js"></script>';
-const appStoreId = "6768171871";
-const tileFitAppStoreId = "6792627022";
+const appStoreId = makers.cutlist.id;
 const providerToken = String(process.env.APPLE_PROVIDER_TOKEN || "").trim();
 
 function collectHtmlFiles(dir = root, prefix = "") {
@@ -144,18 +144,22 @@ function tileFitCampaignFor(file) {
 }
 
 function applySmartAppBanner(html, file) {
-  const tileFitCampaign = tileFitCampaignFor(file);
-  const campaign = tileFitCampaign || cutlistCampaignFor(file);
-  const selectedAppStoreId = tileFitCampaign ? tileFitAppStoreId : appStoreId;
+  const route = "/" + file.replace(/index\.html$/, "");
+  const maker = makerByRoute.get(route);
+  const kind = route === maker?.landing ? "app-page" : route === maker?.guide || file.startsWith("learn/") ? "guide" : "calculator";
+  // Preserve existing campaign names so historical CutList and TileFit counts stay comparable.
+  const campaign = tileFitCampaignFor(file) || (maker && maker !== makers.cutlist
+    ? `smart-${maker.key}-${kind}` : cutlistCampaignFor(file) || (maker ? "smart-calculator" : ""));
+  const selectedAppStoreId = maker?.id ?? (file.startsWith("legal/TileFit/") ? makers.tilefit.id : appStoreId);
   const withoutExisting = html.replace(/\s*<meta\s+name="apple-itunes-app"[^>]*>/g, "");
   if (!campaign || !withoutExisting.includes('name="viewport"')) return withoutExisting;
   const affiliateData = [
     providerToken && /^\d+$/.test(providerToken) ? `pt=${providerToken}` : "",
     `ct=${campaign}`,
   ].filter(Boolean).join("&amp;");
-  const route = file === "index.html" ? "/" : `/${file.replace(/index\.html$/, "")}`;
+  const workflow = maker ? ` data-maker="${maker.key}" data-name="${maker.name}" data-app="${maker.landing}" data-guide="${maker.guide}" data-calculator="${maker.tool}" data-store-id="${maker.id}"` : "";
   const content = `app-id=${selectedAppStoreId}, affiliate-data=${affiliateData}, app-argument=https://woodcuttool.com${route}`;
-  return withoutExisting.replace(/(<meta\s+name="viewport"[^>]*>)/, `$1\n  <meta name="apple-itunes-app" content="${content}">`);
+  return withoutExisting.replace(/(<meta\s+name="viewport"[^>]*>)/, `$1\n  <meta name="apple-itunes-app" content="${content}"${workflow}>`);
 }
 
 function applySharedChromeMounts(html) {

@@ -2,6 +2,7 @@ import { mkdirSync, readFileSync, writeFileSync } from "node:fs";
 import { resolve } from "node:path";
 import { transform } from "lightningcss";
 import { SITE, ogTags, breadcrumbJsonLd } from "./seo-meta.mjs";
+import { makerByRoute } from "./maker-workflows.mjs";
 import { tradeTools } from "./trade-tools.mjs";
 import { defaults, solve, escape as e } from "../assets/trade/shared.js";
 import { resultHtml } from "../assets/trade/result.js";
@@ -30,7 +31,7 @@ function form(tool) {
     sections.at(-1).fields.push(field);
   }
   return `<form id="trade-form" data-family="${tool.family}" data-tool="${tool.slug}" novalidate autocomplete="off">
-    <div class="tr-head"><h2>Inputs</h2><label>Units <select id="trade-unit" disabled><option value="mm">mm</option><option value="in">in</option></select></label></div>
+    <div class="tr-head"><h2>Inputs</h2><label>${tool.family === "airflow" ? "Lengths" : "Units"} <select id="trade-unit" disabled><option value="mm">mm</option><option value="in">in</option></select></label></div>
     <fieldset disabled><legend class="visually-hidden">${e(tool.name)}</legend>
     ${sections.map(group => `<fieldset><legend>${e(group.name)}</legend><div class="tr-fields">${group.fields.map(input).join("")}</div></fieldset>`).join("\n")}
     <p role="alert" tabindex="-1" class="tr-warning" id="trade-error" hidden></p>
@@ -42,7 +43,8 @@ function form(tool) {
 function page(tool) {
   const { route, category, section, family, name, description, intro, method, example, related, sources, app } = tool;
   const canonical = SITE + route, title = name + " | WoodCutTool";
-  const trail = [["Home", "/"], ["Tools", "/tools/"], [section === "woodworking" ? "Woodworking" : "Construction", "/tools/" + section + "/"]];
+  const maker = makerByRoute.get(route);
+  const trail = [["Home", "/"], ["Tools", "/tools/"], [section[0].toUpperCase() + section.slice(1), "/tools/" + section + "/"]];
   const schema = { "@context": "https://schema.org", "@type": "WebApplication", url: canonical, name, description,
     applicationCategory: "UtilitiesApplication", operatingSystem: "Any", isAccessibleForFree: true,
     offers: { "@type": "Offer", price: "0", priceCurrency: "USD" }, inLanguage: "en",
@@ -91,12 +93,12 @@ function page(tool) {
     <aside class="tr-next"><div><h2>Continue with ${e(app[0])}</h2><p>${e(app[2])}</p>
       <small>This browser calculator is free. The app requires a subscription.</small></div>${link(["View " + app[0] + " →", app[1]])}</aside>
     <section class="tr-method" id="method">
-      <div><h2>Worked example</h2><p>${e(example)}</p></div>
+      <div><h2>Worked example</h2><p>${e(example)}</p>${maker?.tool === route ? link([maker.lesson + " →", maker.guide]) : ""}</div>
       <div><h2>How it works</h2>${method.map(([title, body]) => `<h3>${e(title)}</h3><p>${e(body)}</p>`).join("")}</div>
     </section>
     <footer class="tr-links">
       <div><h2>Technical references</h2>${sources.map(link).join("")}</div>
-      <div><h2>Related tools and guides</h2>${related.map(link).join("")}</div>
+      <div><h2>Related tools and guides</h2>${related.filter(([, href]) => maker?.tool !== route || href !== maker.guide).map(link).join("")}</div>
       <p>For layout and estimating only. Check actual materials, product instructions and site conditions before ordering or cutting. These calculations cannot establish structural safety or code compliance. <a href="/disclaimer/">Read the limitations</a>.</p>
     </footer>
   </main>

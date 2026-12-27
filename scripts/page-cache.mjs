@@ -14,7 +14,7 @@ const pageHash = html => hash(html + initialDependencies(html).join("\n"));
 // Store digests only, outside the published tree. CI builds start clean.
 export function postprocessCache(token) {
   const key = createHash("sha256").update(token);
-  for (const path of ["scripts/apply-nav-cta.mjs", "scripts/loading-hints.mjs",
+  for (const path of ["scripts/apply-nav-cta.mjs", "scripts/maker-workflows.mjs", "data/app-store-apps.json", "scripts/loading-hints.mjs",
     "scripts/site-performance-profile.mjs", "scripts/build-fast-assets.mjs",
     "scripts/build-wood-runtime.mjs", "assets/site-chrome.js", "assets/app.js",
     "scripts/image-delivery.mjs", "scripts/nearby-images.js"]) {

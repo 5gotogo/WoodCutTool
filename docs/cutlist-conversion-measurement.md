@@ -48,6 +48,18 @@ destination type, and destination route. It can report navigation and action
 rates, but it must not claim that a project result was correct, that a download
 was used, or that an App Store visit became an install.
 
+## Calculator, guide and app links
+
+Use the daily JSON or CSV rows to compare the 15 Maker & Calculator apps. Group by `cluster` (app key), `route` (source page), `placement` and `destination_type`.
+
+- Filter `maker_click` by destination `guide` or `calculator` to see which links people use to check an example or run the calculation.
+- Filter `maker_click` by destination `app` to compare referrals to the paid product page from each calculator or guide.
+- Count `app_store_outbound` for the other 14 apps and retain the existing `app_store_click` for CutList. A redirect and a click can represent the same action. Keep their counts separate.
+
+Each row counts clicks. One visitor can click several times. The counters cannot join a visitor across pages or confirm a download, trial or subscription. Compare organic landing-page clicks in Search Console and campaign results in App Store Connect separately. When comparing two periods, use the same pages and the same number of days. Report newly published pages separately until they have a baseline.
+
+The collector validates source and destination pairs against `functions/lib/maker-links.js`, generated from `scripts/maker-workflows.mjs` by `npm run sitemap`. A click sends only public routing fields and the existing coarse device and scenario fields. Link query strings, calculation inputs and project data are excluded. No new database tables are required.
+
 ## Apple campaign attribution
 
 Set `APPLE_PROVIDER_TOKEN` to the numeric provider token from App Store Connect

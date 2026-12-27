@@ -4,6 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <link rel="preload" data-site-bootstrap as="script" href="/assets/site-navigation.js" fetchpriority="low">
+  <meta name="apple-itunes-app" content="app-id=6784882437, affiliate-data=ct=smart-stringer-calculator, app-argument=https://woodcuttool.com/stringer/" data-maker="stringer" data-name="Stringer" data-app="/apps/stringer/" data-guide="/learn/stair-stringer-calculator-inputs-explained/" data-calculator="/stair-stringer-calculator/" data-store-id="6784882437">
   <title>Stringer Calculator — Quick Stair Rise &amp; Run Layout</title>
   <meta name="description" content="Quick stringer calculator for stair layout. Estimate risers, treads, stair angle, plumb-cut angle, and stringer length from total rise and run.">
   <meta name="robots" content="index,follow">
@@ -42,17 +43,17 @@
   <a class="skip-link" href="#main">Skip to content</a>
   <div data-site-header></div>
   <main id="main">
-    <section class="section"><p class="breadcrumb"><a href="/">Home</a> / Stringer Calculator</p><p class="eyebrow">Stair layout tool</p><h1>Stringer Calculator</h1><p class="lead">Calculate riser count, riser height, tread depth, stair angle, plumb cut angle, and approximate stringer length from total rise and run.</p><p class="lead">Need code checks, a stringer drawing, and a printable cut sheet? Get the <a href="/apps/stringer/">Stringer app for iPhone</a>.</p></section>
+    <section class="section"><p class="breadcrumb"><a href="/">Home</a> / Stringer Calculator</p><p class="eyebrow">Stair layout tool</p><h1>Stringer Calculator</h1><p class="lead">Calculate riser count, riser height, tread depth, stair angle, plumb cut angle, and approximate stringer length from total rise and run.</p><p class="lead">Enter 0 for total run to use the target tread depth. <a href="/learn/stair-stringer-calculator-inputs-explained/">See a worked example</a>.</p></section>
     <section class="section tool-layout">
       <div class="tool-panel">
         <form id="stair-form">
           <fieldset>
             <legend>Stair dimensions</legend>
             <div class="input-grid four">
-              <label>Total rise (in) <input name="totalRise" type="number" min="1" step="0.01" value="108"></label>
-              <label>Total run (in) <input name="totalRun" type="number" min="0" step="0.01" value="120"></label>
-              <label>Max riser (in) <input name="maxRiser" type="number" min="1" step="0.01" value="7.75"></label>
-              <label>Target tread (in) <input name="targetTread" type="number" min="1" step="0.01" value="10"></label>
+              <label>Total rise (in) <input name="totalRise" type="number" required min="1" step="0.01" value="108"></label>
+              <label>Total run (in) <input name="totalRun" type="number" required min="0" step="0.01" value="120"></label>
+              <label>Max riser (in) <input name="maxRiser" type="number" required min="1" step="0.01" value="7.75"></label>
+              <label>Target tread (in) <input name="targetTread" type="number" required min="1" step="0.01" value="10"></label>
             </div>
           </fieldset>
           <button class="button" type="submit">Calculate stringer</button>
@@ -63,9 +64,9 @@
         <p class="placeholder">Run the calculator to get riser height, tread depth, number of steps, and cutting angles.</p>
       </aside>
     </section>
-    <section class="section"><div class="grid tools"><article class="card"><h2>CutList</h2><p>Optimize straight board cuts before buying lumber.</p><a class="card-link" href="/cutlist/">Open CutList</a></article><article class="card"><h2>Tile calculator</h2><p>Estimate floor tile count, boxes, and waste.</p><a class="card-link" href="/tile-calculator/">Open tile calculator</a></article><article class="card"><h2>QuiltFit</h2><p>Calculate quilt blocks, backing, batting, and binding.</p><a class="card-link" href="/quiltfit/">Open QuiltFit</a></article></div></section>
+  <section class="section"><p>Save stair layouts and export a printable PDF with <a href="/apps/stringer/">Stringer for iPhone</a>. Subscription required.</p></section>
   <!-- related-guides:start -->
-    <section class="section"><div class="section-heading compact"><p class="eyebrow">Related guides</p><h2>Learn the method behind this calculator.</h2></div><div class="grid tools"><article class="card"><h2>DIY workshop planning guide</h2><a class="card-link" href="/learn/diy-workshop-planning-guide/">Read the diy workshop planning guide guide</a></article></div></section>
+    <section class="section"><div class="section-heading compact"><p class="eyebrow">Related guides</p><h2>Learn the method behind this calculator.</h2></div><div class="grid tools"><article class="card"><h2>Stair stringer inputs</h2><a class="card-link" href="/learn/stair-stringer-calculator-inputs-explained/">Read the stair stringer inputs guide</a></article><article class="card"><h2>Stair landing materials</h2><a class="card-link" href="/learn/stair-landing-material-estimate/">Read the stair landing materials guide</a></article></div></section>
   <!-- related-guides:end -->
   </main>
   <script type="application/ld+json">

@@ -177,6 +177,29 @@
   document.addEventListener("input", startCalculator, true);
   document.addEventListener("submit", startCalculator, true);
 
+  // Only emit the site's declared public destinations, never URL parameters or project data.
+  const workflow = document.querySelector("meta[data-maker]")?.dataset;
+  function trackMakerLink(link) {
+    if (!workflow || link.hasAttribute("download") || link.hasAttribute("data-conversion-event")) return;
+    const placement = link.closest(".site-header") ? "navigation" : link.closest(".site-footer") ? "footer" : "content";
+    const details = { cluster: workflow.maker, source_route: location.pathname, placement };
+    if (link.origin === location.origin && link.pathname !== location.pathname) {
+      const type = ["app","guide","calculator"].find(key => workflow[key] === link.pathname);
+      if (type) {
+        track("maker_click", { ...details, destination_type: type, destination_route: workflow[type] });
+        return;
+      }
+    }
+    // CutList already has its own click and redirect events.
+    if (workflow.maker === "cutlist") return;
+    const url = new URL(link.href);
+    const product = url.origin === location.origin && url.pathname === "/go/app-store/"
+      ? url.searchParams.get("product") : url.origin === "https://apps.apple.com" ? url.pathname : null;
+    if (product?.endsWith("/id" + workflow.storeId) && !url.search.includes("see-all")) {
+      track("app_store_outbound", { ...details, app: workflow.maker });
+    }
+  }
+
   function trackedLinkDetails(link) {
     const details = {};
     const fields = {
@@ -199,6 +222,8 @@
   }
 
   document.addEventListener("click", (event) => {
+    const anchor = event.target.closest?.("a[href]");
+    if (anchor instanceof HTMLAnchorElement && workflow) trackMakerLink(anchor);
     const link = event.target.closest?.("[data-conversion-event]");
     if (!(link instanceof HTMLAnchorElement)) return;
     track(link.dataset.conversionEvent, trackedLinkDetails(link));

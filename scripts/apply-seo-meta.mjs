@@ -19,7 +19,7 @@ const cutlist = JSON.parse(readFileSync(join(root, "data", "app-store-apps.json"
 const pages = {
   "index.html": {
     title: "Plywood Cutting Calculator & Cut List Optimizer | WoodCutTool",
-    desc: "Plan plywood cuts with CutList for iPhone and iPad. Keep projects offline, review sheet layouts, and use Pro PDF exports. Try our free browser calculator."
+    desc: "Try the free plywood cutting calculator. Plan sheet layouts, compare waste and explore cut list, HVAC, tile and stair calculators with worked examples."
   },
   "about/index.html": {
     title: "About WoodCutTool & Our Editorial Process",

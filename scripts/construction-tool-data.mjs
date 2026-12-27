@@ -187,16 +187,20 @@ const tools = [
     slug: "crown-molding-angle-calculator",
     name: "Crown Molding Angle Calculator",
     title: "Crown Molding Angle Calculator — Miter & Bevel Setup",
-    description: "Free crown molding angle calculator. Estimate compound miter and bevel settings from a corner angle and spring angle for planning test cuts.",
+    description: "Free crown molding angle calculator for flat cuts. Enter the included wall angle and wall-side spring angle to estimate compound miter and bevel settings.",
     category: "Finish carpentry",
     type: "crown",
     h1: "Crown Molding Angle Calculator",
-    intro: "Estimate compound miter saw settings for symmetric crown molding corners. Enter the measured corner angle and spring angle, then make a test cut on scrap before cutting finished stock.",
-    inputs: [["Corner angle (°)", "corner", 90, 0.1], ["Spring angle (°)", "spring", 45, 0.1], ["Molding face width (in)", "face", 4.25, 0.1]],
-    formula: "The calculation uses the corner half-angle and spring angle to estimate compound miter and bevel settings. It is most useful for standard, symmetrical inside or outside corners.",
-    detail: "Walls are often not square and molding profiles vary. Use these values to set up test cuts, label the cut direction, and verify fit against the actual corner before cutting expensive material.",
+    intro: "Find compound saw angles for matching crown profiles laid flat. Enter the angle between the two walls as seen from above and the angle between the installed crown’s broad back and the wall.",
+    inputs: [["Included wall angle (°)", "corner", 90, 0.01], ["Wall-side spring angle (°)", "spring", 45, 0.01], ["Molding face width (in)", "face", 4.25, 0.001]],
+    formula: "For equal cuts on a level run, let C be the included wall angle and S the wall-side spring angle. In degrees, miter = arctan(sin S ÷ tan(C/2)) and bevel = arcsin(cos S × cos(C/2)).",
+    detail: "At a 90° corner with a 45° spring, expect about 35.26° miter and 30° bevel. With a 38° spring at the same corner, expect 31.62° miter and 33.86° bevel.",
     related: ["fraction-calculator", "inch-mm-converter", "cut-list-calculator", "shelf-sag-calculator"],
-    faqs: [["Why does crown molding need two angles?", "Crown is installed at an angle between wall and ceiling, so a compound miter saw changes both miter and bevel for a flat cut."], ["Will this work for every crown profile?", "It is a planning starting point. Verify the molding spring angle and test on scrap because profiles and installation positions differ."]]
+    faqs: [
+      ["Which spring angle should I use for 52°/38° crown?", "If the profile meets the wall at 38° and the ceiling at 52°, enter 38°. Check the wall edge on the profile drawing before choosing the angle."],
+      ["Should I enter 92° or 88° for a 92° inside corner?", "Enter 92°, the full opening between the walls. The change in travel direction around that corner is 88°. The calculator handles the geometry of the two matching cuts."],
+      ["Can I use these settings for nested crown?", "These settings apply only to crown lying flat. Nested crown uses a different setup. Follow your saw manual for the cutting method, direction and capacity, then check the fit on scrap."]
+    ]
   },
   {
     slug: "stair-calculator",

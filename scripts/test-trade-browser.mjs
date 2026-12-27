@@ -71,6 +71,11 @@ async function capture(file) {
 const metrics = () => evaluate('[...document.querySelectorAll(".tr-totals dd")].map(el=>el.textContent)');
 const expected = (t, patch = {}, unit = "mm") => solve(t, { ...defaults(t), ...patch }, unit).metrics.map(([,v]) => String(v));
 const changes = {
+  "duct-size-calculator": ["cfm", 500],
+  "drop-ceiling-tile-calculator": ["width", 4800],
+  "fabric-yardage-calculator": ["qty", 15],
+  "knitting-gauge-calculator": ["stitches", 20],
+  "box-cushion-calculator": ["qty", 3],
   "sheet-stock-cost-calculator": ["qty", 23],
   "cabinet-pull-hole-calculator": ["sets", 7],
   "segmented-ring-calculator": ["segments", 16],

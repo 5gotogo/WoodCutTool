@@ -191,6 +191,7 @@ ${head({ title: `${title} | WoodCutTool`, description, canonical, jsonLd }).repl
           <a class="button" href="${app.url}" rel="noopener noreferrer">Download DuctLab on App Store</a>
           <a class="button secondary" href="${ductLabPath}">Explore DuctLab</a>
         </div>
+        <p>Check clear openings with the <a href="/duct-size-calculator/">duct size calculator</a> or lay out a <a href="/rectangular-duct-transition-calculator/">rectangular transition</a> or <a href="/round-reducer-calculator/">concentric reducer</a> for free.</p>
         <p class="ductlab-store-note"><a href="${supportPath}">DuctLab support</a></p>
       </section>
     </article>

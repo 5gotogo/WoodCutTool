@@ -156,6 +156,9 @@
 
     // Keep newest additions first and limit the dropdown to four recent tools.
     const latestTools = [
+      { href: "/duct-size-calculator/", title: "HVAC Duct Size", description: "Compare openings from CFM" },
+      { href: "/drop-ceiling-tile-calculator/", title: "Drop Ceiling Tiles", description: "Plan panels and borders" },
+      { href: "/tools/textiles/", title: "Fabric and Yarn", description: "Yardage, cushions and gauge" },
       { href: "/sheet-stock-cost-calculator/", title: "Sheet Stock Costs", description: "Compare two sheet sizes" },
       { href: "/cabinet-pull-hole-calculator/", title: "Cabinet Pulls", description: "Map mirrored hole positions" },
       { href: "/plank-flooring-calculator/", title: "Plank Flooring", description: "Stagger plank joints" },
@@ -317,6 +320,22 @@
     insertFallback(html);
   }
 
+  // The shared header is prebuilt once. Match its action to the current page after mounting.
+  function pageAction(workflow) {
+    const path = route();
+    if (workflow) {
+      return path === workflow.app
+        ? ["Free calculator", workflow.calculator]
+        : [workflow.name + " app", workflow.app];
+    }
+    if (path === "/tools/") return ["Project guides", "#project-guides"];
+    if (["/tools/textiles/", "/tools/construction/", "/tools/woodworking/"].includes(path)) {
+      return ["All calculators", "/tools/"];
+    }
+    if (path === "/") return ["CutList app", "/apps/cutlist/"];
+    return null;
+  }
+
   function renderSiteChrome() {
     mount("[data-site-header]", ".site-header", header(), (html) => {
       const skipLink = document.querySelector(".skip-link");
@@ -326,6 +345,15 @@
         document.body.insertAdjacentHTML("afterbegin", html);
       }
     });
+
+    const target = pageAction(document.querySelector("meta[data-maker]")?.dataset);
+    const action = document.querySelector(".site-header .nav-download-cta");
+    if (target && action) {
+      const [label, href] = target;
+      action.href = href;
+      action.setAttribute("aria-label", label);
+      action.querySelector("[data-platform-label-text]").textContent = label;
+    }
 
     mount("[data-site-footer]", ".site-footer", footer(), (html) => {
       document.body.insertAdjacentHTML("beforeend", html);

@@ -96,7 +96,7 @@ const reducer = {
     ["BCcampus · Radial line pattern development", "https://pressbooks.bccampus.ca/pressbookbccampussmlt1/part/radial-line/"],
     ["BCcampus · Frustum of a cone", "https://pressbooks.bccampus.ca/pressbookbccampussmlt1/chapter/frustum-of-a-cone/"]
   ],
-  related: [squareToRound, ["Rectangular duct transition", "/rectangular-duct-transition-calculator/"], ["Sheet calculator", "/sheet-calculator/"]],
+  related: [["Duct sizing from CFM", "/duct-size-calculator/"], squareToRound, ["Rectangular duct transition", "/rectangular-duct-transition-calculator/"], ["Sheet calculator", "/sheet-calculator/"]],
   app: [...ductLab, "For jobs that also need elbows or square-to-round fittings, use DuctLab to organize those parts, estimate stock and prepare a job PDF."]
 };
 
@@ -176,7 +176,7 @@ const transition = {
     ["BCcampus · Duct fittings, transitions without seams", "https://pressbooks.bccampus.ca/ductfittings/chapter/transitions/"],
     ["BCcampus · True lengths from plan view", "https://pressbooks.bccampus.ca/pressbookbccampussmlt1/part/triangulation/"]
   ],
-  related: [squareToRound, ["Round reducer flat pattern", "/round-reducer-calculator/"], ["U-channel flat pattern", "/u-channel-flat-pattern-calculator/"]],
+  related: [["Duct sizing from CFM", "/duct-size-calculator/"], squareToRound, ["Round reducer flat pattern", "/round-reducer-calculator/"], ["U-channel flat pattern", "/u-channel-flat-pattern-calculator/"]],
   app: [...ductLab, "Enter the openings and center offsets in DuctLab to save the transition with the rest of a job, total material costs and share a fitting PDF."]
 };
 

@@ -1,7 +1,7 @@
 const quiltFitCta = () => `
   <div class="cta-panel" id="download-quiltfit">
     <h3>Design the full quilt in QuiltFit for iPhone</h3>
-    <p>Move from this quick estimate into the app to design patterns, build fabric shopping lists, track cut pieces, and follow step-by-step sewing.</p>
+    <p>Design patterns, build fabric shopping lists and track sewing in <a href="/apps/quiltfit/">QuiltFit</a>. Subscription required.</p>
     <div class="cta-row">
       <a class="button" href="${QUILTFIT_APP_STORE_URL}" rel="nofollow">Download QuiltFit iOS</a>
     </div>

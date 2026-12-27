@@ -1,3 +1,4 @@
+import { makerLinks } from './maker-links.js';
 import { topicLinks } from './topic-links.js';
 import { conversionRoutes } from './conversion-routes.js';
 
@@ -18,6 +19,20 @@ export function aggregateRecord(input, now = new Date()) {
   let placement = placements.has(source) ? source : /result/.test(source) ? 'result' : 'other';
   if (input.event === 'calculator_complete' && outcomes.has(input.details?.result_class)) {
     placement = 'outcome|' + input.details.result_class;
+  }
+  if (input.event === 'maker_click' || input.event === 'app_store_outbound') {
+    const d = input.details;
+    const m = typeof d.cluster === 'string' && Object.hasOwn(makerLinks, d.cluster) && makerLinks[d.cluster];
+    if (!m || d.source_route !== input.path || ![m.app,m.calculator,m.guide,...m.extra].includes(input.path) ||
+        !['content','navigation','footer'].includes(d.placement)) throw Error('invalid-maker-source');
+    if (input.event === 'maker_click') {
+      if (!['app','guide','calculator'].includes(d.destination_type) || d.destination_route !== m[d.destination_type] ||
+          d.destination_route === input.path) throw Error('invalid-maker-link');
+      placement = [d.placement,d.destination_type,d.destination_route,d.cluster].join('|');
+    } else {
+      if (d.app !== d.cluster || d.destination_route !== undefined) throw Error('invalid-maker-app');
+      placement = [d.placement,'store','',d.cluster].join('|');
+    }
   }
   // Reuse the existing primary key. Only persist bounded, published actions.
   if (['topic_action_click', 'pillar_guide_click'].includes(input.event)) {
@@ -59,7 +74,8 @@ export function reportRow(row) {
   if (row.event === 'calculator_complete' && row.placement.startsWith('outcome|')) {
     return { ...row, placement: 'other', result_class: row.placement.split('|')[1] };
   }
-  const [placement, destination_type, destination_route] = row.placement.split('|');
+  const [placement, destination_type, destination_route, maker] = row.placement.split('|');
+  if (maker) return { ...row, placement, cluster: maker, destination_type, destination_route };
   return { ...row, placement, cluster: row.route.split('/')[3], destination_type, destination_route };
 }
 

@@ -17,7 +17,7 @@
   const stringerCta = () => `
     <div class="cta-panel" id="download-stringer">
       <h3>Take this stair layout to the job site with Stringer for iPhone</h3>
-      <p>Save stair projects offline, compare code-checked riser options, and export a printable stair cut sheet before you cut.</p>
+      <p>Save projects and export a printable PDF in <a href="/apps/stringer/">Stringer</a>. Subscription required. Enter your measurements separately.</p>
       <div class="cta-row">
         <a class="button" href="${STRINGER_APP_STORE_URL}" rel="nofollow">Download Stringer</a>
       </div>
@@ -89,7 +89,11 @@
       const totalRun = numberValue(form, "totalRun", 120);
       const maxRiser = numberValue(form, "maxRiser", 7.75);
       const targetTread = numberValue(form, "targetTread", 10);
-      const risers = Math.max(1, Math.ceil(totalRise / maxRiser));
+      const risers = Math.ceil(totalRise / maxRiser);
+      if (!Number.isFinite(risers) || risers < 2 || risers > 500) {
+        result.textContent = "Check the total rise and maximum riser. This flight preview supports 2 to 500 risers.";
+        return;
+      }
       const treads = Math.max(1, risers - 1);
       const riserHeight = totalRise / risers;
       const treadDepth = totalRun > 0 ? totalRun / treads : targetTread;
@@ -107,7 +111,7 @@
         .map((count) => {
           const optionTreads = count - 1;
           const optionRiser = totalRise / count;
-          const optionTread = totalRun / optionTreads;
+          const optionTread = totalRun > 0 ? totalRun / optionTreads : targetTread;
           const comfort = 2 * optionRiser + optionTread;
           const status = optionRiser <= maxRiser ? "Within target riser" : "Above target riser";
           return `<article class="card"><h3>${count} risers</h3><p><strong>${format(optionRiser)} in</strong> riser · <strong>${format(optionTread)} in</strong> tread</p><p>Comfort check: 2R + T = ${format(comfort)} in · ${status}</p></article>`;

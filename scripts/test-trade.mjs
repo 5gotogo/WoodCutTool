@@ -8,7 +8,7 @@ const read = path => readFileSync(new URL(".." + path, import.meta.url), "utf8")
 const hub = read("/tools/index.html");
 const index = JSON.parse(hub.match(/id="tool-index">([^<]+)/)[1]);
 assert.equal(new Set(index.map(entry => entry[1])).size, index.length);
-assert.equal(new Set(tradeTools.map(t => t.slug)).size, 10);
+assert.equal(new Set(tradeTools.map(t => t.slug)).size, 15);
 for (const tool of tradeTools) {
   const values = defaults(tool);
   const result = solve(tool, values);

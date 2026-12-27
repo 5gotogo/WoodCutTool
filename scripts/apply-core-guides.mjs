@@ -3,6 +3,7 @@ import {readFileSync, writeFileSync} from 'node:fs';
 import {resolve} from 'node:path';
 
 const apps = {
+  TileFit: ['/apps/tilefit-tile-layout-planner/', 'Compare tile patterns in TileFit'],
   CutList: ['/apps/cutlist/', 'Keep plywood layouts and export a PDF in CutList'],
   Casework: ['/apps/casework-cabinet-cut-lists/', 'Plan cabinet parts in Casework'],
   Stringer: ['/apps/stringer/', 'Compare stair layouts in Stringer'],
@@ -31,6 +32,8 @@ const cases = [
     '/cabinet-cut-list-calculator/', 'Check the cabinet opening', '/drawer-box-calculator/', 'Plan the matching drawers'],
   ['/drawer-box-calculator/', 'Casework', 'A captured bottom changes both dimensions', 'A 22 in opening with 1 in total clearance gives a 21 in box. The sample uses 23 in depth and ½ in walls. Adding two ¼ in groove allowances to the inside dimensions gives a 20½ × 22½ in bottom. Switch to applied to compare a 21 × 23 in bottom.',
     '/templates/drawer-box-cut-list/', 'Inspect the two plywood thicknesses', '/cabinet-cut-list-calculator/', 'Check the surrounding case'],
+  ['/tile-calculator/', 'TileFit', 'How many boxes cover a 12 × 10 ft room?', 'For 12 in square tiles with a ⅛ in joint, the sample grid has 120 positions. Add 10% to get 132 tiles. At 15 ft² per box, the order rounds up to nine boxes costing $378. Change the allowance to 13% and 136 tiles require a tenth box.',
+    '/learn/tile-calculator-inputs-explained/', 'Check the box calculation', '/l-shaped-tile-calculator/', 'Estimate an L-shaped room'],
   ['/stair-calculator/', 'Stringer', 'Why the example has 14 risers and 13 treads', 'Divide 108 in of rise by the sample 7.75 in target and round the count up to 14. Each rise is about 7.71 in. With the upper floor as the last landing, 120 in of run divides into 13 treads of about 9.23 in. Compare a different tread count before choosing a layout.',
     '/rise-run-calculator/', 'Try a fixed riser count', '/stair-stringer-calculator/', 'Review the stringer geometry'],
   ['/deck-stair-calculator/', 'Stringer', 'How a lower landing changes the first estimate', 'With 48 in of rise, a 7.75 in target gives seven risers and six treads. A 72 in run leaves 12 in per tread. If the finished landing is 2 in lower, the rise becomes 50 in. The count stays at seven but each rise increases from about 6.86 to 7.14 in.',
@@ -62,7 +65,7 @@ function render([route, app, title, body, primary, action, secondary, follow]) {
   const [appHref,appLabel] = apps[app];
   const links = [[primary,action],[secondary,follow]];
   const anchor = (url,text) => `<a href="${url}" style="display:inline-block;padding:.6rem 0;text-decoration:underline;text-underline-offset:.2em;font-weight:650">${text} →</a>`;
-  const offer = home || landing ? '' : `<div style="border-top:1px solid #d7d2c5;margin-top:.55rem;padding-top:.5rem">${anchor(appHref,appLabel)} <small>Subscription required. Enter your measurements in the app separately.</small></div>`;
+  const offer = home || landing || app === 'TileFit' ? '' : `<div style="border-top:1px solid #d7d2c5;margin-top:.55rem;padding-top:.5rem">${anchor(appHref,appLabel)} <small>Subscription required. Enter your measurements in the app separately.</small></div>`;
   const block = `<!-- worked-check:start --><section data-worked-check class="${home?'app-home-wrap':guide?'article-application-panel':'section'}"><div style="padding:clamp(1rem,3vw,2rem);background:#f1f5ee;border-left:4px solid #2f6f4e;border-radius:6px;color:#1e2a23;overflow-wrap:anywhere">
     <p style="font-weight:700;font-size:.8rem;letter-spacing:.08em;margin:0 0 .5rem">WORKED EXAMPLE</p>
     <h2 style="font-size:clamp(1.25rem,2vw,1.7rem);line-height:1.25;margin:0">${title}</h2>

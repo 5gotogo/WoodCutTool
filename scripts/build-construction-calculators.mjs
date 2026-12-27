@@ -2,6 +2,7 @@ import { mkdirSync, writeFileSync } from "node:fs";
 import { dirname, join, resolve } from "node:path";
 import { fileURLToPath } from "node:url";
 import { constructionHubs, constructionTools } from "./construction-tool-data.mjs";
+import { makerByRoute } from "./maker-workflows.mjs";
 import { heroPicture, heroPreload } from "./lcp-images.mjs";
 
 const root = resolve(dirname(fileURLToPath(import.meta.url)), "..");
@@ -122,6 +123,7 @@ function toolPage(tool) {
   const canonical = `${siteUrl}${tool.route}`;
   const [visualSrc, visualAlt] = toolVisual(tool);
   const sectionName = tool.section === "woodworking" ? "Woodworking Tools" : "Construction Tools";
+  const maker = makerByRoute.get(tool.route);
   const cta = tool.engine === "CutListGenerator" || tool.engine === "SpacingEngine"
     ? `<a class="button" href="/apps/cutlist/">Optimize this cut list in CutList</a>`
     : `<a class="button secondary" href="/tools/">Browse all woodworking and construction tools</a>`;
@@ -174,7 +176,7 @@ function toolPage(tool) {
         <article class="card"><h3>Check the result</h3><p>${escapeHtml(tool.detail)}</p></article>
         <article class="card"><h3>Plan the next step</h3><p>Use the related calculators below to turn a first estimate into a material list, layout, or a more detailed project plan.</p></article>
       </div>
-      ${productBoundary}<div class="cta-row">${cta}</div>
+      ${maker ? `<p><a href="${maker.guide}">${escapeHtml(maker.lesson)} →</a></p>${["spring","shelf"].includes(maker.key) ? `<p class="notice">${escapeHtml(maker.upgrade)} <a href="${maker.landing}">View ${maker.name}</a> · Subscription required.</p>` : ""}` : productBoundary + `<div class="cta-row">${cta}</div>`}
     </section>
     ${tool.workedExample ? `<section class="section"><h2>${escapeHtml(tool.workedExample.title)}</h2><p>${escapeHtml(tool.workedExample.text)}</p><a href="#main">Use these inputs in the calculator</a></section>\n    ` : ""}${contextCards ? `<section class="section"><div class="section-heading compact"><p class="eyebrow">Project context</p><h2>Template, guide, and comparison links.</h2></div><div class="grid tools">${contextCards}</div></section>` : ""}
     <section class="section" id="faq">

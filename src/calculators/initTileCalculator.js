@@ -15,17 +15,22 @@ function initTileCalculator() {
     const pricePerBox = numberValue(form, "pricePerBox", 0);
 
     const roomArea = roomLength * roomWidth;
-    const moduleLength = (tileLength + grout) / 12;
-    const moduleWidth = (tileWidth + grout) / 12;
+    // n tiles have n−1 internal joints. Exclude phantom joints at the walls.
+    const roundUp = n => Math.ceil(n - 8 * Number.EPSILON * n);
+    const positions = (feet, inches) => Math.max(1, roundUp((feet * 12 + grout) / (inches + grout)));
     const tileArea = (tileLength * tileWidth) / 144;
-    const tilesLong = Math.max(1, Math.ceil(roomLength / moduleLength));
-    const tilesWide = Math.max(1, Math.ceil(roomWidth / moduleWidth));
+    const tilesLong = positions(roomLength, tileLength);
+    const tilesWide = positions(roomWidth, tileWidth);
     const fieldTiles = tilesLong * tilesWide;
-    const totalTiles = Math.ceil(fieldTiles * (1 + wastePercent / 100));
+    const totalTiles = roundUp(fieldTiles * (1 + wastePercent / 100));
     const coverageNeeded = totalTiles * tileArea;
-    const boxes = boxCoverage > 0 ? Math.ceil(coverageNeeded / boxCoverage) : 0;
+    const boxes = boxCoverage > 0 ? roundUp(coverageNeeded / boxCoverage) : 0;
     const estimatedCost = boxes * pricePerBox;
-    const cutRows = Math.max(0, tilesLong * 2 + tilesWide * 2 - 4);
+    if (![fieldTiles, totalTiles, boxes].every(Number.isSafeInteger) || !Number.isFinite(estimatedCost)) {
+      result.textContent = "Check room dimensions, tile sizes and box details before calculating.";
+      return;
+    }
+    const cutRows = fieldTiles - Math.max(0, tilesLong - 2) * Math.max(0, tilesWide - 2);
 
     const previewCells = Array.from({ length: Math.min(fieldTiles, 96) }, (_, index) => {
       const edge = index < tilesWide || index >= fieldTiles - tilesWide || index % tilesWide === 0 || index % tilesWide === tilesWide - 1;

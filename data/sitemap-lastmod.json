@@ -1,12 +1,12 @@
 {
   "/": {
-    "lastmod": "2026-12-23",
-    "hash": "d42d4ec93d50ff536a22c4ea966a9de492a22a8d3f01800b8645058b5ed0155a",
+    "lastmod": "2026-12-27",
+    "hash": "94b2d2afc08971a6a2fddb7acd953506c17f968f0f572f4a3ea4fc517a64c395",
     "hashVersion": 3
   },
   "/tools/": {
-    "lastmod": "2026-12-26",
-    "hash": "730bd57c810a88f2438de803a064e96707864bd26a7dc79dcbd1206e4d18382b",
+    "lastmod": "2026-12-27",
+    "hash": "70ebf4a3afae0d7343bbf2abae76312393e7dc0cd2d047b4bd283b9a596c6561",
     "hashVersion": 3
   },
   "/tools/components/": {
@@ -25,8 +25,8 @@
     "hashVersion": 3
   },
   "/learn/": {
-    "lastmod": "2026-12-23",
-    "hash": "b3311828d7bf00f6978969add8ddd0524b980e72b21cc25f28681c0e671cd7d1",
+    "lastmod": "2026-12-27",
+    "hash": "1245b7a870a47e6a5c00c0ce0191429e18bd2dd174bbe411f6e862417c333018",
     "hashVersion": 3
   },
   "/troubleshooting/": {
@@ -195,13 +195,13 @@
     "hashVersion": 3
   },
   "/apps/cutlist/": {
-    "lastmod": "2026-12-23",
-    "hash": "eede058c52149b381262a964cee82f00d7505d3ca673f0022e2021c9c8a85b03",
+    "lastmod": "2026-12-27",
+    "hash": "30a37b44e7b0b56318bb01a81d7deecb0fdf8c41c2c4c073b02129c9a7eda954",
     "hashVersion": 3
   },
   "/apps/quiltfit/": {
-    "lastmod": "2026-12-19",
-    "hash": "efe954d03b765071464b00be54cf779268302907f69bff7837858ac81e31efce",
+    "lastmod": "2026-12-27",
+    "hash": "7ea3d4fccd0d14c339cce01ec0a478b10be6f90fd13e06e0c6f27ed3a9b9213a",
     "hashVersion": 3
   },
   "/cutlist/": {
@@ -210,33 +210,33 @@
     "hashVersion": 3
   },
   "/quiltfit/": {
-    "lastmod": "2026-07-23",
-    "hash": "6131da666b08101cea1ec02fa59284dd620435f68dc01354ba2ed95b4cb47804",
+    "lastmod": "2026-12-27",
+    "hash": "bc9a42ec5cba4415ac81ef7597a7a1ae3ea4a5d8b601a2394c9d363690b08bec",
     "hashVersion": 3
   },
   "/tile-calculator/": {
-    "lastmod": "2026-07-31",
-    "hash": "88fe394228dbe13119f78706109ab0de21ba187bf49383794471d6b162b5a311",
+    "lastmod": "2026-12-27",
+    "hash": "0dd886b719fdb90dd2afb91b5b8562710437c168489ef25b6608cf3f5a808f50",
     "hashVersion": 3
   },
   "/stringer/": {
-    "lastmod": "2026-09-01",
-    "hash": "114f6cae06c70748d74db0f9edf8607968ee9ce51ac70a656ad5df3b1bed22ba",
+    "lastmod": "2026-12-27",
+    "hash": "252c7c44a8054842fb70b07bcb0e3bd3ee430420c0e167f738e8b30be1b7e6a1",
     "hashVersion": 3
   },
   "/cut-list-calculator/": {
-    "lastmod": "2026-12-23",
-    "hash": "038c0e278912e6587187263b468f655b57beb7f67166294a2b5edb56eba91560",
+    "lastmod": "2026-12-27",
+    "hash": "9115c50a21436add60e3c75d1aecdf0172077909574f58eff7f5a2a766719481",
     "hashVersion": 3
   },
   "/plywood-cut-calculator/": {
-    "lastmod": "2026-12-24",
-    "hash": "117534c7e54d5e95cc7b386cd67b70f5ba7d83ecf1a3f617906fe272b8eb3a26",
+    "lastmod": "2026-12-27",
+    "hash": "a8e6782eae77e71eac8ab2d3a4b19fe9c44558f2aaf50d397d6f68cec3e1915e",
     "hashVersion": 3
   },
   "/stair-stringer-calculator/": {
-    "lastmod": "2026-12-23",
-    "hash": "f81432f6677426beaa320af2641748398de53681394b839d46a5ede86fe013c8",
+    "lastmod": "2026-12-27",
+    "hash": "004fd6d825567029316c68c3af331637d1fcd17433394bddf737ec9efc06bb98",
     "hashVersion": 3
   },
   "/board-foot-calculator/": {
@@ -320,13 +320,13 @@
     "hashVersion": 3
   },
   "/apps/casework-cabinet-cut-lists/": {
-    "lastmod": "2026-12-19",
-    "hash": "2bf93cbd29166dc109c3ed22029beabd0a72647a4de1410a24487b49610aa811",
+    "lastmod": "2026-12-27",
+    "hash": "81288e1a08ef582c65639973d69900caf03e8df6a4aef3a94930c3b0d8f2961c",
     "hashVersion": 3
   },
   "/apps/ceilinggridfit-drop-ceiling/": {
-    "lastmod": "2026-12-19",
-    "hash": "8937bd87af2941e39e837841f75aaee3a63d57df246d6058ee0ca98358d81383",
+    "lastmod": "2026-12-27",
+    "hash": "b8f62e8b9c178d3685d301aa9439ab047ec7160321981d20639891cf1b4d6ae2",
     "hashVersion": 3
   },
   "/apps/colorpop-color-block-tap-game/": {
@@ -920,18 +920,18 @@
     "hashVersion": 3
   },
   "/apps/cushioncut-fabric-foam/": {
-    "lastmod": "2026-12-19",
-    "hash": "eb2e909ef752cce448595a5cef2dd3ce403c4b3c021d510090029be1287adbd3",
+    "lastmod": "2026-12-27",
+    "hash": "bb369e37f2234147d04f424c3ad44512b6e267f322e6b773ed8556e2ed719cc5",
     "hashVersion": 3
   },
   "/apps/ductlab-hvac-duct-layout/": {
-    "lastmod": "2026-12-19",
-    "hash": "0c0a2b513118678e43b62e5b6ee685896748cabb6f0f04115f80b668303643e2",
+    "lastmod": "2026-12-27",
+    "hash": "ba440e52c0bb302869160d88053ebaf19be5d822b1089247ad32bc72c0c61eda",
     "hashVersion": 3
   },
   "/apps/ductlab-hvac-duct-layout/square-to-round-example/": {
-    "lastmod": "2026-11-20",
-    "hash": "2609a8ba84d025b6bcf78444d2b93be6fee48aca374213b214fdc7d3b18f0bbb",
+    "lastmod": "2026-12-27",
+    "hash": "dc379028643802be9778a9198151106e2e39721f0e469a8796a995ecf44206f6",
     "hashVersion": 3
   },
   "/apps/expensereportmaker-and-receipts/": {
@@ -945,8 +945,8 @@
     "hashVersion": 3
   },
   "/apps/fabricnest-fabric-planner/": {
-    "lastmod": "2026-12-19",
-    "hash": "2b1671bf9a828261e6270d7fcd3ad09dc52e36a9b5e30094b7a6aefdd95983fb",
+    "lastmod": "2026-12-27",
+    "hash": "8ed0e5ec0c5e52ed4e58d23c7d0b70f9d91177257190168cd6251820e6368605",
     "hashVersion": 3
   },
   "/apps/fast-rhythm-fasting-and-sleep/": {
@@ -955,8 +955,8 @@
     "hashVersion": 3
   },
   "/apps/flashinglab-sheet-metal/": {
-    "lastmod": "2026-12-19",
-    "hash": "a3ffa526f3384e6ef006d2b3baffad1494d367d929975a613d07bea9014090c0",
+    "lastmod": "2026-12-27",
+    "hash": "7046e5005f1b827b0182ef4123815cef26d6e1d9f714dd83a36c0f38c3ae35cc",
     "hashVersion": 3
   },
   "/apps/flockmanager-chicken-keeper/": {
@@ -965,8 +965,8 @@
     "hashVersion": 3
   },
   "/apps/floorquote-flooring-quotes/": {
-    "lastmod": "2026-12-19",
-    "hash": "3f4690b552d64bae9f9b73d38f975409187683ec8502d9ef49cef6ef20ddabea",
+    "lastmod": "2026-12-27",
+    "hash": "d382abb292fde84bbefaa593a476b63765646ab6c98d449d0bd729e33013f4a3",
     "hashVersion": 3
   },
   "/apps/fridgetrack-fridge-inventory/": {
@@ -1055,8 +1055,8 @@
     "hashVersion": 3
   },
   "/apps/shelf-planner-cabinet-shelves/": {
-    "lastmod": "2026-12-19",
-    "hash": "d42b51dccd0d2950f0b463b41d77968633f15cba1ae0baedb7c0fa26dea81a12",
+    "lastmod": "2026-12-27",
+    "hash": "a1c367e2fa54ea8b7843e3733cfeb720c4fe443782b9ec318f0a6a73e16908fb",
     "hashVersion": 3
   },
   "/apps/signaturemark-brand-mark/": {
@@ -1095,13 +1095,13 @@
     "hashVersion": 3
   },
   "/apps/spring-miter-bevel/": {
-    "lastmod": "2026-12-19",
-    "hash": "1cebffd0f6f2da7ac4eff39d9186d0e5702bb77449de7e94416d31bc37954dd3",
+    "lastmod": "2026-12-27",
+    "hash": "927b9a41c9f9f27b4f2452e589af0332ae7fe0440c4973de0e9a61c2138374f3",
     "hashVersion": 3
   },
   "/apps/stringer/": {
-    "lastmod": "2026-12-19",
-    "hash": "6cf0e0ca285114d5169058fccfec52cb28e225365ad8df60f7f2e61856e2fe50",
+    "lastmod": "2026-12-27",
+    "hash": "ea573bf0717092cb4ee77d4e6abc02ed937e185b8f8e8d7d07cc9ab25b193236",
     "hashVersion": 3
   },
   "/apps/thumbtype-typing-speed-test/": {
@@ -1110,8 +1110,8 @@
     "hashVersion": 3
   },
   "/apps/tilefit-tile-layout-planner/": {
-    "lastmod": "2026-12-19",
-    "hash": "5c34974cd109867fb8ea87bcbb1a768e5405ad0a4fe16aeb7dc6f3be5291e243",
+    "lastmod": "2026-12-27",
+    "hash": "5b38d9b4b602f5c28dceaf581ae8a6a7f07ec956e3afeb5d66b8474e2a835633",
     "hashVersion": 3
   },
   "/apps/tinnitus-relief-sound-masking/": {
@@ -1120,8 +1120,8 @@
     "hashVersion": 3
   },
   "/apps/woodcheck-carpentry-checklist/": {
-    "lastmod": "2026-12-19",
-    "hash": "483213500bebf924895d523f328a2339ccbc4edc5bfd07b6196550867b5f6756",
+    "lastmod": "2026-12-27",
+    "hash": "01fe8b2bcb0bee090c1b09596d037351fa0c1fa857a3000656cb5e414bc92517",
     "hashVersion": 3
   },
   "/apps/work-shift-schedule-calendar/": {
@@ -1130,28 +1130,28 @@
     "hashVersion": 3
   },
   "/apps/yarnfit-knit-crochet-charts/": {
-    "lastmod": "2026-12-19",
-    "hash": "3da63cfe87ce1d2bfe664ed80447ff6aa82a98225d4c06fb97eb791881665351",
+    "lastmod": "2026-12-27",
+    "hash": "e31b78f559701ac64f674f083ebcb16d66ed6d33ec581fedc84244e1f15b5c02",
     "hashVersion": 3
   },
   "/assembly-check/": {
-    "lastmod": "2026-10-14",
-    "hash": "de1c2ea0c383e2b8efb3ebe7dd23b9a750b46a2e3b0e6e4abba3dd49bbee212c",
+    "lastmod": "2026-12-27",
+    "hash": "386e2ce2d2df3eff6bbdac6f799ad1a2ddbd9a3ae09f138ead3d4dd6d0fc6d7e",
     "hashVersion": 3
   },
   "/assembly-check/dry-fit-release/": {
-    "lastmod": "2026-10-14",
-    "hash": "3c0e785349c0c086415342674786408bd7ebddb49e141f9ee8ef59b14ca2b5d8",
+    "lastmod": "2026-12-27",
+    "hash": "2bad89f16d24c3a1436d646ebdd9903653ff38a3c2cc3a0be03bd384fe5f4e49",
     "hashVersion": 3
   },
   "/assembly-check/measure-diagonals/": {
-    "lastmod": "2026-10-14",
-    "hash": "6cdd67e3fee7118d4ba2ecc7a6fcd877e7c29530c353388eb202cd05bf877809",
+    "lastmod": "2026-12-27",
+    "hash": "e22b61b9791bc6ca4d1b965662fc4f7638f129832dab0ca6bce1a43850ea0b87",
     "hashVersion": 3
   },
   "/assembly-check/tolerance-and-repeatability/": {
-    "lastmod": "2026-10-14",
-    "hash": "106ae1e3139e698f95abf46351919c025cbf9c06a40c380b8b15dec1f66a2d5d",
+    "lastmod": "2026-12-27",
+    "hash": "3a6623ce6711220f30e6078c3cff522d5f0e7ea208f83c5ba24cbcd30582bb5a",
     "hashVersion": 3
   },
   "/baluster-spacing-calculator/": {
@@ -6224,6 +6224,11 @@
     "hash": "a47fd5dffa5eb79d360f1f0b6dadb122317c10e4a2fd7051bd761d97e915ae32",
     "hashVersion": 3
   },
+  "/box-cushion-calculator/": {
+    "lastmod": "2026-12-27",
+    "hash": "47f9d8f9bf576896a67a8118fd886ed9826ff1b9dad89feb728772f76c8f91f6",
+    "hashVersion": 3
+  },
   "/built-in-scribe/": {
     "lastmod": "2026-11-22",
     "hash": "26c3c2755ca7031da3e99678f561cb27bb186cf0b347493dc48e44c6d1c92303",
@@ -6280,18 +6285,18 @@
     "hashVersion": 3
   },
   "/cabinet-cut-list-calculator/": {
-    "lastmod": "2026-12-23",
-    "hash": "c6b3a3277262e324b686cc5433acebd03822045864baedb69b8414724c4b0cb0",
+    "lastmod": "2026-12-27",
+    "hash": "05e5396599b1cd5fa8f50d6d20e8830ecdc66c0240440824b76a37cef5653264",
     "hashVersion": 3
   },
   "/cabinet-door-calculator/": {
-    "lastmod": "2026-12-23",
-    "hash": "f4e5e5b1727e7e2b952b2ed53e1d319e53dca60b376000c38e81dfd3d30ab0b1",
+    "lastmod": "2026-12-27",
+    "hash": "5997ade9d15977edbf3aef2935f9f4eb33bd8f4e682e1808e331beff90a40833",
     "hashVersion": 3
   },
   "/cabinet-pull-hole-calculator/": {
-    "lastmod": "2026-12-26",
-    "hash": "e6966b34ec6c158038b7326122f5c03f685633f61000baaa293102a2f6e9e599",
+    "lastmod": "2026-12-27",
+    "hash": "16151b37a5fa4c94548501e446e1132056cc806dd8867035dddddcf0e5f02c2b",
     "hashVersion": 3
   },
   "/cabinet-refacing/": {
@@ -6695,8 +6700,8 @@
     "hashVersion": 3
   },
   "/circular-arch-calculator/": {
-    "lastmod": "2026-12-26",
-    "hash": "1049a729f038d8170d61b1b3e86ff92be3dcd049cd10f0d3fd710fabd17dad4a",
+    "lastmod": "2026-12-27",
+    "hash": "8b0c6e3a1a727e41df2a845fc2a96515b81d49489c752c9ee655644ab396e60f",
     "hashVersion": 3
   },
   "/closet-layout/": {
@@ -7205,8 +7210,8 @@
     "hashVersion": 3
   },
   "/crown-molding-angle-calculator/": {
-    "lastmod": "2026-09-16",
-    "hash": "dbb710573e141019e1c696813cf851b84dcc196aaab672b6070b5ee05f587c0e",
+    "lastmod": "2026-12-27",
+    "hash": "fc83a26a88819b4bac804fabc033317749b206e9dc1a8e814159b5da89b32c8b",
     "hashVersion": 3
   },
   "/deck-board-calculator/": {
@@ -7225,8 +7230,8 @@
     "hashVersion": 3
   },
   "/deck-stair-calculator/": {
-    "lastmod": "2026-12-23",
-    "hash": "c258bd477207a065cabd25763b82144ff76f108cb1dc0adeaab5a6c673a3a1a3",
+    "lastmod": "2026-12-27",
+    "hash": "a6c854e2d087cc6d57cfeecaf5d9c0d17560ecfcde057eb2b887b6d89e92f2d9",
     "hashVersion": 3
   },
   "/door-installation/": {
@@ -7295,8 +7300,8 @@
     "hashVersion": 3
   },
   "/drawer-box-calculator/": {
-    "lastmod": "2026-12-23",
-    "hash": "ed5c510c8ea27d9e0c8fe1da1cdeb0819d4410a20b37a17d74d516f624b0c3e6",
+    "lastmod": "2026-12-27",
+    "hash": "87763ba4b929354821eee6a5e7882ab507457300d972c6a94052165976ccf339",
     "hashVersion": 3
   },
   "/drawer-fit/": {
@@ -7357,6 +7362,16 @@
   "/drill-bit-finder/": {
     "lastmod": "2026-07-23",
     "hash": "15be988eb5527384196ee90a538f7054fab49cdd15742a595f613c6d63485cab",
+    "hashVersion": 3
+  },
+  "/drop-ceiling-tile-calculator/": {
+    "lastmod": "2026-12-27",
+    "hash": "607119c81ab454cab0ed24f72939fe3707afdfb21bc9897ca1217a303c36cf19",
+    "hashVersion": 3
+  },
+  "/duct-size-calculator/": {
+    "lastmod": "2026-12-27",
+    "hash": "d659eede0f6f54bc008e495b799b869cf6bcd69b6154261dd87713b19e9d72ff",
     "hashVersion": 3
   },
   "/edge-banding/": {
@@ -7787,6 +7802,11 @@
   "/examples/window-seat-cut-list/": {
     "lastmod": "2026-12-23",
     "hash": "882353dc4b5528515235a618558478d4906022974c77717294618e5deb768afb",
+    "hashVersion": 3
+  },
+  "/fabric-yardage-calculator/": {
+    "lastmod": "2026-12-27",
+    "hash": "1939b6fb58351f4c16f580383e4a3da3f239d78b136939ca3d4ee3a92d4fe464",
     "hashVersion": 3
   },
   "/fence-calculator/": {
@@ -9659,9 +9679,49 @@
     "hash": "7743cc7c98e6e9902865396f3724b3804dfa076ed3c8d56b969950cb93bb7e81",
     "hashVersion": 3
   },
+  "/guides/box-cushion-cut-list/": {
+    "lastmod": "2026-12-27",
+    "hash": "7b3422f765ac75d88a59223a633120553111c4b545863887410cd5567bb17920",
+    "hashVersion": 3
+  },
+  "/guides/crown-molding-spring-angle/": {
+    "lastmod": "2026-12-27",
+    "hash": "1a33edfd8e041ddaf64ccff69f6040528f44d9e60d4647894c231d6bf7885158",
+    "hashVersion": 3
+  },
+  "/guides/drop-ceiling-border-tiles/": {
+    "lastmod": "2026-12-27",
+    "hash": "7f625b586a81c80cf6a9dc65748368b49b2513b20b0f93422106951c75c6867c",
+    "hashVersion": 3
+  },
+  "/guides/duct-size-from-cfm/": {
+    "lastmod": "2026-12-27",
+    "hash": "256c9ae79537df84a09b3b1006b76f40d7f72f937c5acabf51dbb1620c626f6e",
+    "hashVersion": 3
+  },
+  "/guides/fabric-yardage-for-rectangles/": {
+    "lastmod": "2026-12-27",
+    "hash": "95b54d4db14f41b64c3e291e4bea20295cd6fd694e8af383e2ed5f3c5f660fd1",
+    "hashVersion": 3
+  },
   "/guides/how-to-cut-plywood-efficiently/": {
     "lastmod": "2026-07-23",
     "hash": "e056fbb1b3ab541b84bd793db6ec783ad762e3f12b183625206fb160cd99da1f",
+    "hashVersion": 3
+  },
+  "/guides/knitting-gauge-to-stitch-count/": {
+    "lastmod": "2026-12-27",
+    "hash": "106bbf2749b9e6e794aa805d602f97f37e775777c65992b1fdbfd5c4c6d25804",
+    "hashVersion": 3
+  },
+  "/guides/plank-flooring-cartons/": {
+    "lastmod": "2026-12-27",
+    "hash": "510cb1eeea27552ab6cc4402178ca67b2abe03b1132a111a2a5a237151ce5165",
+    "hashVersion": 3
+  },
+  "/guides/u-channel-bend-deduction/": {
+    "lastmod": "2026-12-27",
+    "hash": "1200216cbe5c071b950f3e3063b91aa8b84dc3e79267758aa31c37b0f46551a0",
     "hashVersion": 3
   },
   "/inch-mm-converter/": {
@@ -9799,9 +9859,14 @@
     "hash": "8e7612ff4632ed073d05b0f2bafccd96326dbd5dd36bde084195f35799be4b50",
     "hashVersion": 3
   },
+  "/knitting-gauge-calculator/": {
+    "lastmod": "2026-12-27",
+    "hash": "4d8f31f1263abe0b553cce3c886415555586b4e7f348d13be19de878a0719743",
+    "hashVersion": 3
+  },
   "/l-shaped-tile-calculator/": {
-    "lastmod": "2026-12-26",
-    "hash": "fde4afe406c756e24248cc78053dfa6a8af2b076676902797231115ee53aef37",
+    "lastmod": "2026-12-27",
+    "hash": "74134c7ddf58e788b3a6d1f58b407c32b5e1efd983b7426117b927d03401410c",
     "hashVersion": 3
   },
   "/learn/actual-lumber-size-vs-nominal-size/": {
@@ -9815,8 +9880,8 @@
     "hashVersion": 3
   },
   "/learn/backsplash-tile-measuring-guide/": {
-    "lastmod": "2026-12-23",
-    "hash": "f1703f83555d5b3d78ed78af42ca28dfbf78acb434318b98877e61a9b0d381c0",
+    "lastmod": "2026-12-27",
+    "hash": "6a40e78f4e55b38b471007f3f2e01407024d254818b11587ce9e65be6d604476",
     "hashVersion": 3
   },
   "/learn/bar-cart-caster-and-shelf-guide/": {
@@ -9830,8 +9895,8 @@
     "hashVersion": 3
   },
   "/learn/bathroom-tile-layout-measurement-guide/": {
-    "lastmod": "2026-12-23",
-    "hash": "4d86a71910a67f6a32f26db06c2378c7b9a6d51d45a52dd9456cf29430ee0f73",
+    "lastmod": "2026-12-27",
+    "hash": "864c9f4172e2bb4847b0c45a44ca58399dfbc28300e13c9866dcbbb3fadb3397",
     "hashVersion": 3
   },
   "/learn/bathroom-vanity-cut-list-guide/": {
@@ -9865,8 +9930,8 @@
     "hashVersion": 3
   },
   "/learn/cabinet-box-cut-list-basics/": {
-    "lastmod": "2026-12-23",
-    "hash": "62e849f719b7482eb2876184baa9ef661f22647f2988249273164d197d35e335",
+    "lastmod": "2026-12-27",
+    "hash": "fd4d3faeec1607b833d4806937d961b281c63013fb6032bcec428d50fbcf8492",
     "hashVersion": 3
   },
   "/learn/cabinet-box-squareness-before-cutting/": {
@@ -9880,8 +9945,8 @@
     "hashVersion": 3
   },
   "/learn/cabinet-door-cut-list-planning/": {
-    "lastmod": "2026-12-23",
-    "hash": "f87fd8791977fc66445fa6fdfdbff602ccfcb1cc7131b966f0f1f6df716875e6",
+    "lastmod": "2026-12-27",
+    "hash": "d7dad856454a6a30d7d5b537f39447ecbd34a738f998c64baae42da263ea6d64",
     "hashVersion": 3
   },
   "/learn/cabinet-door-overlay-and-inset-guide/": {
@@ -10005,8 +10070,8 @@
     "hashVersion": 3
   },
   "/learn/deck-stair-material-estimate/": {
-    "lastmod": "2026-12-23",
-    "hash": "ffc820a07155071e72883572b86d89d999804e8a5452f895cf69dd7e35df27aa",
+    "lastmod": "2026-12-27",
+    "hash": "8d2adeb0476252b1c4d347ac37b6f3229037702ef44ad8848aaf98c2331cf22a",
     "hashVersion": 3
   },
   "/learn/deck/": {
@@ -10035,8 +10100,8 @@
     "hashVersion": 3
   },
   "/learn/drawer-box-cut-list-basics/": {
-    "lastmod": "2026-12-23",
-    "hash": "570301eee6c08364f7f173e0772b2d7a63cd3bdd92ef356e7054911617ea04ae",
+    "lastmod": "2026-12-27",
+    "hash": "457b001b64368ef2fdb5c4f6066f3153fa69d90f70ef3cbf644da099d1f704c9",
     "hashVersion": 3
   },
   "/learn/drawer-slide-clearance-to-cut-list/": {
@@ -10060,8 +10125,8 @@
     "hashVersion": 3
   },
   "/learn/face-frame-material-estimate-guide/": {
-    "lastmod": "2026-12-23",
-    "hash": "c9a810ecc35f8e053e92084dd1b49c822137a6284c3813930ee5788b9a0d4509",
+    "lastmod": "2026-12-27",
+    "hash": "87d42c897f567632b9fafc4958b70f17bd7f98be386a99881acf5b159d254190",
     "hashVersion": 3
   },
   "/learn/farmhouse-table-material-planning-guide/": {
@@ -10160,8 +10225,8 @@
     "hashVersion": 3
   },
   "/learn/kitchen-cabinet-sheet-count-estimate/": {
-    "lastmod": "2026-12-23",
-    "hash": "2eeeb6ffa473d31d06c4ff273aace03a05a6f27fc52971467e3b8992eb6eda29",
+    "lastmod": "2026-12-27",
+    "hash": "4f69650fd9eaa835902e9b352511718ad1011fe2f815ffada72212b835eeef1b",
     "hashVersion": 3
   },
   "/learn/kitchen-island-plywood-planning-guide/": {
@@ -10170,8 +10235,8 @@
     "hashVersion": 3
   },
   "/learn/large-format-tile-waste-planning/": {
-    "lastmod": "2026-12-23",
-    "hash": "09198e7c3df490f3d9f1240cd5345788f9707a025b12f7e1c2c4f90e726d3cc2",
+    "lastmod": "2026-12-27",
+    "hash": "a4f66bbc6397aa099ca7e16dcfb93d7c8f95601f73a52d3881ecfa16e03d25f5",
     "hashVersion": 3
   },
   "/learn/laundry-room-cabinet-planning-guide/": {
@@ -10215,8 +10280,8 @@
     "hashVersion": 3
   },
   "/learn/melamine-cutting-plan-for-clean-edges/": {
-    "lastmod": "2026-12-23",
-    "hash": "6a9f26ab6f98fc5eda5955bc46b9d204d29f963c6047477dd9169542c2c4038f",
+    "lastmod": "2026-12-27",
+    "hash": "bd2c751f440da4b47f55430a21a00203b090d85430c711a2dcfe4d77aa4d84aa",
     "hashVersion": 3
   },
   "/learn/missing-part-and-rework-closeout/": {
@@ -10300,8 +10365,8 @@
     "hashVersion": 3
   },
   "/learn/plywood-cut-plan-for-built-ins/": {
-    "lastmod": "2026-12-23",
-    "hash": "0c7e244f4941a71fad44240e6ed8eabac69b8ca591581bb191e7037786bb01c0",
+    "lastmod": "2026-12-27",
+    "hash": "59550def5c3b42e4256f544d7f0026b3b6c41965d7b5326839b241ce61c7bb27",
     "hashVersion": 3
   },
   "/learn/plywood-cutting-optimization/": {
@@ -10330,8 +10395,8 @@
     "hashVersion": 3
   },
   "/learn/plywood-grade-selection-for-cabinets/": {
-    "lastmod": "2026-12-23",
-    "hash": "14937830b4c639060fbf908708d684c6366917207add7f9f9271e47eb0439c09",
+    "lastmod": "2026-12-27",
+    "hash": "d614e165d4fda4babc1cf1f812f61f0d0834a3fb9df7361302d555d1a296fbb4",
     "hashVersion": 3
   },
   "/learn/plywood-grain-matching-guide/": {
@@ -10390,23 +10455,23 @@
     "hashVersion": 3
   },
   "/learn/quilt-backing-binding-batting-estimate/": {
-    "lastmod": "2026-12-23",
-    "hash": "a94772837b0047f9249ed5fc8fa396aefefc1899012c20ae384481547934c440",
+    "lastmod": "2026-12-27",
+    "hash": "e9f97933a3cd236db9ee0eab2564b7ad29dbde51e2cc41e369041a1573a1bd6c",
     "hashVersion": 3
   },
   "/learn/quilt-border-yardage-planning/": {
-    "lastmod": "2026-12-23",
-    "hash": "36db821cfe7533ec1bfc192c48c74f1d7fa7c1c4f87f42b56f0b44f31a84b5b2",
+    "lastmod": "2026-12-27",
+    "hash": "bb8d087a511112db62692d903b319af4a6f5975523235ec628cc8761d91aa9a7",
     "hashVersion": 3
   },
   "/learn/quilt-precut-bundle-planning-guide/": {
-    "lastmod": "2026-12-23",
-    "hash": "ab6a129343348fff79e3a9b455328bb1bfdf4f5249ef8ac4ac2492a2114e4b18",
+    "lastmod": "2026-12-27",
+    "hash": "20a12c518e87b05640d5e1804ea909ff488c148a3b77a8cc68d1a6f2c9e7f284",
     "hashVersion": 3
   },
   "/learn/quilt-yardage-calculator-inputs/": {
-    "lastmod": "2026-12-23",
-    "hash": "ff5ce1a968abad15079710fdb238401c1c755a9de67ee3fc792dd2a2ccbcdba7",
+    "lastmod": "2026-12-27",
+    "hash": "26b1fd276ef23dc989b9f094bb1a3adf1e907c0db89c80a21f85c0484eaf0896",
     "hashVersion": 3
   },
   "/learn/record-cabinet-shelf-span-guide/": {
@@ -10490,8 +10555,8 @@
     "hashVersion": 3
   },
   "/learn/shelf-span-and-plywood-thickness-guide/": {
-    "lastmod": "2026-12-23",
-    "hash": "5a9902bcc52b3a46aee372f51996727362dcdcb3ac0c1e86cd1bc06ad856018b",
+    "lastmod": "2026-12-27",
+    "hash": "76dd9fb79f9a28d9a383e7774129b55c4e049388a22875f65e1aaba4e96cdb36",
     "hashVersion": 3
   },
   "/learn/should-you-buy-an-extra-sheet-of-plywood/": {
@@ -10505,28 +10570,28 @@
     "hashVersion": 3
   },
   "/learn/stair-headroom-measurement-checklist/": {
-    "lastmod": "2026-12-23",
-    "hash": "1eee537f7e9c69757ffdac420ab8523faf4e0e165265c5350e8fc7fb37b10186",
+    "lastmod": "2026-12-27",
+    "hash": "7acaac1a0c3bc984120d81d58572a696b7d0c9b11952aaf8ad983bb5f1422994",
     "hashVersion": 3
   },
   "/learn/stair-landing-material-estimate/": {
-    "lastmod": "2026-12-23",
-    "hash": "84402c5e4d2e67bd0a0ede4a047815362b0d8d69293d21e40314f25c560ae2a2",
+    "lastmod": "2026-12-27",
+    "hash": "d6ae4c7a6023da81759c605b14353d40b427baa4f6f70efca1c294b63ed9dd4e",
     "hashVersion": 3
   },
   "/learn/stair-rise-run-comfort-guide/": {
-    "lastmod": "2026-12-23",
-    "hash": "4b66f623dfe89e07645cd255786c5eea019c45277fcde8ceb5f0231ba6bf8020",
+    "lastmod": "2026-12-27",
+    "hash": "33f737c216be535598db136e549f851bf701893f9b1a2baa2dcfbefcdef7f26e",
     "hashVersion": 3
   },
   "/learn/stair-stringer-calculator-inputs-explained/": {
-    "lastmod": "2026-12-23",
-    "hash": "b9c9e377a9508edd117df9cc2b6d275abf4db026062d24519361373cff52e2f2",
+    "lastmod": "2026-12-27",
+    "hash": "e91accf63b7503523c98f4c41ba5cdd23c3bd259facdd3dceb9148e5a46fe649",
     "hashVersion": 3
   },
   "/learn/stairs/": {
-    "lastmod": "2026-07-23",
-    "hash": "4c6b1321bdf8f515f605f9d94e49a030964e4fd0f06387da39fe264f417dee6c",
+    "lastmod": "2026-12-27",
+    "hash": "e6fd43a14a719807a778b3c19903575cff0d84adee5199b0605f0e2e50657237",
     "hashVersion": 3
   },
   "/learn/storage-bed-drawer-planning-guide/": {
@@ -10550,18 +10615,18 @@
     "hashVersion": 3
   },
   "/learn/tile-calculator-inputs-explained/": {
-    "lastmod": "2026-12-23",
-    "hash": "a924934d600bd07f88c890ed9a53a3a758ef5e74075f2b615d707e8333f68c1f",
+    "lastmod": "2026-12-27",
+    "hash": "e84ad03aabe77158245ab3414c5ed4f9be1f2a557258de50c549c6c499762165",
     "hashVersion": 3
   },
   "/learn/tile-waste-allowance-guide/": {
-    "lastmod": "2026-12-23",
-    "hash": "8dee6b4455d5f9198f1b832a331e8b54d74fa8c50dcbeeba19e1a1bfe9172143",
+    "lastmod": "2026-12-27",
+    "hash": "48c312f113b63c950d60652125449902763a3b8849fa4baff7e36045b3622ba7",
     "hashVersion": 3
   },
   "/learn/toe-kick-cut-list-planning/": {
-    "lastmod": "2026-12-23",
-    "hash": "cc972192c496507eea604fa610b873297e50df87e129a82c6b569bd08c4a3e4b",
+    "lastmod": "2026-12-27",
+    "hash": "148489f715c68afba533bba87e88be091d8b0327dfc1583666a689e1fdede96b",
     "hashVersion": 3
   },
   "/learn/tool-chest-drawer-planning-guide/": {
@@ -10570,8 +10635,8 @@
     "hashVersion": 3
   },
   "/learn/topics/cabinet-planning/": {
-    "lastmod": "2026-12-23",
-    "hash": "a138e9d7edd37204e1e87d6446363fdded1df64b547e13af5ef2f4eee6389106",
+    "lastmod": "2026-12-27",
+    "hash": "236288bce92f70c342ed38193214ba10a0ca2c8279ed53ef6f2f5d01859f2ee9",
     "hashVersion": 3
   },
   "/learn/topics/cut-list-operations/": {
@@ -10610,8 +10675,8 @@
     "hashVersion": 3
   },
   "/learn/topics/quilt-planning/": {
-    "lastmod": "2026-12-23",
-    "hash": "f97c1899296990b99a692bb8f9252447370f272380d076d451c006e27e327aab",
+    "lastmod": "2026-12-27",
+    "hash": "24e3679f2da83264124a701b556685edbf0cc0cdb4e9cb45dd60cc0cd8ab7a64",
     "hashVersion": 3
   },
   "/learn/topics/shop-workflow/": {
@@ -10620,13 +10685,13 @@
     "hashVersion": 3
   },
   "/learn/topics/stairs-construction/": {
-    "lastmod": "2026-12-23",
-    "hash": "228e0c6b66de9937dee2addde3e0eb6df6d60030ef310e9bd0f4edfb2f2ca615",
+    "lastmod": "2026-12-27",
+    "hash": "8a7375cbc1a388b1da1503deb5ebbde68f7bf24d0b6f8f4075cad8baf20caa22",
     "hashVersion": 3
   },
   "/learn/topics/tile-planning/": {
-    "lastmod": "2026-12-23",
-    "hash": "ac3cbe1c4d07dfac86c8263620932b8f6f7b9a13a5c02077746f6c74b54edf3d",
+    "lastmod": "2026-12-27",
+    "hash": "6ff8af30bf669589456c5ab355d4f4a74f242f11c32850c5fe7f9343179b1400",
     "hashVersion": 3
   },
   "/learn/track-saw-sheet-breakdown-workflow/": {
@@ -10640,13 +10705,13 @@
     "hashVersion": 3
   },
   "/learn/wall-cabinet-plywood-layout-guide/": {
-    "lastmod": "2026-12-23",
-    "hash": "b99f5192465b6dbe0dbe4b7dcdb7aaf143a8eed4be58a774e61cf18703367f7b",
+    "lastmod": "2026-12-27",
+    "hash": "584b452a99ac4347174044d3b54c5431fbb3cde8595e3dd258011ca9182ba8b8",
     "hashVersion": 3
   },
   "/learn/what-is-cut-list-optimization/": {
-    "lastmod": "2026-12-23",
-    "hash": "f3650950c5db501426a30c0450a54125933b77ccb39a9e84f35c235ed876cc52",
+    "lastmod": "2026-12-27",
+    "hash": "0da9f4ca384ff270ebb5fd558661dcec969efdece3c540363a673c5ba885e2c3",
     "hashVersion": 3
   },
   "/learn/why-plywood-cut-layout-does-not-fit/": {
@@ -10660,8 +10725,8 @@
     "hashVersion": 3
   },
   "/learn/woodworking-hardware-allowance-guide/": {
-    "lastmod": "2026-12-23",
-    "hash": "2823acec2f8b48c3e2e08d462f4a0989586d90b3bcaac4973888c2f078dd8b90",
+    "lastmod": "2026-12-27",
+    "hash": "2ee31d38f4c3735b4676fef6eaf1771dcd7330a6716dcc44b9c924f327547b72",
     "hashVersion": 3
   },
   "/learn/woodworking-material-calculator/": {
@@ -11230,8 +11295,8 @@
     "hashVersion": 3
   },
   "/plank-flooring-calculator/": {
-    "lastmod": "2026-12-26",
-    "hash": "bcba4e6683f1df3afb45e6a694ddf24cb57028d25cd7a99f37c16973fed41e65",
+    "lastmod": "2026-12-27",
+    "hash": "ec611ac39ce922dae1ed709dc42e39f58a731bf3b2db7ff35336fb1424d55189",
     "hashVersion": 3
   },
   "/post-hole-concrete-calculator/": {
@@ -11335,8 +11400,8 @@
     "hashVersion": 3
   },
   "/rectangular-duct-transition-calculator/": {
-    "lastmod": "2026-12-26",
-    "hash": "e21bad81951d476dd49c429741a68b6986c603855ca7275e25b2fe120f0b0389",
+    "lastmod": "2026-12-27",
+    "hash": "fa9737908317b1a288dfbaeecb74ce1a6bd32b70711e57e927fbc4476b5a6cc8",
     "hashVersion": 3
   },
   "/research/": {
@@ -11385,8 +11450,8 @@
     "hashVersion": 3
   },
   "/rise-run-calculator/": {
-    "lastmod": "2026-12-23",
-    "hash": "a789e47e0a0484fce86af723f39cde07f231a144be5c97454eec954bc1113b27",
+    "lastmod": "2026-12-27",
+    "hash": "d23bd2f60af38890c8e256f331d26366ce9c77485ea691b40d84b45fbf06f4f8",
     "hashVersion": 3
   },
   "/roof-pitch-calculator/": {
@@ -11405,8 +11470,8 @@
     "hashVersion": 3
   },
   "/round-reducer-calculator/": {
-    "lastmod": "2026-12-26",
-    "hash": "9bdf4eee4d4941d3a26673b6da4c0c974a383f808c76e50950977b63cbf3b386",
+    "lastmod": "2026-12-27",
+    "hash": "c18b9d08cd9626e1cf908b3d7956dbcb3d73ebf4a171fc5f4f728256fafea092",
     "hashVersion": 3
   },
   "/screw-size-finder/": {
@@ -11430,8 +11495,8 @@
     "hashVersion": 3
   },
   "/sheet-stock-cost-calculator/": {
-    "lastmod": "2026-12-26",
-    "hash": "8c318456bfd4e18b2486f2a5c276450e6637b2940d6f81757a07d655100f5486",
+    "lastmod": "2026-12-27",
+    "hash": "915bba7bb304a14e242b71267859446bff521208848a4488ffc3489cf7e0f3c2",
     "hashVersion": 3
   },
   "/shelf-pin-layout/": {
@@ -11470,13 +11535,13 @@
     "hashVersion": 3
   },
   "/shelf-sag-calculator/": {
-    "lastmod": "2026-09-16",
-    "hash": "437f565e165676e6f88b566460b2a4ed35e01598156f7c249bcad0448ed768d2",
+    "lastmod": "2026-12-27",
+    "hash": "b250aa2d41fd577de5ffdb1bde950009d0c2116b9a7b6f4f314df5bfd569ba9e",
     "hashVersion": 3
   },
   "/shelf-spacing-calculator/": {
-    "lastmod": "2026-09-16",
-    "hash": "464de0d46a68c72600a7bc57bd699b27ef7188a97db81d8c1eb9a548b05a648b",
+    "lastmod": "2026-12-27",
+    "hash": "1ce4f2f129a3374966165f6552936c546ce0425a4cb8bcd530dbf2eea8b63905",
     "hashVersion": 3
   },
   "/shop-drawing-lab/": {
@@ -11540,13 +11605,13 @@
     "hashVersion": 3
   },
   "/stair-angle-calculator/": {
-    "lastmod": "2026-12-23",
-    "hash": "f3ee8b285c2043eada56021fda51d4879e56588a500b75b27c30b03f24ee3578",
+    "lastmod": "2026-12-27",
+    "hash": "9023eaca4002264c69eb436dfa9d6d2c7ac29a123ce5c301900bce07847b588d",
     "hashVersion": 3
   },
   "/stair-calculator/": {
-    "lastmod": "2026-12-23",
-    "hash": "2f302bf26df847cb570220ae3d17051de9c7d1b34b79c537c6c2484837ccbe9a",
+    "lastmod": "2026-12-27",
+    "hash": "6d131d75f9e006a7f7e8fa87c6750594f0fdce06f27ec59ab08b46bec808a33e",
     "hashVersion": 3
   },
   "/tabletop-build/": {
@@ -12320,13 +12385,18 @@
     "hashVersion": 3
   },
   "/tools/construction/": {
-    "lastmod": "2026-12-26",
-    "hash": "b44b52c20a3c3ee1ce76ff7ee9399d701c0f81b107fe2640f8c0de35be518e4a",
+    "lastmod": "2026-12-27",
+    "hash": "fe57c487123184d209adbec3b92aad0094d40e933c542656b8ebde5b4bd1dd27",
+    "hashVersion": 3
+  },
+  "/tools/textiles/": {
+    "lastmod": "2026-12-27",
+    "hash": "af684ad3a6ff7b1676753d1832e68f52004415df20bd7b283b724f7e2f1162c3",
     "hashVersion": 3
   },
   "/tools/woodworking/": {
-    "lastmod": "2026-12-26",
-    "hash": "7808afd8d7847f142ea417d51b2721b3591cec6c588f64196ce67735e8b7dbc0",
+    "lastmod": "2026-12-27",
+    "hash": "335f089c2142908b0f6280369e3d99c9127e269bfd303887f8df91503877e045",
     "hashVersion": 3
   },
   "/troubleshooting/adjustable-shelves-are-not-level/": {
@@ -12830,8 +12900,8 @@
     "hashVersion": 3
   },
   "/u-channel-flat-pattern-calculator/": {
-    "lastmod": "2026-12-26",
-    "hash": "aae20b48134df0ec809ac8228663cd33d7652c7bd6931ded77bce171407ac53d",
+    "lastmod": "2026-12-27",
+    "hash": "86f02fb97fb0ce9070b8ffc964a2d4638d2d2948596526aa8a7dc4557fdb9bb3",
     "hashVersion": 3
   },
   "/urban-wood/": {

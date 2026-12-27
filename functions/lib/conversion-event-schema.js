@@ -54,6 +54,10 @@ export const conversionEventSchemas = Object.freeze({
     required: ["cluster", "source_route", "calculator", "result_class"],
     allowed: ["scenario", "cluster", "source_route", "placement", "calculator", "result_class"],
   },
+  maker_click: {
+    required: ["cluster", "source_route", "placement", "destination_type", "destination_route"],
+    allowed: ["scenario", "cluster", "source_route", "placement", "destination_type", "destination_route"],
+  },
   app_store_outbound: {
     required: ["cluster", "source_route", "placement", "app"],
     allowed: ["scenario", "cluster", "source_route", "placement", "app", "destination_route"],

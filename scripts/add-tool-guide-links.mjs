@@ -32,19 +32,23 @@ const map = {
     ["woodworking-material-calculator", "Woodworking material calculator workflow"]
   ],
   "stair-stringer-calculator/index.html": [
-    ["diy-workshop-planning-guide", "DIY workshop planning guide"],
-    ["material-estimation-for-carpentry", "Material estimation for carpentry"]
+    ["stair-stringer-calculator-inputs-explained", "Stair stringer inputs"],
+    ["stair-rise-run-comfort-guide", "Stair rise and run"],
+    ["stair-headroom-measurement-checklist", "Stair headroom measurements"]
   ],
   "tile-calculator/index.html": [
-    ["material-estimation-for-carpentry", "Material estimation for carpentry"],
-    ["diy-wood-project-estimation", "DIY wood project estimation"]
+    ["tile-calculator-inputs-explained", "Tile quantities and boxes"],
+    ["tile-waste-allowance-guide", "Tile waste allowance"],
+    ["backsplash-tile-measuring-guide", "Measuring a backsplash"]
   ],
   "stringer/index.html": [
-    ["diy-workshop-planning-guide", "DIY workshop planning guide"]
+    ["stair-stringer-calculator-inputs-explained", "Stair stringer inputs"],
+    ["stair-landing-material-estimate", "Stair landing materials"]
   ],
   "quiltfit/index.html": [
-    ["best-woodworking-calculator-workflow", "Best woodworking calculator workflow"],
-    ["diy-wood-project-estimation", "DIY wood project estimation"]
+    ["quilt-yardage-calculator-inputs", "Quilt yardage inputs"],
+    ["quilt-border-yardage-planning", "Quilt border yardage"],
+    ["quilt-backing-binding-batting-estimate", "Backing, binding and batting"]
   ]
 };
 

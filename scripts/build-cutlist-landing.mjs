@@ -215,6 +215,7 @@ const html = `<!doctype html>
       </div>
     </section>
 
+    <p>Working with boards? <a href="/cut-list-calculator/">Plan linear cuts for free</a> or <a href="/learn/what-is-cut-list-optimization/">compare board cutting and plywood optimization</a>.</p>
     <section class="section cutlist-pricing-section">
       <div class="cutlist-pricing-copy">
         <p class="eyebrow">Clear before download</p>

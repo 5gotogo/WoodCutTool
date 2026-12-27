@@ -1,4 +1,6 @@
-/* App-led homepage: keep tool discovery secondary to the native product. */
+/* Keep the quick links usable without loading the calculator runtime. */
+.app-home .home-quick-tools { margin: 0 auto; padding: 8px 0; gap: 0 16px; font-size: 14px; font-weight: 650; border-top: 1px solid #d8ddcf; justify-content: space-between; }
+.home-quick-tools a { padding-block: 12px; }
 .app-home { background: #f7f5ef; }
 .app-home-wrap { width: min(1140px, calc(100% - 64px)); margin-inline: auto; }
 .app-home .app-home-eyebrow { font-size: 11px; font-weight: 750; letter-spacing: .15em; color: #526853; margin: 0 0 20px; }
@@ -91,7 +93,7 @@
 @media (max-width: 680px) {
  .app-home-wrap { width: calc(100% - 40px); }
  .app-home-hero { grid-template-columns: 1fr; padding-block: 34px; gap: 32px; }
- .app-home-hero h1 { font-size: clamp(39px, 10.5vw, 56px); }
+ .app-home-hero h1 { font-size: clamp(33px, 10.5vw, 56px); }
  .app-home-lead { font-size: 16px; margin-bottom: 23px; }
  .app-home-hero .app-home-eyebrow { margin-bottom: 18px; }
  .app-home-actions { gap: 17px; }

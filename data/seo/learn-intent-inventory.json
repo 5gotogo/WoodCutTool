@@ -32,47 +32,10 @@
         "deck-stair-material-estimate",
         "stair-headroom-measurement-checklist",
         "stair-landing-material-estimate",
-        "stair-rise-run-comfort-guide",
-        "stair-stringer-calculator-inputs-explained"
+        "stair-rise-run-comfort-guide"
       ],
       "score": 0.8823529411764706,
       "pairs": [
-        {
-          "left": "stair-stringer-calculator-inputs-explained",
-          "right": "stair-rise-run-comfort-guide",
-          "titleSimilarity": 0.125,
-          "openingSimilarity": 0.8125,
-          "signals": [
-            "opening-action-overlap:0.813"
-          ]
-        },
-        {
-          "left": "stair-stringer-calculator-inputs-explained",
-          "right": "deck-stair-material-estimate",
-          "titleSimilarity": 0.125,
-          "openingSimilarity": 0.7222222222222222,
-          "signals": [
-            "opening-action-overlap:0.722"
-          ]
-        },
-        {
-          "left": "stair-stringer-calculator-inputs-explained",
-          "right": "stair-landing-material-estimate",
-          "titleSimilarity": 0.125,
-          "openingSimilarity": 0.7222222222222222,
-          "signals": [
-            "opening-action-overlap:0.722"
-          ]
-        },
-        {
-          "left": "stair-stringer-calculator-inputs-explained",
-          "right": "stair-headroom-measurement-checklist",
-          "titleSimilarity": 0.125,
-          "openingSimilarity": 0.7647058823529411,
-          "signals": [
-            "opening-action-overlap:0.765"
-          ]
-        },
         {
           "left": "stair-rise-run-comfort-guide",
           "right": "deck-stair-material-estimate",
@@ -130,54 +93,17 @@
       ],
       "id": "LI-001",
       "reviewDecision": "keep",
-      "reviewReason": "The five stair pages answer different field decisions: calculator inputs, comfort geometry, deck-stair purchasing, landing purchasing, and headroom verification. Their shared calculator destination does not make the intents interchangeable."
+      "reviewReason": "Keep separate guides for deck stair stock, headroom measurements, landing materials and rise versus run. The worked stringer input example now has a distinct opening."
     },
     {
       "slugs": [
         "backsplash-tile-measuring-guide",
         "bathroom-tile-layout-measurement-guide",
         "large-format-tile-waste-planning",
-        "tile-calculator-inputs-explained",
         "tile-waste-allowance-guide"
       ],
       "score": 0.875,
       "pairs": [
-        {
-          "left": "tile-calculator-inputs-explained",
-          "right": "tile-waste-allowance-guide",
-          "titleSimilarity": 0.16666666666666666,
-          "openingSimilarity": 0.7647058823529411,
-          "signals": [
-            "opening-action-overlap:0.765"
-          ]
-        },
-        {
-          "left": "tile-calculator-inputs-explained",
-          "right": "backsplash-tile-measuring-guide",
-          "titleSimilarity": 0.16666666666666666,
-          "openingSimilarity": 0.7647058823529411,
-          "signals": [
-            "opening-action-overlap:0.765"
-          ]
-        },
-        {
-          "left": "tile-calculator-inputs-explained",
-          "right": "bathroom-tile-layout-measurement-guide",
-          "titleSimilarity": 0.14285714285714285,
-          "openingSimilarity": 0.7647058823529411,
-          "signals": [
-            "opening-action-overlap:0.765"
-          ]
-        },
-        {
-          "left": "tile-calculator-inputs-explained",
-          "right": "large-format-tile-waste-planning",
-          "titleSimilarity": 0.14285714285714285,
-          "openingSimilarity": 0.7222222222222222,
-          "signals": [
-            "opening-action-overlap:0.722"
-          ]
-        },
         {
           "left": "tile-waste-allowance-guide",
           "right": "backsplash-tile-measuring-guide",
@@ -235,75 +161,7 @@
       ],
       "id": "LI-002",
       "reviewDecision": "keep",
-      "reviewReason": "Tile calculator inputs, general waste allowance, backsplash measurement, bathroom layout measurement, and large-format risk each require different measurements and purchasing decisions despite sharing the tile calculator."
-    },
-    {
-      "slugs": [
-        "quilt-backing-binding-batting-estimate",
-        "quilt-border-yardage-planning",
-        "quilt-precut-bundle-planning-guide",
-        "quilt-yardage-calculator-inputs"
-      ],
-      "score": 0.875,
-      "pairs": [
-        {
-          "left": "quilt-yardage-calculator-inputs",
-          "right": "quilt-backing-binding-batting-estimate",
-          "titleSimilarity": 0.1111111111111111,
-          "openingSimilarity": 0.7222222222222222,
-          "signals": [
-            "opening-action-overlap:0.722"
-          ]
-        },
-        {
-          "left": "quilt-yardage-calculator-inputs",
-          "right": "quilt-border-yardage-planning",
-          "titleSimilarity": 0.3333333333333333,
-          "openingSimilarity": 0.875,
-          "signals": [
-            "opening-action-overlap:0.875"
-          ]
-        },
-        {
-          "left": "quilt-yardage-calculator-inputs",
-          "right": "quilt-precut-bundle-planning-guide",
-          "titleSimilarity": 0.14285714285714285,
-          "openingSimilarity": 0.7647058823529411,
-          "signals": [
-            "opening-action-overlap:0.765"
-          ]
-        },
-        {
-          "left": "quilt-backing-binding-batting-estimate",
-          "right": "quilt-border-yardage-planning",
-          "titleSimilarity": 0.14285714285714285,
-          "openingSimilarity": 0.7222222222222222,
-          "signals": [
-            "opening-action-overlap:0.722"
-          ]
-        },
-        {
-          "left": "quilt-backing-binding-batting-estimate",
-          "right": "quilt-precut-bundle-planning-guide",
-          "titleSimilarity": 0.14285714285714285,
-          "openingSimilarity": 0.7222222222222222,
-          "signals": [
-            "opening-action-overlap:0.722"
-          ]
-        },
-        {
-          "left": "quilt-border-yardage-planning",
-          "right": "quilt-precut-bundle-planning-guide",
-          "titleSimilarity": 0.2,
-          "openingSimilarity": 0.7647058823529411,
-          "signals": [
-            "opening-action-overlap:0.765"
-          ]
-        }
-      ],
-      "id": "LI-003",
-      "reviewDecision": "keep",
-      "reviewReason": "Quilt input setup, finishing materials, border yardage, and precut-bundle planning have separate fabric roles and evidence requirements. QuiltFit is a common action rather than a duplicate intent."
+      "reviewReason": "Backsplashes, bathroom layouts, large formats and spare quantities each need different measurements. The separate box calculation now opens with a priced order."
     },
     {
       "slugs": [
@@ -341,9 +199,350 @@
           ]
         }
       ],
-      "id": "LI-004",
+      "id": "LI-003",
       "reviewDecision": "keep",
       "reviewReason": "Offcut storage design, inventory recordkeeping, and keep-or-discard size thresholds are consecutive workflow steps with different outcomes and should remain separately addressable."
+    },
+    {
+      "slugs": [
+        "cabinet-box-cut-list-basics",
+        "cabinet-door-cut-list-planning",
+        "cabinet-door-overlay-and-inset-guide",
+        "closet-shelving-cut-list-workflow",
+        "drawer-box-cut-list-basics",
+        "edge-banding-allowance-in-cut-lists",
+        "kitchen-cabinet-sheet-count-estimate",
+        "laundry-room-cabinet-planning-guide",
+        "material-list-before-hardware-shopping",
+        "melamine-cutting-plan-for-clean-edges",
+        "multi-room-plywood-planning-guide",
+        "plywood-cut-plan-for-built-ins",
+        "plywood-grade-selection-for-cabinets",
+        "record-cabinet-shelf-span-guide",
+        "toe-kick-cut-list-planning",
+        "woodworking-hardware-allowance-guide"
+      ],
+      "score": 0.8235294117647058,
+      "pairs": [
+        {
+          "left": "plywood-grade-selection-for-cabinets",
+          "right": "plywood-cut-plan-for-built-ins",
+          "titleSimilarity": 0.14285714285714285,
+          "openingSimilarity": 0.7222222222222222,
+          "signals": [
+            "opening-action-overlap:0.722"
+          ]
+        },
+        {
+          "left": "plywood-grade-selection-for-cabinets",
+          "right": "cabinet-door-overlay-and-inset-guide",
+          "titleSimilarity": 0,
+          "openingSimilarity": 0.7222222222222222,
+          "signals": [
+            "opening-action-overlap:0.722"
+          ]
+        },
+        {
+          "left": "plywood-grade-selection-for-cabinets",
+          "right": "record-cabinet-shelf-span-guide",
+          "titleSimilarity": 0,
+          "openingSimilarity": 0.7222222222222222,
+          "signals": [
+            "opening-action-overlap:0.722"
+          ]
+        },
+        {
+          "left": "plywood-grade-selection-for-cabinets",
+          "right": "laundry-room-cabinet-planning-guide",
+          "titleSimilarity": 0,
+          "openingSimilarity": 0.7222222222222222,
+          "signals": [
+            "opening-action-overlap:0.722"
+          ]
+        },
+        {
+          "left": "plywood-grade-selection-for-cabinets",
+          "right": "multi-room-plywood-planning-guide",
+          "titleSimilarity": 0.16666666666666666,
+          "openingSimilarity": 0.7222222222222222,
+          "signals": [
+            "opening-action-overlap:0.722"
+          ]
+        },
+        {
+          "left": "melamine-cutting-plan-for-clean-edges",
+          "right": "edge-banding-allowance-in-cut-lists",
+          "titleSimilarity": 0,
+          "openingSimilarity": 0.75,
+          "signals": [
+            "opening-action-overlap:0.750"
+          ]
+        },
+        {
+          "left": "cabinet-box-cut-list-basics",
+          "right": "drawer-box-cut-list-basics",
+          "titleSimilarity": 0.6666666666666666,
+          "openingSimilarity": 0,
+          "signals": [
+            "title-jaccard:0.667"
+          ]
+        },
+        {
+          "left": "drawer-box-cut-list-basics",
+          "right": "closet-shelving-cut-list-workflow",
+          "titleSimilarity": 0.25,
+          "openingSimilarity": 0.7777777777777778,
+          "signals": [
+            "opening-action-overlap:0.778"
+          ]
+        },
+        {
+          "left": "drawer-box-cut-list-basics",
+          "right": "plywood-cut-plan-for-built-ins",
+          "titleSimilarity": 0.125,
+          "openingSimilarity": 0.7222222222222222,
+          "signals": [
+            "opening-action-overlap:0.722"
+          ]
+        },
+        {
+          "left": "drawer-box-cut-list-basics",
+          "right": "cabinet-door-cut-list-planning",
+          "titleSimilarity": 0.2857142857142857,
+          "openingSimilarity": 0.7777777777777778,
+          "signals": [
+            "opening-action-overlap:0.778"
+          ]
+        },
+        {
+          "left": "drawer-box-cut-list-basics",
+          "right": "toe-kick-cut-list-planning",
+          "titleSimilarity": 0.2857142857142857,
+          "openingSimilarity": 0.7777777777777778,
+          "signals": [
+            "opening-action-overlap:0.778"
+          ]
+        },
+        {
+          "left": "edge-banding-allowance-in-cut-lists",
+          "right": "plywood-cut-plan-for-built-ins",
+          "titleSimilarity": 0.14285714285714285,
+          "openingSimilarity": 0.75,
+          "signals": [
+            "opening-action-overlap:0.750"
+          ]
+        },
+        {
+          "left": "edge-banding-allowance-in-cut-lists",
+          "right": "woodworking-hardware-allowance-guide",
+          "titleSimilarity": 0.2,
+          "openingSimilarity": 0.8,
+          "signals": [
+            "opening-action-overlap:0.800"
+          ]
+        },
+        {
+          "left": "edge-banding-allowance-in-cut-lists",
+          "right": "cabinet-door-overlay-and-inset-guide",
+          "titleSimilarity": 0,
+          "openingSimilarity": 0.75,
+          "signals": [
+            "opening-action-overlap:0.750"
+          ]
+        },
+        {
+          "left": "edge-banding-allowance-in-cut-lists",
+          "right": "record-cabinet-shelf-span-guide",
+          "titleSimilarity": 0,
+          "openingSimilarity": 0.75,
+          "signals": [
+            "opening-action-overlap:0.750"
+          ]
+        },
+        {
+          "left": "edge-banding-allowance-in-cut-lists",
+          "right": "laundry-room-cabinet-planning-guide",
+          "titleSimilarity": 0,
+          "openingSimilarity": 0.75,
+          "signals": [
+            "opening-action-overlap:0.750"
+          ]
+        },
+        {
+          "left": "edge-banding-allowance-in-cut-lists",
+          "right": "material-list-before-hardware-shopping",
+          "titleSimilarity": 0,
+          "openingSimilarity": 0.75,
+          "signals": [
+            "opening-action-overlap:0.750"
+          ]
+        },
+        {
+          "left": "edge-banding-allowance-in-cut-lists",
+          "right": "multi-room-plywood-planning-guide",
+          "titleSimilarity": 0,
+          "openingSimilarity": 0.75,
+          "signals": [
+            "opening-action-overlap:0.750"
+          ]
+        },
+        {
+          "left": "closet-shelving-cut-list-workflow",
+          "right": "plywood-cut-plan-for-built-ins",
+          "titleSimilarity": 0.125,
+          "openingSimilarity": 0.7222222222222222,
+          "signals": [
+            "opening-action-overlap:0.722"
+          ]
+        },
+        {
+          "left": "closet-shelving-cut-list-workflow",
+          "right": "cabinet-door-cut-list-planning",
+          "titleSimilarity": 0.2857142857142857,
+          "openingSimilarity": 0.7777777777777778,
+          "signals": [
+            "opening-action-overlap:0.778"
+          ]
+        },
+        {
+          "left": "closet-shelving-cut-list-workflow",
+          "right": "toe-kick-cut-list-planning",
+          "titleSimilarity": 0.2857142857142857,
+          "openingSimilarity": 0.7777777777777778,
+          "signals": [
+            "opening-action-overlap:0.778"
+          ]
+        },
+        {
+          "left": "kitchen-cabinet-sheet-count-estimate",
+          "right": "cabinet-door-overlay-and-inset-guide",
+          "titleSimilarity": 0.125,
+          "openingSimilarity": 0.7222222222222222,
+          "signals": [
+            "opening-action-overlap:0.722"
+          ]
+        },
+        {
+          "left": "kitchen-cabinet-sheet-count-estimate",
+          "right": "record-cabinet-shelf-span-guide",
+          "titleSimilarity": 0.125,
+          "openingSimilarity": 0.7222222222222222,
+          "signals": [
+            "opening-action-overlap:0.722"
+          ]
+        },
+        {
+          "left": "kitchen-cabinet-sheet-count-estimate",
+          "right": "laundry-room-cabinet-planning-guide",
+          "titleSimilarity": 0.14285714285714285,
+          "openingSimilarity": 0.7222222222222222,
+          "signals": [
+            "opening-action-overlap:0.722"
+          ]
+        },
+        {
+          "left": "plywood-cut-plan-for-built-ins",
+          "right": "cabinet-door-cut-list-planning",
+          "titleSimilarity": 0.14285714285714285,
+          "openingSimilarity": 0.7222222222222222,
+          "signals": [
+            "opening-action-overlap:0.722"
+          ]
+        },
+        {
+          "left": "plywood-cut-plan-for-built-ins",
+          "right": "toe-kick-cut-list-planning",
+          "titleSimilarity": 0.14285714285714285,
+          "openingSimilarity": 0.7222222222222222,
+          "signals": [
+            "opening-action-overlap:0.722"
+          ]
+        },
+        {
+          "left": "plywood-cut-plan-for-built-ins",
+          "right": "multi-room-plywood-planning-guide",
+          "titleSimilarity": 0.16666666666666666,
+          "openingSimilarity": 0.7647058823529411,
+          "signals": [
+            "opening-action-overlap:0.765"
+          ]
+        },
+        {
+          "left": "cabinet-door-cut-list-planning",
+          "right": "toe-kick-cut-list-planning",
+          "titleSimilarity": 0.3333333333333333,
+          "openingSimilarity": 0.7777777777777778,
+          "signals": [
+            "opening-action-overlap:0.778"
+          ]
+        },
+        {
+          "left": "cabinet-door-cut-list-planning",
+          "right": "cabinet-door-overlay-and-inset-guide",
+          "titleSimilarity": 0.3333333333333333,
+          "openingSimilarity": 0.8235294117647058,
+          "signals": [
+            "opening-action-overlap:0.824"
+          ]
+        },
+        {
+          "left": "cabinet-door-cut-list-planning",
+          "right": "record-cabinet-shelf-span-guide",
+          "titleSimilarity": 0.14285714285714285,
+          "openingSimilarity": 0.7222222222222222,
+          "signals": [
+            "opening-action-overlap:0.722"
+          ]
+        },
+        {
+          "left": "cabinet-door-cut-list-planning",
+          "right": "laundry-room-cabinet-planning-guide",
+          "titleSimilarity": 0.16666666666666666,
+          "openingSimilarity": 0.7222222222222222,
+          "signals": [
+            "opening-action-overlap:0.722"
+          ]
+        },
+        {
+          "left": "cabinet-door-overlay-and-inset-guide",
+          "right": "record-cabinet-shelf-span-guide",
+          "titleSimilarity": 0.14285714285714285,
+          "openingSimilarity": 0.7647058823529411,
+          "signals": [
+            "opening-action-overlap:0.765"
+          ]
+        },
+        {
+          "left": "cabinet-door-overlay-and-inset-guide",
+          "right": "laundry-room-cabinet-planning-guide",
+          "titleSimilarity": 0.16666666666666666,
+          "openingSimilarity": 0.7647058823529411,
+          "signals": [
+            "opening-action-overlap:0.765"
+          ]
+        },
+        {
+          "left": "record-cabinet-shelf-span-guide",
+          "right": "laundry-room-cabinet-planning-guide",
+          "titleSimilarity": 0.16666666666666666,
+          "openingSimilarity": 0.7647058823529411,
+          "signals": [
+            "opening-action-overlap:0.765"
+          ]
+        },
+        {
+          "left": "laundry-room-cabinet-planning-guide",
+          "right": "multi-room-plywood-planning-guide",
+          "titleSimilarity": 0.2,
+          "openingSimilarity": 0.7647058823529411,
+          "signals": [
+            "opening-action-overlap:0.765"
+          ]
+        }
+      ],
+      "id": "LI-004",
+      "reviewDecision": "keep",
+      "reviewReason": "Keep the case dimensions, door sizing and overlay guides separate from stock choice, hardware, edging and room estimates. Each answers a different measurement or purchasing question despite a shared opening structure."
     },
     {
       "slugs": [
@@ -707,273 +906,6 @@
     },
     {
       "slugs": [
-        "cabinet-door-overlay-and-inset-guide",
-        "closet-shelving-cut-list-workflow",
-        "drawer-box-cut-list-basics",
-        "edge-banding-allowance-in-cut-lists",
-        "kitchen-cabinet-sheet-count-estimate",
-        "laundry-room-cabinet-planning-guide",
-        "material-list-before-hardware-shopping",
-        "melamine-cutting-plan-for-clean-edges",
-        "multi-room-plywood-planning-guide",
-        "plywood-cut-plan-for-built-ins",
-        "plywood-grade-selection-for-cabinets",
-        "record-cabinet-shelf-span-guide",
-        "toe-kick-cut-list-planning",
-        "woodworking-hardware-allowance-guide"
-      ],
-      "score": 0.8,
-      "pairs": [
-        {
-          "left": "plywood-grade-selection-for-cabinets",
-          "right": "plywood-cut-plan-for-built-ins",
-          "titleSimilarity": 0.14285714285714285,
-          "openingSimilarity": 0.7222222222222222,
-          "signals": [
-            "opening-action-overlap:0.722"
-          ]
-        },
-        {
-          "left": "plywood-grade-selection-for-cabinets",
-          "right": "cabinet-door-overlay-and-inset-guide",
-          "titleSimilarity": 0,
-          "openingSimilarity": 0.7222222222222222,
-          "signals": [
-            "opening-action-overlap:0.722"
-          ]
-        },
-        {
-          "left": "plywood-grade-selection-for-cabinets",
-          "right": "record-cabinet-shelf-span-guide",
-          "titleSimilarity": 0,
-          "openingSimilarity": 0.7222222222222222,
-          "signals": [
-            "opening-action-overlap:0.722"
-          ]
-        },
-        {
-          "left": "plywood-grade-selection-for-cabinets",
-          "right": "laundry-room-cabinet-planning-guide",
-          "titleSimilarity": 0,
-          "openingSimilarity": 0.7222222222222222,
-          "signals": [
-            "opening-action-overlap:0.722"
-          ]
-        },
-        {
-          "left": "plywood-grade-selection-for-cabinets",
-          "right": "multi-room-plywood-planning-guide",
-          "titleSimilarity": 0.16666666666666666,
-          "openingSimilarity": 0.7222222222222222,
-          "signals": [
-            "opening-action-overlap:0.722"
-          ]
-        },
-        {
-          "left": "melamine-cutting-plan-for-clean-edges",
-          "right": "edge-banding-allowance-in-cut-lists",
-          "titleSimilarity": 0,
-          "openingSimilarity": 0.75,
-          "signals": [
-            "opening-action-overlap:0.750"
-          ]
-        },
-        {
-          "left": "drawer-box-cut-list-basics",
-          "right": "closet-shelving-cut-list-workflow",
-          "titleSimilarity": 0.25,
-          "openingSimilarity": 0.7777777777777778,
-          "signals": [
-            "opening-action-overlap:0.778"
-          ]
-        },
-        {
-          "left": "drawer-box-cut-list-basics",
-          "right": "plywood-cut-plan-for-built-ins",
-          "titleSimilarity": 0.125,
-          "openingSimilarity": 0.7222222222222222,
-          "signals": [
-            "opening-action-overlap:0.722"
-          ]
-        },
-        {
-          "left": "drawer-box-cut-list-basics",
-          "right": "toe-kick-cut-list-planning",
-          "titleSimilarity": 0.2857142857142857,
-          "openingSimilarity": 0.7777777777777778,
-          "signals": [
-            "opening-action-overlap:0.778"
-          ]
-        },
-        {
-          "left": "edge-banding-allowance-in-cut-lists",
-          "right": "plywood-cut-plan-for-built-ins",
-          "titleSimilarity": 0.14285714285714285,
-          "openingSimilarity": 0.75,
-          "signals": [
-            "opening-action-overlap:0.750"
-          ]
-        },
-        {
-          "left": "edge-banding-allowance-in-cut-lists",
-          "right": "woodworking-hardware-allowance-guide",
-          "titleSimilarity": 0.2,
-          "openingSimilarity": 0.8,
-          "signals": [
-            "opening-action-overlap:0.800"
-          ]
-        },
-        {
-          "left": "edge-banding-allowance-in-cut-lists",
-          "right": "cabinet-door-overlay-and-inset-guide",
-          "titleSimilarity": 0,
-          "openingSimilarity": 0.75,
-          "signals": [
-            "opening-action-overlap:0.750"
-          ]
-        },
-        {
-          "left": "edge-banding-allowance-in-cut-lists",
-          "right": "record-cabinet-shelf-span-guide",
-          "titleSimilarity": 0,
-          "openingSimilarity": 0.75,
-          "signals": [
-            "opening-action-overlap:0.750"
-          ]
-        },
-        {
-          "left": "edge-banding-allowance-in-cut-lists",
-          "right": "laundry-room-cabinet-planning-guide",
-          "titleSimilarity": 0,
-          "openingSimilarity": 0.75,
-          "signals": [
-            "opening-action-overlap:0.750"
-          ]
-        },
-        {
-          "left": "edge-banding-allowance-in-cut-lists",
-          "right": "material-list-before-hardware-shopping",
-          "titleSimilarity": 0,
-          "openingSimilarity": 0.75,
-          "signals": [
-            "opening-action-overlap:0.750"
-          ]
-        },
-        {
-          "left": "edge-banding-allowance-in-cut-lists",
-          "right": "multi-room-plywood-planning-guide",
-          "titleSimilarity": 0,
-          "openingSimilarity": 0.75,
-          "signals": [
-            "opening-action-overlap:0.750"
-          ]
-        },
-        {
-          "left": "closet-shelving-cut-list-workflow",
-          "right": "plywood-cut-plan-for-built-ins",
-          "titleSimilarity": 0.125,
-          "openingSimilarity": 0.7222222222222222,
-          "signals": [
-            "opening-action-overlap:0.722"
-          ]
-        },
-        {
-          "left": "closet-shelving-cut-list-workflow",
-          "right": "toe-kick-cut-list-planning",
-          "titleSimilarity": 0.2857142857142857,
-          "openingSimilarity": 0.7777777777777778,
-          "signals": [
-            "opening-action-overlap:0.778"
-          ]
-        },
-        {
-          "left": "kitchen-cabinet-sheet-count-estimate",
-          "right": "cabinet-door-overlay-and-inset-guide",
-          "titleSimilarity": 0.125,
-          "openingSimilarity": 0.7222222222222222,
-          "signals": [
-            "opening-action-overlap:0.722"
-          ]
-        },
-        {
-          "left": "kitchen-cabinet-sheet-count-estimate",
-          "right": "record-cabinet-shelf-span-guide",
-          "titleSimilarity": 0.125,
-          "openingSimilarity": 0.7222222222222222,
-          "signals": [
-            "opening-action-overlap:0.722"
-          ]
-        },
-        {
-          "left": "kitchen-cabinet-sheet-count-estimate",
-          "right": "laundry-room-cabinet-planning-guide",
-          "titleSimilarity": 0.14285714285714285,
-          "openingSimilarity": 0.7222222222222222,
-          "signals": [
-            "opening-action-overlap:0.722"
-          ]
-        },
-        {
-          "left": "plywood-cut-plan-for-built-ins",
-          "right": "toe-kick-cut-list-planning",
-          "titleSimilarity": 0.14285714285714285,
-          "openingSimilarity": 0.7222222222222222,
-          "signals": [
-            "opening-action-overlap:0.722"
-          ]
-        },
-        {
-          "left": "plywood-cut-plan-for-built-ins",
-          "right": "multi-room-plywood-planning-guide",
-          "titleSimilarity": 0.16666666666666666,
-          "openingSimilarity": 0.7647058823529411,
-          "signals": [
-            "opening-action-overlap:0.765"
-          ]
-        },
-        {
-          "left": "cabinet-door-overlay-and-inset-guide",
-          "right": "record-cabinet-shelf-span-guide",
-          "titleSimilarity": 0.14285714285714285,
-          "openingSimilarity": 0.7647058823529411,
-          "signals": [
-            "opening-action-overlap:0.765"
-          ]
-        },
-        {
-          "left": "cabinet-door-overlay-and-inset-guide",
-          "right": "laundry-room-cabinet-planning-guide",
-          "titleSimilarity": 0.16666666666666666,
-          "openingSimilarity": 0.7647058823529411,
-          "signals": [
-            "opening-action-overlap:0.765"
-          ]
-        },
-        {
-          "left": "record-cabinet-shelf-span-guide",
-          "right": "laundry-room-cabinet-planning-guide",
-          "titleSimilarity": 0.16666666666666666,
-          "openingSimilarity": 0.7647058823529411,
-          "signals": [
-            "opening-action-overlap:0.765"
-          ]
-        },
-        {
-          "left": "laundry-room-cabinet-planning-guide",
-          "right": "multi-room-plywood-planning-guide",
-          "titleSimilarity": 0.2,
-          "openingSimilarity": 0.7647058823529411,
-          "signals": [
-            "opening-action-overlap:0.765"
-          ]
-        }
-      ],
-      "id": "LI-009",
-      "reviewDecision": "keep",
-      "reviewReason": "The cabinet cluster spans grades, part types, hardware, edge treatment, project scopes, and purchasing decisions. Page-specific inputs remain distinct; similarity is driven by a shared generated opening and calculator route."
-    },
-    {
-      "slugs": [
         "cut-list-review-before-cutting-guide",
         "table-saw-cut-sequence-planning",
         "table-saw-repeat-cut-workflow"
@@ -999,17 +931,36 @@
           ]
         }
       ],
-      "id": "LI-010",
+      "id": "LI-009",
       "reviewDecision": "keep",
       "reviewReason": "Pre-cut release review, table-saw sequence planning, and repeated-cut control occur at different shop checkpoints and have different observable failure conditions."
     },
     {
       "slugs": [
         "kitchen-island-plywood-planning-guide",
-        "plywood-grain-matching-guide"
+        "plywood-grain-matching-guide",
+        "wall-cabinet-plywood-layout-guide"
       ],
       "score": 0.7647058823529411,
       "pairs": [
+        {
+          "left": "wall-cabinet-plywood-layout-guide",
+          "right": "kitchen-island-plywood-planning-guide",
+          "titleSimilarity": 0.16666666666666666,
+          "openingSimilarity": 0.7222222222222222,
+          "signals": [
+            "opening-action-overlap:0.722"
+          ]
+        },
+        {
+          "left": "wall-cabinet-plywood-layout-guide",
+          "right": "plywood-grain-matching-guide",
+          "titleSimilarity": 0.16666666666666666,
+          "openingSimilarity": 0.7222222222222222,
+          "signals": [
+            "opening-action-overlap:0.722"
+          ]
+        },
         {
           "left": "kitchen-island-plywood-planning-guide",
           "right": "plywood-grain-matching-guide",
@@ -1020,9 +971,49 @@
           ]
         }
       ],
+      "id": "LI-010",
+      "reviewDecision": "keep",
+      "reviewReason": "An island material list, panel grain matching and a wall cabinet sheet layout solve separate problems. Their inputs cover different assemblies and orientation constraints."
+    },
+    {
+      "slugs": [
+        "quilt-backing-binding-batting-estimate",
+        "quilt-border-yardage-planning",
+        "quilt-precut-bundle-planning-guide"
+      ],
+      "score": 0.7647058823529411,
+      "pairs": [
+        {
+          "left": "quilt-backing-binding-batting-estimate",
+          "right": "quilt-border-yardage-planning",
+          "titleSimilarity": 0.14285714285714285,
+          "openingSimilarity": 0.7222222222222222,
+          "signals": [
+            "opening-action-overlap:0.722"
+          ]
+        },
+        {
+          "left": "quilt-backing-binding-batting-estimate",
+          "right": "quilt-precut-bundle-planning-guide",
+          "titleSimilarity": 0.14285714285714285,
+          "openingSimilarity": 0.7222222222222222,
+          "signals": [
+            "opening-action-overlap:0.722"
+          ]
+        },
+        {
+          "left": "quilt-border-yardage-planning",
+          "right": "quilt-precut-bundle-planning-guide",
+          "titleSimilarity": 0.2,
+          "openingSimilarity": 0.7647058823529411,
+          "signals": [
+            "opening-action-overlap:0.765"
+          ]
+        }
+      ],
       "id": "LI-011",
       "reviewDecision": "keep",
-      "reviewReason": "Kitchen-island material grouping and cross-panel grain matching are separate decisions; the former plans the assembly while the latter constrains visible-face orientation."
+      "reviewReason": "Finishing materials, border yardage and precut bundles require different measurements. The separate yardage walkthrough now calculates an order for a specific quilt."
     },
     {
       "slugs": [
@@ -1157,21 +1148,22 @@
         "tile layout"
       ],
       "requiredEvidence": "Start with the decision, not the tool; Collect the inputs that change the answer; Separate rough estimating from final planning. Cluster evidence boundary: Keep the dimension sketch, surface breakdown, tile and lot identification, pattern, joint, calculated coverage, waste reason, box rounding, layout reference, attic stock, and approved installation specification.",
-      "primaryAction": "/tile-calculator/",
+      "primaryAction": "Estimate tiles, boxes and cost",
       "actionType": "calculator",
       "actionRoute": "/tile-calculator/",
       "relatedRoutes": [
+        "/apps/tilefit-tile-layout-planner/",
         "/blog/backsplash-tile-layout-under-cabinets/",
         "/learn/topics/tile-planning/",
         "/tile-calculator/"
       ],
-      "visibleWords": 716,
-      "inboundSourceCount": 6,
+      "visibleWords": 558,
+      "inboundSourceCount": 8,
       "datePublished": null,
       "dateModified": null,
       "candidateSet": "LI-002",
       "reviewDecision": "keep",
-      "reviewReason": "Tile calculator inputs, general waste allowance, backsplash measurement, bathroom layout measurement, and large-format risk each require different measurements and purchasing decisions despite sharing the tile calculator."
+      "reviewReason": "Backsplashes, bathroom layouts, large formats and spare quantities each need different measurements. The separate box calculation now opens with a priced order."
     },
     {
       "slug": "bar-cart-caster-and-shelf-guide",
@@ -1259,21 +1251,22 @@
         "tile waste"
       ],
       "requiredEvidence": "Start with the decision, not the tool; Collect the inputs that change the answer; Separate rough estimating from final planning. Cluster evidence boundary: Keep the dimension sketch, surface breakdown, tile and lot identification, pattern, joint, calculated coverage, waste reason, box rounding, layout reference, attic stock, and approved installation specification.",
-      "primaryAction": "/tile-calculator/",
+      "primaryAction": "Estimate tiles, boxes and cost",
       "actionType": "calculator",
       "actionRoute": "/tile-calculator/",
       "relatedRoutes": [
+        "/apps/tilefit-tile-layout-planner/",
         "/learn/tile-calculator-inputs-explained/",
         "/learn/topics/tile-planning/",
         "/tile-calculator/"
       ],
-      "visibleWords": 723,
-      "inboundSourceCount": 9,
+      "visibleWords": 564,
+      "inboundSourceCount": 6,
       "datePublished": null,
       "dateModified": null,
       "candidateSet": "LI-002",
       "reviewDecision": "keep",
-      "reviewReason": "Tile calculator inputs, general waste allowance, backsplash measurement, bathroom layout measurement, and large-format risk each require different measurements and purchasing decisions despite sharing the tile calculator."
+      "reviewReason": "Backsplashes, bathroom layouts, large formats and spare quantities each need different measurements. The separate box calculation now opens with a priced order."
     },
     {
       "slug": "bathroom-vanity-cut-list-guide",
@@ -1377,7 +1370,7 @@
         "/wood-waste-calculator/"
       ],
       "visibleWords": 984,
-      "inboundSourceCount": 13,
+      "inboundSourceCount": 12,
       "datePublished": null,
       "dateModified": null,
       "candidateSet": "LI-013",
@@ -1482,7 +1475,7 @@
         "/troubleshooting/cabinet-back-will-not-fit/"
       ],
       "visibleWords": 844,
-      "inboundSourceCount": 8,
+      "inboundSourceCount": 9,
       "datePublished": "2026-07-21",
       "dateModified": "2026-07-21",
       "candidateSet": null,
@@ -1496,9 +1489,9 @@
       "title": "Cabinet Box Cut List Basics Guide",
       "h1": "Cabinet Box Cut List Basics",
       "description": "A practical guide to cabinet box cut lists: sides, decks, shelves, backs, stretchers, toe kicks, and material groups.",
-      "openingAnswer": "A strong cabinet box part planning workflow turns a rough idea into measurements, quantities, review points, and a practical next step.",
-      "cluster": "stairs-construction",
-      "pageRole": "supporting-guide",
+      "openingAnswer": "A 30 in frameless cabinet with two ¾ in sides leaves 28½ in between them.",
+      "cluster": "cabinet-planning",
+      "pageRole": "pillar-guide",
       "primaryIntent": "A practical guide to cabinet box cut lists: sides, decks, shelves, backs, stretchers, toe kicks, and material groups.",
       "primaryKeyword": "cabinet box cut list",
       "supportingKeywords": [
@@ -1506,22 +1499,24 @@
         "plywood cut list calculator",
         "cabinet parts"
       ],
-      "requiredEvidence": "Start with the decision, not the tool; Collect the inputs that change the answer; Separate rough estimating from final planning. Cluster evidence boundary: Retain the field sketch, dated measurements, input units, calculator output, rounding choices, material basis, conflicts, professional review where required, and final accepted revision.",
-      "primaryAction": "Calculate stair geometry",
+      "requiredEvidence": "Draw the joints before entering the dimensions; Check six parts against the drawing; Why a two-sheet estimate can turn into three sheets. Cluster evidence boundary: Keep the measured opening, cabinet allocation, actual material thickness, construction section, hardware model, calculated parts, first-article result, and current drawing revision together.",
+      "primaryAction": "Calculate cabinet box parts",
       "actionType": "calculator",
-      "actionRoute": "/stair-stringer-calculator/",
+      "actionRoute": "/cabinet-cut-list-calculator/",
       "relatedRoutes": [
-        "/learn/plywood-cut-list-calculator/",
-        "/learn/topics/stairs-construction/",
-        "/templates/kitchen-cabinet-cut-list/"
+        "/apps/casework-cabinet-cut-lists/",
+        "/cabinet-cut-list-calculator/",
+        "/learn/cabinet-back-construction-dimension-guide/",
+        "/learn/topics/cabinet-planning/",
+        "/plywood-cut-calculator/"
       ],
-      "visibleWords": 750,
-      "inboundSourceCount": 52,
+      "visibleWords": 594,
+      "inboundSourceCount": 54,
       "datePublished": null,
-      "dateModified": null,
-      "candidateSet": null,
-      "reviewDecision": "not-flagged",
-      "reviewReason": "No configured collision or high-similarity rule flagged this route."
+      "dateModified": "2026-12-27",
+      "candidateSet": "LI-004",
+      "reviewDecision": "keep",
+      "reviewReason": "Keep the case dimensions, door sizing and overlay guides separate from stock choice, hardware, edging and room estimates. Each answers a different measurement or purchasing question despite a shared opening structure."
     },
     {
       "slug": "cabinet-box-squareness-before-cutting",
@@ -1607,7 +1602,7 @@
       "h1": "Cabinet Door Cut List Planning",
       "description": "Create a cabinet door cut list that separates rails, stiles, panels, overlays, reveals, grain direction, and finishing allowances.",
       "openingAnswer": "A strong cabinet door cut lists workflow turns a rough idea into measurements, quantities, review points, and a practical next step.",
-      "cluster": "tile-planning",
+      "cluster": "cabinet-planning",
       "pageRole": "supporting-guide",
       "primaryIntent": "Create a cabinet door cut list that separates rails, stiles, panels, overlays, reveals, grain direction, and finishing allowances.",
       "primaryKeyword": "cabinet door cut list",
@@ -1616,22 +1611,24 @@
         "cut list planner",
         "woodworking calculator"
       ],
-      "requiredEvidence": "Start with the decision, not the tool; Collect the inputs that change the answer; Separate rough estimating from final planning. Cluster evidence boundary: Keep the dimension sketch, surface breakdown, tile and lot identification, pattern, joint, calculated coverage, waste reason, box rounding, layout reference, attic stock, and approved installation specification.",
-      "primaryAction": "Calculate tile quantity",
+      "requiredEvidence": "Start with the decision, not the tool; Collect the inputs that change the answer; Separate rough estimating from final planning. Cluster evidence boundary: Keep the measured opening, cabinet allocation, actual material thickness, construction section, hardware model, calculated parts, first-article result, and current drawing revision together.",
+      "primaryAction": "Calculate cabinet box parts",
       "actionType": "calculator",
-      "actionRoute": "/tile-calculator/",
+      "actionRoute": "/cabinet-cut-list-calculator/",
       "relatedRoutes": [
+        "/apps/casework-cabinet-cut-lists/",
+        "/cabinet-cut-list-calculator/",
         "/learn/cabinet-box-cut-list-basics/",
-        "/learn/topics/tile-planning/",
+        "/learn/topics/cabinet-planning/",
         "/templates/kitchen-cabinet-cut-list/"
       ],
-      "visibleWords": 751,
+      "visibleWords": 592,
       "inboundSourceCount": 13,
       "datePublished": null,
       "dateModified": null,
-      "candidateSet": null,
-      "reviewDecision": "not-flagged",
-      "reviewReason": "No configured collision or high-similarity rule flagged this route."
+      "candidateSet": "LI-004",
+      "reviewDecision": "keep",
+      "reviewReason": "Keep the case dimensions, door sizing and overlay guides separate from stock choice, hardware, edging and room estimates. Each answers a different measurement or purchasing question despite a shared opening structure."
     },
     {
       "slug": "cabinet-door-overlay-and-inset-guide",
@@ -1663,9 +1660,9 @@
       "inboundSourceCount": 11,
       "datePublished": null,
       "dateModified": null,
-      "candidateSet": "LI-009",
+      "candidateSet": "LI-004",
       "reviewDecision": "keep",
-      "reviewReason": "The cabinet cluster spans grades, part types, hardware, edge treatment, project scopes, and purchasing decisions. Page-specific inputs remain distinct; similarity is driven by a shared generated opening and calculator route."
+      "reviewReason": "Keep the case dimensions, door sizing and overlay guides separate from stock choice, hardware, edging and room estimates. Each answers a different measurement or purchasing question despite a shared opening structure."
     },
     {
       "slug": "cabinet-filler-and-scribe-strip-guide",
@@ -1906,9 +1903,9 @@
       "inboundSourceCount": 10,
       "datePublished": null,
       "dateModified": null,
-      "candidateSet": "LI-009",
+      "candidateSet": "LI-004",
       "reviewDecision": "keep",
-      "reviewReason": "The cabinet cluster spans grades, part types, hardware, edge treatment, project scopes, and purchasing decisions. Page-specific inputs remain distinct; similarity is driven by a shared generated opening and calculator route."
+      "reviewReason": "Keep the case dimensions, door sizing and overlay guides separate from stock choice, hardware, edging and room estimates. Each answers a different measurement or purchasing question despite a shared opening structure."
     },
     {
       "slug": "coffee-bar-cabinet-planning-guide",
@@ -2223,7 +2220,7 @@
         "/tools/"
       ],
       "visibleWords": 532,
-      "inboundSourceCount": 24,
+      "inboundSourceCount": 25,
       "datePublished": null,
       "dateModified": null,
       "candidateSet": null,
@@ -2294,7 +2291,7 @@
       "inboundSourceCount": 22,
       "datePublished": null,
       "dateModified": null,
-      "candidateSet": "LI-010",
+      "candidateSet": "LI-009",
       "reviewDecision": "keep",
       "reviewReason": "Pre-cut release review, table-saw sequence planning, and repeated-cut control occur at different shop checkpoints and have different observable failure conditions."
     },
@@ -2495,7 +2492,7 @@
         "stringer layout"
       ],
       "requiredEvidence": "Start with the decision, not the tool; Collect the inputs that change the answer; Separate rough estimating from final planning. Cluster evidence boundary: Retain the field sketch, dated measurements, input units, calculator output, rounding choices, material basis, conflicts, professional review where required, and final accepted revision.",
-      "primaryAction": "/stair-stringer-calculator/",
+      "primaryAction": "Calculate stair rise, run and stringer length",
       "actionType": "calculator",
       "actionRoute": "/stair-stringer-calculator/",
       "relatedRoutes": [
@@ -2503,13 +2500,13 @@
         "/learn/topics/stairs-construction/",
         "/stair-stringer-calculator/"
       ],
-      "visibleWords": 746,
-      "inboundSourceCount": 7,
+      "visibleWords": 590,
+      "inboundSourceCount": 6,
       "datePublished": null,
       "dateModified": null,
       "candidateSet": "LI-001",
       "reviewDecision": "keep",
-      "reviewReason": "The five stair pages answer different field decisions: calculator inputs, comfort geometry, deck-stair purchasing, landing purchasing, and headroom verification. Their shared calculator destination does not make the intents interchangeable."
+      "reviewReason": "Keep separate guides for deck stair stock, headroom measurements, landing materials and rise versus run. The worked stringer input example now has a distinct opening."
     },
     {
       "slug": "deck",
@@ -2532,7 +2529,7 @@
         "/learn/topics/stairs-construction/"
       ],
       "visibleWords": 231,
-      "inboundSourceCount": 7,
+      "inboundSourceCount": 6,
       "datePublished": null,
       "dateModified": null,
       "candidateSet": null,
@@ -2637,7 +2634,7 @@
         "/tools/"
       ],
       "visibleWords": 527,
-      "inboundSourceCount": 38,
+      "inboundSourceCount": 36,
       "datePublished": null,
       "dateModified": null,
       "candidateSet": null,
@@ -2675,7 +2672,7 @@
         "/wood-waste-calculator/"
       ],
       "visibleWords": 1006,
-      "inboundSourceCount": 24,
+      "inboundSourceCount": 22,
       "datePublished": null,
       "dateModified": null,
       "candidateSet": null,
@@ -2712,9 +2709,9 @@
       "inboundSourceCount": 24,
       "datePublished": null,
       "dateModified": null,
-      "candidateSet": "LI-009",
+      "candidateSet": "LI-004",
       "reviewDecision": "keep",
-      "reviewReason": "The cabinet cluster spans grades, part types, hardware, edge treatment, project scopes, and purchasing decisions. Page-specific inputs remain distinct; similarity is driven by a shared generated opening and calculator route."
+      "reviewReason": "Keep the case dimensions, door sizing and overlay guides separate from stock choice, hardware, edging and room estimates. Each answers a different measurement or purchasing question despite a shared opening structure."
     },
     {
       "slug": "drawer-slide-clearance-to-cut-list",
@@ -2783,9 +2780,9 @@
       "inboundSourceCount": 14,
       "datePublished": null,
       "dateModified": null,
-      "candidateSet": "LI-009",
+      "candidateSet": "LI-004",
       "reviewDecision": "keep",
-      "reviewReason": "The cabinet cluster spans grades, part types, hardware, edge treatment, project scopes, and purchasing decisions. Page-specific inputs remain distinct; similarity is driven by a shared generated opening and calculator route."
+      "reviewReason": "Keep the case dimensions, door sizing and overlay guides separate from stock choice, hardware, edging and room estimates. Each answers a different measurement or purchasing question despite a shared opening structure."
     },
     {
       "slug": "edgebanding-material-estimate-guide",
@@ -2863,7 +2860,7 @@
       "h1": "Face Frame Material Estimate Guide",
       "description": "Estimate face-frame rails, stiles, fillers, reveals, waste, and board footage before building cabinet fronts.",
       "openingAnswer": "A strong face-frame material estimation workflow turns a rough idea into measurements, quantities, review points, and a practical next step.",
-      "cluster": "tile-planning",
+      "cluster": "cabinet-planning",
       "pageRole": "supporting-guide",
       "primaryIntent": "Estimate face-frame rails, stiles, fillers, reveals, waste, and board footage before building cabinet fronts.",
       "primaryKeyword": "face frame material estimate",
@@ -2872,17 +2869,19 @@
         "board foot calculator",
         "cabinet cut list"
       ],
-      "requiredEvidence": "Start with the decision, not the tool; Collect the inputs that change the answer; Separate rough estimating from final planning. Cluster evidence boundary: Keep the dimension sketch, surface breakdown, tile and lot identification, pattern, joint, calculated coverage, waste reason, box rounding, layout reference, attic stock, and approved installation specification.",
-      "primaryAction": "/board-foot-calculator/",
+      "requiredEvidence": "Start with the decision, not the tool; Collect the inputs that change the answer; Separate rough estimating from final planning. Cluster evidence boundary: Keep the measured opening, cabinet allocation, actual material thickness, construction section, hardware model, calculated parts, first-article result, and current drawing revision together.",
+      "primaryAction": "Calculate cabinet box parts",
       "actionType": "calculator",
-      "actionRoute": "/board-foot-calculator/",
+      "actionRoute": "/cabinet-cut-list-calculator/",
       "relatedRoutes": [
+        "/apps/casework-cabinet-cut-lists/",
         "/board-foot-calculator/",
+        "/cabinet-cut-list-calculator/",
         "/learn/material-estimation-for-carpentry/",
-        "/learn/topics/tile-planning/"
+        "/learn/topics/cabinet-planning/"
       ],
-      "visibleWords": 745,
-      "inboundSourceCount": 6,
+      "visibleWords": 587,
+      "inboundSourceCount": 5,
       "datePublished": null,
       "dateModified": null,
       "candidateSet": null,
@@ -3585,9 +3584,9 @@
       "inboundSourceCount": 10,
       "datePublished": null,
       "dateModified": null,
-      "candidateSet": "LI-009",
+      "candidateSet": "LI-004",
       "reviewDecision": "keep",
-      "reviewReason": "The cabinet cluster spans grades, part types, hardware, edge treatment, project scopes, and purchasing decisions. Page-specific inputs remain distinct; similarity is driven by a shared generated opening and calculator route."
+      "reviewReason": "Keep the case dimensions, door sizing and overlay guides separate from stock choice, hardware, edging and room estimates. Each answers a different measurement or purchasing question despite a shared opening structure."
     },
     {
       "slug": "kitchen-island-plywood-planning-guide",
@@ -3619,9 +3618,9 @@
       "inboundSourceCount": 7,
       "datePublished": null,
       "dateModified": null,
-      "candidateSet": "LI-011",
+      "candidateSet": "LI-010",
       "reviewDecision": "keep",
-      "reviewReason": "Kitchen-island material grouping and cross-panel grain matching are separate decisions; the former plans the assembly while the latter constrains visible-face orientation."
+      "reviewReason": "An island material list, panel grain matching and a wall cabinet sheet layout solve separate problems. Their inputs cover different assemblies and orientation constraints."
     },
     {
       "slug": "large-format-tile-waste-planning",
@@ -3641,21 +3640,22 @@
         "tile layout"
       ],
       "requiredEvidence": "Start with the decision, not the tool; Collect the inputs that change the answer; Separate rough estimating from final planning. Cluster evidence boundary: Keep the dimension sketch, surface breakdown, tile and lot identification, pattern, joint, calculated coverage, waste reason, box rounding, layout reference, attic stock, and approved installation specification.",
-      "primaryAction": "/tile-calculator/",
+      "primaryAction": "Estimate tiles, boxes and cost",
       "actionType": "calculator",
       "actionRoute": "/tile-calculator/",
       "relatedRoutes": [
+        "/apps/tilefit-tile-layout-planner/",
         "/learn/tile-waste-allowance-guide/",
         "/learn/topics/tile-planning/",
         "/tile-calculator/"
       ],
-      "visibleWords": 724,
+      "visibleWords": 565,
       "inboundSourceCount": 5,
       "datePublished": null,
       "dateModified": null,
       "candidateSet": "LI-002",
       "reviewDecision": "keep",
-      "reviewReason": "Tile calculator inputs, general waste allowance, backsplash measurement, bathroom layout measurement, and large-format risk each require different measurements and purchasing decisions despite sharing the tile calculator."
+      "reviewReason": "Backsplashes, bathroom layouts, large formats and spare quantities each need different measurements. The separate box calculation now opens with a priced order."
     },
     {
       "slug": "laundry-room-cabinet-planning-guide",
@@ -3687,9 +3687,9 @@
       "inboundSourceCount": 6,
       "datePublished": null,
       "dateModified": null,
-      "candidateSet": "LI-009",
+      "candidateSet": "LI-004",
       "reviewDecision": "keep",
-      "reviewReason": "The cabinet cluster spans grades, part types, hardware, edge treatment, project scopes, and purchasing decisions. Page-specific inputs remain distinct; similarity is driven by a shared generated opening and calculator route."
+      "reviewReason": "Keep the case dimensions, door sizing and overlay guides separate from stock choice, hardware, edging and room estimates. Each answers a different measurement or purchasing question despite a shared opening structure."
     },
     {
       "slug": "loft-bed-space-planning-guide",
@@ -3756,7 +3756,7 @@
         "/wood-waste-calculator/"
       ],
       "visibleWords": 965,
-      "inboundSourceCount": 22,
+      "inboundSourceCount": 19,
       "datePublished": null,
       "dateModified": null,
       "candidateSet": null,
@@ -3831,9 +3831,9 @@
       "inboundSourceCount": 10,
       "datePublished": null,
       "dateModified": null,
-      "candidateSet": "LI-009",
+      "candidateSet": "LI-004",
       "reviewDecision": "keep",
-      "reviewReason": "The cabinet cluster spans grades, part types, hardware, edge treatment, project scopes, and purchasing decisions. Page-specific inputs remain distinct; similarity is driven by a shared generated opening and calculator route."
+      "reviewReason": "Keep the case dimensions, door sizing and overlay guides separate from stock choice, hardware, edging and room estimates. Each answers a different measurement or purchasing question despite a shared opening structure."
     },
     {
       "slug": "material-substitution-approval-workflow",
@@ -3966,13 +3966,13 @@
         "/learn/sheet-layout-optimization/",
         "/learn/topics/cabinet-planning/"
       ],
-      "visibleWords": 843,
-      "inboundSourceCount": 7,
+      "visibleWords": 842,
+      "inboundSourceCount": 8,
       "datePublished": null,
       "dateModified": null,
-      "candidateSet": "LI-009",
+      "candidateSet": "LI-004",
       "reviewDecision": "keep",
-      "reviewReason": "The cabinet cluster spans grades, part types, hardware, edge treatment, project scopes, and purchasing decisions. Page-specific inputs remain distinct; similarity is driven by a shared generated opening and calculator route."
+      "reviewReason": "Keep the case dimensions, door sizing and overlay guides separate from stock choice, hardware, edging and room estimates. Each answers a different measurement or purchasing question despite a shared opening structure."
     },
     {
       "slug": "missing-part-and-rework-closeout",
@@ -4142,9 +4142,9 @@
       "inboundSourceCount": 8,
       "datePublished": null,
       "dateModified": null,
-      "candidateSet": "LI-009",
+      "candidateSet": "LI-004",
       "reviewDecision": "keep",
-      "reviewReason": "The cabinet cluster spans grades, part types, hardware, edge treatment, project scopes, and purchasing decisions. Page-specific inputs remain distinct; similarity is driven by a shared generated opening and calculator route."
+      "reviewReason": "Keep the case dimensions, door sizing and overlay guides separate from stock choice, hardware, edging and room estimates. Each answers a different measurement or purchasing question despite a shared opening structure."
     },
     {
       "slug": "offcut-storage-system-for-sheet-goods",
@@ -4176,7 +4176,7 @@
       "inboundSourceCount": 10,
       "datePublished": null,
       "dateModified": null,
-      "candidateSet": "LI-004",
+      "candidateSet": "LI-003",
       "reviewDecision": "keep",
       "reviewReason": "Offcut storage design, inventory recordkeeping, and keep-or-discard size thresholds are consecutive workflow steps with different outcomes and should remain separately addressable."
     },
@@ -4564,13 +4564,13 @@
         "/learn/field-measurement-checklist-before-cut-list/",
         "/learn/topics/cabinet-planning/"
       ],
-      "visibleWords": 849,
+      "visibleWords": 850,
       "inboundSourceCount": 5,
       "datePublished": null,
       "dateModified": null,
-      "candidateSet": "LI-009",
+      "candidateSet": "LI-004",
       "reviewDecision": "keep",
-      "reviewReason": "The cabinet cluster spans grades, part types, hardware, edge treatment, project scopes, and purchasing decisions. Page-specific inputs remain distinct; similarity is driven by a shared generated opening and calculator route."
+      "reviewReason": "Keep the case dimensions, door sizing and overlay guides separate from stock choice, hardware, edging and room estimates. Each answers a different measurement or purchasing question despite a shared opening structure."
     },
     {
       "slug": "plywood-cutting-optimization",
@@ -4776,13 +4776,13 @@
         "/learn/topics/cabinet-planning/",
         "/templates/kitchen-cabinet-cut-list/"
       ],
-      "visibleWords": 847,
+      "visibleWords": 845,
       "inboundSourceCount": 56,
       "datePublished": null,
       "dateModified": null,
-      "candidateSet": "LI-009",
+      "candidateSet": "LI-004",
       "reviewDecision": "keep",
-      "reviewReason": "The cabinet cluster spans grades, part types, hardware, edge treatment, project scopes, and purchasing decisions. Page-specific inputs remain distinct; similarity is driven by a shared generated opening and calculator route."
+      "reviewReason": "Keep the case dimensions, door sizing and overlay guides separate from stock choice, hardware, edging and room estimates. Each answers a different measurement or purchasing question despite a shared opening structure."
     },
     {
       "slug": "plywood-grain-matching-guide",
@@ -4814,9 +4814,9 @@
       "inboundSourceCount": 7,
       "datePublished": null,
       "dateModified": null,
-      "candidateSet": "LI-011",
+      "candidateSet": "LI-010",
       "reviewDecision": "keep",
-      "reviewReason": "Kitchen-island material grouping and cross-panel grain matching are separate decisions; the former plans the assembly while the latter constrains visible-face orientation."
+      "reviewReason": "An island material list, panel grain matching and a wall cabinet sheet layout solve separate problems. Their inputs cover different assemblies and orientation constraints."
     },
     {
       "slug": "plywood-offcut-inventory-workflow",
@@ -4848,7 +4848,7 @@
       "inboundSourceCount": 11,
       "datePublished": null,
       "dateModified": null,
-      "candidateSet": "LI-004",
+      "candidateSet": "LI-003",
       "reviewDecision": "keep",
       "reviewReason": "Offcut storage design, inventory recordkeeping, and keep-or-discard size thresholds are consecutive workflow steps with different outcomes and should remain separately addressable."
     },
@@ -4882,7 +4882,7 @@
       "inboundSourceCount": 8,
       "datePublished": null,
       "dateModified": null,
-      "candidateSet": "LI-004",
+      "candidateSet": "LI-003",
       "reviewDecision": "keep",
       "reviewReason": "Offcut storage design, inventory recordkeeping, and keep-or-discard size thresholds are consecutive workflow steps with different outcomes and should remain separately addressable."
     },
@@ -5179,21 +5179,22 @@
         "quilt yardage"
       ],
       "requiredEvidence": "Start with the decision, not the tool; Collect the inputs that change the answer; Separate rough estimating from final planning. Cluster evidence boundary: Retain the finished design, pattern version, cut-size assumptions, usable width, fabric roles, directional rules, piece count, backing and binding method, calculated yardage, purchase rounding, and saved revision.",
-      "primaryAction": "/apps/quiltfit/",
-      "actionType": "app",
-      "actionRoute": "/apps/quiltfit/",
+      "primaryAction": "Estimate quilt yardage",
+      "actionType": "calculator",
+      "actionRoute": "/quiltfit/",
       "relatedRoutes": [
         "/apps/quiltfit/",
         "/blog/backing-binding-batting-planning/",
-        "/learn/topics/quilt-planning/"
+        "/learn/topics/quilt-planning/",
+        "/quiltfit/"
       ],
-      "visibleWords": 720,
-      "inboundSourceCount": 9,
+      "visibleWords": 562,
+      "inboundSourceCount": 10,
       "datePublished": null,
       "dateModified": null,
-      "candidateSet": "LI-003",
+      "candidateSet": "LI-011",
       "reviewDecision": "keep",
-      "reviewReason": "Quilt input setup, finishing materials, border yardage, and precut-bundle planning have separate fabric roles and evidence requirements. QuiltFit is a common action rather than a duplicate intent."
+      "reviewReason": "Finishing materials, border yardage and precut bundles require different measurements. The separate yardage walkthrough now calculates an order for a specific quilt."
     },
     {
       "slug": "quilt-border-yardage-planning",
@@ -5213,21 +5214,22 @@
         "fabric estimate"
       ],
       "requiredEvidence": "Start with the decision, not the tool; Collect the inputs that change the answer; Separate rough estimating from final planning. Cluster evidence boundary: Retain the finished design, pattern version, cut-size assumptions, usable width, fabric roles, directional rules, piece count, backing and binding method, calculated yardage, purchase rounding, and saved revision.",
-      "primaryAction": "/apps/quiltfit/",
-      "actionType": "app",
-      "actionRoute": "/apps/quiltfit/",
+      "primaryAction": "Estimate quilt yardage",
+      "actionType": "calculator",
+      "actionRoute": "/quiltfit/",
       "relatedRoutes": [
         "/apps/quiltfit/",
         "/learn/quilt-yardage-calculator-inputs/",
-        "/learn/topics/quilt-planning/"
+        "/learn/topics/quilt-planning/",
+        "/quiltfit/"
       ],
-      "visibleWords": 721,
-      "inboundSourceCount": 6,
+      "visibleWords": 563,
+      "inboundSourceCount": 7,
       "datePublished": null,
       "dateModified": null,
-      "candidateSet": "LI-003",
+      "candidateSet": "LI-011",
       "reviewDecision": "keep",
-      "reviewReason": "Quilt input setup, finishing materials, border yardage, and precut-bundle planning have separate fabric roles and evidence requirements. QuiltFit is a common action rather than a duplicate intent."
+      "reviewReason": "Finishing materials, border yardage and precut bundles require different measurements. The separate yardage walkthrough now calculates an order for a specific quilt."
     },
     {
       "slug": "quilt-precut-bundle-planning-guide",
@@ -5247,21 +5249,22 @@
         "QuiltFit"
       ],
       "requiredEvidence": "Start with the decision, not the tool; Collect the inputs that change the answer; Separate rough estimating from final planning. Cluster evidence boundary: Retain the finished design, pattern version, cut-size assumptions, usable width, fabric roles, directional rules, piece count, backing and binding method, calculated yardage, purchase rounding, and saved revision.",
-      "primaryAction": "/apps/quiltfit/",
-      "actionType": "app",
-      "actionRoute": "/apps/quiltfit/",
+      "primaryAction": "Estimate quilt yardage",
+      "actionType": "calculator",
+      "actionRoute": "/quiltfit/",
       "relatedRoutes": [
         "/apps/quiltfit/",
         "/learn/quilt-backing-binding-batting-estimate/",
-        "/learn/topics/quilt-planning/"
+        "/learn/topics/quilt-planning/",
+        "/quiltfit/"
       ],
-      "visibleWords": 721,
+      "visibleWords": 563,
       "inboundSourceCount": 6,
       "datePublished": null,
       "dateModified": null,
-      "candidateSet": "LI-003",
+      "candidateSet": "LI-011",
       "reviewDecision": "keep",
-      "reviewReason": "Quilt input setup, finishing materials, border yardage, and precut-bundle planning have separate fabric roles and evidence requirements. QuiltFit is a common action rather than a duplicate intent."
+      "reviewReason": "Finishing materials, border yardage and precut bundles require different measurements. The separate yardage walkthrough now calculates an order for a specific quilt."
     },
     {
       "slug": "quilt-yardage-calculator-inputs",
@@ -5270,7 +5273,7 @@
       "title": "Quilt Yardage Calculator Inputs Explained Guide",
       "h1": "Quilt Yardage Calculator Inputs Explained",
       "description": "Understand the inputs behind quilt yardage planning: finished size, block count, fabric roles, borders, backing, binding, and batting.",
-      "openingAnswer": "A strong quilt yardage inputs workflow turns a rough idea into measurements, quantities, review points, and a practical next step.",
+      "openingAnswer": "A target of 60 × 72 in becomes a 64 × 74 in quilt top when you use whole 10 in blocks and a 2 in border on every side.",
       "cluster": "quilt-planning",
       "pageRole": "pillar-guide",
       "primaryIntent": "Understand the inputs behind quilt yardage planning: finished size, block count, fabric roles, borders, backing, binding, and batting.",
@@ -5280,22 +5283,23 @@
         "fabric estimate",
         "QuiltFit"
       ],
-      "requiredEvidence": "Start with the decision, not the tool; Collect the inputs that change the answer; Separate rough estimating from final planning. Cluster evidence boundary: Retain the finished design, pattern version, cut-size assumptions, usable width, fabric roles, directional rules, piece count, backing and binding method, calculated yardage, purchase rounding, and saved revision.",
-      "primaryAction": "/apps/quiltfit/",
-      "actionType": "app",
-      "actionRoute": "/apps/quiltfit/",
+      "requiredEvidence": "Round the center to whole blocks; Separate finished size from cutting size; Estimate backing panels and batting. Cluster evidence boundary: Retain the finished design, pattern version, cut-size assumptions, usable width, fabric roles, directional rules, piece count, backing and binding method, calculated yardage, purchase rounding, and saved revision.",
+      "primaryAction": "Estimate quilt yardage",
+      "actionType": "calculator",
+      "actionRoute": "/quiltfit/",
       "relatedRoutes": [
         "/apps/quiltfit/",
+        "/learn/quilt-border-yardage-planning/",
         "/learn/topics/quilt-planning/",
         "/quiltfit/"
       ],
-      "visibleWords": 713,
-      "inboundSourceCount": 6,
+      "visibleWords": 610,
+      "inboundSourceCount": 9,
       "datePublished": null,
-      "dateModified": null,
-      "candidateSet": "LI-003",
-      "reviewDecision": "keep",
-      "reviewReason": "Quilt input setup, finishing materials, border yardage, and precut-bundle planning have separate fabric roles and evidence requirements. QuiltFit is a common action rather than a duplicate intent."
+      "dateModified": "2026-12-27",
+      "candidateSet": null,
+      "reviewDecision": "not-flagged",
+      "reviewReason": "No configured collision or high-similarity rule flagged this route."
     },
     {
       "slug": "record-cabinet-shelf-span-guide",
@@ -5327,9 +5331,9 @@
       "inboundSourceCount": 7,
       "datePublished": null,
       "dateModified": null,
-      "candidateSet": "LI-009",
+      "candidateSet": "LI-004",
       "reviewDecision": "keep",
-      "reviewReason": "The cabinet cluster spans grades, part types, hardware, edge treatment, project scopes, and purchasing decisions. Page-specific inputs remain distinct; similarity is driven by a shared generated opening and calculator route."
+      "reviewReason": "Keep the case dimensions, door sizing and overlay guides separate from stock choice, hardware, edging and room estimates. Each answers a different measurement or purchasing question despite a shared opening structure."
     },
     {
       "slug": "reference-edge-workflow-for-sheet-goods",
@@ -5872,7 +5876,7 @@
       "title": "Shelf Span And Plywood Thickness Guide",
       "h1": "Shelf Span And Plywood Thickness Guide",
       "description": "Learn how shelf span, load, plywood thickness, edging, and support spacing affect material choices before cutting shelves.",
-      "openingAnswer": "A strong shelf span planning workflow turns a rough idea into measurements, quantities, review points, and a practical next step.",
+      "openingAnswer": "Shelf span is the horizontal distance between supports.",
       "cluster": "plywood-sheet-goods",
       "pageRole": "supporting-guide",
       "primaryIntent": "Learn how shelf span, load, plywood thickness, edging, and support spacing affect material choices before cutting shelves.",
@@ -5882,19 +5886,21 @@
         "woodworking calculator",
         "shelf cut list"
       ],
-      "requiredEvidence": "Start with the decision, not the tool; Collect the inputs that change the answer; Separate rough estimating from final planning. Cluster evidence boundary: A controlled material record identifies the exact product or approved equivalent, received batch, actual thickness, usable sheet size, visible-face rule, sample result, storage condition, and affected part group.",
-      "primaryAction": "/templates/closet-shelving-cut-list/",
-      "actionType": "template",
-      "actionRoute": "/templates/closet-shelving-cut-list/",
+      "requiredEvidence": "Compare two spans with the same total load; Change only the plywood thickness; Check the room left for storage. Cluster evidence boundary: A controlled material record identifies the exact product or approved equivalent, received batch, actual thickness, usable sheet size, visible-face rule, sample result, storage condition, and affected part group.",
+      "primaryAction": "Space shelves evenly",
+      "actionType": "calculator",
+      "actionRoute": "/shelf-spacing-calculator/",
       "relatedRoutes": [
-        "/learn/material-estimation-for-carpentry/",
+        "/apps/shelf-planner-cabinet-shelves/",
         "/learn/topics/plywood-sheet-goods/",
-        "/templates/closet-shelving-cut-list/"
+        "/shelf-pin-layout/32mm-grid-and-setbacks/",
+        "/shelf-sag-calculator/",
+        "/shelf-spacing-calculator/"
       ],
-      "visibleWords": 854,
-      "inboundSourceCount": 27,
+      "visibleWords": 602,
+      "inboundSourceCount": 31,
       "datePublished": null,
-      "dateModified": null,
+      "dateModified": "2026-12-27",
       "candidateSet": null,
       "reviewDecision": "not-flagged",
       "reviewReason": "No configured collision or high-similarity rule flagged this route."
@@ -5988,21 +5994,22 @@
         "stair layout"
       ],
       "requiredEvidence": "Start with the decision, not the tool; Collect the inputs that change the answer; Separate rough estimating from final planning. Cluster evidence boundary: Retain the field sketch, dated measurements, input units, calculator output, rounding choices, material basis, conflicts, professional review where required, and final accepted revision.",
-      "primaryAction": "/stair-stringer-calculator/",
+      "primaryAction": "Calculate stair rise, run and stringer length",
       "actionType": "calculator",
       "actionRoute": "/stair-stringer-calculator/",
       "relatedRoutes": [
+        "/apps/stringer/",
         "/learn/stair-rise-run-comfort-guide/",
         "/learn/topics/stairs-construction/",
         "/stair-stringer-calculator/"
       ],
-      "visibleWords": 743,
-      "inboundSourceCount": 5,
+      "visibleWords": 587,
+      "inboundSourceCount": 6,
       "datePublished": null,
       "dateModified": null,
       "candidateSet": "LI-001",
       "reviewDecision": "keep",
-      "reviewReason": "The five stair pages answer different field decisions: calculator inputs, comfort geometry, deck-stair purchasing, landing purchasing, and headroom verification. Their shared calculator destination does not make the intents interchangeable."
+      "reviewReason": "Keep separate guides for deck stair stock, headroom measurements, landing materials and rise versus run. The worked stringer input example now has a distinct opening."
     },
     {
       "slug": "stair-landing-material-estimate",
@@ -6022,21 +6029,22 @@
         "stringer layout"
       ],
       "requiredEvidence": "Start with the decision, not the tool; Collect the inputs that change the answer; Separate rough estimating from final planning. Cluster evidence boundary: Retain the field sketch, dated measurements, input units, calculator output, rounding choices, material basis, conflicts, professional review where required, and final accepted revision.",
-      "primaryAction": "/stair-stringer-calculator/",
+      "primaryAction": "Calculate stair rise, run and stringer length",
       "actionType": "calculator",
       "actionRoute": "/stair-stringer-calculator/",
       "relatedRoutes": [
+        "/apps/stringer/",
         "/learn/deck-stair-material-estimate/",
         "/learn/topics/stairs-construction/",
         "/stair-stringer-calculator/"
       ],
-      "visibleWords": 749,
-      "inboundSourceCount": 5,
+      "visibleWords": 592,
+      "inboundSourceCount": 6,
       "datePublished": null,
       "dateModified": null,
       "candidateSet": "LI-001",
       "reviewDecision": "keep",
-      "reviewReason": "The five stair pages answer different field decisions: calculator inputs, comfort geometry, deck-stair purchasing, landing purchasing, and headroom verification. Their shared calculator destination does not make the intents interchangeable."
+      "reviewReason": "Keep separate guides for deck stair stock, headroom measurements, landing materials and rise versus run. The worked stringer input example now has a distinct opening."
     },
     {
       "slug": "stair-rise-run-comfort-guide",
@@ -6056,21 +6064,22 @@
         "stair layout"
       ],
       "requiredEvidence": "Start with the decision, not the tool; Collect the inputs that change the answer; Separate rough estimating from final planning. Cluster evidence boundary: Retain the field sketch, dated measurements, input units, calculator output, rounding choices, material basis, conflicts, professional review where required, and final accepted revision.",
-      "primaryAction": "/stair-stringer-calculator/",
+      "primaryAction": "Calculate stair rise, run and stringer length",
       "actionType": "calculator",
       "actionRoute": "/stair-stringer-calculator/",
       "relatedRoutes": [
+        "/apps/stringer/",
         "/learn/stair-stringer-calculator-inputs-explained/",
         "/learn/topics/stairs-construction/",
         "/stair-stringer-calculator/"
       ],
-      "visibleWords": 746,
+      "visibleWords": 587,
       "inboundSourceCount": 7,
       "datePublished": null,
       "dateModified": null,
       "candidateSet": "LI-001",
       "reviewDecision": "keep",
-      "reviewReason": "The five stair pages answer different field decisions: calculator inputs, comfort geometry, deck-stair purchasing, landing purchasing, and headroom verification. Their shared calculator destination does not make the intents interchangeable."
+      "reviewReason": "Keep separate guides for deck stair stock, headroom measurements, landing materials and rise versus run. The worked stringer input example now has a distinct opening."
     },
     {
       "slug": "stair-stringer-calculator-inputs-explained",
@@ -6079,7 +6088,7 @@
       "title": "Stair Stringer Calculator Inputs Explained Guide",
       "h1": "Stair Stringer Calculator Inputs Explained",
       "description": "Understand the measurements a stair stringer calculator needs: total rise, run, tread depth, riser count, nosing, and finished surfaces.",
-      "openingAnswer": "A strong stair stringer inputs workflow turns a rough idea into measurements, quantities, review points, and a practical next step.",
+      "openingAnswer": "With 108 in of total rise, 120 in of run and a sample maximum rise of 7.75 in per step, the calculator gives 14 risers and 13 treads.",
       "cluster": "stairs-construction",
       "pageRole": "pillar-guide",
       "primaryIntent": "Understand the measurements a stair stringer calculator needs: total rise, run, tread depth, riser count, nosing, and finished surfaces.",
@@ -6089,22 +6098,25 @@
         "rise and run",
         "stringer layout"
       ],
-      "requiredEvidence": "Start with the decision, not the tool; Collect the inputs that change the answer; Separate rough estimating from final planning. Cluster evidence boundary: Retain the field sketch, dated measurements, input units, calculator output, rounding choices, material basis, conflicts, professional review where required, and final accepted revision.",
-      "primaryAction": "/stair-stringer-calculator/",
+      "requiredEvidence": "1. Mark both finished levels on a side view; 2. Mark the horizontal distance available to the flight; 3. Count the vertical and horizontal intervals. Cluster evidence boundary: Retain the field sketch, dated measurements, input units, calculator output, rounding choices, material basis, conflicts, professional review where required, and final accepted revision.",
+      "primaryAction": "Calculate stair rise, run and stringer length",
       "actionType": "calculator",
       "actionRoute": "/stair-stringer-calculator/",
       "relatedRoutes": [
+        "/apps/stringer/",
         "/learn/topics/stairs-construction/",
+        "/rise-run-calculator/",
+        "/stair-angle-calculator/",
         "/stair-stringer-calculator/",
-        "/stringer/"
+        "/worksheets/stair-opening-field-measurement/"
       ],
-      "visibleWords": 737,
-      "inboundSourceCount": 12,
+      "visibleWords": 704,
+      "inboundSourceCount": 19,
       "datePublished": null,
-      "dateModified": null,
-      "candidateSet": "LI-001",
-      "reviewDecision": "keep",
-      "reviewReason": "The five stair pages answer different field decisions: calculator inputs, comfort geometry, deck-stair purchasing, landing purchasing, and headroom verification. Their shared calculator destination does not make the intents interchangeable."
+      "dateModified": "2026-12-27",
+      "candidateSet": null,
+      "reviewDecision": "not-flagged",
+      "reviewReason": "No configured collision or high-similarity rule flagged this route."
     },
     {
       "slug": "stairs",
@@ -6127,7 +6139,7 @@
         "/learn/topics/stairs-construction/"
       ],
       "visibleWords": 194,
-      "inboundSourceCount": 5,
+      "inboundSourceCount": 6,
       "datePublished": null,
       "dateModified": null,
       "candidateSet": null,
@@ -6232,7 +6244,7 @@
       "inboundSourceCount": 10,
       "datePublished": null,
       "dateModified": null,
-      "candidateSet": "LI-010",
+      "candidateSet": "LI-009",
       "reviewDecision": "keep",
       "reviewReason": "Pre-cut release review, table-saw sequence planning, and repeated-cut control occur at different shop checkpoints and have different observable failure conditions."
     },
@@ -6266,7 +6278,7 @@
       "inboundSourceCount": 14,
       "datePublished": null,
       "dateModified": null,
-      "candidateSet": "LI-010",
+      "candidateSet": "LI-009",
       "reviewDecision": "keep",
       "reviewReason": "Pre-cut release review, table-saw sequence planning, and repeated-cut control occur at different shop checkpoints and have different observable failure conditions."
     },
@@ -6277,7 +6289,7 @@
       "title": "Tile Calculator Inputs Explained Guide",
       "h1": "Tile Calculator Inputs Explained",
       "description": "Learn which measurements a tile calculator needs: room size, tile size, grout joints, pattern, waste, boxes, and cost.",
-      "openingAnswer": "A strong tile calculator inputs workflow turns a rough idea into measurements, quantities, review points, and a practical next step.",
+      "openingAnswer": "A 12 × 10 ft floor takes an estimated 132 square tiles with a 10% allowance in this example.",
       "cluster": "tile-planning",
       "pageRole": "pillar-guide",
       "primaryIntent": "Learn which measurements a tile calculator needs: room size, tile size, grout joints, pattern, waste, boxes, and cost.",
@@ -6287,22 +6299,24 @@
         "tile estimate",
         "tile waste"
       ],
-      "requiredEvidence": "Start with the decision, not the tool; Collect the inputs that change the answer; Separate rough estimating from final planning. Cluster evidence boundary: Keep the dimension sketch, surface breakdown, tile and lot identification, pattern, joint, calculated coverage, waste reason, box rounding, layout reference, attic stock, and approved installation specification.",
-      "primaryAction": "/tile-calculator/",
+      "requiredEvidence": "1. Measure the surface in feet; 2. Count positions across and down; 3. Turn the field count into a box order. Cluster evidence boundary: Keep the dimension sketch, surface breakdown, tile and lot identification, pattern, joint, calculated coverage, waste reason, box rounding, layout reference, attic stock, and approved installation specification.",
+      "primaryAction": "Estimate tiles, boxes and cost",
       "actionType": "calculator",
       "actionRoute": "/tile-calculator/",
       "relatedRoutes": [
-        "/blog/tile-layout-planning-before-install/",
+        "/apps/tilefit-tile-layout-planner/",
+        "/l-shaped-tile-calculator/",
+        "/learn/tile-waste-allowance-guide/",
         "/learn/topics/tile-planning/",
         "/tile-calculator/"
       ],
-      "visibleWords": 710,
-      "inboundSourceCount": 12,
+      "visibleWords": 685,
+      "inboundSourceCount": 14,
       "datePublished": null,
-      "dateModified": null,
-      "candidateSet": "LI-002",
-      "reviewDecision": "keep",
-      "reviewReason": "Tile calculator inputs, general waste allowance, backsplash measurement, bathroom layout measurement, and large-format risk each require different measurements and purchasing decisions despite sharing the tile calculator."
+      "dateModified": "2026-12-27",
+      "candidateSet": null,
+      "reviewDecision": "not-flagged",
+      "reviewReason": "No configured collision or high-similarity rule flagged this route."
     },
     {
       "slug": "tile-waste-allowance-guide",
@@ -6322,21 +6336,22 @@
         "tile layout"
       ],
       "requiredEvidence": "Start with the decision, not the tool; Collect the inputs that change the answer; Separate rough estimating from final planning. Cluster evidence boundary: Keep the dimension sketch, surface breakdown, tile and lot identification, pattern, joint, calculated coverage, waste reason, box rounding, layout reference, attic stock, and approved installation specification.",
-      "primaryAction": "/tile-calculator/",
+      "primaryAction": "Estimate tiles, boxes and cost",
       "actionType": "calculator",
       "actionRoute": "/tile-calculator/",
       "relatedRoutes": [
+        "/apps/tilefit-tile-layout-planner/",
         "/blog/tile-waste-allowance-by-pattern/",
         "/learn/topics/tile-planning/",
         "/tile-calculator/"
       ],
-      "visibleWords": 717,
+      "visibleWords": 559,
       "inboundSourceCount": 8,
       "datePublished": null,
       "dateModified": null,
       "candidateSet": "LI-002",
       "reviewDecision": "keep",
-      "reviewReason": "Tile calculator inputs, general waste allowance, backsplash measurement, bathroom layout measurement, and large-format risk each require different measurements and purchasing decisions despite sharing the tile calculator."
+      "reviewReason": "Backsplashes, bathroom layouts, large formats and spare quantities each need different measurements. The separate box calculation now opens with a priced order."
     },
     {
       "slug": "toe-kick-cut-list-planning",
@@ -6368,9 +6383,9 @@
       "inboundSourceCount": 6,
       "datePublished": null,
       "dateModified": null,
-      "candidateSet": "LI-009",
+      "candidateSet": "LI-004",
       "reviewDecision": "keep",
-      "reviewReason": "The cabinet cluster spans grades, part types, hardware, edge treatment, project scopes, and purchasing decisions. Page-specific inputs remain distinct; similarity is driven by a shared generated opening and calculator route."
+      "reviewReason": "Keep the case dimensions, door sizing and overlay guides separate from stock choice, hardware, edging and room estimates. Each answers a different measurement or purchasing question despite a shared opening structure."
     },
     {
       "slug": "tool-chest-drawer-planning-guide",
@@ -6482,7 +6497,7 @@
       "h1": "Wall Cabinet Plywood Layout Guide",
       "description": "Lay out plywood for wall cabinets by grouping sides, decks, shelves, backs, nailers, and finished end panels.",
       "openingAnswer": "A strong wall cabinet plywood layout workflow turns a rough idea into measurements, quantities, review points, and a practical next step.",
-      "cluster": "stairs-construction",
+      "cluster": "cabinet-planning",
       "pageRole": "supporting-guide",
       "primaryIntent": "Lay out plywood for wall cabinets by grouping sides, decks, shelves, backs, nailers, and finished end panels.",
       "primaryKeyword": "wall cabinet plywood layout",
@@ -6491,22 +6506,22 @@
         "plywood cut calculator",
         "cabinet plywood"
       ],
-      "requiredEvidence": "Start with the decision, not the tool; Collect the inputs that change the answer; Separate rough estimating from final planning. Cluster evidence boundary: Retain the field sketch, dated measurements, input units, calculator output, rounding choices, material basis, conflicts, professional review where required, and final accepted revision.",
+      "requiredEvidence": "Start with the decision, not the tool; Collect the inputs that change the answer; Separate rough estimating from final planning. Cluster evidence boundary: Keep the measured opening, cabinet allocation, actual material thickness, construction section, hardware model, calculated parts, first-article result, and current drawing revision together.",
       "primaryAction": "/plywood-cut-calculator/",
       "actionType": "calculator",
       "actionRoute": "/plywood-cut-calculator/",
       "relatedRoutes": [
         "/learn/cabinet-box-cut-list-basics/",
-        "/learn/topics/stairs-construction/",
+        "/learn/topics/cabinet-planning/",
         "/plywood-cut-calculator/"
       ],
-      "visibleWords": 749,
+      "visibleWords": 850,
       "inboundSourceCount": 17,
       "datePublished": null,
       "dateModified": null,
-      "candidateSet": null,
-      "reviewDecision": "not-flagged",
-      "reviewReason": "No configured collision or high-similarity rule flagged this route."
+      "candidateSet": "LI-010",
+      "reviewDecision": "keep",
+      "reviewReason": "An island material list, panel grain matching and a wall cabinet sheet layout solve separate problems. Their inputs cover different assemblies and orientation constraints."
     },
     {
       "slug": "what-is-cut-list-optimization",
@@ -6515,7 +6530,7 @@
       "title": "What Is Cut List Optimization? Simple Guide",
       "h1": "What Is Cut List Optimization?",
       "description": "What is cut list optimization? Learn how it reduces waste, what inputs it needs, and when to use a cut list optimizer, plywood calculator, or app.",
-      "openingAnswer": "Cut list optimization is the process of arranging project parts on boards or plywood sheets so you can cut them with less waste, fewer mistakes, and a clearer material plan.",
+      "openingAnswer": "Cut list optimization arranges parts on available stock while accounting for the material lost to the saw.",
       "cluster": "layout-optimization",
       "pageRole": "supporting-guide",
       "primaryIntent": "What is cut list optimization?",
@@ -6526,21 +6541,21 @@
         "plywood layout planning",
         "reduce wood waste"
       ],
-      "requiredEvidence": "Why cut list optimization matters; What information goes into an optimized cut list; How optimization differs from a simple calculator. Cluster evidence boundary: A releasable result includes a complete part count, stock definition, kerf and trim assumptions, layout or cutting diagram, unresolved holds, and a saved revision that another person can reproduce.",
-      "primaryAction": "/plywood-cut-calculator/",
+      "requiredEvidence": "Start with five parts for a small shelf unit; Read the two boards from left to right; Why can 72 in boards cost you a third board?. Cluster evidence boundary: A releasable result includes a complete part count, stock definition, kerf and trim assumptions, layout or cutting diagram, unresolved holds, and a saved revision that another person can reproduce.",
+      "primaryAction": "Plan cuts along a board",
       "actionType": "calculator",
-      "actionRoute": "/plywood-cut-calculator/",
+      "actionRoute": "/cut-list-calculator/",
       "relatedRoutes": [
         "/apps/cutlist/",
         "/cut-list-calculator/",
         "/learn/topics/layout-optimization/",
-        "/plywood-cut-calculator/",
-        "/tools/"
+        "/offcut-planner/",
+        "/plywood-cut-calculator/"
       ],
-      "visibleWords": 1108,
-      "inboundSourceCount": 31,
+      "visibleWords": 822,
+      "inboundSourceCount": 33,
       "datePublished": null,
-      "dateModified": null,
+      "dateModified": "2026-12-27",
       "candidateSet": null,
       "reviewDecision": "not-flagged",
       "reviewReason": "No configured collision or high-similarity rule flagged this route."
@@ -6649,9 +6664,9 @@
       "inboundSourceCount": 19,
       "datePublished": null,
       "dateModified": null,
-      "candidateSet": "LI-009",
+      "candidateSet": "LI-004",
       "reviewDecision": "keep",
-      "reviewReason": "The cabinet cluster spans grades, part types, hardware, edge treatment, project scopes, and purchasing decisions. Page-specific inputs remain distinct; similarity is driven by a shared generated opening and calculator route."
+      "reviewReason": "Keep the case dimensions, door sizing and overlay guides separate from stock choice, hardware, edging and room estimates. Each answers a different measurement or purchasing question despite a shared opening structure."
     },
     {
       "slug": "woodworking-material-calculator",
