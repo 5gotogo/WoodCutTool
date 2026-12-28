@@ -190,8 +190,8 @@
     "hashVersion": 3
   },
   "/apps/": {
-    "lastmod": "2026-12-21",
-    "hash": "766b4e3819d8873f805dc1368998b55b172570e9d013a11aa7e62122ef88b35b",
+    "lastmod": "2026-12-28",
+    "hash": "ad09a91e60fd060cd5c385638d48726975e0c9a0910b6909cea9ebc041c56aa8",
     "hashVersion": 3
   },
   "/apps/cutlist/": {
@@ -10759,6 +10759,16 @@
     "hash": "078a2ddf31f243cb4cbdd3be5ec03c04a490032ccb4358c8e43c47097436b085",
     "hashVersion": 3
   },
+  "/legal/CabinetFlow/privacy/": {
+    "lastmod": "2026-12-28",
+    "hash": "245a2ea32af0ca72fd182dd35804b31546791644da3ae1c83cc98b0a6b3416c4",
+    "hashVersion": 3
+  },
+  "/legal/CabinetFlow/support/": {
+    "lastmod": "2026-12-28",
+    "hash": "424944c1d8cb13faa8c1201d636dc14e80e844599dabae0edbeee8d3a198dbbc",
+    "hashVersion": 3
+  },
   "/legal/CabinetRefit/privacy/": {
     "lastmod": "2026-12-16",
     "hash": "9c1908b2fcf1d796e3f1aa0894f567c63db224694bb9e3e671aa041d3a85e2e1",
@@ -10859,6 +10869,26 @@
     "hash": "3a049b5188a5f5bf0c75358cf8f20129cd7768ddba227e3f6b65e339fde97fc8",
     "hashVersion": 3
   },
+  "/legal/CutListDesk/privacy/": {
+    "lastmod": "2026-12-28",
+    "hash": "905dbefcf030e33a07e5af352856c8f45bf0f9269ec51ecfded6b26cb62334e3",
+    "hashVersion": 3
+  },
+  "/legal/CutListDesk/support/": {
+    "lastmod": "2026-12-28",
+    "hash": "036af3ebf9dff8402d89100e09664e933d680fa6cbfa9a7f8b80217fb9801c7f",
+    "hashVersion": 3
+  },
+  "/legal/DuctForge/privacy/": {
+    "lastmod": "2026-12-28",
+    "hash": "47d79831b0830091f123e829c22f629c088f184d1283e69d821afafcef4e38c0",
+    "hashVersion": 3
+  },
+  "/legal/DuctForge/support/": {
+    "lastmod": "2026-12-28",
+    "hash": "9b6f2c1e9ecc2f52a439c60ba3c349d8ffae84fa3b0dcd0ea9868030c067a42a",
+    "hashVersion": 3
+  },
   "/legal/DuctLab/privacy/": {
     "lastmod": "2026-12-16",
     "hash": "e83e12640ecebcec4d2443ff1399e61891fbb9f31b32c1f5d4f4bf859260abaa",
@@ -10929,6 +10959,16 @@
     "hash": "e99878471461d822a35e37d1916fec9691d79a6ff41855bc3e782caf031a336e",
     "hashVersion": 3
   },
+  "/legal/GlassNest/privacy/": {
+    "lastmod": "2026-12-28",
+    "hash": "b3ce8ec1b39293e0f9b78960176e1044c163dc042f0faf0ce0a767da76f5414d",
+    "hashVersion": 3
+  },
+  "/legal/GlassNest/support/": {
+    "lastmod": "2026-12-28",
+    "hash": "9ef8a02521ca9da3616cc0b288273c9c6b1d856c0228ff49f56a1987befb838a",
+    "hashVersion": 3
+  },
   "/legal/GlassRailFit/privacy/": {
     "lastmod": "2026-12-19",
     "hash": "508aa932d6c60c53635e3b8c3125b77470b99a7f6a648034131ef681fca5126a",
@@ -10947,6 +10987,16 @@
   "/legal/HideDraft/support/": {
     "lastmod": "2026-12-16",
     "hash": "b64c35af8583a6963ce53137519f13d9f8ab086d2e8886c5ad484a3266315d42",
+    "hashVersion": 3
+  },
+  "/legal/IrrigaPlan/privacy/": {
+    "lastmod": "2026-12-28",
+    "hash": "8c19fba088828ed1dc06e09380aa0b8c8805c91d645bd8a1def4732d5761453d",
+    "hashVersion": 3
+  },
+  "/legal/IrrigaPlan/support/": {
+    "lastmod": "2026-12-28",
+    "hash": "fb10bdd8957fad8349c9a0ce9beaca1c11f42ec2973111cd00bf06cf88306e94",
     "hashVersion": 3
   },
   "/legal/JobPhotoLog/privacy/": {
@@ -10977,6 +11027,16 @@
   "/legal/LessonLoop/support/": {
     "lastmod": "2026-12-16",
     "hash": "2bb9e55bffc1d972db3129b0fbcc3e259744e55482ff9cfe546e8e9b7d22067e",
+    "hashVersion": 3
+  },
+  "/legal/MillPath/privacy/": {
+    "lastmod": "2026-12-28",
+    "hash": "99389f73db2736613c90d1699626f41047cd3bb3990351fcfff0deb444ee1aae",
+    "hashVersion": 3
+  },
+  "/legal/MillPath/support/": {
+    "lastmod": "2026-12-28",
+    "hash": "5fb7315b967ec03bedbc6b588e9d15760540b452cf31d3c6342e1fb345f37de5",
     "hashVersion": 3
   },
   "/legal/MoodLoop/privacy/": {
@@ -11077,6 +11137,16 @@
   "/legal/ShowerFit/support/": {
     "lastmod": "2026-12-21",
     "hash": "0e64f46c77c39753c793084e50713590fc78eddc6f5cae1be224201d5181bb9c",
+    "hashVersion": 3
+  },
+  "/legal/SiteQuote/privacy/": {
+    "lastmod": "2026-12-28",
+    "hash": "ec76184413853c44a4fb0abb7244522d0b48384e365e4c312284ea22c985bd45",
+    "hashVersion": 3
+  },
+  "/legal/SiteQuote/support/": {
+    "lastmod": "2026-12-28",
+    "hash": "de5581572f7191c24a3a74a794a5143e1f472214172f3f6f0d0b69e23b2182ab",
     "hashVersion": 3
   },
   "/legal/SlopeCab/privacy/": {

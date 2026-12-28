@@ -214,6 +214,13 @@ const appSupportDirectory = [
   ["ShowerFit", "/legal/ShowerFit/privacy/", "/legal/ShowerFit/support/"],
   ["PartTag", "/legal/PartTag/privacy/", "/legal/PartTag/support/"],
   ["WindowFit", "/legal/WindowFit/privacy/", "/legal/WindowFit/support/"],
+  ["CabinetFlow Studio", "/legal/CabinetFlow/privacy/", "/legal/CabinetFlow/support/"],
+  ["CutList Desk", "/legal/CutListDesk/privacy/", "/legal/CutListDesk/support/"],
+  ["DuctForge Pro", "/legal/DuctForge/privacy/", "/legal/DuctForge/support/"],
+  ["GlassNest Pro", "/legal/GlassNest/privacy/", "/legal/GlassNest/support/"],
+  ["IrrigaPlan Pro", "/legal/IrrigaPlan/privacy/", "/legal/IrrigaPlan/support/"],
+  ["MillPath Studio", "/legal/MillPath/privacy/", "/legal/MillPath/support/"],
+  ["SiteQuote Pro", "/legal/SiteQuote/privacy/", "/legal/SiteQuote/support/"],
   ["TambourFit", "/legal/TambourFit/privacy/", "/legal/TambourFit/support/"]
 ];
 
