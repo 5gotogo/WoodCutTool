@@ -107,13 +107,17 @@ try {
       await navigate(route);
       const images = await evaluate(`(() => {
         const img = document.querySelector('.comparison-hero-visual img, .article-lead-visual img, .visual-hub-hero img');
-        const candidates = [img.src, img.src.replace('.webp', '-800.webp')];
+        const avif = img.closest("picture").querySelector('source[type="image/avif"]');
+        const candidates = (avif.srcset + ", " + img.srcset).split(",").map(item => new URL(item.trim().split(" ")[0], location.href).href);
+        candidates.push(img.src);
         const paths = performance.getEntriesByType('resource').filter(e => candidates.includes(e.name)).map(e => new URL(e.name).pathname);
         return {src: img.currentSrc, original: img.getAttribute('src'), srcset: img.srcset, width: img.clientWidth, loaded: img.complete && img.naturalWidth > 0, paths};
       })()`);
       assert(images.loaded && images.srcset.includes('800w'));
-      assert.equal(images.paths.length, 1, `${route}: duplicate image request at DPR ${dpr}`);
-      assert(images.src.endsWith(dpr === 3 ? images.original : '-800.webp'));
+      // Watch both formats. The preload and the displayed image must share one request.
+      const expectedWidth = dpr === 1 ? 480 : dpr === 2 ? 800 : route === "/compare/" ? 1600 : 1200;
+      assert.deepEqual(images.paths, [new URL(images.src).pathname], `${route}: check image requests at DPR ${dpr}`);
+      assert(images.src.endsWith(`-${expectedWidth}.avif`), `${route}: ${images.src} at DPR ${dpr}`);
       densityImages.push({route, dpr, ...images});
     }
   }
@@ -131,6 +135,8 @@ try {
   console.log(`Passed ${rows.length} responsive/menu checks, no-script styles, responsive preload requests and Chinese language switching. Screenshots: ${output}`);
 } finally {
   await send("Emulation.setScriptExecutionDisabled", {value: false});
-  await send("Page.close");
+  // Chromium can close this target's socket before acknowledging Page.close.
+  const closed = new Promise(resolve => ws.addEventListener("close", resolve, { once: true }));
+  await Promise.race([closed, send("Page.close")]);
   ws.close();
 }

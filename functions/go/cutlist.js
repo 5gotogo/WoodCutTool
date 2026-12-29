@@ -11,30 +11,33 @@ function token(value, fallback) {
   return result || fallback;
 }
 
-export function onRequest(context) {
-  if (context.request.method !== "GET") {
+export function onRequest({ request, env }) {
+  if (request.method !== "GET" && request.method !== "HEAD") {
     return new Response(null, {
       status: 405,
-      headers: { Allow: "GET" },
+      headers: { Allow: "GET, HEAD" },
     });
   }
-  const requestUrl = new URL(context.request.url);
+  const requestUrl = new URL(request.url);
   const source = token(requestUrl.searchParams.get("source"), "website");
   const placement = token(requestUrl.searchParams.get("placement"), "content");
   const destination = new URL(appStoreUrl);
   destination.searchParams.set("ct", source);
   destination.searchParams.set("mt", "8");
 
-  const providerToken = String(context.env.APPLE_PROVIDER_TOKEN || "").trim();
+  const providerToken = String(env.APPLE_PROVIDER_TOKEN || "").trim();
   if (/^\d+$/.test(providerToken)) destination.searchParams.set("pt", providerToken);
 
-  console.log(JSON.stringify({
-    type: "app_store_redirect",
-    app: "cutlist",
-    source,
-    placement,
-    timestamp: new Date().toISOString(),
-  }));
+  // A link check is not a store visit. Keep the same destination for both methods.
+  if (request.method === "GET" && request.headers.get("DNT") !== "1") {
+    console.log(JSON.stringify({
+      type: "app_store_redirect",
+      app: "cutlist",
+      source,
+      placement,
+      timestamp: new Date().toISOString(),
+    }));
+  }
 
-  return appStoreRedirect(context.request, destination);
+  return appStoreRedirect(request, destination);
 }

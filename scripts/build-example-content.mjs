@@ -12,6 +12,7 @@ import { cutlistConversionCta } from "./conversion-components.mjs";
 
 import { exampleHandoff, handoffMarkup } from "./cut-handoff-data.mjs";
 
+import { projectCategories, projectPlaybooks } from "./project-playbook-data.mjs";
 import { pilotEditorial } from "./pilot-editorial.mjs";
 
 const root = resolve(dirname(fileURLToPath(import.meta.url)), "..");
@@ -307,11 +308,26 @@ const categoryNav = categoryOrder
   .filter((category) => rows.some(({ project }) => project.category === category))
   .map((category) => `<a href="#${categoryId(category)}">${esc(category)}</a>`)
   .join("");
+// Answer the first sizing question that changes each base list.
+const variants = {
+  Cabinets: `Start with the opening. A <a href="/blog/face-frame-wall-cabinet-cut-list/">face frame</a> takes up width at the front, a <a href="/blog/tall-pantry-cabinet-cut-list/">tall pantry</a> uses long sides, and a <a href="/blog/kitchen-island-cabinet-cut-list/">kitchen island</a> may need finished panels on the back. Check the <a href="/blog/appliance-garage-cabinet-cut-list/">appliance garage</a> separately if a door must clear equipment.`,
+  Storage: `Compare a <a href="/blog/bookcase-plywood-sheet-calculator/">freestanding bookcase</a> with a <a href="/blog/built-in-bookshelf-cabinet-cut-list/">fitted bookshelf</a>. Leave room for fillers before you divide the bays. For <a href="/blog/modular-plywood-cube-storage-cut-list/">storage cubes</a> and <a href="/blog/plywood-drawer-bank-cut-list/">drawer banks</a>, check which sides are shared before multiplying the part count.`,
+  Furniture: `Choose the visible faces before enabling rotation. Compare the top and apron of a <a href="/blog/plywood-coffee-table-cut-list/">coffee table</a>, the long face of an <a href="/blog/plywood-entryway-console-table-plan/">entryway console</a> and the paired doors on a <a href="/blog/record-player-cabinet-cut-list/">record cabinet</a>. A <a href="/blog/continuous-grain-drawer-fronts-master-blank/">single blank for several fronts</a> needs extra width for the separating cuts.`,
+  Shop: `Count the units in a <a href="/blog/garage-workshop-cabinet-cut-list/">garage cabinet run</a> and compare one <a href="/blog/shop-base-cabinet-cut-list/">base cabinet</a> with the full batch. Use a <a href="/blog/cut-list-quantity-audit-before-optimization/">quantity check</a> before grouping the <a href="/blog/cut-list-calculator-repeated-parts/">repeated parts</a>.`,
+  Outdoor: `Mark which panels face the weather. Check the <a href="/blog/osb-vs-plywood-shed-floor/">shed floor material</a> separately from the wall and door blanks, then group the <a href="/blog/sheet-goods-calculator-mixed-thickness-project/">different panel thicknesses</a> on the order.`,
+  "Small Spaces": `Start with the smallest clearance. A <a href="/blog/one-sheet-plywood-shoe-rack-plan/">shoe rack</a> has to clear the door, a <a href="/blog/cutlist-for-folding-craft-table/">folding table</a> needs room to open, and shelves in an <a href="/blog/under-stairs-storage-cabinet-cut-list/">under-stair cabinet</a> change length with height.`,
+  "Small Projects": `Mark <a href="/blog/plan-plywood-cuts-around-sheet-defects/">damaged areas on a leftover sheet</a>. Check the <a href="/blog/plywood-thickness-tolerance-cabinet-joinery/">actual panel thickness</a> before fixing the small openings. Then check whether the <a href="/blog/plywood-layout-calculator-grain-direction/">grain direction</a> permits turning a part.`,
+};
 const categorySections = categoryOrder.map((category) => {
   const group = rows.filter(({ project }) => project.category === category);
   if (!group.length) return "";
+  const categorySlug = projectCategories.find(item => item.name === category)?.slug;
+  const plans = projectPlaybooks.filter(plan => plan.category === categorySlug);
+  const nextSteps = plans.length ? `<p>Plan the build · ${plans.map(plan =>
+    `<a href="/projects/${plan.slug}/">${esc(plan.title.replace(/ Project Playbook$/, ""))}</a>`
+  ).join(" · ")}</p>` : "";
   const cards = group.map(({ project, result }) => `<a class="research-card example-card" href="/examples/${project.slug}-cut-list/"><span>${esc(project.category)} · ${result.partCount} parts</span><h3>${esc(titleCase(project.name))} Cut List</h3><p><strong>${result.allowedSheets} ${plural(result.allowedSheets, "sheet")}</strong> at ${pct(result.allowedYield)} modeled yield with a 1/8 inch kerf.</p><strong>View parts and layout →</strong></a>`).join("");
-  return `<section class="template-category-section" id="${categoryId(category)}"><div class="template-category-heading"><div><p class="eyebrow">${esc(category)}</p><h2>${esc(category)} cut list examples</h2></div><span>${group.length} examples</span></div><p>${esc(categoryDescriptions[category])}</p><div class="research-card-grid example-card-grid">${cards}</div></section>`;
+  return `<section class="template-category-section" id="${categoryId(category)}"><div class="template-category-heading"><div><p class="eyebrow">${esc(category)}</p><h2>${esc(category)} cut list examples</h2></div><span>${group.length} examples</span></div><p>${esc(categoryDescriptions[category])}</p><div class="research-card-grid example-card-grid">${cards}</div>${nextSteps}<p>${variants[category]}</p></section>`;
 }).join("");
 const hubSchema = {
   "@context": "https://schema.org",
@@ -347,7 +363,7 @@ const hubHtml = pageShell({
         ${metric("Download files", String(rows.length), "One editable CSV per example")}
         ${metric("Hidden inputs", "0", "Parts and assumptions stay visible")}
       </section>
-      <section><h2>Choose a project example</h2><p>Compare sheet counts and yield, then open a project to check the dimensions, quantities and cutting assumptions.</p><nav class="template-category-nav" aria-label="Browse cut list example categories">${categoryNav}</nav></section>
+      <section><h2>Choose a project example</h2><p>Compare sheet counts and yield, then open an example to inspect the parts. The <a href="/projects/">project playbooks</a> under each group walk through fit checks and assembly decisions.</p><nav class="template-category-nav" aria-label="Browse cut list example categories">${categoryNav}</nav></section>
       ${categorySections}
       <section><h2>Why examples are different from templates</h2><p>A <a href="/templates/">template</a> helps define the parts a project may need. An example goes one step further by running a declared parts list through a versioned layout method and publishing the result. Use the template for design structure, the example for scale and assumptions, and <a href="/apps/cutlist/">CutList</a> for your saved project dimensions.</p></section>
       <section class="research-note"><h2>Looking for a manageable one-sheet starting point?</h2><p>The <a href="/one-sheet-projects/">One-Sheet Projects gallery</a> filters this dataset to the ${rows.filter(({ result }) => result.allowedComplete && result.allowedSheets === 1).length} inputs that fit completely on one modeled 4×8 sheet. Preview every layout, compare part count and yield, save a browser-local shortlist, or download the complete one-sheet index before choosing an example.</p></section>

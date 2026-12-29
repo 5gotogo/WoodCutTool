@@ -66,6 +66,10 @@ for (const path of ["/go/cutlist?source=test", "/go/cutlist/?source=test"]) {
   assert.equal(response.status, 302);
   assert.equal(new URL(response.headers.get("location")).hostname, "apps.apple.com");
   assert.equal(new URL(response.headers.get("location")).searchParams.get("ct"), "test");
+  const head = await request(path, { method: "HEAD" });
+  assert.equal(head.status, 302);
+  assert.equal(head.body, null);
+  assert.equal(head.headers.get("location"), response.headers.get("location"));
   assert.equal(response.headers.get("x-wct-test-function"), "invoked");
 }
 for (const [path, destination] of [["/tools/crown-molding-angle-calculator/", "/crown-molding-angle-calculator/"], ["/wood/oak/index.html", "/wood/oak/"], ["/index.html", "/"]]) {

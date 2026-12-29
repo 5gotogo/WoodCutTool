@@ -158,4 +158,11 @@ try{
  }
  console.log(JSON.stringify({behavior,responsiveChecks:16}));
  writeFileSync(`${output}/results.json`,JSON.stringify({scope:'Local gzip preview, 390x844, 4x CPU, cold browser cache, unthrottled local network; real CDP input; event timing is laboratory evidence, not field INP',baseline,behavior,responsiveChecks:16,rows},null,2));
-}catch(error){console.error(await evaluate('({active:document.activeElement?.tagName + ":" + document.activeElement?.getAttribute("name"), error:document.querySelector("[data-input-error]")?.textContent, result:document.querySelector("#plywood-result h2")?.textContent})'));throw error;}finally{await send('Network.setBlockedURLs',{urls:[]});await send('Emulation.setCPUThrottlingRate',{rate:1});await send('Page.close');ws.close();}
+}catch(error){console.error(await evaluate('({active:document.activeElement?.tagName + ":" + document.activeElement?.getAttribute("name"), error:document.querySelector("[data-input-error]")?.textContent, result:document.querySelector("#plywood-result h2")?.textContent})'));throw error;} finally {
+  await send('Network.setBlockedURLs', {urls: []});
+  await send('Emulation.setCPUThrottlingRate', {rate: 1});
+  // The browser may close the target before replying to Page.close.
+  const closed = new Promise(resolve => ws.addEventListener('close', resolve, {once: true}));
+  await Promise.race([closed, send('Page.close')]);
+  ws.close();
+}

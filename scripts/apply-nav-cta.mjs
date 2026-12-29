@@ -10,6 +10,7 @@ import { buildEditorialStyles, inlineArticleStyles, inlineBlogIndexStyles, inlin
 import { buildSiteStyles, inlineWoodStyles, inlineScreenshotRouteStyles } from "./build-site-styles.mjs";
 import { buildFastAssets, homeSnapshot, writeChanged } from "./build-fast-assets.mjs";
 import { scheduleImages } from "./image-delivery.mjs";
+import { applyReadingIndexes } from "./build-reading-indexes.mjs";
 import { postprocessCache } from "./page-cache.mjs";
 import { performanceProfile } from "./site-performance-profile.mjs";
 import { buildWoodRuntime, renderWoodChrome } from "./build-wood-runtime.mjs";
@@ -278,6 +279,14 @@ writeChanged("assets/home.js", homeRuntimeSource());
 writeChanged("assets/sheet.js", sheetRuntimeSource());
 buildSiteNavigation();
 buildWoodRuntime();
+// Complete the four directory pages before scanning their markup and runtime
+// dependencies. A second build must produce the same CSS as the first one.
+for (const route of ["tools", "learn", "glossary", "blog/archive"]) {
+  const file = route + "/index.html";
+  const html = readFileSync(join(root, file), "utf8");
+  const next = applyReadingIndexes(file, html);
+  if (next !== html) writeFileSync(join(root, file), next);
+}
 const styles = buildAppStyles();
 const editorial = buildEditorialStyles();
 buildSiteStyles();

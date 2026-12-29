@@ -1,8 +1,8 @@
 import { appStoreRedirect } from "../lib/app-store.js";
 
 export function onRequest({ request }) {
-  if (request.method !== "GET") {
-    return new Response(null, { status: 405, headers: { Allow: "GET" } });
+  if (request.method !== "GET" && request.method !== "HEAD") {
+    return new Response(null, { status: 405, headers: { Allow: "GET, HEAD" } });
   }
 
   const params = new URL(request.url).searchParams;

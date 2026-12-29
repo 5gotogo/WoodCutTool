@@ -1,4 +1,6 @@
-// Comparison definitions for every App Store app. Each app gets two comparison
+import { cutListComparisons } from "./cutlist-comparisons.mjs";
+
+// Comparison definitions for App Store apps. Each app has comparison
 // articles under /apps/compare/. Kept in its own module so the generator stays
 // readable. Each entry: slug -> { appName, detail (app detail route), category,
 // articles: [ { slug, vs, intro, rows:[[factor,app,other]], whyApp, whenOther,
@@ -64,52 +66,7 @@ export const compareData = {
     appName: "CutList",
     detail: "/apps/cutlist/",
     category: "Maker",
-    articles: [
-      {
-        slug: "cutlist-vs-sketchup-for-cut-lists",
-        vs: "SketchUp",
-        title: "CutList vs SketchUp for Cut Lists: Which Is Faster?",
-        desc: "CutList vs SketchUp for woodworking cut lists: speed, learning curve, sheet layout, and kerf. See which gets you to a cutting plan faster for plywood projects.",
-        intro: "SketchUp is powerful 3D modeling software, and with plugins it can produce a cut list. CutList does one job: turn a parts list into a kerf-aware sheet layout, fast. For the cutting plan alone, the difference is speed and focus.",
-        rows: [
-          ["Learning curve", "Minutes", "Hours to days"],
-          ["3D modeling", "No", "Yes, full"],
-          ["Sheet layout with kerf", "Built in", "Plugin required"],
-          ["Speed to a cut list", "Fast", "Slower, model first"],
-          ["Mobile / offline", "iPhone, offline", "Desktop focused"]
-        ],
-        whyApp: "CutList is built around the plywood cutting decision: parts in, kerf and rotation in, layout out. SketchUp is far more capable overall, but you have to model the project and add a plugin before you get a cut list.",
-        whenOther: "SketchUp wins when you need full 3D design, client renders, or complex joinery visualization. If you already model in SketchUp, its cut list plugins are convenient. For a quick layout, CutList is faster.",
-        faqs: [
-          ["Is CutList faster than SketchUp for a cut list?", "Yes, for the cut list alone. CutList goes from parts list to kerf-aware layout in minutes, while SketchUp requires modeling and usually a plugin."],
-          ["Does SketchUp make cut lists?", "With plugins, yes, but you model the project first. CutList focuses only on the cutting layout."],
-          ["Should beginners use CutList or SketchUp?", "Beginners who just need a cutting plan should start with CutList. SketchUp is worth learning for full 3D design later."],
-          ["Does CutList handle saw kerf?", "Yes. CutList applies the blade kerf to every cut so the sheet layout and count are realistic."]
-        ]
-      },
-      {
-        slug: "cutlist-vs-cut-optimizer-websites",
-        vs: "Free Cut Optimizer Websites",
-        title: "CutList App vs Free Cut Optimizer Websites",
-        desc: "CutList app vs free online cut optimizers: saved projects, offline use, mobile workflow, and PDF export. See when a dedicated app beats a browser tool.",
-        intro: "Free cut optimizer websites are handy for a one-off layout. CutList covers the same optimization but adds saved projects, offline use in the shop, and a mobile-first workflow. The choice comes down to whether you plan once or plan often.",
-        rows: [
-          ["Quick one-off layout", "Yes", "Yes"],
-          ["Saved projects", "Yes, local", "Rarely"],
-          ["Offline in the shop", "Yes", "Needs connection"],
-          ["Mobile workflow", "Built for iPhone", "Browser dependent"],
-          ["PDF cut sheet", "Yes", "Varies"]
-        ],
-        whyApp: "CutList keeps your projects, works offline at the saw, and exports a clean cut sheet, which most free websites do not. For repeat projects, having the plan saved and reopenable matters.",
-        whenOther: "A free website is fine for a single quick layout when you are at a computer and do not need to save anything. For ongoing projects, the app's saved, offline workflow is worth more.",
-        faqs: [
-          ["Is the CutList app better than free cut optimizer websites?", "For repeat use, yes. CutList saves projects, works offline, and exports a PDF, which most free sites do not."],
-          ["Are free cut optimizers good enough?", "For a single one-off layout at a computer, they can be. For ongoing shop work, a saved offline app is more practical."],
-          ["Does CutList work without internet?", "Yes. CutList is designed to work offline so you can plan at the saw without a connection."],
-          ["Can CutList export a cut sheet?", "Yes. CutList exports a PDF cut sheet you can print or share for the shop."]
-        ]
-      }
-    ]
+    articles: cutListComparisons,
   },
 
   "snaplabel-photo-text-label": {
@@ -1764,30 +1721,6 @@ addExtra(
 );
 
 addExtra(
-  "cutlist-plywood-optimizer",
-  "cutlist-vs-paper-parts-list",
-  "a Paper Parts List",
-  "CutList vs a Paper Parts List for Plywood Projects",
-  "CutList vs a paper parts list: compare kerf-aware sheet layout, labels, revisions, and PDF cut sheets against handwritten plywood notes.",
-  "A paper parts list is easy to start, but it does not prove the parts fit on the sheet. CutList turns dimensions into a layout, applies saw kerf, and gives the shop a clearer cutting order.",
-  [
-    ["Sheet fit", "Calculated layout", "Guessed or sketched"],
-    ["Saw kerf", "Included", "Easy to forget"],
-    ["Part labels", "Printed in the plan", "Handwritten"],
-    ["Revisions", "Edit and rerun", "Rewrite the list"],
-    ["Sharing", "PDF cut sheet", "Photo or copy"]
-  ],
-  "CutList wins when the parts list needs to become a real cutting plan. It checks fit, labels the pieces, and keeps kerf visible, which is where paper notes often cause avoidable mistakes.",
-  "Paper still works for a rough first pass or a very small one-sheet project. Once material cost or repeated parts matter, a calculated layout is safer.",
-  [
-    ["Is CutList better than writing a parts list on paper?", "For final planning, yes. CutList turns the parts list into a kerf-aware sheet layout instead of leaving fit to a sketch."],
-    ["Can paper notes still help?", "Yes. Paper is fine for early dimensions and rough ideas before entering the final parts."],
-    ["Does CutList include kerf?", "Yes. Kerf is part of the layout calculation."],
-    ["Can I share the plan?", "Yes. CutList can export a PDF cut sheet for printing or handoff."]
-  ]
-);
-
-addExtra(
   "snaplabel-photo-text-label",
   "snaplabel-vs-spreadsheet-label-list",
   "a Spreadsheet Label List",
@@ -2552,30 +2485,6 @@ addExtra(
     ["When is guessing okay?", "For scrap projects or experiments where exact yardage is not important."],
     ["Can QuiltFit make a shopping list?", "Yes. The app connects the design to fabric planning."],
     ["Who benefits most?", "Quilters buying fabric for a specific pattern or gift project."]
-  ]
-);
-
-addExtra(
-  "cutlist-plywood-optimizer",
-  "cutlist-vs-home-center-cutting-service",
-  "Home Center Cutting Service",
-  "CutList vs Home Center Cutting Service",
-  "CutList vs home center cutting services: compare planned cut sheets, kerf, part labels, and better plywood handoff at the store.",
-  "A home center panel saw can break sheets down, but the employee still needs clear dimensions. CutList gives you a cut sheet before you ask someone else to cut expensive material.",
-  [
-    ["Cut plan", "Prepared before store", "Explained at counter"],
-    ["Kerf", "Included in layout", "Depends on service"],
-    ["Part labels", "Clear in plan", "Manual notes"],
-    ["Control", "You review first", "Decided under pressure"],
-    ["Best use", "Shop handoff", "Rough sheet breakdown"]
-  ],
-  "CutList wins because it lets you review the sheet layout before the store cuts anything. That reduces rushed decisions and unclear dimensions.",
-  "A home center cutting service is still helpful for breaking large sheets into transportable pieces, but it should work from a clear plan.",
-  [
-    ["Should I use CutList before asking a store to cut plywood?", "Yes. A prepared cut sheet makes the handoff clearer."],
-    ["Can home centers make final cabinet cuts?", "Sometimes, but tolerances vary. Many services are best for rough breakdown."],
-    ["Why does kerf matter?", "Blade width affects whether all parts fit on the sheet."],
-    ["What should I bring to the store?", "Bring a clear cut sheet with dimensions, labels, and priorities."]
   ]
 );
 

@@ -1,4 +1,4 @@
-// Generates two comparison articles per App Store app under /apps/compare/,
+// Generates comparison articles for each App Store app under /apps/compare/,
 // plus a hub index. Static HTML for Cloudflare Pages, matching the site's
 // existing /compare/ article design. Data lives in app-compare-data.mjs.
 import { mkdirSync, writeFileSync } from "node:fs";
@@ -88,7 +88,7 @@ function blogPostingSchema(article, slug) {
     mainEntityOfPage: url,
     image: `${SITE}/assets/og/woodcuttool-og.png`,
     datePublished: "2026-06-28",
-    dateModified: CONTENT_UPDATED,
+    dateModified: article.study ? "2026-12-29" : CONTENT_UPDATED,
     inLanguage: "en",
     author: { "@type": "Organization", name: "WoodCutTool Editorial Team", url: `${SITE}/about/` },
     publisher: {
@@ -146,6 +146,15 @@ function decisionChecklist(article, app) {
   ).join("\n          ");
 }
 
+function planningStudy(sections) {
+  return sections.map(([title, paragraphs, [href, label]]) =>
+    `<section>
+        <h2>${esc(title)}</h2>
+        ${paragraphs.map(text => `<p>${esc(text)}</p>`).join("\n        ")}
+        <p><a href="${esc(href)}">${esc(label)} →</a></p>
+      </section>`).join("\n\n      ");
+}
+
 function articlePage(app, article, allApps) {
   const slug = article.slug;
   const siblingArticles = siblingComparisons(app, article);
@@ -194,7 +203,7 @@ ${header}
         </div>
       </section>
 
-      <section>
+      ${article.study ? planningStudy(article.study) : `<section>
         <h2>How each factor changes the decision</h2>
         <div class="grid tools">
         ${factorAnalysis(article, app)}
@@ -231,7 +240,7 @@ ${header}
       <section>
         <h2>When ${esc(article.vs)} still makes sense</h2>
         <p>${esc(article.whenOther)}</p>
-      </section>
+      </section>`}
 
       <!-- conversion-blocks:start -->
       <section class="section app-cta-band">

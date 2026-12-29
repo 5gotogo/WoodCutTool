@@ -1,4 +1,7 @@
 import { articles } from "./content/blog-articles.mjs";
+import { readingIndex } from "./reading-index.mjs";
+import { blogReadingGroups, topicId } from "./blog-reading-groups.mjs";
+import { layoutCases, layoutPanel } from "./blog-layout-cases.mjs";
 import { seoTitle, seoDescription } from "./content/blog-seo.mjs";
 import { buildBlogTranslationShards } from "./content/blog-translations.mjs";
 import { buildRssFeed } from "./content/blog-feed.mjs";
@@ -5054,6 +5057,26 @@ writeGrainFrontAssets(root);
 articles.push(scribeFeature);
 writeScribeAssets(root);
 
+// These three legacy routes had later replacements in the same source list.
+// Preserve the article that was previously written last and the existing art
+// selection. The library, related links, feed and translations now agree.
+const replacements = new Set(["face-frame-vs-frameless-cabinets", "plywood-toy-box-cut-list", "under-stair-storage-cut-list"]);
+const visualPositions = new Map();
+const chartNumbers = new Map();
+let chartNumber = 0;
+const chartsFor = article => (article.charts || (article.chart ? [article.chart] : [])).filter(c => c?.bars?.length);
+const publishedBySlug = new Map();
+for (const [index, article] of articles.entries()) {
+  if (!visualPositions.has(article.slug)) visualPositions.set(article.slug, index);
+  else if (!replacements.delete(article.slug)) throw new Error("Duplicate article route: " + article.slug);
+  chartNumbers.set(article, chartsFor(article).map(() => ++chartNumber));
+  publishedBySlug.set(article.slug, article);
+}
+articles.splice(0, articles.length, ...articles.filter(item => publishedBySlug.get(item.slug) === item));
+for (const slug of Object.keys(layoutCases)) {
+  if (!publishedBySlug.has(slug)) throw new Error("Missing worked layout article: " + slug);
+}
+
 const researchBriefs = {
   "plywood-waste-cost-benchmark-manual-vs-optimizer": {
     question: "How should a builder prove that plywood optimization is saving money instead of just making a prettier layout?",
@@ -5842,11 +5865,10 @@ function deepSources(article) {
 // Inline SVG bar chart — vector, zero external assets, no copyright risk.
 // chart = { title, caption, unit, bars: [[label, value], ...], source? }
 // Renders one inline SVG bar chart (vector, no external assets).
-let chartIdCounter = 0;
-function renderBarChart(chart, accent) {
+function renderBarChart(chart, accent, number) {
   if (!chart?.bars?.length) return "";
   const bars = chart.bars;
-  const chartId = `chart${++chartIdCounter}`;
+  const chartId = `chart${number}`;
   const max = Math.max(...bars.map(([, v]) => Number(v) || 0)) || 1;
   const W = 720, H = 300, padL = 44, padR = 16, padT = 16, padB = 54;
   const plotW = W - padL - padR, plotH = H - padT - padB;
@@ -5885,13 +5907,12 @@ function renderBarChart(chart, accent) {
 
 // Supports article.charts (array, multiple charts) or article.chart (single).
 function chartFigure(article) {
-  const charts = article.charts || (article.chart ? [article.chart] : []);
-  const valid = charts.filter((c) => c?.bars?.length);
+  const valid = chartsFor(article);
   if (!valid.length) return "";
   const accent = article.accent || "cutlist";
   return `<section class="deep-chart-section">
         <p class="eyebrow">Data charts</p>
-        <div class="deep-chart-grid">${valid.map((c) => renderBarChart(c, accent)).join("")}</div>
+        <div class="deep-chart-grid">${valid.map((c, i) => renderBarChart(c, accent, chartNumbers.get(article)[i])).join("")}</div>
       </section>`;
 }
 
@@ -5971,7 +5992,7 @@ ${runtimes}
 }
 
 function getArticleIndex(article) {
-  return articles.findIndex((candidate) => candidate.slug === article.slug);
+  return visualPositions.get(article.slug) ?? -1;
 }
 
 function articleHeroImage(article) {
@@ -6045,7 +6066,7 @@ function categoryPreview(category) {
   const visible = matches.slice(-BLOG_SECTION_CARD_LIMIT).reverse().map(topicPreviewCard).join("\n        ");
   const remaining = matches.length - BLOG_SECTION_CARD_LIMIT;
   const moreLink = remaining > 0
-    ? `\n        <a class="blog-section-more" href="/blog/?q=${encodeURIComponent(category)}#blog-directory-list">${remaining} more ${escapeHtml(category)} articles in directory</a>`
+    ? `\n        <a class="blog-section-more" href="/blog/archive/#${topicId(category)}">Browse all ${matches.length} ${escapeHtml(category)} articles</a>`
     : "";
   return `${visible}${moreLink}`;
 }
@@ -6229,6 +6250,16 @@ ${head({
       </div>
     </section>
 
+    <section class="blog-featured-block" aria-labelledby="blog-layouts-title">
+      <div class="blog-collection-head">
+        <div><p class="eyebrow">Editable examples</p><h2 id="blog-layouts-title">Check a cut list with your measurements</h2></div>
+        <a href="/plywood-cut-calculator/">Open the plywood calculator →</a>
+      </div>
+      <div class="blog-layout-list">
+        ${Object.entries(layoutCases).map(([slug, item]) => `<a href="/blog/${slug}/#worked-layout"><span>${escapeHtml(item.label)}</span><strong>${escapeHtml(item.title)}</strong></a>`).join("\n        ")}
+      </div>
+    </section>
+
     <section class="blog-topic-intro" aria-labelledby="blog-topic-title">
       <p class="eyebrow">Browse by topic</p>
       <h2 id="blog-topic-title">Latest guidance from every collection.</h2>
@@ -6343,10 +6374,11 @@ ${head({
 }
 
 function blogArchive() {
-  const links = [
-    ...articles.slice().reverse().map((article) => `<li><a href="/blog/${article.slug}/">${escapeHtml(article.title)}</a><span>${escapeHtml(article.category)}</span></li>`),
-    ...oldGuides.map((guide) => `<li><a href="${guide.href}">${escapeHtml(guide.title)}</a><span>${escapeHtml(guide.category)}</span></li>`),
-  ].join("\n        ");
+  const directory = readingIndex({
+    label: "Filter articles by title or topic",
+    placeholder: "Try drawer, closet or quilt",
+    groups: blogReadingGroups(blogSearchIndex()),
+  });
   const archiveJsonLd = `<script type="application/ld+json">${JSON.stringify({
     "@context": "https://schema.org",
     "@type": "CollectionPage",
@@ -6358,13 +6390,13 @@ function blogArchive() {
 <html lang="en">
 ${head({
     title: "Complete Article Archive | WoodCutTool",
-    description: `Browse all ${articles.length + oldGuides.length} WoodCutTool articles by title, covering woodworking, project planning, calculators, and practical app workflows.`,
+    description: `Browse ${articles.length + oldGuides.length} articles by topic or title. Find cabinet plans, plywood layouts, cut lists, quilting and stair examples, and practical app guides.`,
     canonical: "https://woodcuttool.com/blog/archive/",
     jsonLd: archiveJsonLd,
     runtime: "content-page",
   })}
 <body><a class="skip-link" href="#main">Skip to content</a>${header("Blogs")}
-  <main id="main" class="article-shell"><article class="article-body"><p class="breadcrumb"><a href="/">Home</a> / <a href="/blog/">Blogs</a> / Archive</p><p class="eyebrow">Complete directory</p><h1>WoodCutTool Article Archive</h1><p class="lead">Every published article remains linked here for readers and crawlers. Use the faster search on the <a href="/blog/">Blog home page</a> when you know the topic.</p><ol class="blog-archive-list">${links}</ol></article></main>${footer()}
+  <main id="main" class="article-shell"><article class="article-body"><p class="breadcrumb"><a href="/">Home</a> / <a href="/blog/">Blogs</a> / Archive</p><p class="eyebrow">Complete directory</p><h1>WoodCutTool Article Archive</h1><p class="lead">Choose a topic to browse titles, or start with <a href="/blog/#blog-layouts-title">editable cut list examples</a> and try your own measurements.</p>${directory}</article></main>${footer()}
 </body></html>\n`;
 }
 
@@ -6392,7 +6424,7 @@ function readTimeLabel(readTime) {
 function articleDates(article) {
   return {
     published: article.publishedDate || null,
-    modified: article.modifiedDate || (performanceResponseDetails[article.slug] ? "2026-07-08" : "2026-06-23")
+    modified: layoutCases[article.slug] ? "2026-12-29" : article.modifiedDate || (performanceResponseDetails[article.slug] ? "2026-07-08" : "2026-06-23")
   };
 }
 
@@ -6508,7 +6540,7 @@ ${head({
         ${articleVisual(article)}
       </div>
       ${research ? `<section class="research-panel"><h2>Research Lens</h2><div class="research-grid"><div><strong>Question</strong><p>${escapeHtml(research.question)}</p></div><div><strong>Working Insight</strong><p>${escapeHtml(research.insight)}</p></div></div></section><section class="metric-panel"><h2>Decision Metrics</h2><div class="metric-pill-grid">${research.metrics.map((metric) => `<span>${escapeHtml(metric)}</span>`).join("")}</div></section>` : ""}
-      ${deepDiveFigure(article)}
+      ${layoutPanel(article.slug)}${deepDiveFigure(article)}
       ${blogArticleSections(article)}${indexRecoveryPanel(article)}
       ${chartFigure(article)}
       ${deepComparison(article)}

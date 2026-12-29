@@ -5984,6 +5984,41 @@ tr:last-child td {
   font-weight: 900;
 }
 
+.blog-layout-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 285px), 1fr));
+  gap: 12px;
+}
+
+.blog-layout-list a {
+  display: grid;
+  align-content: start;
+  gap: 7px;
+  min-width: 0;
+  background: var(--surface);
+  border: 1px solid var(--line);
+  color: var(--ink);
+  border-radius: 10px;
+  padding: 16px;
+  line-height: 1.4;
+  overflow-wrap: anywhere;
+}
+
+.blog-layout-list a:hover, .blog-layout-list a:focus-visible {
+  border-color: var(--accent);
+}
+
+.blog-layout-list span {
+  color: var(--accent);
+  font-size: .83rem;
+  font-weight: 700;
+}
+
+.blog-layout-list strong {
+  font-size: 1rem;
+  font-weight: 750;
+}
+
 .blog-featured-block .blog-featured {
   padding: 0;
 }

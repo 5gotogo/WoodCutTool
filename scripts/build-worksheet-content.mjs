@@ -3,6 +3,7 @@ import { mkdir, writeFile } from "node:fs/promises";
 import { dirname, join, resolve } from "node:path";
 import { fileURLToPath } from "node:url";
 import { worksheetCategories, worksheetEntries } from "./worksheet-data.mjs";
+import { troubleshootingIssues } from "./troubleshooting-data.mjs";
 
 const root = resolve(dirname(fileURLToPath(import.meta.url)), "..");
 const siteUrl = "https://woodcuttool.com";
@@ -264,10 +265,47 @@ function validateSource() {
 
 validateSource();
 
+// Each group answers a specific question about the values on the records.
+const diagnosis = {
+  "measurements-site-survey": ["Which measurement needs a second check?", [
+    "shop-site-measurements-disagree", "mixed-units-in-cut-list", "ambiguous-dimensions-in-cut-list",
+    "plywood-thickness-does-not-match", "supplier-sheet-smaller-than-layout",
+  ]],
+  "cut-list-material-planning": ["Why did the planned parts stop fitting?", [
+    "mixed-sheet-sizes-in-one-layout", "panel-rotation-breaks-grain-match", "plywood-edge-trim-removes-fit",
+    "common-line-cut-assumption-fails", "sheet-count-changes-with-kerf", "purchase-total-disagrees-with-layout",
+  ]],
+  "machine-cutting-records": ["How did the result differ from the cut plan?", [
+    "parts-undersized-after-cutting", "track-saw-cut-not-square", "table-saw-repeat-cuts-drift",
+    "optimized-cut-order-is-impractical", "holes-mirrored-on-wrong-face",
+  ]],
+  "assembly-hardware-records": ["What changed at dry fit?", [
+    "cabinet-doors-will-not-close", "drawer-fronts-uneven", "adjustable-shelves-are-not-level",
+    "shelf-pin-rows-misaligned", "shelf-sagging", "cabinet-box-not-square",
+  ]],
+  "installation-field-change-records": ["What no longer matches the site?", [
+    "cabinet-run-too-long-for-wall", "cabinet-filler-too-narrow", "wall-cabinets-not-level",
+    "cabinet-reveals-change-across-run", "change-order-not-in-cut-list",
+  ]],
+  "finish-handoff-closeout": ["Which surface defect belongs on the closeout record?", [
+    "wood-finish-is-blotchy", "prefinished-plywood-scratches", "plywood-color-varies-between-sheets",
+    "laminate-lifts-at-edge", "finished-parts-chip-during-handling",
+  ]],
+};
+const issueNames = new Map(troubleshootingIssues.map(issue => [issue.slug, issue.title]));
+function worksheetChecks(category) {
+  const [prompt, slugs] = diagnosis[category.slug];
+  const links = slugs.map(slug => {
+    if (!issueNames.has(slug)) throw new Error("Unknown worksheet issue: " + slug);
+    return `<li><a href="/troubleshooting/${slug}/">${esc(issueNames.get(slug))}</a></li>`;
+  });
+  return `<details><summary>${esc(prompt)}</summary><ul>${links.join("")}</ul></details>`;
+}
+
 const categorySections = worksheetCategories.map((category) => {
   const entries = worksheetEntries.filter((entry) => entry.categorySlug === category.slug);
   const cards = entries.map((entry) => `<a class="research-card worksheet-card" data-worksheet-card data-search="${esc(`${entry.title} ${entry.summary} ${entry.category}`.toLowerCase())}" href="/worksheets/${entry.slug}/"><span>${esc(entry.category)} · 8 fields</span><h2>${esc(entry.title)}</h2><p>${esc(entry.summary)}</p><strong>Open worksheet →</strong></a>`).join("");
-  return `<section id="${category.slug}" data-worksheet-section><div class="section-heading compact"><p class="eyebrow">${esc(category.name)} · ${entries.length} worksheets</p><h2>${esc(category.name)}</h2><p>${esc(category.description)}</p></div><div class="research-card-grid worksheet-card-grid">${cards}</div></section>`;
+  return `<section id="${category.slug}" data-worksheet-section><div class="section-heading compact"><p class="eyebrow">${esc(category.name)} · ${entries.length} worksheets</p><h2>${esc(category.name)}</h2><p>${esc(category.description)}</p></div><div class="research-card-grid worksheet-card-grid">${cards}</div>${worksheetChecks(category)}</section>`;
 }).join("");
 
 const hubDescription = "Use 60 woodworking worksheets to record measurements, cut lists, material orders, machine setups, assembly, installation, finishing, and closeout.";
@@ -311,6 +349,10 @@ const hubHtml = pageShell({
       <section class="worksheet-answer"><p class="eyebrow">How this column is different</p><h2>Checklists release the work. Worksheets preserve the evidence.</h2><p><a href="/checklists/">Checklists</a> ask whether a release point has passed. <a href="/learn/">Learn guides</a> explain the method, <a href="/templates/">templates</a> provide project starting inputs, <a href="/examples/">examples</a> show complete sample data, and <a href="/troubleshooting/">Troubleshooting</a> diagnoses a disagreement. Worksheets capture the project-specific measurements, product identities, setup values, observations, owners, and dates produced by those activities.</p></section>
       <section class="checklist-finder worksheet-finder"><label for="worksheet-search"><strong>Find a project worksheet</strong><span>Search by measurement, material, machine, assembly, installation, finish, or closeout task.</span></label><input id="worksheet-search" type="search" placeholder="Try appliance opening, plywood order, first article, drawer slide…" autocomplete="off" data-worksheet-filter><p data-worksheet-status aria-live="polite">Showing all 60 worksheets.</p></section>
       ${categorySections}
+      <section><h2>When a value looks wrong</h2>
+        <p>Keep the original reading beside your recheck. If the two still disagree, find the symptom in the <a href="/troubleshooting/">troubleshooting library</a> before revising the drawing.</p>
+        <p>For salvaged boards, record the source and condition at <a href="/urban-wood/reclaimed-lumber-intake/">reclaimed lumber intake</a>. Use the same identifier for the cut list and the <a href="/urban-wood/lot-traceability/">lot history</a> so you can trace each part back to its batch.</p>
+      </section>
       <section><h2>Use the library as a project evidence trail</h2><p>Begin with Measurements &amp; Site Survey to capture the physical conditions that control design. Cut List &amp; Material Planning connects those conditions to parts, stock groups, allowances, and orders. Machine Setup &amp; Cutting Records preserves test cuts and sampling. Assembly &amp; Hardware Records ties parts to joints and moving systems. Installation &amp; Field Change Records connects shop output to real rooms and structure. Finish, Handoff &amp; Closeout preserves samples, cure, punch work, delivered documents, and final variance.</p><p>Each worksheet can stand alone, but the strongest record chain carries stable project, part, material, room, batch, and revision IDs from one stage to the next. Use the downloadable CSVs when data needs sorting or comparison; use the printable working copy beside a wall, machine, assembly bench, or inspection area where writing directly into the project file is impractical.</p></section>
       <section><h2>Four rules shared by every worksheet</h2><ol class="checklist-principles"><li><strong>Record the source with the value.</strong> A number without its datum, drawing, product sheet, test, or measurement method cannot be reproduced.</li><li><strong>Separate states.</strong> Planned, ordered, received, accepted, cut, installed, and closed are different conditions.</li><li><strong>Preserve superseded records.</strong> Issue a new revision instead of overwriting why earlier work was released.</li><li><strong>Make holds visible.</strong> “Pending,” “not measured,” and “rejected” are safer than a guessed value that silently authorizes work.</li></ol></section>
       <section class="research-note"><h2>Start with the next value someone will need later</h2><p><a class="button" href="#measurements-site-survey">Browse measurement worksheets</a> <a class="button secondary" href="/checklists/">Open release checklists</a></p><p>Choose the record that supports the next design, purchase, setup, assembly, installation, finish, or closeout decision.</p></section>

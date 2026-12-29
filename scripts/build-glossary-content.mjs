@@ -1,6 +1,8 @@
 import { mkdirSync, writeFileSync } from "node:fs";
 import { dirname, join, resolve } from "node:path";
 import { fileURLToPath } from "node:url";
+import { woodNames, slugify as woodSlug } from "./wood-names.mjs";
+import { readingIndex } from "./reading-index.mjs";
 import { ogTags, breadcrumbJsonLd } from "./seo-meta.mjs";
 
 const root = resolve(dirname(fileURLToPath(import.meta.url)), "..");
@@ -488,11 +490,22 @@ function glossaryJsonLd() {
 }
 
 function glossaryIndexPage() {
+  const groups = groupedTerms().map(([title, terms]) => ({
+    title: title + " terms",
+    items: terms.map(term => [`/glossary/${term.slug}/`, term.name]),
+  }));
+  for (const range of ["A–B", "C–E", "F–H", "I–L", "M–O", "P–R", "S–T", "U–Z"]) {
+    const names = woodNames.filter(name => name[0] >= range[0] && name[0] <= range[2]);
+    groups.push({
+      title: "Wood names · " + range,
+      items: names.sort((a, b) => a.localeCompare(b, "en")).map(name => [`/wood/${woodSlug(name)}/`, name]),
+    });
+  }
   return `<!doctype html>
 <html lang="en">
 ${head({
-    title: "Woodworking Glossary: 200 Cut List and Cabinet Terms | WoodCutTool",
-    description: "Browse 200 woodworking glossary terms for cut lists, plywood layouts, sheet goods, lumber, joinery, cabinet parts, measuring, finishing, and hardware.",
+    title: "Woodworking Glossary & Wood Names | WoodCutTool",
+    description: "Look up 200 woodworking terms and 200 wood names. Find a joint, cabinet part or cut list definition, then compare wood profiles by common name.",
     canonical: `${siteUrl}/glossary/`,
     jsonLd: glossaryJsonLd()
   })}
@@ -504,13 +517,16 @@ ${head({
       <p class="breadcrumb"><a href="/">Home</a> / Glossary</p>
       <p class="eyebrow">Woodworking glossary</p>
       <h1>Woodworking Glossary</h1>
-      <p class="lead">Short definitions for 200 woodworking, cabinetmaking, cut list, plywood layout, joinery, lumber, measuring, finishing, and hardware terms. Each page links to focused neighboring terms while this index remains the complete directory.</p>
+      <p class="lead">Search for a term on your drawing or the wood name on a supplier’s label. Open a definition for a project example, or choose a wood profile to check its properties.</p>
       <div class="hero-actions"><a class="button" href="/tools/">Explore tools</a><a class="button secondary" href="/learn/">Read guides</a><a class="button secondary" href="/timber-dictionary/">Timber Industry Dictionary</a></div>
     </section>
-    ${groupedTerms().map(([category, terms]) => `<section class="section">
-      <div class="section-heading compact"><p class="eyebrow">${escapeHtml(category)}</p><h2>${escapeHtml(category)} terms</h2></div>
-      ${termCardGrid(terms)}
-    </section>`).join("\n    ")}
+    <section class="section" aria-labelledby="lookup-title">
+      <div class="section-heading compact"><h2 id="lookup-title">Terms and wood names</h2></div>
+      ${readingIndex({ label: "Look up a term or wood", placeholder: "Try kerf, dado or white oak", groups })}
+      <h2>Which name is on the order?</h2>
+      <p>“Birch” can mean different products on a cut list. Check whether your supplier quoted <a href="/wood/birch/">solid birch</a> or <a href="/wood/baltic-birch/">Baltic birch plywood</a> before comparing sizes and prices.</p>
+      <p>Use the <a href="/wood-database/">six-wood comparison</a> for a short list or the <a href="/wood/">wood species library</a> for the full table.</p>
+    </section>
   </main>
   ${footer()}
 </body>

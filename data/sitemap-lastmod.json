@@ -1,12 +1,12 @@
 {
   "/": {
     "lastmod": "2026-12-29",
-    "hash": "fa47f45a8ea2cfb6fd268dd6036d611a1526f898db988176f394fe394dd4ab92",
+    "hash": "69377c762ad69c85d5b118b3181329683247f7a606b8afaef8e3a8b1a60341a1",
     "hashVersion": 3
   },
   "/tools/": {
-    "lastmod": "2026-12-27",
-    "hash": "70ebf4a3afae0d7343bbf2abae76312393e7dc0cd2d047b4bd283b9a596c6561",
+    "lastmod": "2026-12-29",
+    "hash": "4cd37b85d85873d19c904956fa3ff89ce3b71d4a813401fd1d38107923134fe0",
     "hashVersion": 3
   },
   "/tools/components/": {
@@ -26,7 +26,7 @@
   },
   "/learn/": {
     "lastmod": "2026-12-29",
-    "hash": "a20c89ffb1cc7a673f5f2a703e9f043759e857927994747e8757d7709a9afd13",
+    "hash": "2fc5009f2ec2315d44796370647368c70f6e7e458f39cdb1c77298d1bcb67900",
     "hashVersion": 3
   },
   "/troubleshooting/": {
@@ -40,13 +40,13 @@
     "hashVersion": 3
   },
   "/examples/": {
-    "lastmod": "2026-12-23",
-    "hash": "f73b7c2175b0601b6975a1b39e5c5fce362e6ea4aa9ef35bcf8e13f99c25620c",
+    "lastmod": "2026-12-29",
+    "hash": "6b78ea3e17bc73c20309d25f07d7942621ca53153573ab0286d2f98b5ba84411",
     "hashVersion": 3
   },
   "/glossary/": {
-    "lastmod": "2026-11-30",
-    "hash": "271a5ce677feeb1f8e7977dde52ed18e805af88ece65c6993ee34cb1960a3044",
+    "lastmod": "2026-12-29",
+    "hash": "bcb5a4886b467511a5dbf48e120b31f3384546625e6b9f3d6fd903805d07b285",
     "hashVersion": 3
   },
   "/timber-industry/": {
@@ -195,8 +195,8 @@
     "hashVersion": 3
   },
   "/apps/cutlist/": {
-    "lastmod": "2026-12-27",
-    "hash": "30a37b44e7b0b56318bb01a81d7deecb0fdf8c41c2c4c073b02129c9a7eda954",
+    "lastmod": "2026-12-29",
+    "hash": "51d2eaf732bc671225009cdae49263750ea36f595d1a0fbe5257ff384e270e84",
     "hashVersion": 3
   },
   "/apps/quiltfit/": {
@@ -255,8 +255,8 @@
     "hashVersion": 3
   },
   "/blog/": {
-    "lastmod": "2026-11-14",
-    "hash": "906d87d284178e00c20b9701e52fd08444be1103e35f2a4d69d3b7498e370898",
+    "lastmod": "2026-12-29",
+    "hash": "22031f1f7d7e237e2e26f27ff5efe27b7ca9598ee0365509bf4f06737fcc4bee",
     "hashVersion": 3
   },
   "/privacy-policy/": {
@@ -440,23 +440,23 @@
     "hashVersion": 3
   },
   "/apps/compare/cutlist-vs-cut-optimizer-websites/": {
-    "lastmod": "2026-07-23",
-    "hash": "00721a577bbda52b64aa53807ad91a29b3ee25334cfe99f9466ff5dcd05dce25",
+    "lastmod": "2026-12-29",
+    "hash": "7df5c55477ebbb3d295d7121068b323ce14ffcaa10d75acaf77384d0949c0b21",
     "hashVersion": 3
   },
   "/apps/compare/cutlist-vs-home-center-cutting-service/": {
-    "lastmod": "2026-07-23",
-    "hash": "b6e86ff00c3150be8b0ef58dc1c76aba2608e759cd2427472792c72b99b2cef8",
+    "lastmod": "2026-12-29",
+    "hash": "b6ab7a4d67b5f7bc3121d24148796571ba3a853b43a799b959323c8aea049d07",
     "hashVersion": 3
   },
   "/apps/compare/cutlist-vs-paper-parts-list/": {
-    "lastmod": "2026-07-23",
-    "hash": "38232f0a856eacb9367a9bf06d61f2512616c9bbfab33d7846b4e4a914d628db",
+    "lastmod": "2026-12-29",
+    "hash": "c14c6cf4d9c9b6c46b148c2d67e1b7e1e5acbeee69bcd5cd68437b14e7f499c6",
     "hashVersion": 3
   },
   "/apps/compare/cutlist-vs-sketchup-for-cut-lists/": {
-    "lastmod": "2026-07-23",
-    "hash": "723f1397ec72e1c6d7c947fc55ddc0d7621a0519949a0b0c684f7ca97f153649",
+    "lastmod": "2026-12-29",
+    "hash": "4b6410f242bb7038d1ddb8b3b6b4dfdeaebc87d7b7c4eacee1593417dc329653",
     "hashVersion": 3
   },
   "/apps/compare/expense-report-maker-vs-building-reports-in-excel/": {
@@ -1285,8 +1285,8 @@
     "hashVersion": 3
   },
   "/blog/archive/": {
-    "lastmod": "2026-11-14",
-    "hash": "32f397601eb270339b5de78c85cc759ed6c09ecdca8caea2ecf4e9e4cfc511ef",
+    "lastmod": "2026-12-29",
+    "hash": "2b319fffe064dcb3218aa1b60980dd0a3d7fe3a645e131b4f93572685b44fbbb",
     "hashVersion": 3
   },
   "/blog/arm-laptops-developer-workflows/": {
@@ -1599,6 +1599,11 @@
     "hash": "8d989bc4971f5a725635a7f7a8df6fb25951ff588b0756d425ada97c159df297",
     "hashVersion": 3
   },
+  "/blog/cabinet-door-panel-layout-grain/": {
+    "lastmod": "2026-12-29",
+    "hash": "406b77a98cf2c03ed38640e74e0a402b3bc66f1cd17617fcc71fb061b9d05081",
+    "hashVersion": 3
+  },
   "/blog/cabinet-door-panel-sheet-calculator/": {
     "lastmod": "2026-12-23",
     "hash": "fcd6806cc9645beecbd0dabbfefaecb3dc705ff6c114b653c82d37efa7addc1d",
@@ -1780,8 +1785,8 @@
     "hashVersion": 3
   },
   "/blog/choosing-screws-for-woodworking/": {
-    "lastmod": "2026-09-08",
-    "hash": "7cc68ea287c9c7a8841dc1d49c3d37fafd2b252ea67363f92ed62ec55c40ea62",
+    "lastmod": "2026-12-29",
+    "hash": "5e9f35713ca28aed814211752acd6e6119dcf1f99ad3e71f0d9d88297b6ac9be",
     "hashVersion": 3
   },
   "/blog/circular-saw-cutting-guide-plywood-layout/": {
@@ -1832,6 +1837,11 @@
   "/blog/closet-plywood-sheet-layout/": {
     "lastmod": "2026-09-08",
     "hash": "6196c3f743bb445d5fc30e69b528458825c8b870e6397a94f581a29b099706b3",
+    "hashVersion": 3
+  },
+  "/blog/closet-shelving-cut-list-planner/": {
+    "lastmod": "2026-12-29",
+    "hash": "19665d61b367a9b44ba0dc61d3f9186b5ca211609b22347ccdf611340ee0312d",
     "hashVersion": 3
   },
   "/blog/closet-shoe-cubby-cut-list/": {
@@ -1985,8 +1995,8 @@
     "hashVersion": 3
   },
   "/blog/cut-list-for-a-bookshelf-wall/": {
-    "lastmod": "2026-09-08",
-    "hash": "ceab036471de682e2185babd7a1272fa8f84fdc6859639b183233cb85f3f0e59",
+    "lastmod": "2026-12-29",
+    "hash": "a50c413a212ccb08f4600b73d2a6df4283e3e365724e24abb63bf0d37058323f",
     "hashVersion": 3
   },
   "/blog/cut-list-for-banquette-corner-bench/": {
@@ -2102,6 +2112,11 @@
   "/blog/cutlist-entertainment-center-plan/": {
     "lastmod": "2026-09-08",
     "hash": "1037cf7afa197524ceae57b0d775d799193e7c87bc9ea7bb011a9aad083595af",
+    "hashVersion": 3
+  },
+  "/blog/cutlist-first-plywood-project-checklist/": {
+    "lastmod": "2026-12-29",
+    "hash": "4a0cf1e214a5fd2add354f81b892f9b8de9cfd10be9c06f332f2cb10e30a02fd",
     "hashVersion": 3
   },
   "/blog/cutlist-floating-shelves-plywood/": {
@@ -2350,13 +2365,18 @@
     "hashVersion": 3
   },
   "/blog/drawer-box-joinery-compared/": {
-    "lastmod": "2026-09-08",
-    "hash": "c1ceb4ccd684c3c9192f288f9366606281f67194ab2a9fd367666183aff527c5",
+    "lastmod": "2026-12-29",
+    "hash": "dc1414c1e2ad54ae3b60e5aa63617af2863f209b89eecd0058162f0cc8cf1e69",
     "hashVersion": 3
   },
   "/blog/drawer-box-plywood-calculator/": {
     "lastmod": "2026-09-08",
     "hash": "517bdf080c3d1d28c595b44d06ee31e4405cf1a11c72cb2993d0a17fead76798",
+    "hashVersion": 3
+  },
+  "/blog/drawer-box-plywood-cut-list/": {
+    "lastmod": "2026-12-29",
+    "hash": "640cfadbcea08c3267e0445a277e0897dbdfd756808fd50e135edf0fe34c7ab9",
     "hashVersion": 3
   },
   "/blog/drawer-slide-clearance-cut-list/": {
@@ -2385,8 +2405,8 @@
     "hashVersion": 3
   },
   "/blog/drilling-pilot-holes-and-countersinks/": {
-    "lastmod": "2026-09-08",
-    "hash": "da00f2a8429b73cf6e8737d3184cd9f32866d2c74e13cc554dd473ed75837317",
+    "lastmod": "2026-12-29",
+    "hash": "ba59d7cd3123d239c77f25bac9dc082fc4a5e0ce597f3a3e300957b005690566",
     "hashVersion": 3
   },
   "/blog/drop-zone-entryway-storage-cut-list/": {
@@ -2455,8 +2475,8 @@
     "hashVersion": 3
   },
   "/blog/estimating-plywood-for-built-ins/": {
-    "lastmod": "2026-09-08",
-    "hash": "0414f611bbe9c9fdf6a611332d29e3748186921c2c31e02bc2dfbf61961df791",
+    "lastmod": "2026-12-29",
+    "hash": "3322c5311acf1cf65a3f1e79c53e0212475adb647425bc8fe702ba0bdd087a86",
     "hashVersion": 3
   },
   "/blog/estimating-project-cost-materials-hardware/": {
@@ -2510,8 +2530,8 @@
     "hashVersion": 3
   },
   "/blog/face-frame-vs-frameless-cabinets/": {
-    "lastmod": "2026-09-08",
-    "hash": "6bacd0a18c004c1e4990934d59b1a9af433a852d44d91b3e139632250149ccf3",
+    "lastmod": "2026-12-29",
+    "hash": "fee09cc7948f246f204b31fcfd059918776e174c789b2854f21fce07d1bfba28",
     "hashVersion": 3
   },
   "/blog/face-frame-vs-frameless-cut-list-differences/": {
@@ -2720,8 +2740,8 @@
     "hashVersion": 3
   },
   "/blog/garage-storage-wall-cut-list/": {
-    "lastmod": "2026-09-08",
-    "hash": "197ebe88f729b00c6d90ebc2d4502c734b1f95cd099fb1976c9c39ced59e3a28",
+    "lastmod": "2026-12-29",
+    "hash": "bd1968fe14e9ed915af5eef1b56831a2c3e2a816528029c49b418ad755115274",
     "hashVersion": 3
   },
   "/blog/garage-workshop-cabinet-cut-list/": {
@@ -2895,8 +2915,8 @@
     "hashVersion": 3
   },
   "/blog/how-thick-plywood-for-shelves/": {
-    "lastmod": "2026-09-08",
-    "hash": "4cf581678ec9722cb042fa6559905c133c78a3e7e025cc0f84565f0fd5dacc28",
+    "lastmod": "2026-12-29",
+    "hash": "d2e725f4299939ce5cc01f29eef1f7467f76ab6e2092c93d816cb9e4ffa8d2fe",
     "hashVersion": 3
   },
   "/blog/how-to-avoid-tearout-cutting-plywood/": {
@@ -2910,8 +2930,8 @@
     "hashVersion": 3
   },
   "/blog/how-to-batch-cut-repeated-parts/": {
-    "lastmod": "2026-09-08",
-    "hash": "0fad51ba4c7f21fb1ddbca9f4f6810e0b09b4ac6435cb3ba4be61984243f3122",
+    "lastmod": "2026-12-29",
+    "hash": "bec9e279179879bc486a6abcdb15c57e83b64fe12301470be1a5aad6e137689c",
     "hashVersion": 3
   },
   "/blog/how-to-build-stairs-for-a-shed-or-porch/": {
@@ -3709,6 +3729,11 @@
     "hash": "4222af93703c40fcd0ee149b536efbaf24321b62f3db6a29d506a1c3ae87f072",
     "hashVersion": 3
   },
+  "/blog/one-sheet-plywood-project-planner/": {
+    "lastmod": "2026-12-29",
+    "hash": "b5070c4b0d34d4cc9abb18a1bc763cbdc8d778565002ec59be3ff955959a1bd7",
+    "hashVersion": 3
+  },
   "/blog/one-sheet-plywood-shoe-rack-plan/": {
     "lastmod": "2026-12-23",
     "hash": "876ac66f3c5086d3e237a9878bd138dc0f79dc5adda3c3f7d55bae123d69d3e6",
@@ -3995,8 +4020,8 @@
     "hashVersion": 3
   },
   "/blog/plywood-cabinet-shop-workflow/": {
-    "lastmod": "2026-09-08",
-    "hash": "08daac81f4803a9739e71e38eebb6a8e631ceb5283736b608923b37d757e6cdf",
+    "lastmod": "2026-12-29",
+    "hash": "08ccab5a76bcb40ec092614784016ec2d3ea0b117219ab6c672d2076d3343408",
     "hashVersion": 3
   },
   "/blog/plywood-coffee-table-cut-list/": {
@@ -4010,8 +4035,8 @@
     "hashVersion": 3
   },
   "/blog/plywood-cost-breakdown-by-project/": {
-    "lastmod": "2026-09-08",
-    "hash": "cb9cb543968db7e4b0205d5d6e3f7818985fc91f1dd5d03fee46d76c80fe52b3",
+    "lastmod": "2026-12-29",
+    "hash": "2e4e9cdc4e5bd5ce434162c4fc07860a9162f174edacdfab57c9989f13332fe5",
     "hashVersion": 3
   },
   "/blog/plywood-cut-diagram-checklist/": {
@@ -4115,8 +4140,8 @@
     "hashVersion": 3
   },
   "/blog/plywood-desk-build-cut-list/": {
-    "lastmod": "2026-09-08",
-    "hash": "c32001d0de4869827d7883b75d7454fef9bba98dfe27a36674dc167b517824a7",
+    "lastmod": "2026-12-29",
+    "hash": "25498a6d1e8aefe7c424b22667d68fef57022b93d9de7019e5317a2cab5525d9",
     "hashVersion": 3
   },
   "/blog/plywood-desk-cut-list-planner/": {
@@ -4295,8 +4320,8 @@
     "hashVersion": 3
   },
   "/blog/plywood-platform-bed-cut-list/": {
-    "lastmod": "2026-09-08",
-    "hash": "5c98d6882741fb1c79197e227cc3010d4891489d8cb97436eba7d0ded3f0e106",
+    "lastmod": "2026-12-29",
+    "hash": "0bc6eb2182b8d48c09c7a17c333313ae6972997cd11529d99efadad4f36501f3",
     "hashVersion": 3
   },
   "/blog/plywood-project-cost-calculator-sheets-hardware/": {
@@ -4400,8 +4425,8 @@
     "hashVersion": 3
   },
   "/blog/plywood-toy-box-cut-list/": {
-    "lastmod": "2026-09-08",
-    "hash": "605ce48e85de93d4b7c2819e6880dd71b130860483658bc0bd0b92ed4eae3dc7",
+    "lastmod": "2026-12-29",
+    "hash": "02ef442be5d9f068eebc8663828dedf84d707f3781d26eb0dd2fcbf48fe460cf",
     "hashVersion": 3
   },
   "/blog/plywood-vs-solid-wood-for-shelves/": {
@@ -4420,8 +4445,8 @@
     "hashVersion": 3
   },
   "/blog/plywood-workbench-build-cut-list/": {
-    "lastmod": "2026-09-08",
-    "hash": "54195eba0f7fb63e4d63c1f645ded8d55c67b7a8a936e49a35391dcc677cb079",
+    "lastmod": "2026-12-29",
+    "hash": "51404ffd03051e8046b312212efad8d9991f2944779974605ec903f7f816735b",
     "hashVersion": 3
   },
   "/blog/plywood-workbench-material-calculator/": {
@@ -5107,6 +5132,11 @@
   "/blog/sheet-goods-delivery-storage-planning/": {
     "lastmod": "2026-09-08",
     "hash": "f918d16cf53e2c0e5b10100e2440e37770de324ebc1e39b24c3852d6442ddbe9",
+    "hashVersion": 3
+  },
+  "/blog/sheet-goods-estimator-before-home-center/": {
+    "lastmod": "2026-12-29",
+    "hash": "f61fe31290c34a54888af168ea983da314c0abb73cb974536a35e1f952c21b88",
     "hashVersion": 3
   },
   "/blog/sheet-goods-shopping-list-from-cut-list/": {
@@ -5895,8 +5925,8 @@
     "hashVersion": 3
   },
   "/blog/under-stair-storage-cut-list/": {
-    "lastmod": "2026-09-08",
-    "hash": "504d561076b74a174b2af54831626b538e7582951264495a486c100f14aea080",
+    "lastmod": "2026-12-29",
+    "hash": "0b9a52c298d7347ff78da2d8335da7b0257108a72f1f8878c558f4f0765d27e7",
     "hashVersion": 3
   },
   "/blog/under-stairs-storage-cabinet-cut-list/": {
@@ -11485,8 +11515,8 @@
     "hashVersion": 3
   },
   "/research/": {
-    "lastmod": "2026-07-25",
-    "hash": "2386f844834ae0c8a99f4be583bff2f19bcc7b520e0abc5162c13b8bf0d3d2f2",
+    "lastmod": "2026-12-29",
+    "hash": "1b1276fc154c55f7ab8dc84094ca706cc0a454fc00fffdccf774c4e3c9e4bded",
     "hashVersion": 3
   },
   "/research/edge-trim-allowance-impact/": {
@@ -13310,1013 +13340,1013 @@
     "hashVersion": 3
   },
   "/wood/": {
-    "lastmod": "2026-12-23",
-    "hash": "7d85407227be1b9f2c58e9e6a44abc8747cecd4666b7345d3a1eda61fc8f0db5",
+    "lastmod": "2026-12-29",
+    "hash": "b459bf9b9db085c4de042330a93eadc7c94a7a6ae713c7af0ee71ef35c905117",
     "hashVersion": 3
   },
   "/wood/acacia/": {
-    "lastmod": "2026-09-08",
-    "hash": "432f3a40ce728ed7383c4e08afa4323a6e948aefdf3a83ab512a17e3eb99a6f2",
+    "lastmod": "2026-12-29",
+    "hash": "369cccbf0b5a02fe736f410c2c11aeddcdcc05863779fd3b8e5b6d020ac54053",
     "hashVersion": 3
   },
   "/wood/african-mahogany/": {
-    "lastmod": "2026-09-08",
-    "hash": "bce6063058a518158cc9674b31f1ccfc9b1b882ecf057efe95a5dc6a83e3a0e0",
+    "lastmod": "2026-12-29",
+    "hash": "10d2fe89b777f042935d4789eaaf6fbd91ab84fa52657e047942a759d53eb982",
     "hashVersion": 3
   },
   "/wood/african-padauk/": {
-    "lastmod": "2026-09-08",
-    "hash": "8a3e80709eddef3cb0f4f649c57bb36f6bce7ebb38e3ea0d006d6fd06ccc1af5",
+    "lastmod": "2026-12-29",
+    "hash": "d7204b5849d2f3dfb04f578d4f1821f5dabb9299cc7f29fdc14d05cc5666bf59",
     "hashVersion": 3
   },
   "/wood/afromosia/": {
-    "lastmod": "2026-09-08",
-    "hash": "21ea69636407f011920f5873c65769fc969f0d515e109ec31f4416b60a846e56",
+    "lastmod": "2026-12-29",
+    "hash": "3bc836f81bef2b8d4881099545bc3f92682492daaa77e0e24f17a697abf11b28",
     "hashVersion": 3
   },
   "/wood/alder/": {
-    "lastmod": "2026-09-08",
-    "hash": "903387955ac4c3c9b744b75bf5d81f2c082fdd78410b2e76e43e2d5886c5fcb5",
+    "lastmod": "2026-12-29",
+    "hash": "5fda3abc60797f0186994464915f8c5a50591210c4aee8d9e4588cd1f3437bf8",
     "hashVersion": 3
   },
   "/wood/american-beech/": {
-    "lastmod": "2026-09-08",
-    "hash": "c0b98a10d7933f4a191320776b57b462bd5801b046a66b7fbd9c3354d9f47e7f",
+    "lastmod": "2026-12-29",
+    "hash": "eb5b9c80021ab5adc707685d11c694861ce2a476583b72a2c4687a7283040ddf",
     "hashVersion": 3
   },
   "/wood/american-chestnut/": {
-    "lastmod": "2026-09-08",
-    "hash": "dcd8ce530e75b2116a17c768b3361555ff8b092f14a9775469d08503f0f16f08",
+    "lastmod": "2026-12-29",
+    "hash": "64f7207ae79a08ae22d10a4af0fee9543140e66e1897c7edbcecb04707659cfe",
     "hashVersion": 3
   },
   "/wood/american-elm/": {
-    "lastmod": "2026-09-08",
-    "hash": "78a924c914c76433f24d817c70af22e1a329ab25ac36cb1585479ca593cbfb08",
+    "lastmod": "2026-12-29",
+    "hash": "272e13ba3b81ed2cea665f1313062cd567985358417a81354b0381685c77cd18",
     "hashVersion": 3
   },
   "/wood/american-sycamore/": {
-    "lastmod": "2026-09-08",
-    "hash": "2549a958fd7a0e714f2ff7459bb4644c5ffa3fe421af03dc5fbbd90d5f7c4e77",
+    "lastmod": "2026-12-29",
+    "hash": "928b30f745766832d56ca97c212c916fac9aab2b440487c7f517c01039e487c0",
     "hashVersion": 3
   },
   "/wood/andiroba/": {
-    "lastmod": "2026-09-08",
-    "hash": "9cf994bf536fbdad3d3d66b6701b6a6f629ec379d5eeffa612aecd80cf22b0b3",
+    "lastmod": "2026-12-29",
+    "hash": "b3357bd903a38a395c727eabe0b5e7d1c1f44b4d32cafa8036e77037c3204d66",
     "hashVersion": 3
   },
   "/wood/angelim-pedra/": {
-    "lastmod": "2026-09-08",
-    "hash": "8be7e55e1bfefdcf4f0be19023dd9144238c425d64ce1b634131be54624f6a88",
+    "lastmod": "2026-12-29",
+    "hash": "f3b735a8823c6de4794a804c43326cafab5caa2b4769de53c24227c1251f3bc6",
     "hashVersion": 3
   },
   "/wood/angelim-vermelho/": {
-    "lastmod": "2026-09-08",
-    "hash": "368c8c493b31ef73b81812598b79faae880b7b6ea08ab54581076bd7618ce265",
+    "lastmod": "2026-12-29",
+    "hash": "6b011dcefd1d58f2c50c040e85e476397ede8bdaa818d144dc206bf5ecc6d7e7",
     "hashVersion": 3
   },
   "/wood/anigre/": {
-    "lastmod": "2026-09-08",
-    "hash": "619fd4b85e741bc1275a36ea1bfd9bcc41791163f82e56846eaa2ecc4ffcd6dc",
+    "lastmod": "2026-12-29",
+    "hash": "073585457d7648dd42fb559b45c41361a8b3cafc5e04fd7f351034c6800cd0ba",
     "hashVersion": 3
   },
   "/wood/apple/": {
-    "lastmod": "2026-09-08",
-    "hash": "7300c02952ee91782c970eaab84019d56a2096f9aa908213e5d93be5ebfb1b7d",
+    "lastmod": "2026-12-29",
+    "hash": "e055b97191e47bc392b984c923a39100576d3268a20b40519159b11c06b45504",
     "hashVersion": 3
   },
   "/wood/araucaria/": {
-    "lastmod": "2026-09-08",
-    "hash": "b854d318ed72c97d7c0d8ff7a7ab905c481829656ed57bfe334b080ff63839b4",
+    "lastmod": "2026-12-29",
+    "hash": "ca6b5acff2137d1eaff53c8b6a2c2375351965ffd3c954c45f39ca96a3ea10f7",
     "hashVersion": 3
   },
   "/wood/aromatic-cedar/": {
-    "lastmod": "2026-09-08",
-    "hash": "35c147c8f66851273ffb1973e6bdd5b94e184d450be86b90b1c883b2c2677682",
+    "lastmod": "2026-12-29",
+    "hash": "46610152d4117739bfed7b7dc14b7437615e9fb0973760c9b40830e9b8b5b06e",
     "hashVersion": 3
   },
   "/wood/ash/": {
-    "lastmod": "2026-09-08",
-    "hash": "b3230bf6ef4933928aecd0a9e4ed3c3641c4a7fa7d558743127db652839cffed",
+    "lastmod": "2026-12-29",
+    "hash": "7ddad15b93f0b27a9edc1449cff0334e764e85c2c5962dda2802919475bb01b8",
     "hashVersion": 3
   },
   "/wood/aspen/": {
-    "lastmod": "2026-09-08",
-    "hash": "74723b94b24a5a78bd61bf4c43ab89740ed9e6ef2d50c4c3124664f154534040",
+    "lastmod": "2026-12-29",
+    "hash": "392bf4201d89c7b8b49dd4da5d09930ff4ddde221cdb5b35835cd54f500b8e4d",
     "hashVersion": 3
   },
   "/wood/australian-blackwood/": {
-    "lastmod": "2026-09-08",
-    "hash": "0c34a391dd1507eaaa11c751ef13e7701e390ed81793f5ffed3d42af0567d45f",
+    "lastmod": "2026-12-29",
+    "hash": "e7a5276bb2c4f36e1d5b2d0ac7a716be1995f0df01fd8eac8c866b8cb1812e52",
     "hashVersion": 3
   },
   "/wood/avodire/": {
-    "lastmod": "2026-09-08",
-    "hash": "c2a8f56e96881f316cff48c307be29570c7030331f02609db4d58b94118458ae",
+    "lastmod": "2026-12-29",
+    "hash": "a07a5a7a1c19ba8681c565217ad4c66585e316eebcb5ac85699e46a18faec72f",
     "hashVersion": 3
   },
   "/wood/balau/": {
-    "lastmod": "2026-09-08",
-    "hash": "daadff9bb5fd867c5f14fc76846ec96996b8c9d571af3630792a4c88ddb2358b",
+    "lastmod": "2026-12-29",
+    "hash": "ae6b321cc90287218b7523d806c3716f0781c9c80124eac3d38d3231d47df56c",
     "hashVersion": 3
   },
   "/wood/bald-cypress/": {
-    "lastmod": "2026-09-08",
-    "hash": "c5eb243b16e782c56be034e3ac3d19759ebdb8ae33061f7a519970db81e53373",
+    "lastmod": "2026-12-29",
+    "hash": "12468a5a07c4260b1891375d0e7fd478682b9d4a626c5518633c95bdbc85806b",
     "hashVersion": 3
   },
   "/wood/balsa/": {
-    "lastmod": "2026-09-08",
-    "hash": "2359f08403506169218f333c4c9860a6ca8be6bb0b3670dd68e47ce6128c73f4",
+    "lastmod": "2026-12-29",
+    "hash": "6430e6f21670dccd1230997d622ff9da31454594de6d349882fd783d1ebd47ab",
     "hashVersion": 3
   },
   "/wood/balsam-fir/": {
-    "lastmod": "2026-09-08",
-    "hash": "2ab0bedc4009fba6b00d76fcb6a676dd7053c83e4ebc7587a8d4166ad1c91577",
+    "lastmod": "2026-12-29",
+    "hash": "6a71a21a2bce040461f381a27fbe1007969416271dc30a3603b304c6faaa1581",
     "hashVersion": 3
   },
   "/wood/baltic-birch/": {
-    "lastmod": "2026-09-08",
-    "hash": "ae030a195ab23235de0297ed6af6613f955027a701e45b4d1b392af222d9016c",
+    "lastmod": "2026-12-29",
+    "hash": "e295345a46a660cdd78710ef059a3ebf2e16beb7482bc6a3c07c86c20e9ba37d",
     "hashVersion": 3
   },
   "/wood/basswood/": {
-    "lastmod": "2026-09-08",
-    "hash": "775de15c232eb7702cdacac14890b9b986d2324fe5b3e4731b47bc751ee8a628",
+    "lastmod": "2026-12-29",
+    "hash": "8129674e93a76aaa963474f2044b080eef340ef1fd504d979c82d612e174ec82",
     "hashVersion": 3
   },
   "/wood/beech/": {
-    "lastmod": "2026-09-08",
-    "hash": "54b0f6b9b43c1b7afc74df57d8bf891c5f1630cfe3e1d9cbc8779e356cd3f706",
+    "lastmod": "2026-12-29",
+    "hash": "9c98a2ba286610b4a1e70f154410b5206dcd890fcd2ec7b6f91ec9b498a6f99a",
     "hashVersion": 3
   },
   "/wood/beli/": {
-    "lastmod": "2026-09-08",
-    "hash": "78423d926254603ccde47f7ff86de640cf99794f52fd26d2647eb7e85f979a12",
+    "lastmod": "2026-12-29",
+    "hash": "4bb9cfb635c3f3345b5bb1447b5a0ff882509ed8e4b865526eeb3e9b4a62df9f",
     "hashVersion": 3
   },
   "/wood/benge/": {
-    "lastmod": "2026-09-08",
-    "hash": "293b25d85ce1f93e3d1645518f23cfec1a13108ba4118b6c9d24a156b01277ef",
+    "lastmod": "2026-12-29",
+    "hash": "08318fcfc9a5c941c5a7f6e549ac8f3d3040467b7a40d5ae2a0a3a7bff201641",
     "hashVersion": 3
   },
   "/wood/birch/": {
-    "lastmod": "2026-09-08",
-    "hash": "b3c69fd4f390a78824a3f3fdf01308379f5f92d5d9a002015aff821f7dc239b8",
+    "lastmod": "2026-12-29",
+    "hash": "3f92b43d3d0a287eb9e9648421acdad818e0e01492bb6205d19e341667a58abc",
     "hashVersion": 3
   },
   "/wood/birdseye-maple/": {
-    "lastmod": "2026-09-08",
-    "hash": "8802ccee24b686efc2a12c981157b7de410a6f40661d7db0bfbbc23038fc9a4b",
+    "lastmod": "2026-12-29",
+    "hash": "4e6d3557f47c9ca5b188ca2fa46842f76a95f6417e179027f6013cff51332724",
     "hashVersion": 3
   },
   "/wood/black-acacia/": {
-    "lastmod": "2026-09-08",
-    "hash": "572e759ccf04960f32f37122af0b616360a2a27e4b9f501d4260985b78f5ec21",
+    "lastmod": "2026-12-29",
+    "hash": "ef1758c83e0d33f0162936327557511a620f59d7d695f6d141e2e39c4c7714e7",
     "hashVersion": 3
   },
   "/wood/black-ash/": {
-    "lastmod": "2026-09-08",
-    "hash": "49a9ed6482797342f5870f8f623c4f9591de4b91f8272bc4fb0fadbf464a95fd",
+    "lastmod": "2026-12-29",
+    "hash": "ab0e1476f833bc40610e45c7e70e8ea522b2f00431246a977d95e4775df98612",
     "hashVersion": 3
   },
   "/wood/black-cherry/": {
-    "lastmod": "2026-09-08",
-    "hash": "3bfd131e7a00d874b37fbb67d5f67503a87ac0f265096364de910bf7166cc5df",
+    "lastmod": "2026-12-29",
+    "hash": "e144d3e941247f68499c60052e40636c93a311ced231dc0581289e6f5c6e558e",
     "hashVersion": 3
   },
   "/wood/black-limba/": {
-    "lastmod": "2026-09-08",
-    "hash": "594fb351cd5da41f9e07529366564404811ae8e2eeedde37b9e533bfd59b2b7b",
+    "lastmod": "2026-12-29",
+    "hash": "1837cf87cbedbc155f0309de8dbd3153f5687935db0e6830a7bafb5b1fad63f2",
     "hashVersion": 3
   },
   "/wood/black-locust/": {
-    "lastmod": "2026-09-08",
-    "hash": "6e8a819361ce52579cf32b6717bb361b64beda301f844f362a0c1e049cbe5a61",
+    "lastmod": "2026-12-29",
+    "hash": "971a94804634c12dcefc9225bd9d2493dbc7624268f21e9d9b173537f47d7865",
     "hashVersion": 3
   },
   "/wood/black-walnut/": {
-    "lastmod": "2026-09-08",
-    "hash": "0c87b9fae7a362f02d55d524e4310e5e22dada9884dfc766ee818c2358d297c2",
+    "lastmod": "2026-12-29",
+    "hash": "558f6cfa633797ff54e6b8f8a8a9fb5a271f2c7473b30f73ecf4611f2e7ef62e",
     "hashVersion": 3
   },
   "/wood/black-willow/": {
-    "lastmod": "2026-09-08",
-    "hash": "36768db807a1911c272fda5856217f577c6dd8bc45970aaeb347efffea62960a",
+    "lastmod": "2026-12-29",
+    "hash": "253ebe6d82043d6f5e287b01983f920966ce0ed61244135d917ea35b9b0a25eb",
     "hashVersion": 3
   },
   "/wood/blackgum/": {
-    "lastmod": "2026-09-08",
-    "hash": "28a9d6e882703274aec4c97572f0ee52f0fccc382c6a7edde6772f086b9c0750",
+    "lastmod": "2026-12-29",
+    "hash": "0c6369de4d3c07f31f9af215fd305bf30c461829d8b4843d6e5d202668b25808",
     "hashVersion": 3
   },
   "/wood/bloodwood/": {
-    "lastmod": "2026-09-08",
-    "hash": "a8854e33fe5c7537775fd62e5c031362775c9cf96e4a50f3206834b75d5e26c4",
+    "lastmod": "2026-12-29",
+    "hash": "5d05224d1d7c586095136375fa881c7d6154aa5252eb35fb09a198b7d307d565",
     "hashVersion": 3
   },
   "/wood/bocote/": {
-    "lastmod": "2026-09-08",
-    "hash": "8657a707454cdb02fb9eb50f4eea8f3e593ebb75539e7be6a83c75df2b5db14d",
+    "lastmod": "2026-12-29",
+    "hash": "28ec28fba681a0cbc7b9a0a087e1105cdd305c31e06ec47f99615a21499bd3cc",
     "hashVersion": 3
   },
   "/wood/boxwood/": {
-    "lastmod": "2026-09-08",
-    "hash": "c44a9189b54b6cb9f5dc4e14e4c316da011480c674e07f963fd7aa6234709625",
+    "lastmod": "2026-12-29",
+    "hash": "782c8c083d8bef76d65d0357a2b1612b7282cd284291c73709fa2f7bd9b46e1c",
     "hashVersion": 3
   },
   "/wood/brazilian-rosewood/": {
-    "lastmod": "2026-09-08",
-    "hash": "e456db8409742653fca6aab790a57df4fe48c12e522313fed6970202aa3af469",
+    "lastmod": "2026-12-29",
+    "hash": "c714a09866d4b1d0158ef841a99d09c5efc1d5b9a43647554b34918661abb64c",
     "hashVersion": 3
   },
   "/wood/bubinga/": {
-    "lastmod": "2026-09-08",
-    "hash": "50f1f13384a394d13062a3886aca2fb03d09f2f7c30b9747e501b57fd60aeb44",
+    "lastmod": "2026-12-29",
+    "hash": "144ebc42b08f5a43b783461bd06502c20121d46a2473b05883827ffaa98676f2",
     "hashVersion": 3
   },
   "/wood/buckeye/": {
-    "lastmod": "2026-09-08",
-    "hash": "f1517d39c742f69f757c9c13bee3acf6315f54b3b6ecb3e3d6c5918821526234",
+    "lastmod": "2026-12-29",
+    "hash": "e57dae2ec6358826ce856568eae04d11fa647aaa701f2aca21b17653d72caf78",
     "hashVersion": 3
   },
   "/wood/burmese-teak/": {
-    "lastmod": "2026-09-08",
-    "hash": "2a8362f03e1e9d4d222082b5902f08f4befc0c937771996695d64e9e342236b5",
+    "lastmod": "2026-12-29",
+    "hash": "61290d9fd6413e8c3f3966f01ca2df8303ba2601a8a99b0fcdd8f6d6e90d7cfb",
     "hashVersion": 3
   },
   "/wood/butternut/": {
-    "lastmod": "2026-09-08",
-    "hash": "bf9d23180a590b353b548abf021294c617337a78e41dfa969bc58c0ba9d5ecb7",
+    "lastmod": "2026-12-29",
+    "hash": "e52ae2ff20b77c9d02fb98177a30e0a92d0d7f1259a8ae765065e58b27396958",
     "hashVersion": 3
   },
   "/wood/camphor/": {
-    "lastmod": "2026-09-08",
-    "hash": "224e1c52ca68ed81d3a951dfdb4f3db687c57610a3b6c4644a6e60a3c65882f4",
+    "lastmod": "2026-12-29",
+    "hash": "fb4be96cb8d6c0d9856142aa0a830c493dbfe82bd1f2f78ecd012fe33ed5c0c9",
     "hashVersion": 3
   },
   "/wood/canarywood/": {
-    "lastmod": "2026-09-08",
-    "hash": "ef49c3eda0f8e863935a384f305cd70b15d8826314a89aa345b3d0c005632a92",
+    "lastmod": "2026-12-29",
+    "hash": "014838b9cb69199095af0e64ff510f5476315766203163d8ae0b5d19fc5642d8",
     "hashVersion": 3
   },
   "/wood/catalpa/": {
-    "lastmod": "2026-09-08",
-    "hash": "0e584d5eff603b9b05cf3276d238e436360b38addb1f8f13bd8950c7b70d03f4",
+    "lastmod": "2026-12-29",
+    "hash": "d14e6c51374a4c8c460c88e67fd0a41512d75afab94847fc8995e720712b4928",
     "hashVersion": 3
   },
   "/wood/cedar-elm/": {
-    "lastmod": "2026-09-08",
-    "hash": "53e0fed4abfdce01873fd77bb94efbcba9f8af5cb9a3d464a56003eed0557897",
+    "lastmod": "2026-12-29",
+    "hash": "a814e7e537f9fa4d080a105fa83152c109acedfa90927c87fe45d6871b26666c",
     "hashVersion": 3
   },
   "/wood/cedar/": {
-    "lastmod": "2026-09-08",
-    "hash": "74d6bd6d4e48b6f986f4038ca4fc1b55694ca9077271c253b42e2b48ce19177a",
+    "lastmod": "2026-12-29",
+    "hash": "528c2d11501bba3141d029c4af14e52e6ba68ceb931ed4a7f1d6609eeccf5ffd",
     "hashVersion": 3
   },
   "/wood/chechen/": {
-    "lastmod": "2026-09-08",
-    "hash": "17c8899cc6fda701ba78fb49e3a4c8841d8c916acfdfd0ad1d81714a788e8024",
+    "lastmod": "2026-12-29",
+    "hash": "3292272d242d70c86535dfafd2343cffad50e5eeadad5156952625c8f85cda71",
     "hashVersion": 3
   },
   "/wood/cherry/": {
-    "lastmod": "2026-09-08",
-    "hash": "15b1684b1c0eeafe56275826b3452fd860ee7524580e9a33524be0a102ebbb9f",
+    "lastmod": "2026-12-29",
+    "hash": "56884aaedba537d64d7a93558c1de4d9dd6000bb7201297964ad98752efc3c01",
     "hashVersion": 3
   },
   "/wood/chestnut/": {
-    "lastmod": "2026-09-08",
-    "hash": "b4c2c3932f017d93c07c6dc9d2a67f5a0a0431160288c21ec58284ea6ee9134b",
+    "lastmod": "2026-12-29",
+    "hash": "73f88507716cfd2d2ff16cff6df8344edf1e92ef9fc98b9b87321e159402d333",
     "hashVersion": 3
   },
   "/wood/claro-walnut/": {
-    "lastmod": "2026-09-08",
-    "hash": "cb90eefa3cbf2bf579d30513d1e08cd9228b5789956f6f0c0f07d7f865dcf262",
+    "lastmod": "2026-12-29",
+    "hash": "de0cc23c273efc69b133dcb2d6aafd625528d920da8029d4c23edeb7ca93045d",
     "hashVersion": 3
   },
   "/wood/cocobolo/": {
-    "lastmod": "2026-09-08",
-    "hash": "c445378f84f8c5d7f0cf667d05477133023783492a05cf908f1fca37f99a634a",
+    "lastmod": "2026-12-29",
+    "hash": "97c21ee27d7ce689557e777574793d06d55c34efee11b3b015e05109c884590d",
     "hashVersion": 3
   },
   "/wood/cottonwood/": {
-    "lastmod": "2026-09-08",
-    "hash": "da61abf294d92e0c7c71d6b484e4551a44ec6f01da5e03e79c97636552fcb53e",
+    "lastmod": "2026-12-29",
+    "hash": "f664760149954a98c98da5a5ba9114a0444053ac8a5faa79ebbdc0155bce146d",
     "hashVersion": 3
   },
   "/wood/cumaru/": {
-    "lastmod": "2026-09-08",
-    "hash": "307b5677a4aeed531c13c69928d60b6e39e822152116f337832808d7947e3e31",
+    "lastmod": "2026-12-29",
+    "hash": "24723170af6f0995a0fea2e44d6ff9bd448fd79e7370c2fc552c2b0b5fd0bdae",
     "hashVersion": 3
   },
   "/wood/curly-maple/": {
-    "lastmod": "2026-09-08",
-    "hash": "df20942341b046a0d4e058b9a3b95488dba22b4fd4d8a0d8592e7428498a20e8",
+    "lastmod": "2026-12-29",
+    "hash": "2be520232fba61e79f7e36c0d71eb379821a228ea8f458eb8ed2a35ccfca7e3e",
     "hashVersion": 3
   },
   "/wood/cypress/": {
-    "lastmod": "2026-09-08",
-    "hash": "5454d2e9d0eeab6f4d03962872daa39fa5dd06e7e7056b548465e410c413508b",
+    "lastmod": "2026-12-29",
+    "hash": "16beabd42e625f851aeb3d7a80411518fc7434f3a1f704b9439449877d62fccb",
     "hashVersion": 3
   },
   "/wood/desert-ironwood/": {
-    "lastmod": "2026-09-08",
-    "hash": "edb9d8e88c0c0ca051c69715db22b713f6142fa984f34d7791d9daa344d4532a",
+    "lastmod": "2026-12-29",
+    "hash": "73739c10baf2f92f21aebc59e57cb83bbf9d5b3a915778c015f496dbb5c64f83",
     "hashVersion": 3
   },
   "/wood/dogwood/": {
-    "lastmod": "2026-09-08",
-    "hash": "7fe2f7f719cef25433855c8754135cedbb81589b349e9e0419733a9d26863813",
+    "lastmod": "2026-12-29",
+    "hash": "2f06f27671b9167ddfed22d8e2d09d4c15d33c3dc42f6777c677f36d41e7141e",
     "hashVersion": 3
   },
   "/wood/douglas-fir/": {
-    "lastmod": "2026-09-08",
-    "hash": "27bab5c8b13a314b081b7efdecf63a26b94ed2e8f382fa0e7f165670fa2853af",
+    "lastmod": "2026-12-29",
+    "hash": "cf865265ac581aa6f154f71af6a8092bf88f0b6d17ca93b6d15c46dd61acf5df",
     "hashVersion": 3
   },
   "/wood/east-indian-rosewood/": {
-    "lastmod": "2026-09-08",
-    "hash": "cac69fbf08cded6e57d60866c5cf3ef234303d7499a5e2fe33a838b491631235",
+    "lastmod": "2026-12-29",
+    "hash": "b9586b79c791bbaeae3ed3fd60f2baa977d496531fb103e9bccf1268df36ad82",
     "hashVersion": 3
   },
   "/wood/eastern-red-cedar/": {
-    "lastmod": "2026-09-08",
-    "hash": "28562d8c1f8deb0e1a303cec6b149dee458fe95da390754714f688d8a45992a5",
+    "lastmod": "2026-12-29",
+    "hash": "96edf95af7990006f1f80f1831436496815a4d9b5c0784ce04ec953b6a0f7279",
     "hashVersion": 3
   },
   "/wood/eastern-white-pine/": {
-    "lastmod": "2026-09-08",
-    "hash": "f722e56ce771d9418ac16929fcbb422aadb9a1907466617a173a3594d3180770",
+    "lastmod": "2026-12-29",
+    "hash": "081dfba9115e86f7ffdde74a397f9a917448778b4f7270e39b3efb89409c0702",
     "hashVersion": 3
   },
   "/wood/ebony/": {
-    "lastmod": "2026-09-08",
-    "hash": "05218e013a45cf0af4df9eddf710541068cf91a13e8e60ce51a9a5a2892f3053",
+    "lastmod": "2026-12-29",
+    "hash": "075df1731b1372a02f712c091afb48b4bc6d455b4b8435748f6ca04e2b689c1d",
     "hashVersion": 3
   },
   "/wood/elm/": {
-    "lastmod": "2026-09-08",
-    "hash": "204028370d3a5aa412aa9cb9e992ccd67a97dd2e7f260fae98d614a4dc507371",
+    "lastmod": "2026-12-29",
+    "hash": "3eb8214889274f907677c797cf209f7667d61e0ff0c377766b3f8ca3db0fc613",
     "hashVersion": 3
   },
   "/wood/engelmann-spruce/": {
-    "lastmod": "2026-09-08",
-    "hash": "b85ef631dbec6731085394d12ddc51f86cbfad70d9bd57a7a5e358d791d40f01",
+    "lastmod": "2026-12-29",
+    "hash": "019bd16df7485d2f2ff23b5d2984497d6882a298b1ba40f23218bb64daea4d41",
     "hashVersion": 3
   },
   "/wood/english-oak/": {
-    "lastmod": "2026-09-08",
-    "hash": "44ea5d7272e07eeaab5e9c2bada2f5d94f6cf8cab55cfb3824f01d17c75f0235",
+    "lastmod": "2026-12-29",
+    "hash": "6e34a273d60abd79bdb93943c3985bd13623fe536eb298754a9024378ce5a7a8",
     "hashVersion": 3
   },
   "/wood/european-beech/": {
-    "lastmod": "2026-09-08",
-    "hash": "208885e7c4a61baad15335cc69fd3f7375c8fca05082b62e2ac5afb8059df37b",
+    "lastmod": "2026-12-29",
+    "hash": "de2a1dc576927cd74964da63dca95ec02e3b88ae945f8444edb6be8d3d0950a3",
     "hashVersion": 3
   },
   "/wood/european-walnut/": {
-    "lastmod": "2026-09-08",
-    "hash": "5a5093c616af46e5ff7e0fcf44d8a85e06dfcbf9bfd551173d95a57e261ef7c9",
+    "lastmod": "2026-12-29",
+    "hash": "e3e9dbeed45ae6e244cde497a0e2380b325d3cc1315becc9a6a4e8b73ee1e64d",
     "hashVersion": 3
   },
   "/wood/figured-anigre/": {
-    "lastmod": "2026-09-08",
-    "hash": "543e2eaac97acf9f1bbd716f7068e94220be77f6c9df9c3172dde05fc35e35d3",
+    "lastmod": "2026-12-29",
+    "hash": "2fe19eb84000bb1919e4523d27f5a0c4780621d3acc767b9f57a877a7eadf8c4",
     "hashVersion": 3
   },
   "/wood/fir/": {
-    "lastmod": "2026-09-08",
-    "hash": "b2dcdd8ca04dbe78ed9f33babb61b4bfaad594f0b60c68065262495915d615a4",
+    "lastmod": "2026-12-29",
+    "hash": "5b65f48311cd70d6e5c06b43c09c1f09a5e1c2dd4905196066811b945ce49c2c",
     "hashVersion": 3
   },
   "/wood/gaboon-ebony/": {
-    "lastmod": "2026-09-08",
-    "hash": "f7394852cb638d94700ca46ac7a4cb8e6e44e010f6be9a489c431cb7bac831c1",
+    "lastmod": "2026-12-29",
+    "hash": "19fbe33e2e35d429520f3fa46d8fbb9970440b26c720e1e8ba0ae95fe5267264",
     "hashVersion": 3
   },
   "/wood/garapa/": {
-    "lastmod": "2026-09-08",
-    "hash": "c723a95e275d3d7cbf8982bd8d662728fd395e434f48a33960bdbe74193d3942",
+    "lastmod": "2026-12-29",
+    "hash": "b6f844881f40eb25d41beda52304e6f784cdfb39968db92d65980877e27b715d",
     "hashVersion": 3
   },
   "/wood/goncalo-alves/": {
-    "lastmod": "2026-09-08",
-    "hash": "38fb0378d09fc1661a3910181ac0a6ac592ac7c094fdf9ea51d6742a77383065",
+    "lastmod": "2026-12-29",
+    "hash": "196c17e795c0ca2d5cf2806d418e66c952cc457a21aa5f84871659e999f953b6",
     "hashVersion": 3
   },
   "/wood/granadillo/": {
-    "lastmod": "2026-09-08",
-    "hash": "ca489195a4cbcc598f5d55b75a3f41fed69dace4a059d88652b27ee1df1eeba3",
+    "lastmod": "2026-12-29",
+    "hash": "2690375396ae9c06e9f6b9aafc1fd98438060d09e62e116031e77fcc5b28b7d0",
     "hashVersion": 3
   },
   "/wood/greenheart/": {
-    "lastmod": "2026-09-08",
-    "hash": "f7f25d9a454fffc6519eb4679351dca247f491e15ac8b7c8730f7245790f6ee1",
+    "lastmod": "2026-12-29",
+    "hash": "ec3bec99accab91bdb2cecf2053b2956b34291ea1d0fbfb837ac5bd61f019738",
     "hashVersion": 3
   },
   "/wood/hackberry/": {
-    "lastmod": "2026-09-08",
-    "hash": "65dd235e484278e4e30cf395a2c1e39e603cbb7af4a1d93fb67983ba63a00905",
+    "lastmod": "2026-12-29",
+    "hash": "22932af24d698f4d8d71d2da0ad53259214215856d06ffa3c413cfc3003b7767",
     "hashVersion": 3
   },
   "/wood/hard-maple/": {
-    "lastmod": "2026-09-08",
-    "hash": "b88473cca84305361b4209a51d66482a70e3c5f721c7dc48e6d512a7196e4424",
+    "lastmod": "2026-12-29",
+    "hash": "c0e9b24718c3b22c72c4d0b37d54a74cefae56597391e9719c38805ccc04950a",
     "hashVersion": 3
   },
   "/wood/hemlock/": {
-    "lastmod": "2026-09-08",
-    "hash": "d25cb09b9374d504171dbf65556a9851ceff3e6707d544f09f7e634cf9df3437",
+    "lastmod": "2026-12-29",
+    "hash": "927c5605563e3b122676c5e152139ca89c2bbb522392a6bf49f922827a0acd8c",
     "hashVersion": 3
   },
   "/wood/hickory/": {
-    "lastmod": "2026-09-08",
-    "hash": "d362d382866f85beb6252397df2c553cd20922ef1794bfa0b6b8a60373e2fc6c",
+    "lastmod": "2026-12-29",
+    "hash": "3044af741ee8b76f8df564009da7f14eb9ffabb7f2ae1d942f1ec9eb79a88ee2",
     "hashVersion": 3
   },
   "/wood/holly/": {
-    "lastmod": "2026-09-08",
-    "hash": "1d392e52b138d9d3cee1aa656829c00af792f97aa2743d49c687a1ac652493d7",
+    "lastmod": "2026-12-29",
+    "hash": "326e15e9508e891b55be4c2c464554bbbf5ee2026a0a82a24b5f01117a5a187e",
     "hashVersion": 3
   },
   "/wood/honduran-mahogany/": {
-    "lastmod": "2026-09-08",
-    "hash": "d7e8b8d6ccc6dcef106ecad791e9ecdda57e6e5e93b59e2a3c7f5bb67772cda1",
+    "lastmod": "2026-12-29",
+    "hash": "a02b1993778fdde3d04996cc21c38573f68a2acfcf01f8a11a8f8e56234b1d81",
     "hashVersion": 3
   },
   "/wood/honey-locust/": {
-    "lastmod": "2026-09-08",
-    "hash": "b1514f2f835ad0b50c75a7a6856a16f96f401269935ff61401605032a51b953f",
+    "lastmod": "2026-12-29",
+    "hash": "7fc7b60c113acdfd1be90aef9a02749223cbf01fb414cf4b8f0d1d5afcc9a7fa",
     "hashVersion": 3
   },
   "/wood/hoop-pine/": {
-    "lastmod": "2026-09-08",
-    "hash": "e185040b24896aa236d35ab41e4002520e6163f462902acfbf6156dcbf683e7a",
+    "lastmod": "2026-12-29",
+    "hash": "2d266028093569b622d685c9bf5da71e5f94f8d19e9a0997fa29b64ef190cf5c",
     "hashVersion": 3
   },
   "/wood/horse-chestnut/": {
-    "lastmod": "2026-09-08",
-    "hash": "a5f7457deaf775128bb5af135099397876799c7f24fc437836f11f6da28ca8e2",
+    "lastmod": "2026-12-29",
+    "hash": "05356d0aa7942908a9559dc2ae4d07ebb6edc35717fba8f72e61d42ba280fb75",
     "hashVersion": 3
   },
   "/wood/indian-rosewood/": {
-    "lastmod": "2026-09-08",
-    "hash": "5381058d08e281cef458fbbb06a2bf217b98b05cee96b6005e6f89192ff39d6d",
+    "lastmod": "2026-12-29",
+    "hash": "db98268f67b2910effa409540967c0311d5f13949d5a7c7ef958f4ad2a57f935",
     "hashVersion": 3
   },
   "/wood/ipe/": {
-    "lastmod": "2026-09-08",
-    "hash": "2df3dd681e9e217bfc2bc5b759d7f0b45e28431f3d4a9bf95b903d743004acd7",
+    "lastmod": "2026-12-29",
+    "hash": "ab47c60168464d6fad95faf030247d15893aa4dce7b824e39290683d978b1096",
     "hashVersion": 3
   },
   "/wood/iroko/": {
-    "lastmod": "2026-09-08",
-    "hash": "c0fc0fe595e6d3a84fc49ed42670105094b4adaa3f4bda0802fb3e4d3d97dcdd",
+    "lastmod": "2026-12-29",
+    "hash": "76ca258190f8ef5b06e19f2d7ce328adcfe0597935c98ebaf49cf575b5585f20",
     "hashVersion": 3
   },
   "/wood/jatoba/": {
-    "lastmod": "2026-09-08",
-    "hash": "e676c8425e069b65b1e6b2e9c01ec257fc4f9c573d57a4d4f04da374fe607ac1",
+    "lastmod": "2026-12-29",
+    "hash": "96dedf8e3f894fb1c16a636712355aa0ef94de800e336e7096ca2f6c2d09f9d2",
     "hashVersion": 3
   },
   "/wood/juniper/": {
-    "lastmod": "2026-09-08",
-    "hash": "f01595e5bb2b36dc21b9c33db2362f71fc3a6977c222070de10bbee9906512eb",
+    "lastmod": "2026-12-29",
+    "hash": "58ab73b5c6a880240df7b467032abf981f50e225e1c712dde2ab6f9236bcbaf5",
     "hashVersion": 3
   },
   "/wood/kapur/": {
-    "lastmod": "2026-09-08",
-    "hash": "328e281a74d0b300c6698f66b679361a57bc37a237948ea186bc66c40be224b5",
+    "lastmod": "2026-12-29",
+    "hash": "c1ed84233a591fe67e8c96d8527fc1372055d1286574eac0d44b5eb6bafe294c",
     "hashVersion": 3
   },
   "/wood/katalox/": {
-    "lastmod": "2026-09-08",
-    "hash": "76389b388df69ea23879f94e783dc709d6fb754e1f2d1da8f41d445992eae4f5",
+    "lastmod": "2026-12-29",
+    "hash": "8f0df59149b487adf2c6c551f58d75581340a4b86b498c9839b670357e51000c",
     "hashVersion": 3
   },
   "/wood/kauri/": {
-    "lastmod": "2026-09-08",
-    "hash": "b11b7670c61dfbcfeca8b0ec22781e44afaa26ac123eeab075cf82b3f2f561e5",
+    "lastmod": "2026-12-29",
+    "hash": "aede030f2649f9a05c258b83f46ae02835209f48d60938b238f7afe2d9da948b",
     "hashVersion": 3
   },
   "/wood/keruing/": {
-    "lastmod": "2026-09-08",
-    "hash": "445ca302a9ba0840492a42132d09741f7a0b01e1122c628994f9e7871a035305",
+    "lastmod": "2026-12-29",
+    "hash": "66334ecb0ed71a4f53baf053c40586bc10d191fdd5ee798e2d1618607a9bfbe7",
     "hashVersion": 3
   },
   "/wood/khaya/": {
-    "lastmod": "2026-09-08",
-    "hash": "8401b1566d08145e051cb634e2e2306da7975a6884da772b1f6fb6ce8b5eae82",
+    "lastmod": "2026-12-29",
+    "hash": "d8abec418d2cc0dd2e6452b84bf16f635692e53ac1f8bee95648de4aa2bcfd1e",
     "hashVersion": 3
   },
   "/wood/kingwood/": {
-    "lastmod": "2026-09-08",
-    "hash": "faecb9275591a508e4691ca029d0c7abd74e9486b6e5a9cd23d22e437f7458c9",
+    "lastmod": "2026-12-29",
+    "hash": "538d05f530f0a7d8e5b9e40870791c02cef489005a202658c2913defcf079a63",
     "hashVersion": 3
   },
   "/wood/koa/": {
-    "lastmod": "2026-09-08",
-    "hash": "85da58683096029a2edb8919b8597503f8012300303198ec86a97ca60e853735",
+    "lastmod": "2026-12-29",
+    "hash": "7a6a2b79ae8aac16a3249b672b80c0ee0af588ffba6358368dfdce0518a0f25b",
     "hashVersion": 3
   },
   "/wood/lacewood/": {
-    "lastmod": "2026-09-08",
-    "hash": "85f1b96534a368a4a811aaf73826d5b8bc63810d6ed6b213efe951c1941fa295",
+    "lastmod": "2026-12-29",
+    "hash": "862f8877a2b746e90f41b960977f6cd26135f1655a86ef9fbb25110d8dbc6c02",
     "hashVersion": 3
   },
   "/wood/larch/": {
-    "lastmod": "2026-09-08",
-    "hash": "9da5b66baa82cbe9338650eed4d453c3c383229ecfe0bcf7b87da611c2498aa4",
+    "lastmod": "2026-12-29",
+    "hash": "fade6b377d44cab9a2beb9593445f913b041cae64582707d5ac5f90a91148017",
     "hashVersion": 3
   },
   "/wood/laurel/": {
-    "lastmod": "2026-09-08",
-    "hash": "b668a4c5c8c92ae052ebdc413b2a3f4392f6238a294f2b95b4088fa6a9ca9ef5",
+    "lastmod": "2026-12-29",
+    "hash": "ed26411a0b643ca7eda48495587ea395e69aa9e50bda0c6c874d480c1eca4885",
     "hashVersion": 3
   },
   "/wood/leopardwood/": {
-    "lastmod": "2026-09-08",
-    "hash": "3ae1024d30581a6237fe21ab339be5bc3c0d9be3c076a4f72b5195511061f7e4",
+    "lastmod": "2026-12-29",
+    "hash": "ff9814c04991492683961c9802177c07bc9e4b9a10548ed413024f3f45a131d4",
     "hashVersion": 3
   },
   "/wood/lignum-vitae/": {
-    "lastmod": "2026-09-08",
-    "hash": "5cad6937bd3eca5db61272d3af8b80415b78fa7347f77071731af1d6de198607",
+    "lastmod": "2026-12-29",
+    "hash": "111408fe3d848cc91423d16908cdf21fbdf4a30802c37e61db1c8d7a7604f9f0",
     "hashVersion": 3
   },
   "/wood/limba/": {
-    "lastmod": "2026-09-08",
-    "hash": "19daae4e1a3d9359953696bcddce40c4724323cd49093f8f6faccb19d5aea137",
+    "lastmod": "2026-12-29",
+    "hash": "df1052df4fefc5b4cce0a23e9959050d8e643b5ca1738cf7f9000d187f4d2b43",
     "hashVersion": 3
   },
   "/wood/linden/": {
-    "lastmod": "2026-09-08",
-    "hash": "611a57d3624b1f1d73228a26ef29a250cad84d446b382d921a1ecead2bc5a545",
+    "lastmod": "2026-12-29",
+    "hash": "d2e4db4fc6c52c9916f7bbca5ab301976c8650d0ff9c9d96902631996a56444a",
     "hashVersion": 3
   },
   "/wood/live-oak/": {
-    "lastmod": "2026-09-08",
-    "hash": "f7266d4ea0908fc8362f1185921cd1e23101f184eddd4056eb9468fc69ad2532",
+    "lastmod": "2026-12-29",
+    "hash": "f36c3ac108ff2d1417c9c4558d79943adb95db405190cb86bb1bb69f89bfbe0a",
     "hashVersion": 3
   },
   "/wood/locust/": {
-    "lastmod": "2026-09-08",
-    "hash": "5ed29085e5ba614fd9eb0c18132b103206ecc71cab7de6e6699f0ca5601bf24b",
+    "lastmod": "2026-12-29",
+    "hash": "e36abb478a4f3e24662d905faf6e99886016eb3b459b963f0a7c60fc68b223f1",
     "hashVersion": 3
   },
   "/wood/lodgepole-pine/": {
-    "lastmod": "2026-09-08",
-    "hash": "98d5f3e53679272fd8042f9fd570702dc7d014269cfe7bff868b604355fc88c4",
+    "lastmod": "2026-12-29",
+    "hash": "8dbc2df3488b430e4112e08cb5fb94c84231a2f27d535975e3f3ef8055726008",
     "hashVersion": 3
   },
   "/wood/london-plane/": {
-    "lastmod": "2026-09-08",
-    "hash": "533e993c1ebecaa33396139bfdcc5e8cd2c9eb727e8899afbba374b4e6be25a6",
+    "lastmod": "2026-12-29",
+    "hash": "6f76bbfd5563e0b618b23e5ab1f52122309664b072b0d59b9a903ea0171a1d3e",
     "hashVersion": 3
   },
   "/wood/macassar-ebony/": {
-    "lastmod": "2026-09-08",
-    "hash": "c1c45d34def1793f7467d739b72e309824b113407db88ca502d7ff2857cdde23",
+    "lastmod": "2026-12-29",
+    "hash": "44f032dfa7481a362f52c8167c9285b40d8cab997e03431af33376950e97c894",
     "hashVersion": 3
   },
   "/wood/mahogany/": {
-    "lastmod": "2026-09-08",
-    "hash": "b1a2ef4c9d3688e683d36842873cb54d37d94b83cc0ede5620e6a377f88f9b17",
+    "lastmod": "2026-12-29",
+    "hash": "46f91779eff5d801f1413f34ebc2bef881b402d35ea463b7ad341de64920edc2",
     "hashVersion": 3
   },
   "/wood/mango/": {
-    "lastmod": "2026-09-08",
-    "hash": "cd0b4699c8176861d7692c21fceb90fe72dc79b2ec9b07bd9e40dd7f90761186",
+    "lastmod": "2026-12-29",
+    "hash": "e05e3445e74c59d8f20f277c356926c66b35f01124ba5f4141897887136c69d3",
     "hashVersion": 3
   },
   "/wood/manzanita/": {
-    "lastmod": "2026-09-08",
-    "hash": "7e7c60b64cef95bad835a1ba8fa4a4a802427b0ec236ebdf9d27f627655f3085",
+    "lastmod": "2026-12-29",
+    "hash": "e48c3a05adcb6a5e2bd30536bddcc82e2d4462b9dd33b8f1b63ed8e7f69ef34f",
     "hashVersion": 3
   },
   "/wood/maple/": {
-    "lastmod": "2026-09-21",
-    "hash": "5402a473a9d405cbc85624a640aa6d17f33da62255d48d13b4dab69989b9354a",
+    "lastmod": "2026-12-29",
+    "hash": "63ede2d2f28840b34f6b6f645f5683887208ad9c6e8bf1fb942f0f16a986e5f8",
     "hashVersion": 3
   },
   "/wood/marupa/": {
-    "lastmod": "2026-09-08",
-    "hash": "a7daf42d71a7d912fb868647cf6e5f2169c34da44d916d0662d77f03553ec611",
+    "lastmod": "2026-12-29",
+    "hash": "7003ac8e72768d312a6bad667b558939bfc021cb2a60b1726257eb2b7fd1f3db",
     "hashVersion": 3
   },
   "/wood/massaranduba/": {
-    "lastmod": "2026-09-08",
-    "hash": "b8405e7fd30cc4cf3330e052429ff365cba98167e93c15492b71e4c893148291",
+    "lastmod": "2026-12-29",
+    "hash": "caf05a5e52c3d21315c589768c811c432fc053a812f0d55fd47e429964a8c0ba",
     "hashVersion": 3
   },
   "/wood/meranti/": {
-    "lastmod": "2026-09-08",
-    "hash": "681257e9482b0366e6c6d85ad18e5061a13bfe1ee060da14a536a1931cae440c",
+    "lastmod": "2026-12-29",
+    "hash": "d479015a3e4d6f86d12d54fa5193fac078928f63447cd5f5c40bac0fa4eeecd2",
     "hashVersion": 3
   },
   "/wood/merbau/": {
-    "lastmod": "2026-09-08",
-    "hash": "026d4dbe836c91275dfa6b55ab8307c0d006ee360aaaacd2d0c877a725693f0b",
+    "lastmod": "2026-12-29",
+    "hash": "0214a3e7414915d70cf9615f5f4cf164af743d6184945eacbde0d4b9b157eacd",
     "hashVersion": 3
   },
   "/wood/mesquite/": {
-    "lastmod": "2026-09-08",
-    "hash": "47a860e9680440f2405353f02224083fb21bbce19459754124905921758d260d",
+    "lastmod": "2026-12-29",
+    "hash": "25c71977c2ff2b3113088ef1ed70210eca0b9448df4802b2a763a3b5eb70410d",
     "hashVersion": 3
   },
   "/wood/monkeypod/": {
-    "lastmod": "2026-09-08",
-    "hash": "f64f53291b4313e3ac0055e9ae0558204f6ad825c28c79b01e25c3f0d56462c2",
+    "lastmod": "2026-12-29",
+    "hash": "8b58df2d423e6c2efca3c7d5a591b06f2696668282cff8691a78ecd265d66091",
     "hashVersion": 3
   },
   "/wood/mopane/": {
-    "lastmod": "2026-09-08",
-    "hash": "67e84999b4f48c852350ecc1002993adf0ce8218ef1f926a78f0dd8e8ce5aa5d",
+    "lastmod": "2026-12-29",
+    "hash": "07308c22636931e9689d4fd010fdd8738def8395361832d91f854e18de41744b",
     "hashVersion": 3
   },
   "/wood/mora-excelsa/": {
-    "lastmod": "2026-09-08",
-    "hash": "25f70da3198bbdeeb3ffab40d702144bf6160d15a2a38c4b4df1ac1e3188a671",
+    "lastmod": "2026-12-29",
+    "hash": "c63aaad95941dcec62c5a93516851686c10396f178fae98dd2b49b1f4e17836d",
     "hashVersion": 3
   },
   "/wood/mora/": {
-    "lastmod": "2026-09-08",
-    "hash": "179b835b37b5ebbdc4a501eb66d923240ea0bb820622181b3f7f6c576c67d304",
+    "lastmod": "2026-12-29",
+    "hash": "7ae7799d2bb00b370ca46f61a777ce4b2136b343401164c4fce55decc2500290",
     "hashVersion": 3
   },
   "/wood/morado/": {
-    "lastmod": "2026-09-08",
-    "hash": "e42619af16ca89792edcc89aeff4aa70c70ac0fa27a9a0494030e5f2ee0890ac",
+    "lastmod": "2026-12-29",
+    "hash": "4941e589e32bb23e15ae73c50e763f57a601904895200149251914f03817199d",
     "hashVersion": 3
   },
   "/wood/mountain-mahogany/": {
-    "lastmod": "2026-09-08",
-    "hash": "f76d22a6f5ea6f6878cbaf33ce68322522be13d4f28ed22c3d31e83dcb771743",
+    "lastmod": "2026-12-29",
+    "hash": "ef2eb8bb6d078505260bdcbf0446ff6f0d7100d2996af24e7b97a8f471f9fbc6",
     "hashVersion": 3
   },
   "/wood/movingui/": {
-    "lastmod": "2026-09-08",
-    "hash": "6aaf88e8c414418812f4bbbf70d436a7e6769bd769e3284526eb449a97152360",
+    "lastmod": "2026-12-29",
+    "hash": "31b1aa9d35b95ebb0c8443582db88b8ac58478bc79ba8b1480d954617c51424d",
     "hashVersion": 3
   },
   "/wood/mulberry/": {
-    "lastmod": "2026-09-08",
-    "hash": "9dbb4180132e5a287a41bb800bb3f76eab0116ac6ac2ff78acdf75856dfc12d1",
+    "lastmod": "2026-12-29",
+    "hash": "b6f22b21f4c559a48d34beb166a73cbf95c115868628f8e84cf3d0a36c0c3ba0",
     "hashVersion": 3
   },
   "/wood/mun-ebony/": {
-    "lastmod": "2026-09-08",
-    "hash": "50bb22a8bfb9d0caf54911abf2233fb9ae132e2cf267eb7e817a2a62fcc38fa7",
+    "lastmod": "2026-12-29",
+    "hash": "684a9e683b09665d2fc90c24571b359feb5f4e10beb3f32b363da51920db7322",
     "hashVersion": 3
   },
   "/wood/norway-spruce/": {
-    "lastmod": "2026-09-08",
-    "hash": "7b73218f72a2bbede29d2e3d5e4bdbaf4c7c59969a5a88698ce582296a7367cb",
+    "lastmod": "2026-12-29",
+    "hash": "7d7f0e8e41f988e4dd7fa5a1b7e53f04704b70e016ccd5b294a204ed87e8a9cd",
     "hashVersion": 3
   },
   "/wood/oak/": {
-    "lastmod": "2026-09-08",
-    "hash": "535df248a6d2cb78591349ab0f6f3cfae94e9f8c826e607183b3afb5680b2274",
+    "lastmod": "2026-12-29",
+    "hash": "28c62fedcae8240fcfdc5e28e675611babcffe3cc10bbf7527268f1d925a0898",
     "hashVersion": 3
   },
   "/wood/olivewood/": {
-    "lastmod": "2026-09-08",
-    "hash": "42b4db5c2efa21b4cd1ecf0f186f7aa852d12ec464457e1423155175d1cc2421",
+    "lastmod": "2026-12-29",
+    "hash": "620b153bc15838158a21888c85b41c8455e5df4d7740e26df8477ca1584e7abd",
     "hashVersion": 3
   },
   "/wood/osage-orange/": {
-    "lastmod": "2026-09-08",
-    "hash": "c1e2d74a74fc0dedd70dcdcc6c8df55990ffee9d52f39f16ffb28530c5758bf8",
+    "lastmod": "2026-12-29",
+    "hash": "64ad51e67467c22e66c1159be35ce77f29e87a6e4580ef6905728105fd95750b",
     "hashVersion": 3
   },
   "/wood/osage/": {
-    "lastmod": "2026-09-08",
-    "hash": "7ad688f174e191617461183d3557334ae63c07c76451897cb35fa9b5c8003205",
+    "lastmod": "2026-12-29",
+    "hash": "8b8788502525d793adaea64696402cc86f39f10e506a8ba1c804e23fde785d69",
     "hashVersion": 3
   },
   "/wood/ovangkol/": {
-    "lastmod": "2026-09-08",
-    "hash": "c45d417ad98ae33091e179a6c209303d0147bf2db0579946ce3bb1da60dfa20a",
+    "lastmod": "2026-12-29",
+    "hash": "0dcb7215f6ca925a87495864c5eacb940e1288c72a4077047ec9850ec3191632",
     "hashVersion": 3
   },
   "/wood/padauk/": {
-    "lastmod": "2026-09-08",
-    "hash": "6edb0dbba35767e13629de4ab62851e02000b1bbf44cf3a0bec0fb11edead58d",
+    "lastmod": "2026-12-29",
+    "hash": "ac8ed5095a7d75d61fcd6ba2a6f0b49b0ab2b9459a9bc2b87f63166abf03c1cf",
     "hashVersion": 3
   },
   "/wood/paper-birch/": {
-    "lastmod": "2026-09-08",
-    "hash": "57b203f28ed3720a1cb1a9cd5c341aec6fdb3407257a224af2524b3c5476dabd",
+    "lastmod": "2026-12-29",
+    "hash": "9a94ca135a44256fe2ec3aab4ffe4230a8a60eed9b8ca5157b03d9b4991378f2",
     "hashVersion": 3
   },
   "/wood/pau-ferro/": {
-    "lastmod": "2026-09-08",
-    "hash": "7052596a8c544cda9078ed15cd40e3b2e8eab9102ee8fd38d85943f564dd0f6c",
+    "lastmod": "2026-12-29",
+    "hash": "2aa4692f0cc3c86bdb0670dbdc1951f0ee513117588b0977c8d82893bd10f2b9",
     "hashVersion": 3
   },
   "/wood/paulownia/": {
-    "lastmod": "2026-09-08",
-    "hash": "82993da28b5047c7c525813c53fd35850dbea7126f89bcb42da48874d1819735",
+    "lastmod": "2026-12-29",
+    "hash": "413095f3cc936e6dc73e641d7cbbcd75039b32217171ab7f27aadc48dbd8b2e3",
     "hashVersion": 3
   },
   "/wood/pear/": {
-    "lastmod": "2026-09-08",
-    "hash": "05783b3ef0e8df4b92d8e0035f8c366265fb1fa315e5bf27d82b0dcec1d81305",
+    "lastmod": "2026-12-29",
+    "hash": "7b65861f460d1a7b330d6069b61b2daa17230d800cbf1e4278d8ac5b20362501",
     "hashVersion": 3
   },
   "/wood/pecan/": {
-    "lastmod": "2026-09-08",
-    "hash": "78f2841b506cf5ac10820b70736c52a6595895dad33e1b4bb05e8f7478153e29",
+    "lastmod": "2026-12-29",
+    "hash": "21331d7415e6ef07df019dd57dc8f046fbefa4f0465e8ca2e7d8da814cd942a4",
     "hashVersion": 3
   },
   "/wood/peroba-rosa/": {
-    "lastmod": "2026-09-08",
-    "hash": "8fe5189a87d288b8a9b0cd17853ff370656fa3109f93db0ddced171d42f375be",
+    "lastmod": "2026-12-29",
+    "hash": "6f9cf0d0bea1b1c9afc83c86f0ed269f1e2f2dcf5da32e76df775466c056cea1",
     "hashVersion": 3
   },
   "/wood/persimmon/": {
-    "lastmod": "2026-09-08",
-    "hash": "3bab0687072ed8cb9f7f6b1104b5aac51e8d542344d7b8b74c3b4e4f0a2f0a4b",
+    "lastmod": "2026-12-29",
+    "hash": "c002fd04328b2f4d73f1e3b12a0d8ea99c23eff301c2830d1aac0e7a777e0dc9",
     "hashVersion": 3
   },
   "/wood/pine/": {
-    "lastmod": "2026-09-08",
-    "hash": "b121caf02a98a5134e67ed5e9e91f2aa102c3f670204b6479b168bf41b3ffc12",
+    "lastmod": "2026-12-29",
+    "hash": "7c7197f8160363889d8a5d643d4c0b4cd64d0abed9cb8dd937697c715037ff8c",
     "hashVersion": 3
   },
   "/wood/plantation-teak/": {
-    "lastmod": "2026-09-08",
-    "hash": "050eec0991470203bea7d7d47b7b54d8c66bf8108809b67e41fae83f7391c4d6",
+    "lastmod": "2026-12-29",
+    "hash": "bd43d9bc767a834bb91b8d2c59406309e81a7bf41b783c29145509cb5be60c33",
     "hashVersion": 3
   },
   "/wood/plum/": {
-    "lastmod": "2026-09-08",
-    "hash": "3f64369614753673a7e4c184353d93d5b9be200b73b6caeba19cbd1ee353a2f6",
+    "lastmod": "2026-12-29",
+    "hash": "72957701a68d4c8f90dc66416e545efa262721b68c14fb3760811abebc0e603c",
     "hashVersion": 3
   },
   "/wood/ponderosa-pine/": {
-    "lastmod": "2026-09-08",
-    "hash": "174e345ee37a5e1565a500be1c1a37a42bfd8c49d988c85e17c1918f36121ae2",
+    "lastmod": "2026-12-29",
+    "hash": "3e9fbedb1e20e125632d1a11bd8cc8b98c4c0d3952c9e4fefa883d2d62491faa",
     "hashVersion": 3
   },
   "/wood/poplar/": {
-    "lastmod": "2026-09-08",
-    "hash": "28477474ec1ff10784286ce97a8cb2a28c2b63c92de0df579dba2f83323f19fe",
+    "lastmod": "2026-12-29",
+    "hash": "daec244c178d5b3f9b43c9cee971b25a4cfe5a453a08a766d70a240eda8dd9c0",
     "hashVersion": 3
   },
   "/wood/port-orford-cedar/": {
-    "lastmod": "2026-09-08",
-    "hash": "c0113843539c47bd204f3b5446bb808cc809929e8a941d7d28d855878d9345ba",
+    "lastmod": "2026-12-29",
+    "hash": "6b639d858f3b3248608e3047d01c6b781c676581bd54cabc61d889591ee62db2",
     "hashVersion": 3
   },
   "/wood/purpleheart/": {
-    "lastmod": "2026-09-08",
-    "hash": "1154fd885f6587517d50d89cba88c814af010b54c306c16b147228de20d0535c",
+    "lastmod": "2026-12-29",
+    "hash": "ce2c9deec99e0a8efe49a1787abb4cfead34d2fe601375eb291cb7475145c6e3",
     "hashVersion": 3
   },
   "/wood/quaking-aspen/": {
-    "lastmod": "2026-09-08",
-    "hash": "8d10edb33d3a41f1c08ebd2e2ac8d59bf102ed3ca5029841c5cf08bb626dd963",
+    "lastmod": "2026-12-29",
+    "hash": "61b6d499dc9b2cf6c8dc50e103bedf47369634622b6e2ce9b10b109a5852447f",
     "hashVersion": 3
   },
   "/wood/radiata-pine/": {
-    "lastmod": "2026-09-08",
-    "hash": "fa150acdecaaee3bd0ecc64b70049366fe88cb598fe624ec63317aec2e57c645",
+    "lastmod": "2026-12-29",
+    "hash": "1cc83242ded9a1ce2a4032110b9e580fb43433d357e97223095616655009f5d5",
     "hashVersion": 3
   },
   "/wood/red-alder/": {
-    "lastmod": "2026-09-08",
-    "hash": "9350d066323020fd112b01ae70a6f79f37074d3349dd4a7ff63b6f47c5dd9fc6",
+    "lastmod": "2026-12-29",
+    "hash": "0f276e4fcea33dd7047c594ca16f25c8bc1d7a14257752e123f6130aa22923da",
     "hashVersion": 3
   },
   "/wood/red-elm/": {
-    "lastmod": "2026-09-08",
-    "hash": "07153d908af781edcaeb5865d917b403a527ee6a0f0af36f3ceb60003e4d60a8",
+    "lastmod": "2026-12-29",
+    "hash": "72e09a6bf4ef210d679c2654e05a4bab269b9b751a4b6de6d0a46775287597aa",
     "hashVersion": 3
   },
   "/wood/red-oak/": {
-    "lastmod": "2026-09-21",
-    "hash": "b44707b4582eec057402968e81003acde4382c8a7dd4fdb0dec10440b9ef4ae6",
+    "lastmod": "2026-12-29",
+    "hash": "b1dbb812a62f3d6c695154050b00733c63d41b1dffb9a369f14ae2e576de1cec",
     "hashVersion": 3
   },
   "/wood/redwood/": {
-    "lastmod": "2026-09-08",
-    "hash": "b459a3ab7d3e37c1e315f86534ed0cfb1ea8d7e7347aff15e34d7a82c0319404",
+    "lastmod": "2026-12-29",
+    "hash": "284959ba770c7050e3e5fe8a16de0ae822fb04c695b670bd325fe13f79f6c9a1",
     "hashVersion": 3
   },
   "/wood/rimu/": {
-    "lastmod": "2026-09-08",
-    "hash": "60d2e0ce214106a014680a153a2b14b9c74dbd00ee799b7c4de61fc70b60f933",
+    "lastmod": "2026-12-29",
+    "hash": "715f779bd283b8a123c3c32e7f6a083870c6ffad6d63f9db1844f7b0347e2377",
     "hashVersion": 3
   },
   "/wood/rosewood/": {
-    "lastmod": "2026-09-08",
-    "hash": "0b4b4747990ef12033f7246d858704cac32e675eecc8b756423e43acaace51c3",
+    "lastmod": "2026-12-29",
+    "hash": "36029c4f7b476dc1547295b7c121bef8d5d28ea1a4c01fe62da446b2fbc592fd",
     "hashVersion": 3
   },
   "/wood/rubberwood/": {
-    "lastmod": "2026-09-08",
-    "hash": "7f623d96b66f3e5a43950eca9c0ff284b6307a55ba7c699af3a199f54499fe3d",
+    "lastmod": "2026-12-29",
+    "hash": "6ab273ef8981c76f352e4ca500b5ef997878935eca84a0d72cfcda0302022ece",
     "hashVersion": 3
   },
   "/wood/sapele/": {
-    "lastmod": "2026-09-08",
-    "hash": "502567aef4307daf776979092ba6f77834612ed57c5e1dfd68d10fcba6688717",
+    "lastmod": "2026-12-29",
+    "hash": "d32b0205feb9d1cbaf6a1bfbcdbf1e16498dc1a943f6a47063b7d7cc65bd3c18",
     "hashVersion": 3
   },
   "/wood/sassafras/": {
-    "lastmod": "2026-09-08",
-    "hash": "9952ffa7bde72c074989c4c3ec4d9939d99fb619b7c5fc3b674bcb8181027940",
+    "lastmod": "2026-12-29",
+    "hash": "aada0a4ca894d27068e4aebc3c9dc1fe536fd8d78a0fddb29aeb889c116735b0",
     "hashVersion": 3
   },
   "/wood/satine/": {
-    "lastmod": "2026-09-08",
-    "hash": "ed69d8cbae7875bc1c14dcf85cf412f89337bb8767dae07786d5d0df0fdc573d",
+    "lastmod": "2026-12-29",
+    "hash": "1eb1197f9fce4ebaada9e10f1d5efb1a90ab646f034002cd91985feca287dab7",
     "hashVersion": 3
   },
   "/wood/scots-pine/": {
-    "lastmod": "2026-09-08",
-    "hash": "9f6e6c7fd08b05442d04676587c4f6d74d222df13e3cd7968691a9c941554173",
+    "lastmod": "2026-12-29",
+    "hash": "b67d52d67513fea62796bc5d1a03fbf2a84c55f270c6063cfbccae7a0e4a9064",
     "hashVersion": 3
   },
   "/wood/shagbark-hickory/": {
-    "lastmod": "2026-09-08",
-    "hash": "43cfeb48a38766f66dc17abd5aa83ec9c90d79f40ffaf25978e8adaff16f95ad",
+    "lastmod": "2026-12-29",
+    "hash": "c0ace5121ff419d19d8fb3715ca9ef0b6e0da6836e67020ee8aa99535a3b164d",
     "hashVersion": 3
   },
   "/wood/shedua/": {
-    "lastmod": "2026-09-08",
-    "hash": "8f412db33ba23816c6dd47edc30b2c6c936a549cf624f4832963b879df2e16ac",
+    "lastmod": "2026-12-29",
+    "hash": "38d412da77721b494f01d2577eaeaeae26f218bf825b74808b12d606fcea124a",
     "hashVersion": 3
   },
   "/wood/sitka-spruce/": {
-    "lastmod": "2026-09-08",
-    "hash": "60ef8a5ae735ae84103fc4d5d5ffc7132fe57a7e3b4bf2fc72d787b4fed22762",
+    "lastmod": "2026-12-29",
+    "hash": "beab8c91f1cf6db87f4153be3b82a09e16189b9019874e68a95522588c2d96a7",
     "hashVersion": 3
   },
   "/wood/soft-maple/": {
-    "lastmod": "2026-09-08",
-    "hash": "27d8d3634cc94113962466984271a09b7a0168ae867baed3be3a6e5f8515c9ac",
+    "lastmod": "2026-12-29",
+    "hash": "189b12a1354eb7de2e1d1ba46e1ceb0bc9ec427648f0d8aa672c41e356851fec",
     "hashVersion": 3
   },
   "/wood/sourwood/": {
-    "lastmod": "2026-09-08",
-    "hash": "93ff6c5977df06b7d1f8bdde39a4cf9369b4a5ec55b8f58f17585c855c98cb1b",
+    "lastmod": "2026-12-29",
+    "hash": "5597b2ad901cb74a58cc99b670cc4622250c8456314a3caaa9c79331af5ce414",
     "hashVersion": 3
   },
   "/wood/southern-yellow-pine/": {
-    "lastmod": "2026-09-08",
-    "hash": "04172ee3719835089585fa091978d6596ab579ceebe3a40f67faa143f1b12876",
+    "lastmod": "2026-12-29",
+    "hash": "e0b09d773856a9669cfbdf159fafee955059fdaedc099a4ae1fccb3bd8e69ef1",
     "hashVersion": 3
   },
   "/wood/spanish-cedar/": {
-    "lastmod": "2026-09-08",
-    "hash": "c0abc838185613271caaabac196b2ed99d2f72e1fe96736e7d3c14357bff6efe",
+    "lastmod": "2026-12-29",
+    "hash": "90e24f9fb5c1d5cfdf779aa570eb754b7e05cd18b9aae27f108f9c914307ccce",
     "hashVersion": 3
   },
   "/wood/spruce/": {
-    "lastmod": "2026-09-08",
-    "hash": "a72dff6220c352eb5ea9e4b7c859b93e3443b86106e61f60469bc246bcf1b1f2",
+    "lastmod": "2026-12-29",
+    "hash": "23a1fff607b5f3f6e5f72adf8af0638f9a4a48611d3b17ecc157b79320684f61",
     "hashVersion": 3
   },
   "/wood/sucupira/": {
-    "lastmod": "2026-09-08",
-    "hash": "0d851cd6176a6596b1cea56182628ecd4bbf1c0228c696e7a2364f5d29d13419",
+    "lastmod": "2026-12-29",
+    "hash": "0ce497ccbaee4f0acddb7c84e0e9a77beab599606db9c16b88d23966e225b25d",
     "hashVersion": 3
   },
   "/wood/sugar-pine/": {
-    "lastmod": "2026-09-08",
-    "hash": "33f9cfde11a6562ae0a32d67a0baa0c368c54d1659693ee2ecf494287190037b",
+    "lastmod": "2026-12-29",
+    "hash": "c08644b0cdfb728c1c50cf7b2bc711dc820417d7f265b3a7bd8152eee4157cf1",
     "hashVersion": 3
   },
   "/wood/sweet-birch/": {
-    "lastmod": "2026-09-08",
-    "hash": "b46d51c73d63e7a3016f31cbe30a59be52467209e58c840febb09eeb5b915867",
+    "lastmod": "2026-12-29",
+    "hash": "78c215d23ff60f677a958716271e297a593e6fb5cc20010c14577bf19e097c57",
     "hashVersion": 3
   },
   "/wood/sweetgum/": {
-    "lastmod": "2026-09-08",
-    "hash": "ffd96c799807323ea3f7db6f862b07512e904d8fad033f916ab6b01475b0f01d",
+    "lastmod": "2026-12-29",
+    "hash": "363b42eb966d39317241c5b829dde5d98a08d50024ea545d7243cd6fbca40a75",
     "hashVersion": 3
   },
   "/wood/sycamore/": {
-    "lastmod": "2026-09-08",
-    "hash": "b0d0acf69b1ffc122110523d888da7ba06afaf5e691d7ca91a61e7bb809e1908",
+    "lastmod": "2026-12-29",
+    "hash": "d48c64b727d28f0e8e2dc16cb4c94c26307efef4f46a645fdd50f7882f029c80",
     "hashVersion": 3
   },
   "/wood/tali/": {
-    "lastmod": "2026-09-08",
-    "hash": "a5fc8cead5aff382eba4f6ae6ebfba77f25b1e6760710b243c555548c6dd8346",
+    "lastmod": "2026-12-29",
+    "hash": "0833706cace750a474e7e4fd6b7552b9267448c9963ca5a09972c97dc16ef034",
     "hashVersion": 3
   },
   "/wood/tamarack/": {
-    "lastmod": "2026-09-08",
-    "hash": "a5ecf5564fd504702aa8756fdcf917e083310d9412c235b32a91f61e73e38af9",
+    "lastmod": "2026-12-29",
+    "hash": "0424babd33ecc4386da2c1e8ab8ec3c15a5530c0a8f12d5c2d88433864d1c44d",
     "hashVersion": 3
   },
   "/wood/teak/": {
-    "lastmod": "2026-09-08",
-    "hash": "020074576f5488eae7b15c2e7f65d6add8de1fe819619eb3ae0fd101790a29ac",
+    "lastmod": "2026-12-29",
+    "hash": "7d98c7dee37378994b98e1f6251e58348392e165ec75ca913fed5dc8df8b31a9",
     "hashVersion": 3
   },
   "/wood/tigerwood/": {
-    "lastmod": "2026-09-08",
-    "hash": "b1029431ba51fc622212a93414a03af9895b96a0285d54e72765e1ee75f5bbb6",
+    "lastmod": "2026-12-29",
+    "hash": "d898552ee3e5b8376c34ff977c96cf184a01d7b3177c39ddc89e63efd5cdcf1e",
     "hashVersion": 3
   },
   "/wood/tornillo/": {
-    "lastmod": "2026-09-08",
-    "hash": "648ccff453716c3daa6ed84ef43eca7b520ccdd7b24291efb88600e648bf02fd",
+    "lastmod": "2026-12-29",
+    "hash": "7528e799fec91100a8d555b805e6e3fa7530e9a818adf8f553cec25f7338ceaa",
     "hashVersion": 3
   },
   "/wood/tulip-poplar/": {
-    "lastmod": "2026-09-08",
-    "hash": "1e34155a5fccd823a06d45a481949fea599e53f841e4df58a603923f412f18ea",
+    "lastmod": "2026-12-29",
+    "hash": "95ab6065d925e75eabf2ec34c5275d65bc7129e6f2daf0ac321eaa556a4310a4",
     "hashVersion": 3
   },
   "/wood/tulipwood/": {
-    "lastmod": "2026-09-08",
-    "hash": "d887007c9312de6f07ab8b8a0bf2460d3d8f22e484f59a9b43341353ac79b7fd",
+    "lastmod": "2026-12-29",
+    "hash": "ee99e89862bd6a20cc40a7c7dad5a4aaa835f05299353174aef58dc4ad231ac8",
     "hashVersion": 3
   },
   "/wood/tupelo/": {
-    "lastmod": "2026-09-08",
-    "hash": "9a4f69cbf868592a6a6c90e9f44b28032e340bac224749f6564cb53fd4a340ca",
+    "lastmod": "2026-12-29",
+    "hash": "60861fafb03592de957a920b9151255da71ab2e63ba88a881dce0efcd2a838b1",
     "hashVersion": 3
   },
   "/wood/utile/": {
-    "lastmod": "2026-09-08",
-    "hash": "49f50749bb7c6d5832902c3a8d09f9bdf3e65cf2611bddd8bab49f41d3cc4db3",
+    "lastmod": "2026-12-29",
+    "hash": "d926aa935fbd27e0f7cdf373c18daf660b4a9d71fb938ce783edb31dee41cd44",
     "hashVersion": 3
   },
   "/wood/walnut/": {
-    "lastmod": "2026-09-08",
-    "hash": "083c79e9fc70b0545024c04821a9ec39ec137c735292af7491c41a8c6f7af87e",
+    "lastmod": "2026-12-29",
+    "hash": "698fea6dbdb507c4217abd6db0ef39f4f89b436a1da9ac0d79a41071661c3e44",
     "hashVersion": 3
   },
   "/wood/wenge/": {
-    "lastmod": "2026-09-08",
-    "hash": "9d84fd1feaaa7e2e64cad81a893dc882a0fcdddefdde885eddbcd48c601799a9",
+    "lastmod": "2026-12-29",
+    "hash": "f7caed2d72daaf1b6d1433baadc4e1ad69fbf3a298fc7541e5d437e3a1725590",
     "hashVersion": 3
   },
   "/wood/western-hemlock/": {
-    "lastmod": "2026-09-08",
-    "hash": "1a52a6d5f4ea788c8be79d0b698e8b64a26ba6d7f2c2130808bf881c343a94bf",
+    "lastmod": "2026-12-29",
+    "hash": "a691094b6d679eff0dc92b8decd7ce9e8d699226bc9d292e08de515f671df06f",
     "hashVersion": 3
   },
   "/wood/western-red-cedar/": {
-    "lastmod": "2026-09-08",
-    "hash": "ac6ae50ac43172d0001a6f1d590da0147cd92e0790c72c67f6f775dacd9ed93f",
+    "lastmod": "2026-12-29",
+    "hash": "50bf1e9663146fb6e1e904adde03b26e0e73f470908c8251b517d6d1ac11e9c3",
     "hashVersion": 3
   },
   "/wood/white-ash/": {
-    "lastmod": "2026-09-08",
-    "hash": "2f1f027449a8e50fee5bf43caf570abb751089fbc65b3a7580174a7135a6a261",
+    "lastmod": "2026-12-29",
+    "hash": "d9f2e1c1e28228af55c960bbd9c33a0ad939181c33af4a92d32d4ba25ff168e1",
     "hashVersion": 3
   },
   "/wood/white-fir/": {
-    "lastmod": "2026-09-08",
-    "hash": "d74bcd688415a334c4472c449941b4c278456b4372f4b916527bcbbab8cde35f",
+    "lastmod": "2026-12-29",
+    "hash": "f4a9d4a2c67b395b6ab86157cec060237de99a79abfac716eca14778cca4db72",
     "hashVersion": 3
   },
   "/wood/white-oak/": {
-    "lastmod": "2026-09-08",
-    "hash": "14e34df17ccacc17f202f4336e77f08bf23d8dc37b32e909b2b4d29bbe199da0",
+    "lastmod": "2026-12-29",
+    "hash": "a7db21a411f990eefe3a8f4eaab84556c29af5319e751ac4c628a243e6740be2",
     "hashVersion": 3
   },
   "/wood/willow/": {
-    "lastmod": "2026-09-08",
-    "hash": "2ea8cca6fe0ff3a40411b424bdaba0ebdc355911031fda44ef13c1c5d9dd9023",
+    "lastmod": "2026-12-29",
+    "hash": "381771f71fb1e71b82bc550a0d8be61a5d9f1b7c6cee04b3a876595217a839d1",
     "hashVersion": 3
   },
   "/wood/yellow-birch/": {
-    "lastmod": "2026-09-08",
-    "hash": "241b1568d47c0725822cc3b2da4d3aea7c8bb9a7967b367c0280902ec5b96061",
+    "lastmod": "2026-12-29",
+    "hash": "1377139fc76caee5851d63f7638912aab3351a70c4356be29ce80ac7327612d3",
     "hashVersion": 3
   },
   "/wood/yellowheart/": {
-    "lastmod": "2026-09-08",
-    "hash": "8fd23faae992a4ca2d7f7313ebc522dbcfc2d828ac4fc0d28431b8a89fb3db4c",
+    "lastmod": "2026-12-29",
+    "hash": "b18d3eec012871a8bd39c450b2b9b9fb396f4b4ea6241f0597dda02178d16b25",
     "hashVersion": 3
   },
   "/wood/yew/": {
-    "lastmod": "2026-09-08",
-    "hash": "77cc4c900a8041a67068dd9cec55f131bd4ee5e7bc8c3dabd79c04c26d11de4a",
+    "lastmod": "2026-12-29",
+    "hash": "c1363034bc05e63b6218d5dac0b25bc28c446f89d4e6f9991b7fbd9e15f03ae2",
     "hashVersion": 3
   },
   "/wood/zebrawood/": {
-    "lastmod": "2026-09-08",
-    "hash": "32fac938deb19b322df61a8a4e9e6d9daef9287c5b0a4b0d51460686d373cedd",
+    "lastmod": "2026-12-29",
+    "hash": "54ee217cbccabbb1e66e188b95fdd4fc3df58949f786605e015cbe3dc2ad18e9",
     "hashVersion": 3
   },
   "/wood/ziricote/": {
-    "lastmod": "2026-09-08",
-    "hash": "aff4cbecb91ac05b8e46f92cd2cc2834f7eed6061ea906a2e0322111f00efdb0",
+    "lastmod": "2026-12-29",
+    "hash": "45f1425a70ac586d954793ebc5dcaa352afaea7ab8a473e7b5547922eae57d0e",
     "hashVersion": 3
   },
   "/worksheets/": {
-    "lastmod": "2026-07-26",
-    "hash": "a5429c5786c2007bb7c459b1cde8b44f4a658d97da5a157a2b451bcc91706d9e",
+    "lastmod": "2026-12-29",
+    "hash": "fda2b8d74d550c1abbc0b7ca171f95ed3ca272c0c21801dc4222db4ff35fdfad",
     "hashVersion": 3
   },
   "/worksheets/appliance-opening-measurement/": {

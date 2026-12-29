@@ -78,6 +78,7 @@ const html = `<!doctype html>
       <div class="tool-finder"><label for="tool-search">Search calculators by task or material</label>
         <input type="search" id="tool-search" placeholder="Try plywood, tile, HVAC or fabric" disabled aria-controls="tool-matches">
         <div id="tool-matches" aria-live="polite" hidden></div>
+        <p>Need help taking a measurement? <a href="#field-guides">Look up a workshop guide</a>.</p>
       </div>
       <div class="related-grid">
         <a href="/duct-size-calculator/"><strong>Size an HVAC duct</strong><em>Check round and rectangular sizes from CFM.</em></a>
@@ -129,6 +130,9 @@ const html = `<!doctype html>
       ${constructionCard("drawer-box-calculator")}
       ${constructionCard("cabinet-door-calculator")}
       ${constructionCard("shelf-spacing-calculator")}
+      ${card("Wood Database", "Compare six common woods by hardness, weight and cost before choosing a board.", "/wood-database/", "Compare wood properties")}
+      ${card("Lumber Calculator", "Estimate board feet, linear feet, waste and cost for a lumber order.", "/lumber-calculator/")}
+      ${card("Project Cost Estimator", "Combine material and labor with tax and a contingency allowance.", "/cost-estimator/")}
       ${card("Board Foot Calculator", "Estimate lumber volume and cost from thickness, width, length, quantity, and price per board foot.", "/board-foot-calculator/")}
       ${constructionCard("shelf-sag-calculator")}
       ${card("Kerf Calculator", "Check blade loss, remaining stock, and waste before making repeated cuts.", "/kerf-calculator/")}
@@ -146,7 +150,13 @@ const html = `<!doctype html>
       <a href="/research/"><span>Audit</span><strong>Research and open data</strong></a>
       <a href="/troubleshooting/"><span>Recover</span><strong>Troubleshooting guides</strong></a>
     </div></section>
-    <section class="section">${visualHeading("Learn by project", "Browse a focused topic cluster.", "These hubs keep woodworking, decks, fences, stairs, and roofing connected by project intent instead of mixing unrelated apps into the calculator hub.", "/assets/images/learn/workshop-layout.webp", "Organized workshop layout with tools, benches, and project planning areas")}<div class="grid tools">${constructionHubs.map(([slug, name, description]) => card(name, description, `/learn/${slug}/`, "Open topic hub")).join("")}</div></section>
+    <section class="section" id="field-guides" aria-labelledby="field-guides-title">
+      <div class="section-heading compact"><p class="eyebrow">At the bench</p><h2 id="field-guides-title">What should I measure?</h2>
+        <p>Choose a task to see how to measure an opening, check a joint or read a drawing before entering dimensions.</p>
+      </div>
+      <!-- chapters:start --><!-- chapters:end -->
+    </section>
+    <section class="section">${visualHeading("Learn by project", "Choose a project.", "Find the measurements and material lists for woodworking, decks, fences, stairs and roofing.", "/assets/images/learn/workshop-layout.webp", "Organized workshop layout with tools, benches, and project planning areas")}<div class="grid tools">${constructionHubs.map(([slug, name, description]) => card(name, description, `/learn/${slug}/`, "Open topic hub")).join("")}</div></section>
   </main><div data-site-footer></div>
 </body></html>`;
 

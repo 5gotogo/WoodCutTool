@@ -995,12 +995,18 @@ ${head({
     </section>
     <section class="section references" aria-label="Reference library">
       <div>
+    <p><a href="#reference-index">Find a wood guide or a furniture drawing →</a></p>
     <details><summary>Wood science and the timber industry</summary><p>Read growth rings, pores, rays and color changes in the illustrated <a href="/wood-anatomy/">Wood Anatomy</a> guides. See how a board loses moisture and when it is ready to mill in <a href="/wood-drying/">Wood Drying</a>. Compare sheet edges, overlays and grade marks in the illustrated <a href="/wood-panel-atlas/">Wood Panel Atlas</a>. Follow wood from the log yard to the supply counter in the <a href="/timber-industry/">Timber Industry Guide</a> and look up mill terms and grade marks in the <a href="/timber-dictionary/">Timber Industry Dictionary</a>.</p><p>Follow parts and forces through the <a href="/furniture-anatomy/">Furniture Anatomy Atlas</a>, including <a href="/furniture-anatomy/cabinets/">cabinets and chests</a>, <a href="/furniture-anatomy/beds/">beds and daybeds</a>, <a href="/furniture-anatomy/desks/">desks and drawers</a>, and <a href="/furniture-anatomy/screens/">screens and partitions</a>. Browse studies of <a href="/furniture-anatomy/benches/">benches and settees</a>, <a href="/furniture-anatomy/shelves/">shelves and brackets</a>, <a href="/furniture-anatomy/mirrors/">mirrors and frames</a>, and <a href="/furniture-anatomy/stands/">reading and music stands</a>. See how wood carries load in <a href="/wood-mechanics/">Wood Mechanics</a> and how moisture, weather and materials affect its service life in <a href="/wood-durability/">Wood Durability</a>.</p></details>
     <details><summary>Wooden objects and structures</summary><p>Follow wooden structures through <a href="/furniture-anatomy/boxes/">boxes and caskets</a>, <a href="/furniture-anatomy/vessels/">vessels</a>, <a href="/furniture-anatomy/doors/">doors</a>, <a href="/furniture-anatomy/timber-details/">architectural woodwork</a>, <a href="/furniture-anatomy/stringed/">stringed instruments</a>, <a href="/furniture-anatomy/sound/">winds and percussion</a>, <a href="/furniture-anatomy/textile-tools/">textile tools</a>, <a href="/furniture-anatomy/clocks/">clock cases</a>, <a href="/furniture-anatomy/gameboards/">gameboards</a>, <a href="/furniture-anatomy/boat-models/">boat models</a> and <a href="/furniture-anatomy/hand-tools/">woodworking hand tools</a>.</p></details>
       </div>
       <aside><span class="index-number">Troubleshooting</span><p>Parts don’t fit? Check measurements, clearances and material defects.</p><p><a href="/troubleshooting/">Browse 100 troubleshooting checks →</a></p></aside>
     </section>
     ${learnClusterSections()}
+    <section class="section" id="reference-index" aria-labelledby="reference-title">
+      <h2 id="reference-title">Materials and furniture drawings</h2>
+      <p>Look up a material question or open an illustrated object to study its parts. Compare <a href="/furniture-anatomy/tables/">table bases and tops</a> across different designs. For the weight and properties of a specific wood, use the <a href="/wood/">wood species library</a>.</p>
+      <!-- chapters:start --><!-- chapters:end -->
+    </section>
     ${toolLinks()}
   </main>
   ${footer()}

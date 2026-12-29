@@ -17,6 +17,38 @@ assert.equal(destination.searchParams.get("ct"), "template-detail");
 assert.equal(destination.searchParams.get("pt"), "123456");
 assert.equal(destination.searchParams.get("mt"), "8");
 
+// Check the exact response without following Apple redirects or counting a visit.
+const log = console.log;
+const logged = [];
+try {
+  console.log = (line) => logged.push(JSON.parse(line));
+  for (const [handler, path] of [
+    [redirectCutList, "/go/cutlist/?source=website&placement=content"],
+    [redirectAppStore, "/go/app-store/?product=/us/app/id6812760878&query=%3Fuo%3D4"],
+  ]) {
+    const call = (method, headers) => handler({
+      request: new Request(`https://woodcuttool.com${path}`, { method, headers }),
+      env: {},
+    });
+    const head = await call("HEAD");
+    const get = await call("GET", { DNT: "1" });
+    assert.equal(head.status, 302);
+    assert.equal(head.body, null);
+    assert.equal(head.headers.get("location"), get.headers.get("location"));
+    assert.equal(head.headers.get("cache-control"), "private, no-store");
+    assert.equal(new URL(head.headers.get("location")).host, "apps.apple.com");
+    const post = await call("POST");
+    assert.equal(post.status, 405);
+    assert.equal(post.headers.get("allow"), "GET, HEAD");
+  }
+  assert.equal(logged.length, 0);
+  await redirectCutList({ request: new Request("https://woodcuttool.com/go/cutlist/"), env: {} });
+  assert.equal(logged.length, 1);
+  assert.equal(logged[0].type, "app_store_redirect");
+} finally {
+  console.log = log;
+}
+
 const chinaRequest = new Request("https://woodcuttool.com/go/cutlist/?source=app-page");
 chinaRequest.cf = { country: "CN" };
 const productParams = new URLSearchParams({ product: "/us/app/id6812760878", query: "?uo=4" });
