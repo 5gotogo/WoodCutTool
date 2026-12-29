@@ -20,6 +20,8 @@ const pack = context.packSheets;
 // The server-rendered preview, interactive planner and worked examples must agree.
 assert.equal(layoutMarkup(calculateProject(metric, pack), 'mm'), startingLayout);
 assert.match(startingLayout, /1 sheet · 6 parts placed · 0 unplaced · 10\.6% unused/);
+const onePanel = { ...cabinet, parts: [{ ...cabinet.parts[0], qty: 1 }] };
+assert.match(layoutMarkup(calculateProject(onePanel, pack), 'in'), /1 sheet · 1 part placed · 0 unplaced/);
 const panelLayout = calculateProject(cabinet, pack);
 assert.match(layoutMarkup(panelLayout, 'in'), /1 sheet · 7 parts placed · 0 unplaced/);
 assert.equal(cabinet.parts.reduce((a,p) => a+p.length*p.width*p.qty, 0), 2803.5);

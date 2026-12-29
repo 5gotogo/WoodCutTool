@@ -42,6 +42,10 @@ try {
     assert.equal(await evaluate(formTop), initialTop, `Plywood form moved at ${width}px`);
     assert.equal(await evaluate('document.querySelectorAll("details.plywood-import:not([inert])").length'), 1);
     assert.equal(await evaluate('document.querySelectorAll(".tool-panel > .notice").length'), 1);
+    await click('[data-bookshelf-example]');
+    await wait('document.querySelector("[data-cancel-import]")');
+    assert.match(await evaluate('document.querySelector("#import-cut-list").textContent'), /9 panels in 1 material group\./);
+    await click('[data-cancel-import]');
     await navigate('/');
     await wait('document.querySelector("#home-cut-form")');
     // Cold HTML already contains a six-panel preview. Wait for the requested

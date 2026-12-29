@@ -14,7 +14,7 @@
   function load() {
     if (!dependencies) dependencies = Promise.all([
       import('/assets/cut-handoff-model.js'),
-      import('/assets/home-layout.js'),
+      import('/assets/home-layout.js?v=a1b9a74350ba'),
       window.WCTPlywoodCore ? Promise.resolve() : new Promise((resolve, reject) => {
         const script = document.createElement('script');
         script.src = '/assets/plywood-core.js';

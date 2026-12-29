@@ -11,7 +11,7 @@ export function layoutMarkup(result, unit, index = 0) {
   const placed = plan.sheets.reduce((n,s) => n + s.placements.length, 0);
   const problem = plan.rejected.length ? `<p role="status">Not placed: ${plan.rejected.map(p => esc(p.label)).join(', ')}. These pieces are excluded from the sheet count. Check the sheet size and rotation before buying.</p>` : '';
   const summary = `<strong>${result.complete ? 'Layout calculated' : 'Incomplete layout'}</strong>
-    <p>${result.sheets} ${result.sheets === 1 ? 'sheet' : 'sheets'} · ${placed} parts placed · ${result.rejected} unplaced${sheet ? ` · ${Number(plan.wastePercent.toFixed(1))}% unused area` : ''}</p>${problem}`;
+    <p>${result.sheets} ${result.sheets === 1 ? 'sheet' : 'sheets'} · ${placed} ${placed === 1 ? 'part' : 'parts'} placed · ${result.rejected} unplaced${sheet ? ` · ${Number(plan.wastePercent.toFixed(1))}% unused area` : ''}</p>${problem}`;
   if (!sheet) return summary;
   const selector = plan.sheets.length > 1
     ? `<label>Preview sheet<select id="home-cut-sheet">${plan.sheets.map((_,i) => `<option value="${i}"${i === index ? ' selected' : ''}>Sheet ${i+1} of ${plan.sheets.length}</option>`).join('')}</select></label>`

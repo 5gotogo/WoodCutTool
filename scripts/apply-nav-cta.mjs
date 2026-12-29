@@ -3,7 +3,7 @@ import { dirname, join, resolve } from "node:path";
 import { fileURLToPath } from "node:url";
 import { makerByRoute, makers } from "./maker-workflows.mjs";
 import { plywoodCoreSource } from "./build-plywood-core.mjs";
-import { homeRuntimeSource } from "./build-home-runtime.mjs";
+import { homeRuntimeSource, workflowUrl } from "./build-home-runtime.mjs";
 import { sheetRuntimeSource } from "./build-sheet-runtime.mjs";
 import { buildAppStyles, inlineAppStyles } from "./build-app-styles.mjs";
 import { buildEditorialStyles, inlineArticleStyles, inlineBlogIndexStyles, inlineCompareStyles } from "./build-editorial-styles.mjs";
@@ -218,7 +218,9 @@ let skipped = 0;
 for (const file of files) {
   const absolute = join(root, file);
   const html = readFileSync(absolute, "utf8");
-  if (cache.hit(file, html)) { skipped++; continue; }
+  // The two planner pages also depend on script contents outside the HTML cache.
+  const plywood = file === "plywood-cut-calculator/index.html";
+  if (file !== "index.html" && !plywood && cache.hit(file, html)) { skipped++; continue; }
   const profile = performanceProfile(file, html);
   let next = html.replace(/\s*<script defer data-calculator src="\/assets\/fast\/calc-[\w.-]+\.js"><\/script>/g, "");
   if (!profile.stylesheet && !profile.runtimes.length) {
@@ -229,6 +231,7 @@ for (const file of files) {
     next = applySiteChromeScript(applyMegaMenuFallback(next));
     next = applySharedChromeMounts(applyConversionScript(next, profile));
     next = applyProfiledRuntime(next, profile);
+    if (plywood) next = next.replace(/src="\/assets\/plywood-workflow\.js(?:\?[^"]*)?"/, `src="${workflowUrl}"`);
     next = applySmartAppBanner(next, file);
   }
 

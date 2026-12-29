@@ -9,7 +9,7 @@ import assert from "node:assert/strict";
 import { appStoreThumbnail, appStoreScreenshotSources } from "./app-store-images.mjs";
 
 import { plywoodCoreSource } from "./build-plywood-core.mjs";
-import { homeRuntimeSource, homeRuntimeUrl } from "./build-home-runtime.mjs";
+import { homeRuntimeSource, homeRuntimeUrl, homeLayoutUrl, workflowUrl } from "./build-home-runtime.mjs";
 import { sheetRuntimeSource } from "./build-sheet-runtime.mjs";
 import { renderWoodChrome, woodLanguageSource, woodRuntimeSource } from "./build-wood-runtime.mjs";
 import { heroSources } from "./lcp-images.mjs";
@@ -160,6 +160,8 @@ if (plywoodCore !== plywoodCoreSource() || Buffer.byteLength(plywoodCore) > 1600
 
 const homePage = readFileSync(join(root, "index.html"), "utf8");
 const homeRuntime = readFileSync(join(root, "assets/home.js"), "utf8");
+assert.ok(homeRuntime.includes(`import('${homeLayoutUrl}')`), "Home layout module version is stale");
+assert.ok(plywoodPage.includes(`src="${workflowUrl}"`), "Plywood workflow version is stale");
 if (homePage.includes('src="/assets/app.js"') || !homePage.includes(`src="${homeRuntimeUrl}"`) || !homePage.includes('src="/assets/content-page.js"')) {
   failures.push("Home page must use the lightweight planner and on-demand language runtimes");
 }

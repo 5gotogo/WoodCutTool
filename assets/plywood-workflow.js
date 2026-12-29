@@ -15,6 +15,7 @@ function init() {
   form.dataset.workflowReady = 'true';
   form.dataset.managedConversion = 'true';
   const esc = value => String(value).replaceAll('&', '&amp;').replaceAll('<', '&lt;').replaceAll('>', '&gt;').replaceAll('"', '&quot;');
+  const counted = (n, label) => `${n} ${label}${n === 1 ? '' : 's'}`;
   const pretty = value => Number(value.toFixed(6));
   const material = id => ({ id, material: 'Plywood', thickness: 0.75, sheetLength: 96, sheetWidth: 48, kerf: 0.125, trim: 0, price: 0, allowRotate: true });
   let project = { version: 1, scenario: 'none', unit: 'in', groups: [material('panels')], parts: [{ label: 'Shelf', length: 30, width: 12, qty: 2, group: 'panels', allowRotate: true }], exclusions: [] };
@@ -253,9 +254,9 @@ function init() {
     if (!pending) return;
     importPanel.hidden = false;
     importPanel.innerHTML = `<h2>Review incoming ${esc(pendingName || (pending.scenario === 'none' ? 'panel' : pending.scenario.replaceAll('-', ' ')))} list</h2>
-      <p>${pending.parts.reduce((n, p) => n + p.qty, 0)} panels in ${pending.groups.length} material groups. ${dirty ? 'Your existing draft is loaded below. Replacing it requires your choice.' : 'Review these assumptions before replacing the sample inputs.'}</p>
+      <p>${counted(pending.parts.reduce((n, p) => n + p.qty, 0), 'panel')} in ${counted(pending.groups.length, 'material group')}. ${dirty ? 'Your existing draft is loaded below. Replacing it requires your choice.' : 'Review these assumptions before replacing the sample inputs.'}</p>
       <ul>${pending.groups.map(g => `<li>${esc(g.material)}: ${g.thickness} ${pending.unit}; ${g.sheetLength} × ${g.sheetWidth} ${pending.unit}; kerf ${g.kerf} ${pending.unit}, trim ${g.trim} per edge${g.price ? `, $${g.price} per sheet` : ""}; rotation ${g.allowRotate && pending.parts.some(p => p.group === g.id && p.allowRotate) ? 'allowed for unlocked panels' : 'locked'}</li>`).join('')}${pending.exclusions.map(s => `<li>${esc(s)}</li>`).join('')}</ul>
-      <details><summary>Review ${pending.parts.length} panel rows</summary><ul>${pending.parts.map(p => `<li>${esc(p.label)} × ${p.qty} — ${p.length} × ${p.width} ${pending.unit}, ${esc(p.group)}${p.allowRotate ? '' : ', locked'}</li>`).join('')}</ul></details>
+      <details><summary>Review ${counted(pending.parts.length, 'panel row')}</summary><ul>${pending.parts.map(p => `<li>${esc(p.label)} × ${p.qty} — ${p.length} × ${p.width} ${pending.unit}, ${esc(p.group)}${p.allowRotate ? '' : ', locked'}</li>`).join('')}</ul></details>
       <label><input type="checkbox" data-accept-scope> I reviewed the material assumptions and excluded items.</label>
       <div class="row-actions"><button class="button" type="button" data-accept-import>Calculate layout${dirty ? ' and replace current draft' : ''}</button><button class="button secondary" type="button" data-cancel-import>Keep current inputs</button></div><p role="alert" data-import-error></p>`;
     importPanel.querySelector('[data-accept-import]').addEventListener('click', () => {
@@ -329,7 +330,7 @@ function init() {
       : total.status === 'missing' ? 'Enter a sheet price for each used material to see the total.'
       : `Estimated sheet cost: <strong>$${total.amount.toFixed(2)}</strong> for ${calculation.sheets} ${calculation.sheets === 1 ? 'sheet' : 'sheets'}.`;
     result.innerHTML = `<h2 tabindex="-1">${calculation.complete ? 'All listed panels placed' : 'Incomplete panel layout'}</h2>
-      <p class="notice">${calculation.sheets} ${calculation.sheets === 1 ? 'sheet' : 'sheets'} across ${calculation.groups.length} separate material ${calculation.groups.length === 1 ? 'group' : 'groups'}. ${calculation.rejected} panels could not be placed. ${project.exclusions.length ? 'This is a panel layout, not a complete project or purchase list.' : 'Verify the physical cutting sequence and actual stock before buying.'}</p>
+      <p class="notice">${counted(calculation.sheets, 'sheet')} across ${counted(calculation.groups.length, 'separate material group')}. ${counted(calculation.rejected, 'panel')} could not be placed. ${project.exclusions.length ? 'This is a panel layout, not a complete project or purchase list.' : 'Verify the physical cutting sequence and actual stock before buying.'}</p>
       <p data-sheet-total>${cost}</p>
       <div class="row-actions plywood-result-actions">
         ${!calculation.complete ? '<button class="button" type="button" data-review-unplaced>Review unplaced panels</button>' : ''}
