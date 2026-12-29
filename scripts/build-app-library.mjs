@@ -131,6 +131,10 @@ const legalLinksBySlug = {
     privacy: "/legal/JobPhotoLog/privacy/",
     support: "/legal/JobPhotoLog/support/"
   },
+  "photosafe-private-photo-vault": {
+    privacy: "/legal/PhotoSafe/privacy/",
+    support: "/legal/PhotoSafe/support/"
+  },
   "stringer-stair-layout": {
     privacy: "/legal/Stringer/privacy/",
     support: "/legal/Stringer/support/"
@@ -179,6 +183,7 @@ const appSupportDirectory = [
   ["QuiltFit", "/legal/quiltfit/privacy/", "/legal/quiltfit/support/"],
   ["Stringer", "/legal/Stringer/privacy/", "/legal/Stringer/support/"],
   ["JobPhotoLog", "/legal/JobPhotoLog/privacy/", "/legal/JobPhotoLog/support/"],
+  ["PhotoSafe", "/legal/PhotoSafe/privacy/", "/legal/PhotoSafe/support/"],
   ["ThumbType", "/legal/ThumbType/privacy/", "/legal/ThumbType/support/"],
   ["Tinnitus Relief", "/legal/Tinnitus/privacy/", "/legal/Tinnitus/support/"],
   ["MoodLoop", "/legal/MoodLoop/privacy/", "/legal/MoodLoop/support/"],

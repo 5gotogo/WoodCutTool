@@ -190,8 +190,8 @@
     "hashVersion": 3
   },
   "/apps/": {
-    "lastmod": "2026-12-28",
-    "hash": "ad09a91e60fd060cd5c385638d48726975e0c9a0910b6909cea9ebc041c56aa8",
+    "lastmod": "2026-12-29",
+    "hash": "0096f76307fab0f642c4f54f9a07b539ced9efb44d020713195d8dcc493517d7",
     "hashVersion": 3
   },
   "/apps/cutlist/": {
@@ -1025,8 +1025,8 @@
     "hashVersion": 3
   },
   "/apps/photosafe-private-photo-vault/": {
-    "lastmod": "2026-12-19",
-    "hash": "a5f5a7e950258f34d8559c577d3cf8f726569c6ca113e6a55010f35bdb873aa0",
+    "lastmod": "2026-12-29",
+    "hash": "4b43eed01cbc23f510c050b28cbd6e403cf5f1b659b4ffc269a2bc60ed059824",
     "hashVersion": 3
   },
   "/apps/pickone-random-choice-picker/": {
@@ -11067,6 +11067,16 @@
   "/legal/PaverFit/support/": {
     "lastmod": "2026-12-16",
     "hash": "a56832bc4b73664d46c381fe1a49891baa3e91cf2085d407545d4d65b7d43b4e",
+    "hashVersion": 3
+  },
+  "/legal/PhotoSafe/privacy/": {
+    "lastmod": "2026-12-29",
+    "hash": "5eb102c41ab20c71552bf4d159f96386b6471a97a775969ce34e83b70e4e97b5",
+    "hashVersion": 3
+  },
+  "/legal/PhotoSafe/support/": {
+    "lastmod": "2026-12-29",
+    "hash": "60e330cb32795c431a396b894c6068a44472c96ab4e0d02b86cfd60345df8606",
     "hashVersion": 3
   },
   "/legal/PoolPilot/privacy/": {

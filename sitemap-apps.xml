@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
-  <url><loc>https://woodcuttool.com/apps/</loc><lastmod>2026-12-28</lastmod><changefreq>weekly</changefreq><priority>0.95</priority></url>
+  <url><loc>https://woodcuttool.com/apps/</loc><lastmod>2026-12-29</lastmod><changefreq>weekly</changefreq><priority>0.95</priority></url>
   <url><loc>https://woodcuttool.com/apps/cutlist/</loc><lastmod>2026-12-27</lastmod><changefreq>weekly</changefreq><priority>0.95</priority>
     <image:image><image:loc>https://woodcuttool.com/assets/images/apps/cutlist/cutlist-layout-stats.webp</image:loc></image:image>
     <image:image><image:loc>https://woodcuttool.com/assets/images/apps/cutlist/cutlist-layout.webp</image:loc></image:image>
@@ -91,7 +91,7 @@
     <image:image><image:loc>https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/ac/cf/5a/accf5a1b-fbf9-1bb3-321e-9e9c874be606/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/160x160bb.jpg</image:loc></image:image></url>
   <url><loc>https://woodcuttool.com/apps/pdf-scan-scanner-and-reader/</loc><lastmod>2026-12-19</lastmod><changefreq>monthly</changefreq><priority>0.65</priority>
     <image:image><image:loc>https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/3e/74/a0/3e74a0d2-a101-9938-525c-edf1b2cd2a4c/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/160x160bb.jpg</image:loc></image:image></url>
-  <url><loc>https://woodcuttool.com/apps/photosafe-private-photo-vault/</loc><lastmod>2026-12-19</lastmod><changefreq>monthly</changefreq><priority>0.65</priority>
+  <url><loc>https://woodcuttool.com/apps/photosafe-private-photo-vault/</loc><lastmod>2026-12-29</lastmod><changefreq>monthly</changefreq><priority>0.65</priority>
     <image:image><image:loc>https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/50/7b/ca/507bca80-40fe-1ad2-f098-db291d425ea7/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/160x160bb.jpg</image:loc></image:image></url>
   <url><loc>https://woodcuttool.com/apps/pickone-random-choice-picker/</loc><lastmod>2026-12-19</lastmod><changefreq>monthly</changefreq><priority>0.65</priority>
     <image:image><image:loc>https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/c5/2b/a0/c52ba08b-97bd-d05b-d8b7-ed9dd028b71e/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/160x160bb.jpg</image:loc></image:image></url>

@@ -2192,6 +2192,8 @@ export const conversionRoutes = new Set([
   "/legal/PartTag/support/",
   "/legal/PaverFit/privacy/",
   "/legal/PaverFit/support/",
+  "/legal/PhotoSafe/privacy/",
+  "/legal/PhotoSafe/support/",
   "/legal/PoolPilot/privacy/",
   "/legal/PoolPilot/support/",
   "/legal/PrivateMind/privacy/",
