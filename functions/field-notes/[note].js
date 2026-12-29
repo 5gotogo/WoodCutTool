@@ -1,5 +1,6 @@
 import { catalog } from "../lib/pin-catalog.js";
 import { ORIGIN, esc } from "../lib/pin-pilot.js";
+import { pageFor } from "../lib/pin-series.js";
 
 // No cookies, cross-page ID, third-party script or collection of form data.
 // Report labels are bounded at the server. Fetching HTML or images is passive.
@@ -40,7 +41,7 @@ header,footer{display:flex;gap:10px 20px;flex-wrap:wrap;align-items:center;justi
 header a{color:inherit;text-decoration:none;font-weight:850;letter-spacing:-.04em;font-size:22px}
 header span,.kicker{font:700 12px/1.5 ui-monospace,monospace;letter-spacing:.11em;text-transform:uppercase;color:var(--accent)}
 main{display:grid;grid-template-columns:minmax(0,1.24fr) minmax(0,.95fr);align-items:start;gap:clamp(24px,6vw,80px);padding:48px 0}
-h1{font:750 clamp(35px,4.1vw,61px)/1.05 system-ui,-apple-system,sans-serif;letter-spacing:-.05em;margin:13px 0 20px;text-wrap:balance}
+h1,.formula,dt,dd{overflow-wrap:anywhere}dd{margin-left:0}h1{font:750 clamp(35px,4.1vw,61px)/1.05 system-ui,-apple-system,sans-serif;letter-spacing:-.05em;margin:13px 0 20px;text-wrap:balance}
 body[data-product=yarnfit] h1{font-family:Georgia,serif;font-weight:600;letter-spacing:-.04em}
 h2{font-size:22px;line-height:1.22;letter-spacing:-.02em;margin:28px 0 14px}
 p{margin:0 0 16px}
@@ -110,10 +111,15 @@ export function notePage(s,nonce) {
 <script nonce="${nonce}">${counter}</script></body></html>`;
 }
 
-export async function onRequest({request}) {
+export async function onRequest({request,env={}}) {
   const {origin,pathname}=new URL(request.url);
-  const s=catalog.stories.find(story=>story.path===pathname);
-  if (origin!==ORIGIN || !s) return new Response(null,{status:404});
+  if (origin!==ORIGIN) return new Response(null,{status:404});
+  let s=catalog.stories.find(story=>story.path===pathname);
+  if(!s) {
+    try { s=await pageFor(env.CONVERSION_DB,pathname); }
+    catch { return new Response(null,{status:503,headers:{"Cache-Control":"no-store"}}); }
+  }
+  if(!s)return new Response(null,{status:404,headers:{"Cache-Control":"no-store"}});
   if (!["GET","HEAD"].includes(request.method)) return new Response(null,{status:405,headers:{Allow:"GET, HEAD"}});
   const nonce=btoa(String.fromCharCode(...crypto.getRandomValues(new Uint8Array(18))));
   return new Response(request.method==="HEAD"?null:notePage(s,nonce),{headers:{

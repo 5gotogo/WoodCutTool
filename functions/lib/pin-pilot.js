@@ -42,9 +42,8 @@ export function issueTimes(state, now) {
     .filter(entry=>entry.date!==null && entry.date<=at);
 }
 
-export function rss(state, now) {
+export function rss(state, now, entries=issueTimes(state,now)) {
   const {product}=state, p=catalog.products[product];
-  const entries=issueTimes(state,now);
   if (!entries.length) return reply(503);
   const date=t=>new Date(t*1000).toUTCString();
   const items=entries.map(({item:s,date:t})=>`    <item>
@@ -77,7 +76,7 @@ ${items.join("\n")}
 export async function assetsReady(env, product, entries) {
   const p=catalog.products[product];
   if (!env.ASSETS?.fetch) return false;
-  const paths=[p.tool,p.app,...entries.map(({item})=>item.image)];
+  const paths=[p.tool,p.app,...entries.map(({item})=>item.image).filter(path=>path.startsWith("/assets/"))];
   for (const path of paths) {
     const res=await env.ASSETS.fetch(new Request(ORIGIN+path,{method:"HEAD",redirect:"manual"}));
     const mime=path.endsWith(".jpg")?"image/jpeg":"text/html";

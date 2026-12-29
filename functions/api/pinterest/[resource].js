@@ -1,6 +1,7 @@
 import { catalog } from "../../lib/pin-catalog.js";
 import { ORIGIN, assetsReady, headers, issueTimes, reply, rss, stateFor } from "../../lib/pin-pilot.js";
 import { boundedBody, control } from "../../lib/pin-control.js";
+import { feedItems, imageFor, released } from "../../lib/pin-series.js";
 
 async function measure(request,db,now) {
   const h=request.headers;
@@ -11,10 +12,12 @@ async function measure(request,db,now) {
   try { fields=new TextDecoder("utf-8",{fatal:true}).decode(await boundedBody(request,60)).split("|"); }
   catch { return reply(400); }
   const [key,event]=fields, story=catalog.stories.find(s=>s.key===key);
-  if (fields.length!==2 || !story || !["view","tool","app","store"].includes(event)) return reply(400);
+  if (fields.length!==2 || !["view","tool","app","store"].includes(event)) return reply(400);
   if (!db) return reply(503);
-  const state=await stateFor(db,story.product);
-  if (state.mode==="ready" || !issueTimes(state,now).some(i=>i.item.key===key)) return reply(204);
+  if(story){
+    const state=await stateFor(db,story.product);
+    if(state.mode==="ready" || !issueTimes(state,now).some(i=>i.item.key===key))return reply(204);
+  }else if(!await released(db,key,now))return reply(400);
   const day=new Date(now*1000).toISOString().slice(0,10);
   await db.prepare(`INSERT INTO wct_pin_daily(day,story,action,total) VALUES(?,?,?,1)
     ON CONFLICT(day,story,action) DO UPDATE SET total=total+1`).bind(day,key,event).run();
@@ -28,16 +31,21 @@ export async function onRequest({request, env={}, params}) {
   try {
     if (resource==="control" || resource==="event") {
       if(request.method!=="POST" || url.search) return reply(405);
-      if(resource==="control") return await control(request,db,now);
+      if(resource==="control")return await control(request,db,now,undefined,env.PINTEREST_RSS_OFF==="1");
       return await measure(request,db,now);
+    }
+    if(/^[a-f0-9]{64}\.jpg$/.test(resource)){
+      if(!["GET","HEAD"].includes(request.method))return reply(405);
+      return await imageFor(db,resource.slice(0,-4),request.method);
     }
     const product=Object.keys(catalog.products).find(id=>resource===id+".xml");
     if(!product) return reply(404);
     if(!["GET","HEAD"].includes(request.method)) return reply(405);
     if(!db || env.PINTEREST_RSS_OFF==="1") return reply(503);
     const state=await stateFor(db,product);
-    if(!await assetsReady(env,product,issueTimes(state,now))) return reply(503);
-    const response=rss(state,now);
+    const entries=await feedItems(db,state,now);
+    if(!await assetsReady(env,product,entries)) return reply(503);
+    const response=rss(state,now,entries);
     if (request.method==="HEAD") return new Response(null,{status:response.status,headers:response.headers});
     return response;
   } catch {

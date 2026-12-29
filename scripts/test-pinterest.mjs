@@ -98,3 +98,4 @@ for (const s of stories) {
 console.log("Pinterest pilot: checked",count,"calculations on both live calculator modules and",stories.length,"original JPEGs.");
 
 await import("./test-pin-delivery.mjs");
+await import("./test-pin-studio.mjs");
