@@ -80,11 +80,7 @@ const softwareTools = [
       ["Set the saw kerf", "Enter your blade kerf (often 1/8 inch) so the layout accounts for material removed by each cut."],
       ["Review the layout and sheet count", "Check each material group, sheet count and usable-area yield. Resolve unplaced parts before buying."]
     ],
-    faq: [
-      ...commonFaq,
-      ["What is a plywood cut calculator?", "A plywood cut calculator estimates how project parts fit on plywood sheets after sheet size, part dimensions, quantity, saw kerf, and rotation settings are entered."],
-      ["Can this calculator replace CutList?", "Save local projects and export CSV or JSON in the free browser calculator. CutList requires a subscription for offline iPhone planning and PDF export."]
-    ]
+    faq: visibleQuestions("plywood-cut-calculator/index.html")
   },
   {
     path: "/cut-list-calculator/",
@@ -456,6 +452,22 @@ function softwareSchema(tool, { includeReviews = false } = {}) {
   return schema;
 }
 
+// The hand-authored calculator pages already have visible questions. Keep
+// the structured answers in sync with those sections, including linked text.
+function visibleQuestions(file) {
+  const html = readFileSync(join(root, file), "utf8");
+  const home = file === "index.html";
+  const block = html.match(home ? /<section [^>]*id="faq"[^>]*>([\s\S]*?)<\/section>/ :
+    /<section class="faq-list"[^>]*>([\s\S]*?)<\/section>/)?.[1] || "";
+  const pair = home ? /<summary>(.*?)<\/summary>\s*<p>(.*?)<\/p>/gs : /<h3>(.*?)<\/h3>\s*<p>(.*?)<\/p>/gs;
+  const text = value => value.replace(/<[^>]*>/g, "").replace(/\s+/g, " ").trim()
+    .replaceAll("&quot;", '"').replaceAll("&#39;", "'").replaceAll("&amp;", "&");
+  const rows = Array.from(block.matchAll(pair), ([, q, a]) => [text(q), text(a)]);
+  if (!rows.length || rows.length !== block.split(home ? "<summary>" : "<h3>").length - 1 ||
+      rows.some(([q, a]) => !q || !a)) throw Error("Incomplete calculator FAQ in " + file);
+  return rows;
+}
+
 function faqSchema(tool) {
   const faq = tool.faq || commonFaq;
   return {
@@ -605,6 +617,18 @@ function replaceFirstJsonLd(file, schema) {
 
   writeFileSync(absolute, html.replace("</head>", `  ${script}\n</head>`));
 }
+
+const homePath = join(root, "index.html");
+const homeHtml = readFileSync(homePath, "utf8");
+const homeFaq = { "@context":"https://schema.org", ...faqSchema({ path:"/", faq:visibleQuestions("index.html") }) };
+let replaced = 0;
+const nextHome = homeHtml.replace(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/g, (tag, data) => {
+  if (JSON.parse(data)["@type"] !== "FAQPage") return tag;
+  replaced++;
+  return `<script type="application/ld+json">${JSON.stringify(homeFaq).replaceAll("<","\\u003c")}</script>`;
+});
+if (replaced !== 1) throw Error("Expected exactly one homepage FAQ");
+if (homeHtml !== nextHome) writeFileSync(homePath, nextHome);
 
 replaceFirstJsonLd("tools/index.html", toolsHubGraph());
 

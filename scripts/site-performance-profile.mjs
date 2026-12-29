@@ -1,3 +1,4 @@
+import { homeRuntimeUrl } from "./build-home-runtime.mjs";
 import { calculators } from "./build-fast-assets.mjs";
 export const generatedRuntimePaths = new Set([
   "/assets/app.js",
@@ -79,7 +80,7 @@ function pageBundle(file, html) {
   }
 
   if (file === "index.html") {
-    return { stylesheet: "/assets/home.css", runtimes: ["/assets/content-page.js", "/assets/home.js"] };
+    return { stylesheet: "/assets/home.css", runtimes: ["/assets/content-page.js", homeRuntimeUrl] };
   }
 
   if (file === "sheet-calculator/index.html") {

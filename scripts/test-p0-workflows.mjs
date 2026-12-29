@@ -3,6 +3,9 @@ import { importPanels } from '../assets/plywood-import.js';
 import { readFileSync, readdirSync } from 'node:fs';
 import vm from 'node:vm';
 import { validateProject, sheetHandoff, componentHandoff, convertProject, calculateProject, cutListCsv } from '../assets/cut-handoff-model.js';
+import { metric, cabinet, mixedCabinet, startingLayout, runs, bookshelf, shelfCsv } from './plywood-examples.mjs';
+import { layoutMarkup } from '../assets/home-layout.js';
+import { sheetCostSummary } from '../assets/plywood-workflow.js';
 import { pilotProjects } from './cut-handoff-data.mjs';
 import { plywoodStripHandoff, plywoodStripReservationGuide } from './learn-batch-2026-11-25.mjs';
 import { openConversionDb } from './local-conversion-db.mjs';
@@ -13,6 +16,41 @@ const app = readFileSync(new URL('../assets/app.js', import.meta.url), 'utf8');
 const context = vm.createContext({});
 vm.runInContext(app.slice(app.indexOf('function summarizeParts('), app.indexOf('function optimizeLinearCuts(')) + app.slice(app.indexOf('function packSheets('), app.indexOf('function drawSheet(')), context);
 const pack = context.packSheets;
+
+// The server-rendered preview, interactive planner and worked examples must agree.
+assert.equal(layoutMarkup(calculateProject(metric, pack), 'mm'), startingLayout);
+assert.match(startingLayout, /1 sheet · 6 parts placed · 0 unplaced · 10\.6% unused/);
+const panelLayout = calculateProject(cabinet, pack);
+assert.match(layoutMarkup(panelLayout, 'in'), /1 sheet · 7 parts placed · 0 unplaced/);
+assert.equal(cabinet.parts.reduce((a,p) => a+p.length*p.width*p.qty, 0), 2803.5);
+assert.equal(calculateProject(convertProject(cabinet, 'mm'), pack).sheets, 1);
+const twoStocks = calculateProject(mixedCabinet, pack);
+assert.equal(twoStocks.sheets, 2);
+assert.deepEqual(sheetCostSummary(twoStocks), { status: 'priced', amount: 97 });
+const trial = structuredClone(mixedCabinet);
+trial.groups[1].price = 0;
+assert.equal(sheetCostSummary(calculateProject(trial, pack)).status, 'missing');
+trial.parts[0].length = 200;
+assert.equal(sheetCostSummary(calculateProject(trial, pack)).status, 'incomplete');
+const many = structuredClone(cabinet);
+many.parts = [{ ...many.parts[0], label: '<Shelf & door>', qty: 2, length: 96, width: 48 }];
+const secondSheet = layoutMarkup(calculateProject(many, pack), 'in', 1);
+assert.match(secondSheet, /selected>Sheet 2 of 2/);
+assert.match(secondSheet, /&lt;Shelf &amp; door&gt;/);
+assert.ok(!secondSheet.includes('<Shelf'));
+// Public bookshelf example: our strip arithmetic and the packer agree on the stock.
+assert.deepEqual(runs, [94.625, 95.5, 90.875]);
+assert.deepEqual(importPanels(shelfCsv, 'mm'), bookshelf);
+for (const sample of [bookshelf, importPanels(shelfCsv, 'mm')]) {
+  const layout = calculateProject(sample, pack);
+  assert.equal(layout.sheets, 1);
+  assert.equal(layout.rejected, 0);
+  const pieces = layout.groups[0].plan.sheets[0].placements;
+  assert.equal(pieces.length, 9);
+  assert.ok(pieces.every(p => !p.rotated));
+  assert.equal(pieces.reduce((a,p) => a + p.length*p.width, 0), 2992.25);
+  assert.equal((100 - layout.groups[0].plan.wastePercent).toFixed(1), '64.9');
+}
 const stock = {sheetLength:96, sheetWidth:48, length:49, width:25, qty:3, price:65};
 const estimate = sheetHandoff(stock);
 assert.equal(calculateProject(estimate, pack).sheets * estimate.groups[0].price, 195);

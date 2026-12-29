@@ -92,14 +92,12 @@
 }
 @media (max-width: 680px) {
  .app-home-wrap { width: calc(100% - 40px); }
- .app-home-hero { grid-template-columns: 1fr; padding-block: 34px; gap: 32px; }
- .app-home-hero h1 { font-size: clamp(33px, 10.5vw, 56px); }
+ .app-home-hero { grid-template-columns: 1fr; }
  .app-home-lead { font-size: 16px; margin-bottom: 23px; }
- .app-home-hero .app-home-eyebrow { margin-bottom: 18px; }
  .app-home-actions { gap: 17px; }
  .app-home-button { width: 100%; font-size: 15px; }
  .app-home-trust { margin: 22px 0 0; gap: 10px 14px; font-size: 11px; }
- .app-home-hero-art { width: 230px; }
+
  .app-home-hero-art::before { inset-inline: -8%; transform: none; }
  .app-home-materials p { font-size: 13px; line-height: 1.9; }
  .app-home-materials i { padding-inline: 6px; }
@@ -168,4 +166,31 @@
  .home-cut-section form, .home-cut-output { padding: 16px; }
  .home-cut-workspace input:not([type=checkbox]), .home-cut-workspace select { min-height: 44px; padding-block: 7px; }
  .home-cut-row button { min-height: 44px; }
+}
+
+@media(min-width:681px) and (max-width:1100px) {
+ .app-home-hero-art::before { inset-inline:-6%; transform:none; }
+}
+.home-cut-presets { display:flex; gap:8px; flex-wrap:wrap; margin-bottom:18px; }
+.home-cut-presets button {
+  color:#244c36; background:#f4f7f1; border:1px solid #bbcbb7; border-radius:7px;
+  min-height:44px; padding:8px 12px; cursor:pointer; font:inherit; font-size:13px; font-weight:650;
+}
+.home-cut-presets button:hover, .home-cut-presets button:focus-visible { background:#dde9d6; }
+.home-cut-presets button:last-child { background:transparent; }
+.home-cut-output #home-cut-result { scroll-margin-top:90px; overflow-wrap:anywhere; }
+.home-cut-output svg { max-height:460px; }
+.home-cut-legend { gap:6px 14px; margin-block:12px; font-variant-numeric:tabular-nums; }
+.home-cut-legend li { flex:1 1 160px; line-height:1.5; overflow-wrap:anywhere; }
+@media(max-width:680px) {
+ .app-home-hero { position:relative; gap:0; padding-block:26px; }
+ .app-home-hero-art { position:absolute; width:min(20%,92px); inset-inline-end:1%; top:20px; }
+ .app-home-hero-art img { border-radius:7px; box-shadow:0 6px 18px #1c332c25; }
+ .app-home-hero-art figcaption { display:none; }
+ .app-home-hero h1 { font-size:clamp(33px,10.5vw,56px); margin-bottom:16px; padding-inline-end:23%; }
+ .app-home-hero .app-home-lead { max-width:75%; }
+ .app-home-hero .app-home-eyebrow { max-width:75%; letter-spacing:.07em; font-size:10px; margin-bottom:10px; }
+
+ .home-cut-presets button { flex:1 1 auto; padding:8px; font-size:12px; }
+ .home-cut-legend li { flex-basis:130px; }
 }

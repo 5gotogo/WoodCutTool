@@ -409,25 +409,25 @@ export const landingPages = [
   },
   {
     slug: "plywood-cut-list-calculator",
-    seoTitle: "Plywood Cut List Calculator for Cabinet Parts",
+    seoTitle: "Cabinet Plywood Cut List by Thickness",
     h1: "Plywood Cut List Calculator",
-    description: "A plywood cut list calculator turns cabinet and panel parts into sheet-by-sheet plans with kerf, grain, labels, and clear cut order.",
-    keywords: ["plywood cut list calculator", "cutlist calculator", "plywood cutting calculator", "cabinet cut list", "sheet cutting plan"],
-    problem: "When a project is built from plywood, the cut list and the sheet layout are really one problem. A plywood cut list calculator combines them: it takes your panel parts and generates a plan that shows which parts come from which sheet, in what order, with kerf and grain accounted for. This matters most on cabinets, where dozens of repeated sides, shelves, backs, and drawer parts have to be cut accurately and tracked so nothing is missed at assembly.",
+    description: "Build a seven-panel cabinet cut list, separate the thin back and compare sheet quantities and costs for two plywood thicknesses.",
+    keywords: ["plywood cut list calculator", "cabinet cut list", "plywood thickness", "material groups"],
+    problem: "A seven-piece list can look like a one-sheet order even when the shop needs two different sheets. A back panel that fits the empty space on a drawing can still be the wrong thickness. In this worked example the back measures 30 × 30 inches. Keep its dimensions the same and change only its stock group to see what happens to the price.",
     steps: [
-      ["List the cabinet parts", "Enter sides, bottoms, shelves, backs, stretchers, and drawer parts with sizes and quantities for every box in the run."],
-      ["Group parts by material", "Keep 3/4 inch carcass plywood separate from 1/4 inch backs so each material is planned on its own sheets."],
-      ["Generate the cut list per sheet", "The calculator assigns parts to sheets and gives a cut order, so you know exactly what to cut from each panel."],
-      ["Account for kerf and grain", "Include the blade kerf and lock the grain on visible cabinet faces so finished ends look consistent."],
-      ["Label and track parts", "Mark each part as it is cut so identical panels do not get mixed up during assembly."]
+      ["Check the side panels", "The example uses two 30 × 11¼ in sides. Record the length direction first. Both sides use the same ¾ in material in this model."],
+      ["Count the horizontal panels", "Add one top and one bottom at 30 × 10½ in, plus two shelves at 28½ × 10½ in. The shelves fit between the sides in this example. Verify the joinery and any clearance before using those sizes."],
+      ["Choose stock for the back", "With one 30 × 30 in back, the total part area is 2,803.5 in². All seven rectangles fit on one 96 × 48 in sheet at ⅛ in kerf, zero trim and free rotation when they share one thickness."],
+      ["Split the order", "Assign just the back to a ¼ in group. The thicker parts use 1,903.5 in² and the back uses 900 in². Each needs its own sheet unless you already have a suitable offcut."],
+      ["Compare prices and check the export", "At $65 for the thick sheet and $32 for the thin one, the order is $97. Replace both example prices. Check that all seven panels are placed and that the back appears in the right material group before exporting."]
     ],
-    recommendation: "Use the plywood cut calculator to generate a quick cut list and sheet count. For a full kitchen or any multi-cabinet job, CutList Optimizer for iPhone saves the cut list, lets you edit it, and exports a PDF you can keep at the saw.",
+    recommendation: "Review both material groups in the free calculator. You can save the project locally and export the cut list as CSV. CutList on iPhone or iPad requires a subscription.",
     faqs: [
-      ["What is a plywood cut list calculator?", "It generates a cutting plan from your plywood parts, showing which parts come from each sheet, with kerf and grain handled."],
-      ["How is it different from a plain cut list?", "A plain cut list names parts and sizes; this calculator also arranges them on real sheets and reports the sheet count."],
-      ["Can it handle a whole kitchen of cabinets?", "Yes. Enter every box's parts and quantities, and it plans the sheets, though saving the project in an app helps on big runs."],
-      ["Should I separate backs from carcass plywood?", "Yes. Thin backs are usually a different, cheaper material and should be planned on their own sheets."],
-      ["Does it include the toe kick and stretchers?", "Include every part you will cut, including stretchers and toe kicks, so the sheet count and cut list are complete."]
+      ["Do I enter one row per panel?", "Four rows cover this example. The quantities are two sides, two top and bottom pieces, two shelves and one back. Name the rows so you can check them on the layout."],
+      ["Can the back use the same sheet?", "Only if the specified thickness, material, finish and grain allow it. Verify the back detail on your drawing first."],
+      ["Should I subtract kerf from each part?", "Enter finished rectangle dimensions. Set the kerf once per stock group so the planner can leave space between parts."],
+      ["What if the actual side thickness differs?", "Recalculate the opening and all dependent part sizes. The sheet planner packs your dimensions and does not recalculate the joinery."],
+      ["Does the sheet layout give a cutting sequence?", "The diagram shows placement. Verify the physical cut sequence separately. Door hardware, fixings and wall installation are outside this example."]
     ],
     links: [
       ["/plywood-cut-calculator/", "Plywood cut calculator"],
@@ -438,29 +438,29 @@ export const landingPages = [
   },
   {
     slug: "sheet-cutting-calculator",
-    seoTitle: "Sheet Cutting Calculator for Panels and Boards",
+    seoTitle: "Sheet Cutting Calculator for Kerf and Grain",
     h1: "Sheet Cutting Calculator",
-    description: "A sheet cutting calculator lays out parts on plywood, MDF, and melamine, adds kerf, and plans the cut order so sheet goods cut cleanly with less waste.",
-    keywords: ["sheet cutting calculator", "sheet goods calculator", "panel cutting calculator", "cut calculator", "reduce sheet waste"],
-    problem: "Sheet goods look simple because they are rectangular, but laying parts out well is where a panel project succeeds or fails. A sheet cutting calculator arranges your parts on a real sheet, includes the kerf each cut removes, and helps you plan a cut order that keeps the panel stable and the edges clean. It works the same for plywood, MDF, and melamine, with small adjustments for finished faces and chipping, so you can plan any sheet goods job before buying material.",
+    description: "Check why a panel fails to fit on a 4 × 8 sheet. Compare locked grain, rotation, edge trim and saw kerf with two examples in inches.",
+    keywords: ["sheet cutting calculator", "sheet goods calculator", "panel cutting calculator", "grain direction", "kerf"],
+    problem: "A 96 × 48 in sheet has 4,608 square inches. Four 24 × 48 in panels use exactly the same area. That leaves nothing for the blade. A second, different failure happens when a single part is smaller than the sheet by area but too wide in its required direction. Check which constraint failed before changing your order.",
     steps: [
-      ["Set the sheet size and material", "Enter your real panel size and note the material, since melamine and finished faces affect the cut sequence."],
-      ["Add the parts and quantities", "List every panel with width, length, and how many you need across the project."],
-      ["Add kerf and rotation rules", "Include the blade kerf and decide which parts can rotate, locking visible faces where grain or pattern matters."],
-      ["Plan the cut order", "Break the sheet down with long cuts first while it is most stable, then crosscut smaller parts to size."],
-      ["Protect the edges and offcuts", "For brittle materials, score the cut and keep usable rectangular offcuts for future parts."]
+      ["Start with usable stock", "Enter 96 × 48 in and zero trim for the first test. If a real job needs ¼ in removed from each edge, the usable rectangle becomes 95½ × 47½ in. Enter trim once."],
+      ["Set the grain direction", "The planner treats length as the grain axis. Try a 40 × 60 in panel with rotation off. It is 12 in too wide even though it uses only 2,400 square inches."],
+      ["Test an allowed turn", "Allow rotation for both the material and the row. The panel now fits as 60 × 40 in. If the face must match an adjacent door, keep the lock and plan for a wider sheet instead."],
+      ["Compare kerf with spare length", "With zero trim, try four 24 × 48 in panels at ⅛ in kerf. Four lengths plus three gaps need 96⅜ in. If the design permits 23⅞ in panels, the run becomes 95⅞ in and fits one sheet."],
+      ["Check the result before comparing yield", "Look for unplaced panels first. Then review rotated labels, sheet numbers and leftover shapes. A diagram of non-overlapping rectangles alone cannot establish a safe cutting sequence."]
     ],
-    recommendation: "Start with the free plywood cut calculator for a fast sheet layout. For larger panel jobs or anything you want to save, edit, and export, CutList Optimizer for iPhone keeps the cutting plan with the project and works offline.",
+    recommendation: "Test one change at a time in the free sheet planner. Save copies under different names to compare two layouts. CutList offers offline project planning with a subscription.",
     faqs: [
-      ["What is a sheet cutting calculator?", "It arranges parts on sheet goods like plywood, MDF, or melamine, adds kerf, and plans a practical cut order to reduce waste."],
-      ["Does it work for MDF and melamine?", "Yes. The layout logic is the same, though brittle melamine needs a sharp blade and a higher waste allowance for chipping."],
-      ["Why does cut order matter?", "Cutting long pieces first keeps the sheet stable and gives clean reference edges for the smaller parts that follow."],
-      ["How much does kerf affect a sheet layout?", "Across many cuts the kerf adds up, so ignoring it can make a layout look possible when the real sheet falls short."],
-      ["What is the best next step?", "Run a layout in the plywood cut calculator, then save larger projects in CutList Optimizer for iPhone."]
+      ["Why can an area estimate be too low?", "It ignores part shape, rotation constraints, trim and blade width. Two lists with equal area can require different sheet counts."],
+      ["Can a new sheet fix an oversized panel?", "An identical sheet cannot fix a part that exceeds its usable width. Check orientation and stock size."],
+      ["Can I lock a single visible panel?", "Yes. Allow rotation at the group level and disable it for the row that must follow the grain."],
+      ["Does this work with MDF or melamine?", "Use a separate group for each material. Check finished faces and pattern direction before permitting rotation."],
+      ["Is unused area reusable?", "Only a measured offcut with enough continuous length and width can be reused. The unused percentage also includes material removed by the blade."]
     ],
     links: [
       ["/plywood-cut-calculator/", "Plywood cut calculator"],
-      ["/learn/sheet-layout-optimization/", "Sheet layout optimization"],
+      ["/plywood-cut-calculator/#bookshelf-case", "Check the nine-panel bookshelf layout"],
       ["/learn/how-to-reduce-plywood-waste/", "How to reduce plywood waste"],
       ["/apps/cutlist/", "CutList Optimizer app"]
     ]

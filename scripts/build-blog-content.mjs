@@ -2980,38 +2980,47 @@ const woodworkingSeoBatch2 = [
     slug: "best-glue-for-plywood-joints",
     category: "CutList",
     title: "Best Glue for Plywood Joints (and How to Use It)",
-    description: "Which glue for plywood: PVA wood glue, polyurethane, and epoxy compared, plus clamping and edge-gluing tips for strong plywood joints.",
-    kicker: "Technique",
-    readTime: "8 min",
+    seoTitle: "Wood Glue for Plywood Faces, Edges and Dados",
+    description: "For a close-fitting joint between bare plywood surfaces indoors, start with interior PVA wood glue. Check the face finish and edge fit first.",
+    kicker: "Joint preparation",
+    modifiedDate: "2026-12-29",
+    useGenericTranslation: false,
+    readTime: "4 min",
     accent: "cutlist",
+    researchBrief: {
+      question: "Will the glue touch bare wood on both sides of the joint?",
+      insight: "A plywood shelf may have a bare edge, a coated face and a loose groove. Each calls for a different check. Dry-fit a sample from the actual panel before choosing the glue.",
+      metrics: ["Surface coating", "Contact along the joint", "Moisture exposure", "Assembly time"]
+    },
     sections: [
-      ["Glue Does the Heavy Lifting", "In plywood furniture, glue often carries more of the joint strength than fasteners, which mainly clamp the glue while it cures. Choosing the right glue and using it well makes joints that outlast the screws. For most plywood work, the choice is simpler than it seems."],
-      ["PVA Wood Glue Is the Default", "Standard yellow PVA wood glue is the right choice for most interior plywood joints. It is strong, easy to use, cleans up with water, and bonds wood and plywood well. For cabinets, shelves, and furniture kept indoors, PVA is hard to beat and inexpensive. Use a waterproof PVA for damp areas."],
-      ["When to Use Polyurethane or Epoxy", "Polyurethane glue foams to fill gaps and resists moisture, useful for outdoor or imperfect joints, but it is messier. Epoxy fills gaps, bonds to many materials, and is very strong and waterproof, ideal for structural or marine work. Both cost more and are for specific cases; PVA covers the everyday."],
-      ["Plywood Edges Drink Glue", "The exposed plies on a plywood edge are end-grain-like and soak up glue, weakening an edge joint. For edge gluing, size the edge first (a thinned glue coat that soaks in, then a full coat) or rely on mechanical joints like biscuits, dominoes, or dados rather than a plain glued edge."],
-      ["Clamp for a Tight Bond", "Glue needs even clamping pressure and full contact to bond. Apply an even coat, assemble, and clamp until the glue grabs (and leave it to cure fully before stressing the joint). Squeeze-out shows you had enough glue; wipe it before it dries. Good clamping is half of a strong glued joint."]
+      ["Bare plywood faces", "For a dry indoor project, check that both faces are clean, porous and close fitting. A wood glue rated for that use is a reasonable first choice. Paint, melamine and factory finishes change the bonding surface. Check the product label for both materials and test the same finish on scrap."],
+      ["A plywood edge in a dado", "Slide a short offcut into a test groove without glue. Check for rocking and inspect the shoulder along both faces. If the groove is loose, correct the fit before assembling the cabinet. For a joint that relies on an exposed edge, verify that the joint design provides the support the project needs."],
+      ["Worked example with a shelf offcut", "A ¾ in groove is 24/32 in wide. If the shelf measures 23/32 in, the difference is 1/32 in, about 0.79 mm. That is the total clearance across the slot. Adding more glue leaves the geometry unchanged. Use a second test piece to check the corrected fit."],
+      ["When a different adhesive makes sense", "For a damp location, check the exposure rating of both the adhesive and the plywood. An expanding polyurethane product can still require a tight fit. With an epoxy system, use the specified resin, hardener and filler for the joint. Follow that system’s mixing and clamping instructions. Seek a qualified design for structural or load-bearing work."],
+      ["Rehearse before opening the bottle", "Lay out the clamps and dry-fit the assembly in order. Time the rehearsal from the first simulated spread to the last clamp. Compare that time with the label limits for your conditions. Break the work into smaller assemblies if necessary. Follow the product’s clamp and cure times before handling or loading the joint."]
     ],
-    checklist: ["Use PVA wood glue for most interior joints.", "Choose polyurethane or epoxy for damp or structural work.", "Size plywood edges before edge gluing.", "Use joinery, not bare glue, on edges.", "Clamp evenly and let joints cure fully."],
+    checklist: ["Identify both bonding surfaces.", "Check a sample from the same sheet.", "Confirm indoor or wet exposure limits.", "Time a dry assembly and prepare clamps.", "Follow the product instructions through full cure."],
     deepDive: {
-      figureCaption: "",
-      comparisonTitle: "Glue choices",
-      comparisonColumns: ["Glue", "Strength", "Water resistance", "Best for"],
+      comparisonTitle: "Choose by surface and fit",
+      comparisonColumns: ["Joint", "First check", "Possible choice", "Stop if"],
       comparisonRows: [
-        ["PVA (yellow)", "High", "Low-moderate", "Interior furniture"],
-        ["Waterproof PVA", "High", "Better", "Damp areas"],
-        ["Polyurethane", "High", "Good", "Gaps, outdoor"],
-        ["Epoxy", "Highest", "Excellent", "Structural, marine"]
+        ["Bare face to face", "Dry indoor use", "Interior PVA", "The faces rock or are coated"],
+        ["Edge in a groove", "Fit of the actual panel", "Wood glue rated for the surfaces", "The groove is oversized"],
+        ["Coated panel", "Exact coating and mating face", "A compatible adhesive", "The label excludes that surface"],
+        ["Exposed to water", "Panel and adhesive ratings", "Product rated for that exposure", "The application falls outside either rating"]
       ],
       faqs: [
-        ["What is the best glue for plywood?", "Standard yellow PVA wood glue for most interior joints. Use waterproof PVA, polyurethane, or epoxy for damp, outdoor, or structural work."],
-        ["Is wood glue strong enough for plywood?", "Yes. A properly clamped PVA glue joint is very strong, often stronger than the surrounding wood, for interior furniture and cabinets."],
-        ["Why do plywood edges need special gluing?", "Exposed edge plies soak up glue like end grain, weakening the joint. Size the edge first or use joinery like biscuits or dados."],
-        ["When should I use epoxy on plywood?", "For structural, gap-filling, or waterproof joints, like marine or outdoor work. For everyday interior joints, PVA is simpler and sufficient."],
-        ["Do I need to clamp glued plywood joints?", "Yes. Even clamping pressure and full contact are essential for a strong bond. Squeeze-out confirms enough glue; let it cure before stressing it."]
+        ["Can I use regular wood glue on plywood?", "For dry indoor work, many interior wood glues suit clean, bare, well-fitting wood surfaces. Check the label and test the actual materials."],
+        ["Does expanding glue fix a loose plywood joint?", "Foam can hide the space while the joint remains loose. Correct the fit and follow the specific adhesive instructions."],
+        ["Is a little squeeze-out proof of a good bond?", "It shows where some adhesive escaped. Check surface preparation, coverage, fit, pressure and cure separately."],
+        ["How long should I clamp plywood?", "Use the product instructions for your material and conditions. Clamp time, assembly time and full cure are different limits."]
       ],
       sources: [
-        ["Blog: pocket hole joinery for plywood", "/blog/pocket-hole-joinery-for-plywood/", "Fasteners that clamp glue in plywood."],
-        ["Blog: dado joints for shelving guide", "/blog/dado-joints-for-shelving-guide/", "Mechanical joints for strong edges."]
+        ["Titebond Original Wood Glue", "https://www.titebond.com/print/product/d4d28015-603f-4dfc-a7d9-f684acc71207", "Interior-use limits, clamping and assembly conditions."],
+        ["Original Gorilla Glue", "https://gorillatough.com/product/original-gorilla-glue", "Surface preparation and fit for an expanding polyurethane product."],
+        ["WEST SYSTEM bonding and clamping", "https://www.westsystem.com/us/instruction/epoxy-basics/bonding-and-clamping/", "Product-specific epoxy wetting, thickening and clamping."],
+        ["Plan a glue-up rehearsal", "/glue-up/#planner", "Check your dry run against the time available."],
+        ["Measure actual plywood thickness", "/blog/plywood-thickness-actual-vs-nominal/", "Calculate the fit before gluing the shelf."]
       ]
     }
   },
@@ -6461,6 +6470,11 @@ function relatedArticles(article, count = 4) {
 function articlePage(article) {
   const related = relatedArticles(article);
   const research = article.researchBrief || researchBriefs[article.slug] || fallbackResearchBrief(article);
+  const planningAction = article.slug === "best-glue-for-plywood-joints"
+    ? '<p><a class="button" href="/glue-up/#planner">Time a glue-up rehearsal</a></p>'
+    : article.slug === "plywood-thickness-actual-vs-nominal"
+      ? '<p><a class="button" href="/cabinet-cut-list-calculator/">Check cabinet parts with your thickness</a></p>'
+      : "";
   const bookcaseAction = article.slug === "cutlist-bookcase-from-one-sheet"
     ? '\n          <p><a class="button" href="/cabinet-studio/?project=bookcase#cs-workspace">Use my dimensions for this bookcase</a></p>'
     : "";
@@ -6487,7 +6501,7 @@ ${head({
         <div>
           <p class="eyebrow">${escapeHtml(article.kicker)}</p>
           <h1>${escapeHtml(article.title)}</h1>
-          <p class="lead">${escapeHtml(article.description)}</p>${bookcaseAction}
+          <p class="lead">${escapeHtml(article.description)}</p>${bookcaseAction}${planningAction}
           <p class="article-byline">By <a href="/about/">WoodCutTool Editorial Team</a> · Practical planning guidance, reviewed against the tools and workflows described on this site.</p>
           ${articleMetaLine(article)}
         </div>

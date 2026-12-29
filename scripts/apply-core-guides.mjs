@@ -1,6 +1,7 @@
 // Runs after the individual page generators and before shared styles and sitemap.
 import {readFileSync, writeFileSync} from 'node:fs';
 import {resolve} from 'node:path';
+import {applyExamples, shelfCsv} from './plywood-examples.mjs';
 
 const apps = {
   TileFit: ['/apps/tilefit-tile-layout-planner/', 'Compare tile patterns in TileFit'],
@@ -10,8 +11,8 @@ const apps = {
 };
 // Each example explains a specific decision and gives two relevant next actions.
 const cases = [
-  ['/', 'CutList', 'Will six panels fit on one sheet?', 'The six sample panels fit on one 2440 × 1220 mm sheet with a 3.2 mm kerf. Try changing the 1550 mm panel to 2450 mm. The preview flags it as unplaced. Restore the original length before comparing yield.',
-    '/plywood-cut-calculator/', 'Import a spreadsheet or add another material', '/examples/wall-cabinet-cut-list/', 'Resize a seven-part wall cabinet'],
+  ['/', 'CutList', 'Can a wall cabinet fit on one 4 × 8 sheet?', 'Choose the wall cabinet above. Two sides, a top, a bottom, two shelves and a back fit one 96 × 48 in sheet with a ⅛ in kerf and rotation allowed. The parts cover 2,803.5 of 4,608 square inches (60.84%). This assumes one thickness. A separate ¼ in back changes the order to two sheets.',
+    '/plywood-cut-calculator/#wall-cabinet-example', 'Compare the two sheet prices', '/examples/wall-cabinet-cut-list/', 'Inspect all seven cabinet panels'],
   ['/apps/cutlist/', 'CutList', 'Try a seven-part cabinet before subscribing', 'The wall cabinet example packs two sides, a top, a bottom, two shelves and a back on one 96 × 48 in sheet with rotation allowed. A thinner back needs separate stock. Check that change in the free calculator first. Browser projects stay on this device. Re-enter the reviewed parts in the app.',
     '/examples/wall-cabinet-cut-list/', 'Open the wall cabinet example', '/plywood-cut-calculator/', 'Run the free sheet planner'],
   ['/plywood-cut-calculator/', 'CutList', 'A 2 mm kerf decides whether the second panel fits', 'Set stock to 2440 × 1220 mm with zero trim. Lock rotation and enter two 1219 × 1220 mm panels. The lengths plus one kerf use exactly 2440 mm. Increase each length to 1219.1 mm and the layout needs two sheets. At $65 each, that changes the estimate from $65 to $130.',
@@ -47,7 +48,7 @@ const cases = [
   ['/learn/plywood-cut-calculator/', 'CutList', 'Check the usable rectangle before entering parts', 'Trim ¼ in from all four edges of a 96 × 48 in sheet. The usable size becomes 95½ × 47½ in. Two 47¾ × 47½ in panels fill that length before kerf. A ⅛ in blade makes the pair too long. Enter the original sheet and trim separately to avoid deducting the edges twice.',
     '/plywood-cut-calculator/', 'Test a layout with edge trim', '/learn/how-to-calculate-usable-plywood-sheet-size/', 'Measure an out-of-square sheet'],
   ['/learn/plywood-cut-list-calculator/', 'CutList', 'Turn cabinet dimensions into separate stock lists', 'A 30 in case with two ¾ in sides leaves 28½ in between them. List the shelves under ¾ in stock. If the back is ¼ in, place it in another group even when it fits a blank space in the shelf layout. The planner calculates each thickness independently.',
-    '/cabinet-cut-list-calculator/', 'Generate the cabinet parts', '/plywood-cut-calculator/', 'Pack the groups separately'],
+    '/cabinet-cut-list-calculator/', 'Generate the cabinet parts', '/plywood-cut-calculator/#wall-cabinet-example', 'Review the $97 two-sheet example'],
   ['/learn/sheet-cutting-calculator/', 'CutList', 'A quarter turn can change the sheet count', 'On 96 × 48 in stock, a 40 × 60 in rectangle fails with its 60 in width locked across the sheet. Turn it to 60 × 40 in and it fits. For a matched pair of doors, compare both face directions before permitting rotation for either part.',
     '/plywood-cut-calculator/', 'Try the rotation controls', '/learn/grain-direction-in-plywood-layouts/', 'Mark grain on matching parts'],
   ['/learn/how-many-sheets-of-plywood-do-i-need/', 'CutList', 'The same area can mean one sheet or three', 'Three 49 × 25 in panels total 3,675 in². Three 87.5 × 14 in strips have the same area. The strips fit one 96 × 48 in sheet because three widths plus two ⅛ in kerfs use only 42¼ in. The 49 × 25 in panels each need their own sheet.',
@@ -62,6 +63,7 @@ function render([route, app, title, body, primary, action, secondary, follow]) {
   const file = resolve(import.meta.dirname, '..', '.'+route, 'index.html');
   const original = readFileSync(file,'utf8');
   let page = original.replace(marker,'');
+  if (home || route === '/plywood-cut-calculator/') page = applyExamples(page, home);
   const [appHref,appLabel] = apps[app];
   const links = [[primary,action],[secondary,follow]];
   const anchor = (url,text) => `<a href="${url}" style="display:inline-block;padding:.6rem 0;text-decoration:underline;text-underline-offset:.2em;font-weight:650">${text} →</a>`;
@@ -97,4 +99,5 @@ function render([route, app, title, body, primary, action, secondary, follow]) {
   if (page !== original) writeFileSync(file,page);
 }
 for (const row of cases) render(row);
+writeFileSync(resolve(import.meta.dirname, '../plywood-cut-calculator/bookshelf.csv'), shelfCsv);
 console.log('Updated '+cases.length+' worked examples.');

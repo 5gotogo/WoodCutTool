@@ -34,10 +34,36 @@
   <script defer src="/assets/site-navigation.js"></script>
   <script defer fetchpriority="low" src="/assets/content-page.js"></script>
   <script defer fetchpriority="low" src="/assets/conversion.js"></script>
+
   <link rel="preload" data-site-brand as="image" href="/assets/icons/brand-icon.webp" fetchpriority="low">
 </head>
 <body>
-
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Home",
+      "item": "https://woodcuttool.com/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Learn",
+      "item": "https://woodcuttool.com/learn/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "Layout and Optimization",
+      "item": "https://woodcuttool.com/learn/topics/layout-optimization/"
+    }
+  ]
+}
+</script>
   <a class="skip-link" href="#main">Skip to content</a>
   <div data-site-header></div>
   <main id="main" class="learn-page learn-topic-page">
@@ -120,7 +146,7 @@
         <article class="card"><p class="eyebrow">Field guide</p><h3>How to Reserve a Full-Length Plywood Strip</h3><p>Plan a full-length plywood rip before nesting. Calculate the remaining sheet width, account for kerf once, and test two strip widths with a worked cut list.</p><a class="card-link" href="/learn/reserve-plywood-strip-before-cutting/">Read guide</a></article>
         <article class="card"><p class="eyebrow">Field guide</p><h3>Plywood Cutting Optimization</h3><p>Plywood cutting optimization made simple: fewer layout mistakes, better sheet use, kerf allowance, and a clear path from estimate to a saved cut plan.</p><a class="card-link" href="/learn/plywood-cutting-optimization/">Read guide</a></article>
         <article class="card"><p class="eyebrow">Field guide</p><h3>Cut List Optimizer</h3><p>A cut list optimizer turns your parts list into a real cutting layout, accounting for kerf, rotation, and offcuts so you buy less material and cut with less waste.</p><a class="card-link" href="/learn/cut-list-optimizer/">Read guide</a></article>
-        <article class="card"><p class="eyebrow">Field guide</p><h3>Sheet Cutting Calculator</h3><p>A sheet cutting calculator lays out parts on plywood, MDF, and melamine, adds kerf, and plans the cut order so sheet goods cut cleanly with less waste.</p><a class="card-link" href="/learn/sheet-cutting-calculator/">Read guide</a></article>
+        <article class="card"><p class="eyebrow">Field guide</p><h3>Sheet Cutting Calculator</h3><p>Check why a panel fails to fit on a 4 × 8 sheet. Compare locked grain, rotation, edge trim and saw kerf with two examples in inches.</p><a class="card-link" href="/learn/sheet-cutting-calculator/">Read guide</a></article>
       </div>
     </section>
 
@@ -299,33 +325,6 @@
   ]
 }
   </script>
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "BreadcrumbList",
-  "itemListElement": [
-    {
-      "@type": "ListItem",
-      "position": 1,
-      "name": "Home",
-      "item": "https://woodcuttool.com/"
-    },
-    {
-      "@type": "ListItem",
-      "position": 2,
-      "name": "Learn",
-      "item": "https://woodcuttool.com/learn/"
-    },
-    {
-      "@type": "ListItem",
-      "position": 3,
-      "name": "Layout and Optimization",
-      "item": "https://woodcuttool.com/learn/topics/layout-optimization/"
-    }
-  ]
-}
-</script>
-
   <div data-site-footer></div>
 </body>
 </html>

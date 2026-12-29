@@ -1,3 +1,4 @@
+import { applyExamples, shelfCsv } from './plywood-examples.mjs';
 import { existsSync, readFileSync, readdirSync, statSync } from "node:fs";
 import { join, resolve } from "node:path";
 import { appHtmlFiles, compileAppStyles } from "./build-app-styles.mjs";
@@ -8,7 +9,7 @@ import assert from "node:assert/strict";
 import { appStoreThumbnail, appStoreScreenshotSources } from "./app-store-images.mjs";
 
 import { plywoodCoreSource } from "./build-plywood-core.mjs";
-import { homeRuntimeSource } from "./build-home-runtime.mjs";
+import { homeRuntimeSource, homeRuntimeUrl } from "./build-home-runtime.mjs";
 import { sheetRuntimeSource } from "./build-sheet-runtime.mjs";
 import { renderWoodChrome, woodLanguageSource, woodRuntimeSource } from "./build-wood-runtime.mjs";
 import { heroSources } from "./lcp-images.mjs";
@@ -159,9 +160,15 @@ if (plywoodCore !== plywoodCoreSource() || Buffer.byteLength(plywoodCore) > 1600
 
 const homePage = readFileSync(join(root, "index.html"), "utf8");
 const homeRuntime = readFileSync(join(root, "assets/home.js"), "utf8");
-if (homePage.includes('src="/assets/app.js"') || !homePage.includes('src="/assets/home.js"') || !homePage.includes('src="/assets/content-page.js"')) {
+if (homePage.includes('src="/assets/app.js"') || !homePage.includes(`src="${homeRuntimeUrl}"`) || !homePage.includes('src="/assets/content-page.js"')) {
   failures.push("Home page must use the lightweight planner and on-demand language runtimes");
 }
+for (const [path, home] of [['index.html', true], ['plywood-cut-calculator/index.html', false]]) {
+  const html = readFileSync(new URL('../' + path, import.meta.url), 'utf8');
+  assert.ok(applyExamples(html, home) === html, path + ' has stale example data or diagrams');
+}
+
+assert.equal(readFileSync(join(root, 'plywood-cut-calculator/bookshelf.csv'), 'utf8'), shelfCsv);
 const desktopHero = "/assets/images/apps/cutlist/cutlist-layout-stats-598.avif";
 assert(homePage.split("<style")[0].includes(`<link rel="preload" as="image" type="image/avif" media="(width > 680px)" href="${desktopHero}" fetchpriority="high">`));
 assert(homePage.includes(`<source type="image/avif" srcset="${desktopHero}">`));

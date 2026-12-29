@@ -835,42 +835,40 @@ export const blogBatch20260630 = [
     slug: "plywood-thickness-actual-vs-nominal",
     category: "CutList",
     title: "Plywood Thickness: Actual vs Nominal, and Why It Breaks Cut Lists",
-    description: "Why plywood is thinner than its nominal label, how actual thickness affects joinery and cut lists, and how to measure and plan for real plywood dimensions.",
-    kicker: "Material reality",
-    readTime: "9 min",
+    seoTitle: "Actual Plywood Thickness and Cabinet Opening Sizes",
+    description: "A ¾ in label alone cannot tell you the fit. See how a measured 23/32 in panel changes shelf width, dado clearance and a 30 in cabinet opening.",
+    kicker: "Measured plywood",
+    modifiedDate: "2026-12-29",
+    useGenericTranslation: false,
+    readTime: "4 min",
     accent: "cutlist",
+    researchBrief: {
+      question: "How wide is the space between two plywood sides?",
+      insight: "Subtract the measured left and right thicknesses from the outside width. Record the opening before adding groove depths or subtracting fitting clearance.",
+      metrics: ["Outside width", "Left side thickness", "Right side thickness", "Clear opening"]
+    },
     sections: [
-      ["Plywood Is Almost Never Its Nominal Thickness", "A sheet sold as 3/4 inch plywood is usually a bit thinner, often closer to 23/32 inch, and 1/2 inch and 1/4 inch sheets are similarly undersized. This is normal and expected, but it quietly breaks cut lists and joinery that assume the nominal number. The first rule of accurate plywood work is to measure the actual thickness, not trust the label."],
-      ["Why The Difference Exists", "Plywood thickness varies with sanding, moisture, species, and whether the sheet is domestic or imported. Manufacturers work to tolerances around a target that is often slightly under the nominal call-out. The result is a material whose real dimension you must verify per sheet or per batch, because two sheets labeled the same can differ."],
-      ["Where It Bites: Dadoes And Grooves", "The classic failure is cutting a 3/4 inch dado for a 3/4 inch shelf that is actually 23/32 inch. The shelf rattles in the slot. Undersized router bits and dado sets exist precisely to match real plywood thickness. If your joinery assumes nominal and your plywood is actual, every joint is loose."],
-      ["Where It Bites: Stacked Parts And Cabinets", "When parts stack, double tops, layered panels, the small per-sheet difference multiplies. A cabinet designed around 3/4 inch parts that are really 23/32 inch ends up with cumulative gaps. A cut list that records the real thickness, and joinery sized to it, keeps the assembly tight."],
-      ["Measure, Then Record", "Measure the actual thickness with calipers and record it in your cut list before designing joinery. Treat the actual thickness as the real input, the nominal label as a rough name. When a project mixes sheets from different batches, check each, because a mid-project sheet swap can reintroduce the gap you measured away."],
-      ["Plan The Layout Around Real Numbers", "A cut list tool lets you enter the actual sheet thickness and part sizes, so the layout and any thickness-dependent joinery reflect reality. The CutList app keeps your real dimensions with the project, so when you cut dadoes or stack panels, the parts you planned are the parts you get, not nominal approximations."]
+      ["Measure the panel you will use", "Nominal thickness identifies the material on the order. For a cut list, measure each side at several representative points, away from edge damage. Keep the readings with the sheet or batch. Here 23/32 in is an example measurement, not a universal rule for ¾ in stock."],
+      ["A 30 inch cabinet with two equal sides", "With two ¾ in sides the opening is 30 − 2 × 0.75 = 28.5 in. With two 23/32 in sides, the opening becomes 30 − 2 × 0.71875 = 28.5625 in, or 28 9/16 in. The difference is 1/16 in across the cabinet."],
+      ["When the left and right sides differ", "If one panel is ¾ in and the other measures 23/32 in, subtract the two readings separately. The opening is 28 17/32 in. Keep different sheet types in separate stock groups when planning a layout."],
+      ["Decide where the shelf ends", "A shelf that sits between the sides starts with the clear opening minus the chosen fitting clearance. A housed panel can extend into grooves. For two ¼ in deep grooves, the equal-side example spans 29 1/16 in before fit allowance. Check the actual groove depths and test the fit."],
+      ["Check the groove width separately", "A ¾ in wide groove leaves 1/32 in of total play around the example 23/32 in shelf. Groove width sets the thickness fit. Groove depth affects the length of a shelf housed at its ends. Record the two measurements separately."],
+      ["Update the dependent dimensions", "Change the part lengths in your list before packing sheets. Editing the thickness label in a sheet layout groups the stock but cannot resize a cabinet. Check the width of any shelf, divider, back and drawer affected by the change."]
     ],
-    checklist: ["Measure actual plywood thickness with calipers.", "Never size joinery to the nominal label.", "Use undersized bits/dado sets for real plywood.", "Record actual thickness in the cut list.", "Recheck thickness when swapping sheet batches."],
+    checklist: ["Measure both sides.", "Calculate the clear opening.", "Check groove depth and width separately.", "Account for edge banding and fitting clearance.", "Recalculate the layout with revised part sizes."],
     deepDive: {
-      figureTitle: "Nominal vs actual plywood thickness",
-      figureCaption: "Plywood runs thinner than its nominal label, so joinery and stacked parts must be planned around the measured actual thickness.",
-      figureStats: [
-        ["23/32 in", "Common actual of 3/4 in plywood"],
-        ["Per batch", "Thickness can vary"],
-        ["Calipers", "Measure, do not trust the label"]
-      ],
-      comparisonTitle: "Planning to nominal vs actual thickness",
-      comparisonColumns: ["Decision", "Nominal assumption", "Actual measured", "Result"],
+      comparisonTitle: "Clear opening for a 30 in case",
+      comparisonColumns: ["Left side", "Right side", "Opening", "Change from nominal"],
       comparisonRows: [
-        ["Dado width", "3/4 in slot", "23/32 in slot", "Tight, no rattle"],
-        ["Stacked tops", "Predicted height", "True height", "No cumulative gap"],
-        ["Joinery fit", "Loose", "Snug", "Stronger assembly"],
-        ["Cut list", "Wrong input", "Real input", "Accurate layout"]
+        ["¾ in", "¾ in", "28½ in", "0"],
+        ["¾ in", "23/32 in", "28 17/32 in", "+1/32 in"],
+        ["23/32 in", "23/32 in", "28 9/16 in", "+1/16 in"]
       ],
       faqs: [
-        ["Why is 3/4 inch plywood not actually 3/4 inch?", "Sanding, moisture, species, and manufacturing tolerances leave most plywood slightly under its nominal label, often around 23/32 inch for 3/4 inch stock."],
-        ["Does plywood thickness affect my cut list?", "Yes. Joinery like dadoes and stacked parts depend on real thickness. A cut list built on nominal numbers leaves loose joints and cumulative gaps."],
-        ["How do I cut a dado for real plywood?", "Use an undersized router bit or dado set matched to the actual measured thickness, not the nominal size, so the shelf fits snugly."],
-        ["Do all plywood sheets have the same thickness?", "No. Thickness varies by batch, species, and origin, so two sheets with the same label can differ. Measure each batch."],
-        ["How should I record thickness in a cut list?", "Record the actual measured thickness as the real input and treat the nominal label only as a name. The CutList app keeps the real number with the project."],
-        ["Why do stacked plywood parts drift out of size?", "Each part's small under-thickness adds up when stacked, so a design based on nominal numbers accumulates gaps. Plan stacks around actual thickness."]
+        ["Is ¾ inch plywood always 23/32 inch?", "No. Use the measured thickness of your own material. The sample calculation uses 23/32 inch to show how a small difference accumulates."],
+        ["What is 23/32 inch in millimeters?", "It is 18.25625 mm. The difference from ¾ inch is 0.79375 mm per panel."],
+        ["Should I add kerf to the shelf length?", "Keep the finished dimension and blade allowance separate. The layout planner adds the kerf between parts."],
+        ["Does the opening equal the finished shelf width?", "Only when the detail specifies a flush fit without clearance or housing. Check the joinery, edge treatment and fit before finalizing the blank."]
       ],
       sources: [
         ["CutList app for iPhone", "/apps/cutlist/", "Record actual sheet thickness and part sizes so the layout reflects real plywood."],

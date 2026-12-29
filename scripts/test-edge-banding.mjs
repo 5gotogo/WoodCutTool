@@ -12,6 +12,11 @@ assert.equal(r.supplies[0].strips, 3);
 assert.equal(r.supplies[1].strips, 8);
 close(r.supplies[1].allowance, 4800); close(r.supplies[1].purchase, 5280);
 assert.equal(r.supplies[1].rolls, 1);
+// Glossary example: a 760 × 300 shelf with 1 mm banding on three edges.
+const shelf = sampleProject();
+shelf.parts = [{ ...shelf.parts[0], length: 760, width: 300, qty: 1, edges: { left: 'A', right: 'A', top: 'A', bottom: '' } }];
+const check = calculateProject(shelf);
+assert.deepEqual([check.parts[0].sawLength, check.parts[0].sawWidth, check.supplies[0].net], [758, 299, 1360]);
 // 0.5 mm on each banded edge: explicit saw and post-milling sizes.
 p.settings.preMill = 0.5; r = calculateProject(p);
 assert.deepEqual([r.parts[1].sawLength, r.parts[1].sawWidth, r.parts[1].substrateLength, r.parts[1].substrateWidth], [717, 397, 716, 396]);

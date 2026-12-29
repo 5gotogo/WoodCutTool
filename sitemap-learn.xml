@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
-  <url><loc>https://woodcuttool.com/learn/</loc><lastmod>2026-12-27</lastmod><changefreq>weekly</changefreq><priority>0.93</priority></url>
+  <url><loc>https://woodcuttool.com/learn/</loc><lastmod>2026-12-29</lastmod><changefreq>weekly</changefreq><priority>0.93</priority></url>
   <url><loc>https://woodcuttool.com/timber-industry/</loc><lastmod>2026-12-01</lastmod><changefreq>weekly</changefreq><priority>0.9</priority></url>
   <url><loc>https://woodcuttool.com/wood-mechanics/</loc><lastmod>2026-11-30</lastmod><changefreq>weekly</changefreq><priority>0.9</priority></url>
   <url><loc>https://woodcuttool.com/wood-durability/</loc><lastmod>2026-12-01</lastmod><changefreq>weekly</changefreq><priority>0.9</priority></url>
@@ -652,7 +652,7 @@
   <url><loc>https://woodcuttool.com/learn/plywood-cut-calculator/</loc><lastmod>2026-12-23</lastmod><changefreq>monthly</changefreq><priority>0.82</priority>
     <image:image><image:loc>https://woodcuttool.com/assets/images/woodworking/wood-10-offcut-storage.webp</image:loc></image:image>
     <image:image><image:loc>https://woodcuttool.com/assets/images/woodworking/wood-01-plywood-cut-layout.webp</image:loc></image:image></url>
-  <url><loc>https://woodcuttool.com/learn/plywood-cut-list-calculator/</loc><lastmod>2026-12-23</lastmod><changefreq>monthly</changefreq><priority>0.82</priority>
+  <url><loc>https://woodcuttool.com/learn/plywood-cut-list-calculator/</loc><lastmod>2026-12-29</lastmod><changefreq>monthly</changefreq><priority>0.82</priority>
     <image:image><image:loc>https://woodcuttool.com/assets/images/woodworking/wood-02-cabinet-hardware.webp</image:loc></image:image>
     <image:image><image:loc>https://woodcuttool.com/assets/images/woodworking/wood-04-joinery-samples.webp</image:loc></image:image></url>
   <url><loc>https://woodcuttool.com/learn/plywood-cut-plan-for-built-ins/</loc><lastmod>2026-12-27</lastmod><changefreq>monthly</changefreq><priority>0.82</priority>
@@ -742,9 +742,9 @@
   <url><loc>https://woodcuttool.com/learn/sewing-cabinet-workflow-guide/</loc><lastmod>2026-12-23</lastmod><changefreq>monthly</changefreq><priority>0.82</priority>
     <image:image><image:loc>https://woodcuttool.com/assets/images/woodworking/wood-06-drawer-assembly.webp</image:loc></image:image>
     <image:image><image:loc>https://woodcuttool.com/assets/images/woodworking/wood-02-cabinet-hardware.webp</image:loc></image:image></url>
-  <url><loc>https://woodcuttool.com/learn/sheet-cutting-calculator/</loc><lastmod>2026-12-23</lastmod><changefreq>monthly</changefreq><priority>0.82</priority>
-    <image:image><image:loc>https://woodcuttool.com/assets/images/woodworking/wood-10-offcut-storage.webp</image:loc></image:image>
-    <image:image><image:loc>https://woodcuttool.com/assets/images/woodworking/wood-01-plywood-cut-layout.webp</image:loc></image:image></url>
+  <url><loc>https://woodcuttool.com/learn/sheet-cutting-calculator/</loc><lastmod>2026-12-29</lastmod><changefreq>monthly</changefreq><priority>0.82</priority>
+    <image:image><image:loc>https://woodcuttool.com/assets/images/woodworking/wood-01-plywood-cut-layout.webp</image:loc></image:image>
+    <image:image><image:loc>https://woodcuttool.com/assets/images/woodworking/wood-03-track-saw-planning.webp</image:loc></image:image></url>
   <url><loc>https://woodcuttool.com/learn/sheet-good-edge-quality-acceptance/</loc><lastmod>2026-12-23</lastmod><changefreq>monthly</changefreq><priority>0.82</priority>
     <image:image><image:loc>https://woodcuttool.com/assets/images/woodworking/wood-08-edge-banding.webp</image:loc></image:image>
     <image:image><image:loc>https://woodcuttool.com/assets/images/woodworking/wood-02-cabinet-hardware.webp</image:loc></image:image></url>
@@ -799,13 +799,13 @@
   <url><loc>https://woodcuttool.com/learn/tool-chest-drawer-planning-guide/</loc><lastmod>2026-12-23</lastmod><changefreq>monthly</changefreq><priority>0.82</priority>
     <image:image><image:loc>https://woodcuttool.com/assets/images/woodworking/wood-06-drawer-assembly.webp</image:loc></image:image>
     <image:image><image:loc>https://woodcuttool.com/assets/images/woodworking/wood-02-cabinet-hardware.webp</image:loc></image:image></url>
-  <url><loc>https://woodcuttool.com/learn/topics/cabinet-planning/</loc><lastmod>2026-12-27</lastmod><changefreq>weekly</changefreq><priority>0.88</priority></url>
+  <url><loc>https://woodcuttool.com/learn/topics/cabinet-planning/</loc><lastmod>2026-12-29</lastmod><changefreq>weekly</changefreq><priority>0.88</priority></url>
   <url><loc>https://woodcuttool.com/learn/topics/cut-list-operations/</loc><lastmod>2026-12-23</lastmod><changefreq>weekly</changefreq><priority>0.88</priority></url>
   <url><loc>https://woodcuttool.com/learn/topics/cutting-quality/</loc><lastmod>2026-12-23</lastmod><changefreq>weekly</changefreq><priority>0.88</priority></url>
   <url><loc>https://woodcuttool.com/learn/topics/estimating-purchasing/</loc><lastmod>2026-12-23</lastmod><changefreq>weekly</changefreq><priority>0.88</priority></url>
   <url><loc>https://woodcuttool.com/learn/topics/furniture-projects/</loc><lastmod>2026-12-23</lastmod><changefreq>weekly</changefreq><priority>0.88</priority></url>
   <url><loc>https://woodcuttool.com/learn/topics/installation-field-fit/</loc><lastmod>2026-12-23</lastmod><changefreq>weekly</changefreq><priority>0.88</priority></url>
-  <url><loc>https://woodcuttool.com/learn/topics/layout-optimization/</loc><lastmod>2026-12-23</lastmod><changefreq>weekly</changefreq><priority>0.88</priority></url>
+  <url><loc>https://woodcuttool.com/learn/topics/layout-optimization/</loc><lastmod>2026-12-29</lastmod><changefreq>weekly</changefreq><priority>0.88</priority></url>
   <url><loc>https://woodcuttool.com/learn/topics/plywood-sheet-goods/</loc><lastmod>2026-12-23</lastmod><changefreq>weekly</changefreq><priority>0.88</priority></url>
   <url><loc>https://woodcuttool.com/learn/topics/quilt-planning/</loc><lastmod>2026-12-27</lastmod><changefreq>weekly</changefreq><priority>0.88</priority></url>
   <url><loc>https://woodcuttool.com/learn/topics/shop-workflow/</loc><lastmod>2026-12-23</lastmod><changefreq>weekly</changefreq><priority>0.88</priority></url>

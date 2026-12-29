@@ -18,8 +18,8 @@ const cutlist = JSON.parse(readFileSync(join(root, "data", "app-store-apps.json"
 // bc = breadcrumb trail [ [name, path], ... ]; omit for top-level pages.
 const pages = {
   "index.html": {
-    title: "Plywood Cutting Calculator & Cut List Optimizer | WoodCutTool",
-    desc: "Try the free plywood cutting calculator. Plan sheet layouts, compare waste and explore cut list, HVAC, tile and stair calculators with worked examples."
+    title: "Free Plywood Cut Calculator & 4×8 Sheet Layout | WoodCutTool",
+    desc: "Enter a cut list and see a numbered plywood layout, sheet count and waste. Try a 4×8 cabinet or use custom sizes in inches or mm. No sign-up."
   },
   "about/index.html": {
     title: "About WoodCutTool & Our Editorial Process",
@@ -86,8 +86,8 @@ const pages = {
     bc: [["Home", "/"], ["Tools", "/tools/"], ["Material Library", "/material-library/"]]
   },
   "plywood-cut-calculator/index.html": {
-    title: "Free Plywood Cut Calculator & Sheet Layout Optimizer",
-    desc: "Free plywood cut calculator with visual sheet layouts. Import CSV or paste Excel rows, set kerf and grain, compare cost and save projects locally.",
+    title: "Plywood Cut Calculator for CSV Lists, Sheet Layouts & Cost",
+    desc: "Import CSV or paste Excel rows. Group panels by thickness, set trim and kerf, then see layouts and sheet costs for each material. Save locally for free.",
     bc: [["Home", "/"], ["Tools", "/tools/"], ["Plywood Cut Calculator", "/plywood-cut-calculator/"]]
   },
   "cut-list-calculator/index.html": {

@@ -1,7 +1,7 @@
 {
   "/": {
-    "lastmod": "2026-12-27",
-    "hash": "ccd8c5383ab82f0eab3b9f8f94914e5d2a76a0b77476b5b1a6fcb7018f6d0365",
+    "lastmod": "2026-12-29",
+    "hash": "fa47f45a8ea2cfb6fd268dd6036d611a1526f898db988176f394fe394dd4ab92",
     "hashVersion": 3
   },
   "/tools/": {
@@ -25,8 +25,8 @@
     "hashVersion": 3
   },
   "/learn/": {
-    "lastmod": "2026-12-27",
-    "hash": "1245b7a870a47e6a5c00c0ce0191429e18bd2dd174bbe411f6e862417c333018",
+    "lastmod": "2026-12-29",
+    "hash": "a20c89ffb1cc7a673f5f2a703e9f043759e857927994747e8757d7709a9afd13",
     "hashVersion": 3
   },
   "/troubleshooting/": {
@@ -230,8 +230,8 @@
     "hashVersion": 3
   },
   "/plywood-cut-calculator/": {
-    "lastmod": "2026-12-27",
-    "hash": "a8e6782eae77e71eac8ab2d3a4b19fe9c44558f2aaf50d397d6f68cec3e1915e",
+    "lastmod": "2026-12-29",
+    "hash": "f36eac5b6112dbc3fe57a3f6aadb8dbef802aa77c285c84d5352a4875a56f585",
     "hashVersion": 3
   },
   "/stair-stringer-calculator/": {
@@ -1445,8 +1445,8 @@
     "hashVersion": 3
   },
   "/blog/best-glue-for-plywood-joints/": {
-    "lastmod": "2026-09-08",
-    "hash": "311d3a34b1ef94a665a52c5f4dd7208585083b48f9136538552ce20000cea8b7",
+    "lastmod": "2026-12-29",
+    "hash": "132d7340b74b5ca709309e80f1d5192300512ffc8ff88291cfde222c83570a6f",
     "hashVersion": 3
   },
   "/blog/best-kerf-setting-for-track-saw-layout/": {
@@ -4375,8 +4375,8 @@
     "hashVersion": 3
   },
   "/blog/plywood-thickness-actual-vs-nominal/": {
-    "lastmod": "2026-09-08",
-    "hash": "1ab5f743de9a2dc88e522d2f7de12c89df6c0e23bf16cdcce556d3ea74fe28a2",
+    "lastmod": "2026-12-29",
+    "hash": "d6eedc95575c257e7bd46a20037da4526308cc97c8530df96d3fb1a4bed13401",
     "hashVersion": 3
   },
   "/blog/plywood-thickness-chart-guide/": {
@@ -8970,8 +8970,8 @@
     "hashVersion": 3
   },
   "/glossary/edge-banding/": {
-    "lastmod": "2026-07-23",
-    "hash": "773df32341c08bef725228c58b94322f42d68b58349782e5155da02ab587bdb9",
+    "lastmod": "2026-12-29",
+    "hash": "a910471f0f455d9786c07e1bfa4a693627e70c59badca9d778c7aabbd51db71e",
     "hashVersion": 3
   },
   "/glossary/edge-glue-up/": {
@@ -10360,8 +10360,8 @@
     "hashVersion": 3
   },
   "/learn/plywood-cut-list-calculator/": {
-    "lastmod": "2026-12-23",
-    "hash": "3293de15f18650966c0e19b02deb722f38262aedfb74845c597967a762e27e8f",
+    "lastmod": "2026-12-29",
+    "hash": "1ba3dc2531ce37e6bba4686cb30b228d8e5497445df926a7e1f2c64fc66f817f",
     "hashVersion": 3
   },
   "/learn/plywood-cut-plan-for-built-ins/": {
@@ -10530,8 +10530,8 @@
     "hashVersion": 3
   },
   "/learn/sheet-cutting-calculator/": {
-    "lastmod": "2026-12-23",
-    "hash": "6a7fed403087e59e8ff6273d51e0d040091901d09dd67b91c5255031984beff3",
+    "lastmod": "2026-12-29",
+    "hash": "de9c630e9e465278202536c084180237f317b4395da0382c5c968f98adc4b94e",
     "hashVersion": 3
   },
   "/learn/sheet-good-edge-quality-acceptance/": {
@@ -10635,8 +10635,8 @@
     "hashVersion": 3
   },
   "/learn/topics/cabinet-planning/": {
-    "lastmod": "2026-12-27",
-    "hash": "236288bce92f70c342ed38193214ba10a0ca2c8279ed53ef6f2f5d01859f2ee9",
+    "lastmod": "2026-12-29",
+    "hash": "56f563b43c8ac793b8303de2cc2df1433933c4f5fae9ab63719a45c3abf0bd9b",
     "hashVersion": 3
   },
   "/learn/topics/cut-list-operations/": {
@@ -10665,8 +10665,8 @@
     "hashVersion": 3
   },
   "/learn/topics/layout-optimization/": {
-    "lastmod": "2026-12-23",
-    "hash": "ff78e6fda7ec970a5c4ce8579d4e15fe24af4cfb06f79451e82c7a7c9722c38d",
+    "lastmod": "2026-12-29",
+    "hash": "5fb140e539e246fc72474649d6100b7a0f892e945f831b00de325404ef4be055",
     "hashVersion": 3
   },
   "/learn/topics/plywood-sheet-goods/": {

@@ -44,8 +44,12 @@ try {
     assert.equal(await evaluate('document.querySelectorAll(".tool-panel > .notice").length'), 1);
     await navigate('/');
     await wait('document.querySelector("#home-cut-form")');
-    await evaluate('document.querySelector("#home-cut-form").requestSubmit()');
-    await wait('document.querySelector("#home-cut-result svg")');
+    // Cold HTML already contains a six-panel preview. Wait for the requested
+    // calculation to replace it before exercising scroll and layout changes.
+    assert.equal(await evaluate('document.querySelectorAll("#home-cut-result svg rect").length'), 6);
+    await evaluate('window.firstSheetPreview = document.querySelector("#home-cut-result svg"); document.querySelector("#home-cut-form").requestSubmit()');
+    await wait('document.querySelector("#home-cut-result svg") && !window.firstSheetPreview.isConnected && !document.querySelector("#home-cut-form [type=submit]").disabled');
+    assert.equal(await evaluate('document.querySelectorAll("#home-cut-result svg rect").length'), 6);
     await evaluate('document.querySelector("#home-cut-form").scrollIntoView({behavior:"instant",block:"center"})');
     assert.ok((await overflow()).scroll <= width);
     if (width < 600) {

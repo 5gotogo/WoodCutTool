@@ -92,8 +92,10 @@ try {
         assert(await evaluate('!document.querySelector("[data-construction-result]").textContent.includes("NaN")'));
       }
       if (route === "/") {
-        await evaluate('document.querySelector("[data-preset=shelves]").click()');
-        assert(await evaluate('document.querySelector("[data-preset=shelves]").classList.contains("active")'));
+        await evaluate('document.querySelector("#home-cut-form [data-example]").click()');
+        await waitFor('document.querySelectorAll("#home-cut-result svg rect").length === 7');
+        assert.equal(await evaluate('document.querySelector("#home-cut-form [name=unit]").value'), "in");
+        assert(await evaluate('document.querySelector("#home-cut-result").textContent.includes("60.8%")'));
       }
     }
   }

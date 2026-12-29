@@ -1,5 +1,13 @@
 import { HANDOFF_KEY, DRAFT_KEY, validateProject, convertProject, calculateProject, cutListCsv } from './cut-handoff-model.js';
 
+// Zero denotes an unknown price. Never present a partial order as a total.
+export function sheetCostSummary(result) {
+  if (!result.complete) return { status: 'incomplete' };
+  if (result.groups.some(g => !g.group.price)) return { status: 'missing' };
+  const amount = result.groups.reduce((sum, g) => sum + g.plan.sheets.length * g.group.price, 0);
+  return { status: 'priced', amount };
+}
+
 function init() {
   const form = document.getElementById('plywood-form');
   const result = document.getElementById('plywood-result');
@@ -220,6 +228,12 @@ function init() {
     library.open = false;
     importPanel.scrollIntoView({block:'start'});
   }
+  for (const [key, name] of [['data-cost-example', 'Wall cabinet'], ['data-bookshelf-example', 'Bookshelf']]) {
+    const button = document.querySelector('['+key+']');
+    if (!button) continue;
+    button.disabled = false;
+    button.onclick = () => review(validateProject(JSON.parse(button.getAttribute(key))), name);
+  }
   const fileInput = control('list-file'), paste = control('list-text');
   fileInput.onchange = () => { if (fileInput.files.length) paste.value = ''; };
   paste.oninput = () => { fileInput.value = ''; };
@@ -240,7 +254,7 @@ function init() {
     importPanel.hidden = false;
     importPanel.innerHTML = `<h2>Review incoming ${esc(pendingName || (pending.scenario === 'none' ? 'panel' : pending.scenario.replaceAll('-', ' ')))} list</h2>
       <p>${pending.parts.reduce((n, p) => n + p.qty, 0)} panels in ${pending.groups.length} material groups. ${dirty ? 'Your existing draft is loaded below. Replacing it requires your choice.' : 'Review these assumptions before replacing the sample inputs.'}</p>
-      <ul>${pending.groups.map(g => `<li>${esc(g.material)}: ${g.thickness} ${pending.unit}; ${g.sheetLength} × ${g.sheetWidth} ${pending.unit}; rotation ${g.allowRotate ? 'allowed' : 'locked'}</li>`).join('')}${pending.exclusions.map(s => `<li>${esc(s)}</li>`).join('')}</ul>
+      <ul>${pending.groups.map(g => `<li>${esc(g.material)}: ${g.thickness} ${pending.unit}; ${g.sheetLength} × ${g.sheetWidth} ${pending.unit}; kerf ${g.kerf} ${pending.unit}, trim ${g.trim} per edge${g.price ? `, $${g.price} per sheet` : ""}; rotation ${g.allowRotate && pending.parts.some(p => p.group === g.id && p.allowRotate) ? 'allowed for unlocked panels' : 'locked'}</li>`).join('')}${pending.exclusions.map(s => `<li>${esc(s)}</li>`).join('')}</ul>
       <details><summary>Review ${pending.parts.length} panel rows</summary><ul>${pending.parts.map(p => `<li>${esc(p.label)} × ${p.qty} — ${p.length} × ${p.width} ${pending.unit}, ${esc(p.group)}${p.allowRotate ? '' : ', locked'}</li>`).join('')}</ul></details>
       <label><input type="checkbox" data-accept-scope> I reviewed the material assumptions and excluded items.</label>
       <div class="row-actions"><button class="button" type="button" data-accept-import>Calculate layout${dirty ? ' and replace current draft' : ''}</button><button class="button secondary" type="button" data-cancel-import>Keep current inputs</button></div><p role="alert" data-import-error></p>`;
@@ -310,8 +324,13 @@ function init() {
     needsCalculation = false;
     const factor = project.unit === 'mm' ? 25.4 : 1;
     const size = v => pretty(v * factor);
+    const total = sheetCostSummary(calculation);
+    const cost = total.status === 'incomplete' ? 'Resolve unplaced panels before estimating the full cost.'
+      : total.status === 'missing' ? 'Enter a sheet price for each used material to see the total.'
+      : `Estimated sheet cost: <strong>$${total.amount.toFixed(2)}</strong> for ${calculation.sheets} ${calculation.sheets === 1 ? 'sheet' : 'sheets'}.`;
     result.innerHTML = `<h2 tabindex="-1">${calculation.complete ? 'All listed panels placed' : 'Incomplete panel layout'}</h2>
       <p class="notice">${calculation.sheets} ${calculation.sheets === 1 ? 'sheet' : 'sheets'} across ${calculation.groups.length} separate material ${calculation.groups.length === 1 ? 'group' : 'groups'}. ${calculation.rejected} panels could not be placed. ${project.exclusions.length ? 'This is a panel layout, not a complete project or purchase list.' : 'Verify the physical cutting sequence and actual stock before buying.'}</p>
+      <p data-sheet-total>${cost}</p>
       <div class="row-actions plywood-result-actions">
         ${!calculation.complete ? '<button class="button" type="button" data-review-unplaced>Review unplaced panels</button>' : ''}
         <button class="button${calculation.complete ? '' : ' secondary'}" type="button" data-export-csv>Export current cut list CSV</button>
@@ -368,6 +387,7 @@ function init() {
   });
   // Avoid counting the default demonstration as a completed user calculation.
   renderForm(); invalidate(); showImport();
+  form.removeAttribute('inert');
   window.addEventListener('resize', () => {
     if (!currentResult || resizeFrame) return;
     resizeFrame = requestAnimationFrame(() => {
@@ -380,4 +400,7 @@ function init() {
     });
   });
 }
-if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', init, { once: true }); else init();
+if (typeof document !== 'undefined') {
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', init, { once: true });
+  else init();
+}

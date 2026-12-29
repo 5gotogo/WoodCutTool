@@ -358,6 +358,9 @@
     mount("[data-site-footer]", ".site-footer", footer(), (html) => {
       document.body.insertAdjacentHTML("beforeend", html);
     });
+    // Wrap the language picker when the three footer columns no longer fit.
+    const bottom = document.querySelector(".site-footer .footer-bottom");
+    if (bottom) bottom.style.gridTemplateColumns = "repeat(auto-fit,minmax(min(100%,220px),1fr))";
   }
 
   function routeAppStoreLinks() {

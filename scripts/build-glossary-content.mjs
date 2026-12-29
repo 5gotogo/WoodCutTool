@@ -281,6 +281,15 @@ const customDefinitions = new Map([
 ]);
 
 const termDetails = new Map([
+  ["Edge Banding", {
+    definition: "Edge banding, also called edgebanding, covers the exposed core of a plywood or composite panel with a narrow strip of veneer, plastic or solid wood.",
+    why: "A finished dimension includes the band. On a shelf with only the front covered, the band adds depth. On a door with both side edges covered, it adds width twice. Measure a finished sample before applying the same deduction to every row.",
+    workflow: "Mark each exposed edge on the drawing. Record the thickness added by the installed band and the length of each run separately. Roll width covers the panel thickness, while band thickness changes the finished outline.",
+    example: "For a shelf that must finish at 760 × 300 mm, apply 1 mm banding to the front and both ends. Start with a 758 × 299 mm blank. The planner reserves the full finished span on each edge. The two 300 mm ends and one 760 mm front total 1,360 mm before end trim or waste. Actual strip lengths depend on which edges you cover first.",
+    mistake: "Counting all four edges adds 760 mm of unnecessary tape to this example. Subtracting a second band from the depth also leaves the finished shelf 1 mm short. Mark the back as unbanded.",
+    action: ["/edge-banding/#planner", "Calculate blank size and tape length"],
+    description: "See how edge banding changes plywood cut sizes. Work out the blank and tape length for a three-edge shelf, then check your own dimensions."
+  }],
   ["End Panel", {
     definition: "An end panel is the finished panel seen at the exposed end of a cabinet run. It may be a separate applied skin or a cabinet side sized and finished to remain visible after doors, fillers, countertops, and trim are installed.",
     why: "End panels affect the finished width of the cabinet run, door and drawer reveals, countertop overhang, filler placement, and which plywood face must remain presentation-ready. Leaving the panel out of the cut list can make an otherwise correct cabinet box finish short or misalign with adjacent fronts.",
@@ -528,7 +537,7 @@ function termPage(term) {
   const detail = termDetails.get(term.name);
   const related = relatedTerms(term);
   const title = `What Is ${term.name}? | Woodworking Glossary`;
-  const description = `What is ${term.name}? Learn the meaning of ${term.name.toLowerCase()} in woodworking, cut lists, plywood layouts, cabinetmaking, and material planning.`;
+  const description = detail?.description || `What is ${term.name}? Learn the meaning of ${term.name.toLowerCase()} in woodworking, cut lists, plywood layouts, cabinetmaking, and material planning.`;
 
   return `<!doctype html>
 <html lang="en">
@@ -566,8 +575,8 @@ ${head({
       </section>` : ""}
       <section class="inline-cta-section">
         <div class="inline-cta">
-          <p>Use the glossary to clarify the language, then use WoodCutTool calculators to test the actual numbers.</p>
-          <div class="cta-row"><a class="button" href="/tools/">Open tools</a><a class="button secondary" href="/glossary/">Browse glossary</a></div>
+          <p>${detail?.action ? "Mark the edges on your panel and compare the finished size with the blank." : "Use the glossary to clarify the language, then use WoodCutTool calculators to test the actual numbers."}</p>
+          <div class="cta-row"><a class="button" href="${detail?.action?.[0] || "/tools/"}">${escapeHtml(detail?.action?.[1] || "Open tools")}</a><a class="button secondary" href="/glossary/">Browse glossary</a></div>
         </div>
       </section>
       <section class="related-tools-guides">
