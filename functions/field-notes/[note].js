@@ -30,6 +30,9 @@ const counter = `(() => {
 const style=`
 *{box-sizing:border-box}
 body{--ink:#172f3a;--accent:#a53714;--line:#ded8c9;--paper:#fffaf0;margin:0;background:var(--paper);color:var(--ink);font:17px/1.55 system-ui,-apple-system,sans-serif}
+body[data-product=fabricnest]{--ink:#123C39;--accent:#AE4023;--paper:#FCF7E8;--line:#DFC6AC}
+body[data-product=cushioncut]{--ink:#3B2843;--accent:#A03051;--paper:#FFF6EF;--line:#E5C9C8}
+body[data-product=tilefit]{--ink:#123050;--accent:#075B9E;--paper:#F4F8FA;--line:#C7DEEA}
 body[data-product=yarnfit]{--ink:#41243e;--accent:#a02a50;--paper:#fff8f5;--line:#e4d3d7}
 a{color:var(--accent);text-decoration-thickness:1px;text-underline-offset:.2em}
 header,main,footer{width:min(1110px,91%);margin:auto}
@@ -61,10 +64,14 @@ footer{padding:20px 0 34px;border-block:1px solid var(--line) 0}
 `;
 
 export function notePage(s,nonce) {
-  const p=catalog.products[s.product], wood=s.product==="cutlist";
-  const tool=wood?"plywood layout":"knitting gauge";
-  const desc=wood?"Save sheet layouts and review your plywood projects in CutList.":
-    "Draw stitch charts, plan yarn by color and track rows in YarnFit.";
+  const p=catalog.products[s.product];
+  const [section,tool,before,desc]={
+    cutlist:["Plywood","plywood layout","Before planning a cut","Save sheet layouts and review your plywood projects in CutList."],
+    yarnfit:["Knitting","knitting gauge","Before casting on","Draw stitch charts, plan yarn by color and track rows in YarnFit."],
+    fabricnest:["Sewing","fabric yardage","Before buying fabric","Lay out different rectangles and set the direction of each piece in FabricNest."],
+    cushioncut:["Upholstery","box cushion","Before cutting fabric","Plan foam and fabric, adjust for piping and label the pieces in CushionCut."],
+    tilefit:["Tile layouts","L-shaped tile","Before ordering tiles","Compare tile patterns, group cuts and prepare a PDF layout in TileFit."]
+  }[s.product];
   const [math,why,check]=s.note;
   return `<!doctype html>
 <html lang="en"><head>
@@ -83,15 +90,15 @@ export function notePage(s,nonce) {
 <link rel="icon" href="/favicon.ico">
 <style>${style}</style></head>
 <body data-product="${s.product}" data-key="${s.key}">
-<header><a href="/">WoodCutTool</a><span>Field notes &nbsp;/&nbsp; ${wood?"Plywood":"Knitting"}</span></header>
+<header><a href="/">WoodCutTool</a><span>Field notes &nbsp;/&nbsp; ${esc(section)}</span></header>
 <main><article>
 <div class="kicker">Ad · From the makers of ${p.name}</div>
 <h1>${esc(s.title)}</h1><p class="lead">${esc(s.alt)}</p>
 <dl>${s.choices.map(([a,b])=>`<div><dt>${esc(a)}</dt><dd>${esc(b)}</dd></div>`).join("")}</dl>
-<a href="${p.tool}" class="primary" data-action="tool">Open the free ${tool} calculator →</a>
+<a href="${p.tool}" class="primary" data-action="tool">Free ${esc(tool)} calculator&nbsp;→</a>
 <h2>How the numbers work</h2>
 <p class="formula">${esc(math)}</p><p>${esc(why)}</p>
-<h2>${wood?"Before planning a cut":"Before casting on"}</h2><p>${esc(check)}</p>
+<h2>${esc(before)}</h2><p>${esc(check)}</p>
 <aside><h2>Take the project into ${p.name}</h2>
 <p>${desc} The iOS app requires a subscription.</p>
 <a data-action="app" href="${p.app}">Explore ${p.name}</a><a data-action="store" href="${p.store}">View on the App Store ↗</a></aside>

@@ -1,5 +1,9 @@
 import { catalog, revision } from "./pin-catalog.js";
 
+// The two original channels keep their immutable state, timestamps and GUIDs.
+// The build checks their entire original catalog against its release digest.
+export const originalRelease = "39c877c9a1124696474309ad5ecd95d7ffaa6c73033d46c73b17c67f4911fc37";
+export const channelRelease = p => p==="cutlist" || p==="yarnfit" ? originalRelease : revision;
 export const ORIGIN = "https://woodcuttool.com";
 export const feedUrl = product => ORIGIN + "/api/pinterest/" + product + ".xml";
 export const productStories = product => catalog.stories.filter(story => story.product === product);
@@ -15,7 +19,7 @@ export function reply(status, data) {
 }
 
 export function readState(row) {
-  if (!row || row.revision !== revision || !Object.hasOwn(catalog.products, row.product) ||
+  if (!row || row.revision !== channelRelease(row.product) || !Object.hasOwn(catalog.products, row.product) ||
       !["ready","running","paused"].includes(row.mode)) throw Error("pilot-unavailable");
   const due = JSON.parse(row.due);
   if (!Array.isArray(due) || due.length !== productStories(row.product).length ||

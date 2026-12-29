@@ -5,6 +5,8 @@ import { createHash } from "node:crypto";
 import { catalog, revision } from "../functions/lib/pin-catalog.js";
 import { calculateProject } from "../assets/cut-handoff-model.js";
 import { tools } from "../assets/trade/textiles.js";
+import { tools as interior } from "../assets/trade/interiors.js";
+import { originalRelease } from "../functions/lib/pin-pilot.js";
 import { solve } from "../assets/trade/shared.js";
 
 const read = path => readFileSync(new URL(".." + path, import.meta.url));
@@ -13,8 +15,14 @@ const sorted = v => Array.isArray(v) ? v.map(sorted)
   : v && typeof v==="object" ? Object.fromEntries(Object.keys(v).sort().map(k=>[k,sorted(v[k])])) : v;
 assert.equal(revision,sha(JSON.stringify(sorted(catalog))));
 const {products, stories} = catalog;
-assert.deepEqual(Object.keys(products),["cutlist","yarnfit"]);
-assert.equal(stories.length,8);
+assert.deepEqual(Object.keys(products),["cutlist","yarnfit","fabricnest","cushioncut","tilefit"]);
+assert.equal(stories.length,20);
+const previous = { edition:"woodcuttool-pilot-1", products:{cutlist:products.cutlist,yarnfit:products.yarnfit},
+  stories:stories.filter(s=>["cutlist","yarnfit"].includes(s.product)) };
+assert.equal(sha(JSON.stringify(sorted(previous))),originalRelease,"First two RSS channels changed");
+const followups=stories.map(s=>s.day).filter(Boolean);
+assert.equal(new Set(followups).size,15,"Avoid overlapping follow-up days");
+assert.equal(new Set(Object.values(products).map(p=>p.board)).size,5);
 for (const k of ["key","title","url","path","image","hash","description","alt"]) {
   assert.equal(new Set(stories.map(s=>s[k])).size,stories.length,k);
 }
@@ -50,7 +58,31 @@ for (const s of stories) {
       assert.equal(result.sheets,e.expected,s.key);
       assert.equal(result.rejected,e.expected?0:e.qty,s.key);
       assert.equal(result.complete,e.expected!==0);
+    }else if(s.product==="tilefit"){
+      const {expected,...v}=e;
+      const {full,cut,notched,narrow,reserve,boxes,groups}=solve(interior.find(t=>t.slug==="l-shaped-tile-calculator"),v,"mm").raw;
+      assert.deepEqual([full,cut,notched,narrow,reserve,boxes],expected,s.key);
+      if(s.key==="notch-size"){
+        const g=groups.find(g=>g.nx);
+        assert.deepEqual([g.first,g.nx,g.ny],["R3 C4",320,300]);
+      }
+    }else if(["fabricnest","cushioncut"].includes(s.product)){
+      const {expected,...v}=e;
+      const tool=tools.find(t=>"/"+t.slug+"/"===products[s.product].tool);
+      for(const k of ["width","height","roll","gap","margin","depth","thickness","seam"]) if(k in v)v[k]*=25.4;
+      const result=solve(tool,v,"in").raw;
+      const inches=n=>+(n/25.4).toFixed(4);
+      if(s.product==="fabricnest"){
+        const b=result.best;
+        assert.deepEqual([b.capacity,b.rows,inches(b.length),b.buy],expected,s.key);
+        assert.equal(b.turned,!!v.rotate);
+      }else{
+        const [a,b,c]=result.panels;
+        assert.deepEqual([inches(a.width),inches(a.height),inches(b.height),a.count,+(result.area/25.4**2).toFixed(3)],expected,s.key);
+        assert.deepEqual([b.width,c.width,c.height,c.count,b.count],[a.width,a.height,b.height,a.count,a.count]);
+      }
     }else{
+      assert.equal(s.product,"yarnfit");
       const metric=e.unit==="cm", mm=metric?10:25.4, side=mm*(metric?10:4);
       const {horizontal:h,vertical:v}=solve(gauge,{swatchWidth:side,swatchHeight:side,stitches:e.stitches,
         rows:e.rows,width:e.width*mm,height:e.height*mm,repeat:e.repeat},metric?"mm":"in").raw;

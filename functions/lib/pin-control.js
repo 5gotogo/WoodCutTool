@@ -1,5 +1,5 @@
 import { catalog, publicKey, revision } from "./pin-catalog.js";
-import { productStories, readState, reply, stateFor } from "./pin-pilot.js";
+import { channelRelease, originalRelease, productStories, readState, reply, stateFor } from "./pin-pilot.js";
 
 // This verifier accepts only the pilot commands below. It cannot read other
 // website metrics, publish supplied text/links, or manage a Pinterest account.
@@ -60,31 +60,37 @@ export function transition(state, action, now) {
 export async function control(req, db, now, key=publicKey) {
   const op=await authorize(req,now,key);
   if (!op) return reply(401);
-  if (op.revision!==revision) return reply(409);
+  const legacy=op.revision===originalRelease;
+  if (!legacy && op.revision!==revision) return reply(409);
+  const supported=Object.keys(catalog.products).filter(p=>!legacy || channelRelease(p)===originalRelease);
   if (!db) return reply(503);
   if (op.action==="install") {
     // A repeat install can never reset, backdate or activate a schedule.
     await db.batch([db.prepare(channelSQL),db.prepare(dailySQL)]);
-    await db.batch(Object.keys(catalog.products).map(product=>{
+    await db.batch(supported.map(product=>{
       const due=productStories(product).map((_,i)=>i===0?now:null);
       return db.prepare(`INSERT OR IGNORE INTO wct_pin_channels
         (product,revision,version,mode,due,paused) VALUES(?,?,1,'ready',?,NULL)`)
-        .bind(product,revision,JSON.stringify(due));
+        .bind(product,channelRelease(product),JSON.stringify(due));
     }));
   } else if (op.action!=="inspect") {
-    if (!Object.hasOwn(catalog.products,op.product) || !Number.isSafeInteger(op.version)) return reply(400);
+    if (!supported.includes(op.product) || !Number.isSafeInteger(op.version)) return reply(400);
     const row=await stateFor(db,op.product);
     if (row.version!==op.version) return reply(409);
     const next=transition(row,op.action,now);
     if (!next) return reply(409);
     const result=await db.prepare(`UPDATE wct_pin_channels SET version=?,mode=?,due=?,paused=?
       WHERE product=? AND revision=? AND version=?`).bind(next.version,next.mode,JSON.stringify(next.due),
-        next.paused,next.product,revision,row.version).run();
+        next.paused,next.product,row.revision,row.version).run();
     if(result.meta.changes!==1) return reply(409);
   }
   const list=await db.prepare("SELECT * FROM wct_pin_channels ORDER BY product").all();
   const start=new Date((now-29*86400)*1000).toISOString().slice(0,10);
-  const daily=await db.prepare("SELECT day,story,action,total FROM wct_pin_daily WHERE day>=? ORDER BY day,story,action LIMIT 1000").bind(start).all();
+  const daily=await db.prepare("SELECT day,story,action,total FROM wct_pin_daily WHERE day>=? ORDER BY day,story,action LIMIT 2401").bind(start).all();
   if (!list.success || !daily.success) return reply(503);
-  return reply(200,{revision,now,start,channels:list.results.map(readState),daily:daily.results});
+  if (daily.results.length>catalog.stories.length*4*30) return reply(503);
+  const channels=list.results.filter(r=>supported.includes(r.product))
+    .map(r=>({...readState(r),revision:op.revision}));
+  const keys=new Set(catalog.stories.filter(s=>supported.includes(s.product)).map(s=>s.key));
+  return reply(200,{revision:op.revision,now,start,channels,daily:daily.results.filter(d=>keys.has(d.story))});
 }

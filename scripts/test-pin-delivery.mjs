@@ -2,7 +2,7 @@ import assert from "node:assert/strict";
 import { DatabaseSync } from "node:sqlite";
 import { catalog, revision } from "../functions/lib/pin-catalog.js";
 import { control,transition } from "../functions/lib/pin-control.js";
-import { ORIGIN,issueTimes,productStories,rss } from "../functions/lib/pin-pilot.js";
+import { originalRelease,ORIGIN,issueTimes,productStories,rss } from "../functions/lib/pin-pilot.js";
 import { onRequest as api } from "../functions/api/pinterest/[resource].js";
 import { onRequest as page } from "../functions/field-notes/[note].js";
 
@@ -22,8 +22,8 @@ const pair=await crypto.subtle.generateKey({name:"ECDSA",namedCurve:"P-256"},tru
 const b64=bytes=>Buffer.from(bytes).toString("base64");
 const key=b64(await crypto.subtle.exportKey("raw",pair.publicKey));
 const start=Math.floor(Date.now()/1000)-60, day=86400;
-async function signed(action,product="",version=0,now=start,mutate=x=>x, at=now) {
-  const body=JSON.stringify({action,product,version,at,revision,scope:"woodcuttool.com/pinterest/v1"});
+async function signed(action,product="",version=0,now=start,mutate=x=>x, at=now, edition=revision) {
+  const body=JSON.stringify({action,product,version,at,revision:edition,scope:"woodcuttool.com/pinterest/v1"});
   const signature=b64(await crypto.subtle.sign({name:"ECDSA",hash:"SHA-256"},pair.privateKey,new TextEncoder().encode(body)));
   return control(new Request(ORIGIN+"/api/pinterest/control",{method:"POST",body:mutate(body),
     headers:{"Content-Type":"application/json","X-Pilot-Signature":signature}}), db,now,key);
@@ -32,7 +32,19 @@ assert.equal((await call("cutlist.xml")).status,503);
 assert.equal((await call("control",{method:"POST"})).status,401);
 assert.equal((await signed("install","",0,start,body=>body+" ")).status,401);
 assert.equal((await signed("install","",0,start,undefined,start-121)).status,401);
+// Simulate a rolling deployment. Newly added channels cannot rewrite or readjust an existing one.
+const old=(action,product="",version=0)=>signed(action,product,version,start,undefined,start,originalRelease);
+assert.equal((await old("install")).status,200);
+assert.equal((await old("connect","fabricnest",1)).status,400);
+assert.equal((await call("fabricnest.xml")).status,503);
+assert.equal((await old("connect","cutlist",1)).status,200);
+const originalXML=await (await call("cutlist.xml")).text();
+const originalRows=(await old("inspect").then(r=>r.json())).channels;
+assert.equal(originalRows.length,2);
 assert.equal((await signed("install")).status,200);
+assert.equal((await call("fabricnest.xml")).status,200);
+assert.equal((await (await call("cutlist.xml")).text()),originalXML);
+assert.deepEqual((await old("inspect").then(r=>r.json())).channels,originalRows);
 assert.equal((await signed("connect","unknown",1)).status,400);
 assert.equal((await call("other.xml")).status,404);
 assert.equal((await call("cutlist.xml",{},env,"https://preview.invalid")).status,404);
@@ -43,7 +55,7 @@ assert.equal((await call("cutlist.xml",{},{...env,ASSETS:{fetch:async()=>{throw 
 const event=(body,extra={})=>call("event",{method:"POST",body,
   headers:{Origin:ORIGIN,"Content-Type":"text/plain;charset=UTF-8",...extra}});
 const report=async()=> (await signed("inspect")).json();
-assert.equal((await event("kerf|view")).status,204);
+assert.equal((await event("repeat|view")).status,204);
 assert.deepEqual((await report()).daily,[]);
 for(const product of Object.keys(catalog.products)){
   const path=product+".xml";
@@ -56,7 +68,7 @@ for(const product of Object.keys(catalog.products)){
   assert.equal((xml.match(/<guid /g)||[]).length,1);
   assert(xml.includes("&amp;utm_campaign="+product+"_pilot"));
   assert.equal(await (await call(path,{method:"HEAD"})).text(),"");
-  assert.equal((await signed("connect",product,1)).status,200);
+  if(product!=="cutlist")assert.equal((await signed("connect",product,1)).status,200);
   assert.equal((await signed("connect",product,1)).status,409);
   assert.equal((await signed("install")).status,200);
   const channel=(await report()).channels.find(c=>c.product===product);
@@ -84,6 +96,8 @@ for(const product of Object.keys(catalog.products)){
     const html=await res.text();
     assert.equal((html.match(/<img /g)||[]).length,1);
     for (const link of [s.image, ...["tool","app","store"].map(k=>catalog.products[product][k])]) assert(html.includes(link));
+    assert(html.includes("Take the project into "+catalog.products[product].name));
+    if(product!=="yarnfit")assert(!html.includes("knitting gauge calculator"));
     assert(html.includes('rel="canonical" href="'+ORIGIN+s.path+'"'));
     assert(html.includes('name="description"'));
     assert(html.includes('e.isTrusted') && html.includes('globalPrivacyControl'));
@@ -101,5 +115,11 @@ assert.equal((await report()).daily.length,0);
 for(const k of ["kerf|view","kerf|view","repeat|store","repeat|tool"]) assert.equal((await event(k)).status,204);
 assert.deepEqual((await report()).daily.map(r=>[r.story,r.action,r.total]),[["kerf","view",2],["repeat","store",1],["repeat","tool",1]]);
 assert.equal((await page({request:new Request(ORIGIN+"/field-notes/unlisted/")})).status,404);
+for(const key of ["roll-turn","box-cover","corner-grid"])assert.equal((await event(key+"|view")).status,204);
+assert.equal((await report()).daily.length,6);
+assert.equal((await old("inspect").then(r=>r.json())).daily.length,3);
+assert.equal((await old("inspect").then(r=>r.json())).channels.length,2);
+assert.equal((await signed("install")).status,200);
+assert.equal((await report()).channels.length,5);
 sqlite.close();
 console.log("RSS schedules, site-only authentication, pause/resume, duplicate actions, fail-closed delivery and bounded metrics passed.");
