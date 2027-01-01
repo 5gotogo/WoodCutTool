@@ -6,9 +6,9 @@ function initCutList() {
   setupRows("cut-rows", "add-cut-row", () => `
     <div class="piece-row four">
       <label>Part name <input name="label" value="Shelf"></label>
-      <label>Length (in) <input name="length" type="number" min="0.01" step="0.01" value="24"></label>
-      <label>Width (in) <input name="width" type="number" min="0.01" step="0.01" value="8"></label>
-      <label>Qty <input name="qty" type="number" min="1" step="1" value="2"></label>
+      <label>Length (in) <input name="length" type="number" min="0.01" step="any" required value="24"></label>
+      <label>Width (in) <input name="width" type="number" min="0.01" step="any" required value="8"></label>
+      <label>Qty <input name="qty" type="number" min="1" step="1" required value="2"></label>
       <button class="button secondary remove-row" type="button">Remove</button>
     </div>
   `);
@@ -31,20 +31,53 @@ function initCutList() {
     for (const board of result.querySelectorAll(".cut-board[style]")) board.style.removeProperty("content-visibility");
   });
 
-  form.addEventListener("submit", (event) => {
-    event.preventDefault();
+  const compare = form.elements.lengthB;
+  function stopDrawing() {
     nearby?.disconnect();
     if (pendingFrame) cancelAnimationFrame(pendingFrame);
     pendingFrame = 0;
     finishForPrint = null;
     result.removeAttribute("aria-busy");
-    const boardLength = numberValue(form, "boardLength", 96);
+  }
+  if (compare) {
+    const clear = () => {
+      stopDrawing();
+      result.textContent = "Compare again to update the drawing and totals.";
+    };
+    form.addEventListener("input", clear);
+    form.addEventListener("click", event => {
+      if (event.target.matches(".remove-row, #add-cut-row")) clear();
+    });
+  }
+  form.addEventListener("submit", (event) => {
+    event.preventDefault();
+    stopDrawing();
+    const lengthA = numberValue(form, "boardLength", 96);
+    const lengthB = numberValue(form, "lengthB");
+    const drawB = compare && form.elements.draw.value === "B";
+    const boardLength = drawB ? lengthB : lengthA;
     const boardWidth = numberValue(form, "boardWidth", 8);
     const kerf = numberValue(form, "kerf", 0.125);
     const parts = getRows(document.getElementById("cut-rows"));
-    const plan = optimizeLinearCuts(parts, boardLength, boardWidth, kerf);
+    if (parts.reduce((sum, part) => sum + part.qty, 0) > 10000) {
+      result.textContent = "Split the list into batches of up to 10,000 pieces.";
+      return;
+    }
+    const a = optimizeLinearCuts(parts, lengthA, boardWidth, kerf);
+    const b = compare && optimizeLinearCuts(parts, lengthB, boardWidth, kerf);
+    const plan = drawB ? b : a;
+    function stock(label, length, option) {
+      const n = option.boards.length;
+      const price = form.elements["price" + label].value;
+      const feet = n * length * boardWidth * numberValue(form, "boardThickness") / 144;
+      const total = price === "" ? "" : ` · $${(n * Math.round(price * 100) / 100).toFixed(2)}`;
+      const details = option.rejected.length
+        ? `Incomplete · ${option.rejected.length} excluded`
+        : `${n} board${n === 1 ? "" : "s"}${total} · ${format(feet)} board feet · ${format(option.wasteLength, 3)} in left`;
+      return `<div class="metric"><strong>${label} · ${format(length, 3)} in</strong><span>${details}</span></div>`;
+    }
     const rejected = plan.rejected.length
-      ? `<p class="notice">${plan.rejected.length} pieces are too large for the selected board and were excluded.</p>`
+      ? `<p class="notice">${plan.rejected.length} excluded. Check length plus kerf and board width.</p>`
       : "";
 
     // Show totals and the first screen immediately. Use larger follow-up
@@ -63,7 +96,10 @@ function initCutList() {
     const first = nextBatch();
     if (offset < plan.boards.length) result.setAttribute("aria-busy", "true");
     result.innerHTML = `
-      <h2>Optimized cutting plan</h2>
+      ${compare ? `<h2>Stock comparison</h2>
+      <div class="metric-grid">${stock("A", lengthA, a)}${stock("B", lengthB, b)}</div>
+      <h3>Drawing for ${drawB ? "B" : "A"} · ${format(boardLength, 3)} in</h3>` : "<h2>Optimized cutting plan</h2>"}
+      ${rejected}
       <div class="metric-grid">
         <div class="metric"><strong>${plan.boards.length}</strong><span>Boards required</span></div>
         <div class="metric"><strong>${format(plan.wastePercent)}%</strong><span>Waste</span></div>
@@ -76,9 +112,11 @@ function initCutList() {
           <h3>Step-by-step cutting guide</h3>
           <ol>${first.guide}</ol>
         </div>
-      ` : '<p class="notice">No valid cuts fit the selected board width.</p>'}
-      ${rejected}
-      ${appCta({ mode: "board" })}
+      ` : '<p class="notice">No cuts fit this board with the selected kerf.</p>'}
+      <div class="cta-panel adjacent-app-cta">
+        <h3>Working with sheets?</h3>
+        <p>This plan uses board length only. <a href="/plywood-cut-calculator/">Lay out plywood panels free</a> or save sheet projects in the <a href="/apps/cutlist/">CutList app</a> (subscription required).</p>
+      </div>
     `;
     translateElement(result, getActiveLang());
     if (offset < plan.boards.length) {

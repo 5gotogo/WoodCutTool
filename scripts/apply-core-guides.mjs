@@ -1,7 +1,7 @@
 // Runs after the individual page generators and before shared styles and sitemap.
 import {readFileSync, writeFileSync} from 'node:fs';
 import {resolve} from 'node:path';
-import {applyExamples, shelfCsv} from './plywood-examples.mjs';
+import {applyExamples, shelfCsv, cabinetDiagram} from './plywood-examples.mjs';
 
 const apps = {
   TileFit: ['/apps/tilefit-tile-layout-planner/', 'Compare tile patterns in TileFit'],
@@ -99,5 +99,10 @@ function render([route, app, title, body, primary, action, secondary, follow]) {
   if (page !== original) writeFileSync(file,page);
 }
 for (const row of cases) render(row);
+const guide = resolve(import.meta.dirname, '../guides/how-to-cut-plywood-efficiently/index.html');
+const article = readFileSync(guide, 'utf8');
+const diagram = /<!-- cabinet-diagram:start -->[\s\S]*?<!-- cabinet-diagram:end -->/;
+if (!diagram.test(article)) throw Error('Missing cabinet layout in the plywood guide');
+writeFileSync(guide, article.replace(diagram, () => `<!-- cabinet-diagram:start -->${cabinetDiagram}<!-- cabinet-diagram:end -->`));
 writeFileSync(resolve(import.meta.dirname, '../plywood-cut-calculator/bookshelf.csv'), shelfCsv);
 console.log('Updated '+cases.length+' worked examples.');

@@ -1780,10 +1780,6 @@ h3 {
 
 .comparison-verdict-card,
 .comparison-callout,
-.comparison-rating-grid article,
-.comparison-difference-grid article,
-.comparison-procon-grid article,
-.comparison-price-grid article,
 .comparison-use-grid article {
   border: 1px solid var(--line);
   border-radius: var(--radius);
@@ -1796,9 +1792,7 @@ h3 {
   padding: 18px;
 }
 
-.comparison-verdict-card span,
-.comparison-difference-grid span,
-.comparison-price-grid span {
+.comparison-verdict-card span {
   color: var(--accent-2);
   font-size: 12px;
   font-weight: 900;
@@ -1815,10 +1809,7 @@ h3 {
 .comparison-verdict-card p,
 .comparison-callout p,
 .comparison-copy,
-.comparison-difference-grid p,
-.comparison-price-grid p,
-.comparison-use-grid p,
-.comparison-procon-grid li {
+.comparison-use-grid p {
   color: var(--muted);
 }
 
@@ -1834,51 +1825,38 @@ h3 {
   font-weight: 750;
 }
 
-.comparison-rating-grid,
-.comparison-difference-grid,
-.comparison-procon-grid,
-.comparison-price-grid,
 .comparison-use-grid {
   display: grid;
   gap: 14px;
 }
 
-.comparison-rating-grid article,
-.comparison-difference-grid article,
-.comparison-procon-grid article,
-.comparison-price-grid article,
 .comparison-use-grid article {
   min-width: 0;
   padding: 16px;
 }
 
-.comparison-rating {
-  display: grid;
-  grid-template-columns: minmax(0, 1fr) auto;
-  gap: 6px 10px;
-  align-items: center;
-  margin-top: 12px;
+.comparison-page .comparison-section[id] {
+  scroll-margin-top: 8rem;
 }
 
-.comparison-rating span {
-  color: var(--muted);
-  font-weight: 800;
+.comparison-page .comparison-section > p {
+  max-width: 76ch;
+  line-height: 1.7;
 }
 
-.comparison-rating strong {
-  color: var(--ink);
+.comparison-page .comparison-callout p {
+  max-width: 76ch;
+  font-weight: 550;
+  line-height: 1.65;
 }
 
-.comparison-rating meter {
-  grid-column: 1 / -1;
-  width: 100%;
-  height: 10px;
-  accent-color: var(--accent);
+.comparison-page .comparison-use-grid {
+  margin-top: 18px;
 }
 
 .comparison-table {
   width: 100%;
-  min-width: 760px;
+  table-layout: fixed;
   border-collapse: collapse;
 }
 
@@ -1890,8 +1868,12 @@ h3 {
   vertical-align: top;
 }
 
+.comparison-table th:first-child {
+  width: 24%;
+}
+
 .comparison-table th {
-  color: var(--muted);
+  color: var(--ink);
   font-size: 12px;
   font-weight: 850;
   letter-spacing: 0.04em;
@@ -1899,11 +1881,19 @@ h3 {
   background: #fbfaf6;
 }
 
-.comparison-procon-grid ul {
-  display: grid;
-  gap: 8px;
-  margin: 12px 0 0;
-  padding-left: 20px;
+@media (max-width: 680px) {
+  .comparison-table th,
+  .comparison-table td {
+    padding: 9px 5px;
+    overflow-wrap: anywhere;
+    font-size: clamp(13px, 3.4vw, 15px);
+    letter-spacing: 0;
+    text-transform: none;
+  }
+
+  .comparison-table th:first-child {
+    width: 26%;
+  }
 }
 
 @media (prefers-color-scheme: dark) {
@@ -1914,17 +1904,13 @@ h3 {
   .comparison-hero,
   .comparison-verdict-card,
   .comparison-callout,
-  .comparison-rating-grid article,
-  .comparison-difference-grid article,
-  .comparison-procon-grid article,
-  .comparison-price-grid article,
   .comparison-use-grid article {
     background: var(--surface);
     border-color: var(--line);
   }
 
   .comparison-table th {
-    background: #fbfaf6;
+    background: var(--surface-2);
   }
 }
 
@@ -4234,6 +4220,18 @@ form > .button,
 .bar-fill {
   height: 100%;
   background: linear-gradient(90deg, var(--accent), var(--accent-3));
+}
+
+/* Keep the scrolling cut strips inside the result column. */
+.linear-cut-page .tool-layout > *,
+.linear-cut-page fieldset,
+.linear-cut-page .cut-board-card {
+  min-inline-size: 0;
+  overflow-wrap: anywhere;
+}
+
+.linear-cut-page .cut-visuals {
+  grid-template-columns: minmax(0, 1fr);
 }
 
 .cut-visuals {
@@ -9182,14 +9180,7 @@ tr:last-child td {
     width: 100%;
   }
 
-  .comparison-rating-grid,
-  .comparison-price-grid,
   .comparison-use-grid {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-  }
-
-  .comparison-difference-grid,
-  .comparison-procon-grid {
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 
@@ -9362,10 +9353,6 @@ tr:last-child td {
   }
 
   .wood-related-species {
-    grid-template-columns: repeat(4, minmax(0, 1fr));
-  }
-
-  .comparison-difference-grid {
     grid-template-columns: repeat(4, minmax(0, 1fr));
   }
 

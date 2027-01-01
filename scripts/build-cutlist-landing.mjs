@@ -2,6 +2,7 @@ import { readFileSync, writeFileSync } from "node:fs";
 import { dirname, join, resolve } from "node:path";
 import { fileURLToPath } from "node:url";
 import { cutlistConversionCta, cutlistRedirectUrl } from "./conversion-components.mjs";
+import { faqEntities } from "./visible-questions.mjs";
 import { ogTags } from "./seo-meta.mjs";
 
 const root = resolve(dirname(fileURLToPath(import.meta.url)), "..");
@@ -53,6 +54,13 @@ const reviewCards = reviews.slice(0, 3).map((review) => `<article class="cutlist
 const ratingValue = Number(app.averageUserRating || 0);
 const ratingCount = Number(app.userRatingCount || reviews.length);
 const heroStoreUrl = cutlistRedirectUrl("app-page", "hero");
+
+const cutlistQuestions = [
+  ["Can I use CutList for free?", "No. CutList is free to download, but using it requires an active subscription. The browser calculator is free to use."],
+  ["Does CutList upload my project?", "No. Project data and cut-list processing stay on your device. No account or cloud upload is required."],
+  ["Can I scan a handwritten cut list?", "CutList Pro includes local AI OCR for handwritten or printed lists. Review every recognized name, dimension, quantity, and grain rule before generating a layout."],
+  ["Can the website send this exact calculator result into the app?", "Not currently. The website is for a quick browser estimate. Use CutList to create and retain the reviewed project, or scan a prepared parts list with CutList Pro."]
+];
 
 const softwareJsonLd = {
   "@context": "https://schema.org",
@@ -112,16 +120,7 @@ const softwareJsonLd = {
     },
     {
       "@type": "FAQPage",
-      mainEntity: [
-        ["Can I use CutList for free?", "No. CutList is free to download, but using it requires an active subscription. The browser calculator is free to use."],
-        ["Does CutList upload my project?", "No. CutList runs on device, requires no account, and does not upload project data to the cloud."],
-        ["Can CutList scan a handwritten parts list?", "CutList Pro includes on-device AI OCR for handwritten or printed parts lists. Every imported row should be reviewed before layout generation."],
-        ["Does CutList create a cutting sequence?", "Yes. After a layout is generated, CutList provides an ordered cutting guide with coordinates for each part."],
-      ].map(([name, text]) => ({
-        "@type": "Question",
-        name,
-        acceptedAnswer: { "@type": "Answer", text },
-      })),
+      mainEntity: faqEntities(cutlistQuestions),
     },
   ],
 };
@@ -233,13 +232,10 @@ const html = `<!doctype html>
       <div class="cutlist-review-grid">${reviewCards}</div>
     </section>` : ""}
 
-    <section class="section cutlist-faq-section">
+    <section id="faq" class="section cutlist-faq-section">
       <div class="section-heading compact"><p class="eyebrow">Before you install</p><h2>CutList questions</h2></div>
       <div class="faq-list">
-        <details><summary>Can I use CutList for free?</summary><p>No. CutList is free to download, but using it requires an active subscription. The browser calculator is free to use.</p></details>
-        <details><summary>Does CutList upload my project?</summary><p>No. Project data and cut-list processing stay on your device. No account or cloud upload is required.</p></details>
-        <details><summary>Can I scan a handwritten cut list?</summary><p>CutList Pro includes local AI OCR for handwritten or printed lists. Review every recognized name, dimension, quantity, and grain rule before generating a layout.</p></details>
-        <details><summary>Can the website send this exact calculator result into the app?</summary><p>Not currently. The website is for a quick browser estimate. Use CutList to create and retain the reviewed project, or scan a prepared parts list with CutList Pro.</p></details>
+        ${cutlistQuestions.map(([q, a]) => `<details><summary>${esc(q)}</summary><p>${esc(a)}</p></details>`).join("\n        ")}
       </div>
     </section>
 

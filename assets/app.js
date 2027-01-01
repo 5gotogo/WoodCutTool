@@ -4017,11 +4017,19 @@ function summarizeParts(parts) {
 
 function optimizeLinearCuts(parts, boardLength, boardWidth, kerf) {
   const allPieces = summarizeParts(parts);
+  const tolerance = boardLength * 1e-12;
   const pieces = allPieces
-    .filter((part) => (part.width <= boardWidth || boardWidth <= 0) && part.length + kerf <= boardLength)
+    .filter((part) => (part.width <= boardWidth || boardWidth <= 0) && part.length + kerf <= boardLength + tolerance)
     .sort((a, b) => b.length - a.length);
-  const rejected = allPieces.filter((part) => (boardWidth > 0 && part.width > boardWidth) || part.length + kerf > boardLength);
-  const boards = [];
+  const rejected = allPieces.filter((part) => (boardWidth > 0 && part.width > boardWidth) || part.length + kerf > boardLength + tolerance);
+  let boards = [];
+  const emptyBoard = () => ({ cuts: [], used: 0, kerf: 0, remaining: boardLength });
+  function place(board, piece) {
+    board.cuts.push(piece);
+    board.used += piece.length;
+    board.kerf += kerf;
+    board.remaining -= piece.length + kerf;
+  }
 
   // Equal lengths are consecutive. Earlier boards that already failed this
   // cut cannot regain space. Restart from the first board for shorter cuts.
@@ -4030,22 +4038,28 @@ function optimizeLinearCuts(parts, boardLength, boardWidth, kerf) {
     const cutLength = piece.length + kerf;
     if (cutLength !== previousLength) firstCandidate = 0;
     previousLength = cutLength;
-    while (firstCandidate < boards.length && boards[firstCandidate].remaining < cutLength) firstCandidate++;
-    const board = boards[firstCandidate];
-    if (board) {
-      board.cuts.push(piece);
-      board.used += piece.length;
-      board.kerf += kerf;
-      board.remaining -= cutLength;
-    } else {
-      boards.push({
-        cuts: [piece],
-        used: piece.length,
-        kerf,
-        remaining: boardLength - cutLength
-      });
-    }
+    while (firstCandidate < boards.length && boards[firstCandidate].remaining + tolerance < cutLength) firstCandidate++;
+    if (!boards[firstCandidate]) boards.push(emptyBoard());
+    place(boards[firstCandidate], piece);
   });
+
+  // A first-fit pass can strand one short piece. On small jobs, try one
+  // fewer board by assigning each cut to the board with most room left.
+  // Keep the original drawing unless the entire alternative fits.
+  if (!rejected.length && pieces.length <= 250 && boards.length > 1) {
+    const target = boards.length - 1;
+    const required = pieces.reduce((sum, part) => sum + part.length + kerf, 0);
+    if (required <= target * (boardLength + tolerance)) {
+      const candidate = Array.from({ length: target }, emptyBoard);
+      const fits = pieces.every(piece => {
+        const board = candidate.reduce((a, b) => a.remaining >= b.remaining ? a : b);
+        if (board.remaining + tolerance < piece.length + kerf) return false;
+        place(board, piece);
+        return true;
+      });
+      if (fits) boards = candidate;
+    }
+  }
 
   const totalBoardLength = boards.length * boardLength;
   const usedLength = boards.reduce((sum, board) => sum + board.used, 0);
@@ -4114,9 +4128,9 @@ function initCutList() {
   setupRows("cut-rows", "add-cut-row", () => `
     <div class="piece-row four">
       <label>Part name <input name="label" value="Shelf"></label>
-      <label>Length (in) <input name="length" type="number" min="0.01" step="0.01" value="24"></label>
-      <label>Width (in) <input name="width" type="number" min="0.01" step="0.01" value="8"></label>
-      <label>Qty <input name="qty" type="number" min="1" step="1" value="2"></label>
+      <label>Length (in) <input name="length" type="number" min="0.01" step="any" required value="24"></label>
+      <label>Width (in) <input name="width" type="number" min="0.01" step="any" required value="8"></label>
+      <label>Qty <input name="qty" type="number" min="1" step="1" required value="2"></label>
       <button class="button secondary remove-row" type="button">Remove</button>
     </div>
   `);
@@ -4139,20 +4153,53 @@ function initCutList() {
     for (const board of result.querySelectorAll(".cut-board[style]")) board.style.removeProperty("content-visibility");
   });
 
-  form.addEventListener("submit", (event) => {
-    event.preventDefault();
+  const compare = form.elements.lengthB;
+  function stopDrawing() {
     nearby?.disconnect();
     if (pendingFrame) cancelAnimationFrame(pendingFrame);
     pendingFrame = 0;
     finishForPrint = null;
     result.removeAttribute("aria-busy");
-    const boardLength = numberValue(form, "boardLength", 96);
+  }
+  if (compare) {
+    const clear = () => {
+      stopDrawing();
+      result.textContent = "Compare again to update the drawing and totals.";
+    };
+    form.addEventListener("input", clear);
+    form.addEventListener("click", event => {
+      if (event.target.matches(".remove-row, #add-cut-row")) clear();
+    });
+  }
+  form.addEventListener("submit", (event) => {
+    event.preventDefault();
+    stopDrawing();
+    const lengthA = numberValue(form, "boardLength", 96);
+    const lengthB = numberValue(form, "lengthB");
+    const drawB = compare && form.elements.draw.value === "B";
+    const boardLength = drawB ? lengthB : lengthA;
     const boardWidth = numberValue(form, "boardWidth", 8);
     const kerf = numberValue(form, "kerf", 0.125);
     const parts = getRows(document.getElementById("cut-rows"));
-    const plan = optimizeLinearCuts(parts, boardLength, boardWidth, kerf);
+    if (parts.reduce((sum, part) => sum + part.qty, 0) > 10000) {
+      result.textContent = "Split the list into batches of up to 10,000 pieces.";
+      return;
+    }
+    const a = optimizeLinearCuts(parts, lengthA, boardWidth, kerf);
+    const b = compare && optimizeLinearCuts(parts, lengthB, boardWidth, kerf);
+    const plan = drawB ? b : a;
+    function stock(label, length, option) {
+      const n = option.boards.length;
+      const price = form.elements["price" + label].value;
+      const feet = n * length * boardWidth * numberValue(form, "boardThickness") / 144;
+      const total = price === "" ? "" : ` · $${(n * Math.round(price * 100) / 100).toFixed(2)}`;
+      const details = option.rejected.length
+        ? `Incomplete · ${option.rejected.length} excluded`
+        : `${n} board${n === 1 ? "" : "s"}${total} · ${format(feet)} board feet · ${format(option.wasteLength, 3)} in left`;
+      return `<div class="metric"><strong>${label} · ${format(length, 3)} in</strong><span>${details}</span></div>`;
+    }
     const rejected = plan.rejected.length
-      ? `<p class="notice">${plan.rejected.length} pieces are too large for the selected board and were excluded.</p>`
+      ? `<p class="notice">${plan.rejected.length} excluded. Check length plus kerf and board width.</p>`
       : "";
 
     // Show totals and the first screen immediately. Use larger follow-up
@@ -4171,7 +4218,10 @@ function initCutList() {
     const first = nextBatch();
     if (offset < plan.boards.length) result.setAttribute("aria-busy", "true");
     result.innerHTML = `
-      <h2>Optimized cutting plan</h2>
+      ${compare ? `<h2>Stock comparison</h2>
+      <div class="metric-grid">${stock("A", lengthA, a)}${stock("B", lengthB, b)}</div>
+      <h3>Drawing for ${drawB ? "B" : "A"} · ${format(boardLength, 3)} in</h3>` : "<h2>Optimized cutting plan</h2>"}
+      ${rejected}
       <div class="metric-grid">
         <div class="metric"><strong>${plan.boards.length}</strong><span>Boards required</span></div>
         <div class="metric"><strong>${format(plan.wastePercent)}%</strong><span>Waste</span></div>
@@ -4184,9 +4234,11 @@ function initCutList() {
           <h3>Step-by-step cutting guide</h3>
           <ol>${first.guide}</ol>
         </div>
-      ` : '<p class="notice">No valid cuts fit the selected board width.</p>'}
-      ${rejected}
-      ${appCta({ mode: "board" })}
+      ` : '<p class="notice">No cuts fit this board with the selected kerf.</p>'}
+      <div class="cta-panel adjacent-app-cta">
+        <h3>Working with sheets?</h3>
+        <p>This plan uses board length only. <a href="/plywood-cut-calculator/">Lay out plywood panels free</a> or save sheet projects in the <a href="/apps/cutlist/">CutList app</a> (subscription required).</p>
+      </div>
     `;
     translateElement(result, getActiveLang());
     if (offset < plan.boards.length) {
@@ -5123,29 +5175,139 @@ function initWoodWeightCalculator() {
   const result = document.getElementById("wood-weight-result");
   if (!form || !result) return;
 
-  form.addEventListener("submit", (event) => {
-    event.preventDefault();
-    const length = numberValue(form, "length", 96);
-    const width = numberValue(form, "width", 48);
-    const thickness = numberValue(form, "thickness", 0.75);
-    const qty = Math.max(1, Math.floor(numberValue(form, "qty", 1)));
-    const density = Math.max(1, numberValue(form, "density", 36));
-    const volumeFeet = (length * width * thickness * qty) / 1728;
-    const weight = volumeFeet * density;
-    const weightKg = weight * 0.45359237;
-
+  const length = form.elements.namedItem("length");
+  const { width, thickness, density, areaWeight, basis, preset, units, qty } = form.elements;
+  const kgPerLb = 0.45359237;
+  const factors = new Map([
+    [length, 25.4], [width, 25.4], [thickness, 25.4],
+    [density, kgPerLb / 0.3048 ** 3], [areaWeight, kgPerLb / 0.3048 ** 2]
+  ]);
+  // Keep values in inches and pounds across round trips. The displayed
+  // decimal conversion should not become the source for the next switch.
+  const originals = new Map();
+  let metric = units.value === "mm";
+  function parse(input) {
+    const text = input.value.trim();
+    if (input.type === "number") return input.valueAsNumber;
+    if (/^(?:\d+\.?\d*|\.\d+)$/.test(text)) return Number(text);
+    const match = text.match(/^(?:(\d+)(?:\s+|-))?(\d+)\s*\/\s*(\d+)$/);
+    if (!match || !Number(match[3]) || (match[1] && Number(match[2]) >= Number(match[3]))) return NaN;
+    return Number(match[1] || 0) + Number(match[2]) / Number(match[3]);
+  }
+  function value(input) {
+    const original = originals.get(input);
+    if (original && original.display === input.value) return original.base;
+    return parse(input) / (metric ? factors.get(input) : 1);
+  }
+  function show(input, base, asMetric) {
+    const converted = base * (asMetric ? factors.get(input) : 1);
+    input.value = format(converted, 8);
+    originals.set(input, { base, display: input.value });
+  }
+  function syncFields() {
+    for (const input of [thickness, density, areaWeight]) {
+      const hide = (basis.value === "area") !== (input === areaWeight);
+      input.disabled = input.closest("label").hidden = hide;
+    }
+    for (const el of form.querySelectorAll("[data-dimension]")) {
+      el.textContent = el.dataset.dimension + (metric ? " (mm)" : " (in)");
+    }
+    form.querySelector("#density-unit").textContent = metric ? "Density (kg/m³)" : "Density (lb/ft³)";
+    form.querySelector("#area-unit").textContent = metric ? "Weight (kg/m²)" : "Weight (lb/ft²)";
+  }
+  function invalid(input, message) {
+    result.textContent = message;
+    input.focus();
+    input.setCustomValidity(message);
+    input.reportValidity();
+    input.setCustomValidity("");
+  }
+  function calculate() {
+    const byArea = basis.value === "area";
+    const needed = byArea ? [length, width, areaWeight] : [length, width, thickness, density];
+    for (const input of needed) {
+      const n = value(input);
+      if (!Number.isFinite(n) || n <= 0) {
+        invalid(input, input.type === "number" ? "Enter a positive weight value." : "Use a positive dimension such as 0.75, 15/32 or 1 1/8.");
+        return;
+      }
+    }
+    const count = qty.valueAsNumber;
+    if (!Number.isSafeInteger(count) || count < 1) return invalid(qty, "Enter a whole number of pieces.");
+    const area = value(length) * value(width) / 144;
+    const amount = byArea ? area : area * value(thickness) / 12;
+    const each = amount * value(byArea ? areaWeight : density);
+    const total = count * each;
+    if (!Number.isFinite(total) || total <= 0 || !Number.isFinite(amount * count)) {
+      result.textContent = "Check the dimensions and material value. This weight is out of range.";
+      return;
+    }
+    const weight = n => n < 0.001 ? "&lt;0.001" : format(n, n < 1 ? 3 : 1);
+    const quantity = amount * count * (metric ? 0.3048 ** (byArea ? 2 : 3) : 1);
+    const unit = (metric ? "m" : "ft") + (byArea ? "²" : "³");
+    const material = preset.value ? escapeHtml(preset.selectedOptions[0].textContent) + " · " : "";
     result.innerHTML = `
       <h2>Wood weight estimate</h2>
+      <p>${material}${count} piece${count === 1 ? "" : "s"} · ${byArea ? "total area" : "total volume"} ${format(quantity, 5)} ${unit}</p>
       <div class="metric-grid">
-        <div class="metric"><strong>${format(weight, 1)} lb</strong><span>Total weight</span></div>
-        <div class="metric"><strong>${format(weightKg, 1)} kg</strong><span>Metric weight</span></div>
-        <div class="metric"><strong>${format(volumeFeet, 2)} ft³</strong><span>Volume</span></div>
-        <div class="metric"><strong>${format(weight / qty, 1)} lb</strong><span>Per piece</span></div>
+        <div class="metric"><strong>${weight(total)} lb</strong><span>Total weight</span></div>
+        <div class="metric"><strong>${weight(total * kgPerLb)} kg</strong><span>Total weight</span></div>
+        <div class="metric"><strong>${weight(each)} lb</strong><span>Per piece</span></div>
+        <div class="metric"><strong>${weight(each * kgPerLb)} kg</strong><span>Per piece</span></div>
       </div>
-      <p class="notice">Density varies by species and moisture. Use actual supplier data for load, delivery, or structural decisions.</p>
+      <p class="notice">${preset.value ? "Approximate plywood weight from APA Table 13. " : ""}Check the specific product and moisture condition with your supplier. Packaging and hardware are extra.</p>
     `;
     translateElement(result, getActiveLang());
+  }
+
+  function choosePanel() {
+    if (!preset.value) return;
+    basis.value = "area";
+    show(areaWeight, Number(preset.value), metric);
+    syncFields();
+    if (form.checkValidity()) calculate();
+  }
+  form.addEventListener("input", ({ target }) => {
+    originals.delete(target);
+    if (target === basis || target === areaWeight) preset.value = "";
+    result.textContent = "Calculate again to update the weight.";
   });
+  units.addEventListener("change", () => {
+    const next = units.value === "mm";
+    for (const input of factors.keys()) {
+      if (input.value && !Number.isFinite(value(input))) {
+        if (input.disabled) { input.value = ""; continue; }
+        units.value = metric ? "mm" : "in";
+        invalid(input, "Correct this value before changing units.");
+        return;
+      }
+    }
+    for (const input of factors.keys()) {
+      if (input.value) show(input, value(input), next);
+    }
+    metric = next;
+    syncFields();
+    if (form.checkValidity()) calculate();
+  });
+  basis.addEventListener("change", syncFields);
+  preset.addEventListener("change", choosePanel);
+  form.addEventListener("submit", event => {
+    event.preventDefault();
+    calculate();
+  });
+  // Only accept a known option. Fragment links never contain user inputs.
+  function openExample() {
+    const option = [...preset.options].find(item => item.id && "#" + item.id === location.hash);
+    if (!option) return;
+    form.reset();
+    originals.clear();
+    metric = false;
+    preset.value = option.value;
+    choosePanel();
+  }
+  syncFields();
+  window.addEventListener("hashchange", openExample);
+  openExample();
 }
 
 function nearestDrillSize(inches) {

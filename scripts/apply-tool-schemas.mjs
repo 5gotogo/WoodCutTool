@@ -1,6 +1,9 @@
 import { readFileSync, writeFileSync } from "node:fs";
 import { dirname, join, resolve } from "node:path";
 import { fileURLToPath } from "node:url";
+import { panelOptions } from "./panel-weights.mjs";
+import { calculatorGuidance, calculatorQuestions } from "./calculator-guidance.mjs";
+import { visibleQuestions, faqEntities } from "./visible-questions.mjs";
 import { tradeTools } from "./trade-tools.mjs";
 import { constructionTools } from "./construction-tool-data.mjs";
 
@@ -22,25 +25,6 @@ const organization = {
   url: siteUrl
 };
 
-const commonFaq = [
-  [
-    "What is a woodworking calculator?",
-    "A woodworking calculator is a planning tool that helps estimate cut lists, plywood layouts, material quantities, board feet, waste percentage, and project cost before cutting or buying stock."
-  ],
-  [
-    "What is a cut list optimizer?",
-    "A cut list optimizer turns part dimensions, quantities, stock size, kerf, and layout rules into a cutting plan so woodworkers can reduce waste and review the project before cutting."
-  ],
-  [
-    "How do I reduce wood waste?",
-    "Reduce wood waste by measuring real stock, entering every part, accounting for saw kerf, reviewing grain direction, comparing layouts, and using a plywood or cut list calculator before buying material."
-  ],
-  [
-    "Which WoodCutTool page should I use first?",
-    "Start with the tools hub if you are choosing a workflow. Use the plywood cut calculator for sheet goods, the cut list calculator for boards, the wood waste calculator for scrap cost, and CutList for saved iPhone projects."
-  ]
-];
-
 const softwareTools = [
   {
     path: "/apps/cutlist/",
@@ -57,12 +41,7 @@ const softwareTools = [
     // These reviews are visibly rendered on this page from the same source.
     // Do not turn them into an aggregateRating: the source data is a selected
     // review feed, not a complete count of every App Store rating.
-    appStoreReviewSlug: "cutlist-plywood-optimizer",
-    faq: [
-      ...commonFaq,
-      ["Is CutList a product or a free calculator?", "CutList requires an active subscription. It is an iPhone app for saved woodworking projects, offline plywood layouts, cut optimization, and PDF export. WoodCutTool also provides free browser calculators for quick estimates."],
-      ["Does CutList work offline?", "Yes. CutList is designed for offline iPhone project planning with no account required for the core cut list workflow."]
-    ]
+    appStoreReviewSlug: "cutlist-plywood-optimizer"
   },
   {
     path: "/plywood-cut-calculator/",
@@ -79,8 +58,7 @@ const softwareTools = [
       ["Add your parts and quantities", "List each panel with its width, length, and how many you need."],
       ["Set the saw kerf", "Enter your blade kerf (often 1/8 inch) so the layout accounts for material removed by each cut."],
       ["Review the layout and sheet count", "Check each material group, sheet count and usable-area yield. Resolve unplaced parts before buying."]
-    ],
-    faq: visibleQuestions("plywood-cut-calculator/index.html")
+    ]
   },
   {
     path: "/cut-list-calculator/",
@@ -97,11 +75,6 @@ const softwareTools = [
       ["List your parts and quantities", "Add each part with its dimensions and the number you need."],
       ["Set the saw kerf", "Enter your blade kerf so the cutting plan reflects real material loss between cuts."],
       ["Review the cutting plan", "Check the optimized cut order and waste percentage before cutting your boards."]
-    ],
-    faq: [
-      ...commonFaq,
-      ["Is this calculator for boards or plywood?", "The cut list calculator is best for board stock and linear cut planning. Use the plywood cut calculator or CutList app for sheet goods."],
-      ["Can a cut list calculator help with buying material?", "Yes. It helps estimate how boards will be consumed before purchasing stock, but final buying decisions should also consider defects, trimming, and extra allowance."]
     ]
   },
   {
@@ -117,13 +90,8 @@ const softwareTools = [
     howto: [
       ["Enter your stock dimensions", "Set the size of the boards or sheets you are buying."],
       ["Add your project parts", "List every part with its dimensions and quantity."],
-      ["Add material price (optional)", "Enter a price per unit area to estimate the cost of the wasted material."],
+      ["Add material price (optional)", "Enter the total cost of all the stock listed above. The estimate allocates that cost by area."],
       ["Review waste percentage and cost", "Check the used area, scrap area, waste percentage, and waste cost before buying."]
-    ],
-    faq: [
-      ...commonFaq,
-      ["What does a wood waste calculator measure?", "It compares stock material against project parts to estimate used material, leftover material, waste percentage, and waste cost."],
-      ["Why does waste matter for SEO product intent?", "Users calculating waste are often close to buying material or choosing a cut list optimizer, so the page should connect estimates to practical tools like CutList."]
     ]
   },
   {
@@ -137,15 +105,10 @@ const softwareTools = [
     features: ["Board foot calculation", "Lumber volume estimate", "Price per board foot", "Material cost estimate", "Related cut list links"],
     audience: "Woodworkers, carpenters, cabinet shops, and lumber buyers",
     howto: [
-      ["Enter board dimensions", "Set the thickness, width, and length of the lumber you are pricing."],
+      ["Enter board dimensions", "Use inches for thickness and width, and feet for length. Add a row for each different size."],
       ["Set the quantity", "Enter how many boards of this size you need."],
       ["Add price per board foot", "Enter the lumber price per board foot to estimate total cost."],
       ["Review board feet and cost", "Check the total board feet and material cost before buying."]
-    ],
-    faq: [
-      ...commonFaq,
-      ["What is a board foot calculator?", "A board foot calculator estimates lumber volume from board length, width, thickness, and quantity."],
-      ["How does board foot estimating connect to cut lists?", "Board feet help estimate lumber volume and cost. A cut list then helps validate whether the purchased boards can be cut into the required parts."]
     ]
   },
   {
@@ -159,15 +122,10 @@ const softwareTools = [
     features: ["Blade width input", "Cut count input", "Material lost estimate", "Remaining length estimate", "Waste percentage estimate", "CutList workflow link"],
     audience: "Woodworkers, carpenters, DIY builders, and small shops",
     howto: [
-      ["Enter blade width", "Add the saw blade kerf or blade width that will be removed by each cut."],
+      ["Enter blade width", "Use the measured slot width in inches. The blade plate alone may be narrower than the slot."],
       ["Enter the number of cuts", "Count each pass of the blade that removes material from the stock."],
       ["Enter board length", "Set the usable starting length of the board or strip before cutting."],
       ["Review material lost", "Check material lost, remaining length, and waste percentage before finalizing the cut list."]
-    ],
-    faq: [
-      ...commonFaq,
-      ["What is a kerf calculator?", "A kerf calculator estimates the material removed by a saw blade by multiplying blade width by the number of cuts."],
-      ["Why should I calculate kerf before making a cut list?", "Kerf reduces the usable stock length, so including it before cutting helps prevent short final parts and more accurate waste estimates."]
     ]
   },
   {
@@ -183,8 +141,8 @@ const softwareTools = [
     howto: [
       ["Enter total rise", "Measure and enter the total vertical rise from the lower floor to the upper floor."],
       ["Enter total run", "Enter the available horizontal run for the staircase."],
-      ["Set preferred riser height", "Choose a target riser height so the calculator can work out the number of steps."],
-      ["Review stringer layout", "Check riser height, tread depth, stair angle, and stringer length before cutting."]
+      ["Set a riser limit", "Enter the maximum rise for this trial. The calculator divides total rise by that limit and rounds the count up."],
+      ["Review stringer layout", "Compare the modeled rise, tread depth, pitch and diagonal with your plan. These figures do not establish code compliance."]
     ]
   },
   {
@@ -199,7 +157,7 @@ const softwareTools = [
     audience: "DIY remodelers, tile installers, homeowners, and construction planners",
     howto: [
       ["Enter the area to tile", "Set the room or wall dimensions you plan to cover."],
-      ["Enter your tile size", "Add the tile dimensions and the grout joint width."],
+      ["Enter your tile size", "Enter tile dimensions and joint width in inches. Use the box label for coverage in square feet."],
       ["Set a waste allowance", "Choose a waste percentage to cover cuts and breakage."],
       ["Review tiles and boxes needed", "Check the tile count, boxes required, coverage, and material cost before buying."]
     ]
@@ -311,7 +269,7 @@ const softwareTools = [
     features: ["Material thickness input", "Face and edge joint options", "Load selection", "Screw gauge estimate", "Pilot bit estimate"],
     audience: "Woodworkers, DIY builders, cabinet makers, and repair users",
     howto: [
-      ["Enter material thickness", "Set the thickness of the part receiving the screw."],
+      ["Enter material thickness", "Enter the material thickness in inches and check the actual dimensions of both pieces separately."],
       ["Choose the joint and load", "Select a face or edge joint and the expected load level."],
       ["Test the recommendation", "Use the screw and pilot-bit estimate as a starting point and test the joint in scrap."]
     ]
@@ -338,14 +296,14 @@ const softwareTools = [
     name: "Wood Weight Calculator",
     subCategory: "Lumber and plywood weight calculator",
     operatingSystem: "Any",
-    description: "Calculate lumber, plywood, and MDF weight in pounds and kilograms from actual dimensions, quantity, and material density, with a worked 4 × 8 sheet example.",
+    description: "Estimate lumber, plywood and MDF weight in pounds and kilograms from dimensions and density or weight per area. Includes 4 × 8 plywood examples.",
     keywords: ["wood weight calculator", "plywood weight calculator", "lumber weight calculator", "MDF weight estimate"],
-    features: ["Board and sheet dimensions", "Quantity input", "Material density input", "Pounds and kilograms", "Weight per piece"],
+    features: ["Board and sheet dimensions", "Quantity input", "Imperial and metric dimensions", "Material density or weight per area", "Pounds and kilograms", "Weight per piece"],
     audience: "Woodworkers, DIY builders, delivery planners, and cabinet makers",
     howto: [
-      ["Enter the part dimensions", "Set the length, width, thickness, and quantity of the boards or panels."],
-      ["Use a material density", "Enter a density that matches the wood species or sheet material as closely as possible."],
-      ["Plan handling safely", "Review total and per-piece weight before transport, lifting, or installation."]
+      ["Enter the part dimensions", "Select inches or millimeters, enter length, width and quantity, and supply actual thickness for the density method."],
+      ["Choose the weight basis", "Use volume with a density, or multiply the face area by the supplier’s weight per unit area."],
+      ["Review both weights", "Read the total and per-piece estimates in pounds and kilograms. Verify actual weights with your supplier."]
     ]
   }
 ];
@@ -452,35 +410,11 @@ function softwareSchema(tool, { includeReviews = false } = {}) {
   return schema;
 }
 
-// The hand-authored calculator pages already have visible questions. Keep
-// the structured answers in sync with those sections, including linked text.
-function visibleQuestions(file) {
-  const html = readFileSync(join(root, file), "utf8");
-  const home = file === "index.html";
-  const block = html.match(home ? /<section [^>]*id="faq"[^>]*>([\s\S]*?)<\/section>/ :
-    /<section class="faq-list"[^>]*>([\s\S]*?)<\/section>/)?.[1] || "";
-  const pair = home ? /<summary>(.*?)<\/summary>\s*<p>(.*?)<\/p>/gs : /<h3>(.*?)<\/h3>\s*<p>(.*?)<\/p>/gs;
-  const text = value => value.replace(/<[^>]*>/g, "").replace(/\s+/g, " ").trim()
-    .replaceAll("&quot;", '"').replaceAll("&#39;", "'").replaceAll("&amp;", "&");
-  const rows = Array.from(block.matchAll(pair), ([, q, a]) => [text(q), text(a)]);
-  if (!rows.length || rows.length !== block.split(home ? "<summary>" : "<h3>").length - 1 ||
-      rows.some(([q, a]) => !q || !a)) throw Error("Incomplete calculator FAQ in " + file);
-  return rows;
-}
-
 function faqSchema(tool) {
-  const faq = tool.faq || commonFaq;
   return {
     "@type": "FAQPage",
     "@id": `${siteUrl}${tool.path}#faq`,
-    mainEntity: faq.map(([name, text]) => ({
-      "@type": "Question",
-      name,
-      acceptedAnswer: {
-        "@type": "Answer",
-        text
-      }
-    }))
+    mainEntity: faqEntities(tool.faq)
   };
 }
 
@@ -517,6 +451,7 @@ function toolsHubGraph() {
   const browserTools = softwareTools.filter((tool) => !tool.path.startsWith("/apps/"));
   const referenceTools = [
     ...tradeTools.map(({ route, name }) => ({ path: route, name })),
+    { path: "/cutlist/", name: "Linear Cut List Optimizer" },
     { path: "/joinery-lab/", name: "Joinery Lab" },
     { path: "/shelf-pin-layout/", name: "Shelf Pin Studio" },
     { path: "/tabletop-build/", name: "Tabletop Build" },
@@ -580,25 +515,13 @@ function toolsHubGraph() {
           }
         ]
       },
-      ...browserTools.slice(0, 5).map(softwareSchema),
-      {
-        "@type": "FAQPage",
-        "@id": `${siteUrl}/tools/#faq`,
-        mainEntity: commonFaq.map(([name, text]) => ({
-          "@type": "Question",
-          name,
-          acceptedAnswer: {
-            "@type": "Answer",
-            text
-          }
-        }))
-      }
+      ...browserTools.slice(0, 5).map(tool => softwareSchema(tool))
     ]
   };
 }
 
 function schemaScript(schema) {
-  return `<script type="application/ld+json">\n  ${JSON.stringify(schema, null, 2)}\n  </script>`;
+  return `<script type="application/ld+json">\n  ${JSON.stringify(schema, null, 2).replaceAll("<", "\\u003c")}\n  </script>`;
 }
 
 function replaceFirstJsonLd(file, schema) {
@@ -620,7 +543,7 @@ function replaceFirstJsonLd(file, schema) {
 
 const homePath = join(root, "index.html");
 const homeHtml = readFileSync(homePath, "utf8");
-const homeFaq = { "@context":"https://schema.org", ...faqSchema({ path:"/", faq:visibleQuestions("index.html") }) };
+const homeFaq = { "@context":"https://schema.org", ...faqSchema({ path:"/", faq:visibleQuestions(homeHtml, "index.html") }) };
 let replaced = 0;
 const nextHome = homeHtml.replace(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/g, (tag, data) => {
   if (JSON.parse(data)["@type"] !== "FAQPage") return tag;
@@ -633,7 +556,13 @@ if (homeHtml !== nextHome) writeFileSync(homePath, nextHome);
 replaceFirstJsonLd("tools/index.html", toolsHubGraph());
 
 for (const tool of softwareTools) {
-  replaceFirstJsonLd(tool.file, pageGraph(tool));
+  const file = join(root, tool.file);
+  const original = readFileSync(file, "utf8");
+  const faq = calculatorQuestions(tool.path) ?? visibleQuestions(original, tool.file);
+  const page = { ...tool, faq };
+  const html = calculatorGuidance(page, tool.path === "/wood-weight-calculator/" ? panelOptions(original) : original);
+  if (original !== html) writeFileSync(file, html);
+  replaceFirstJsonLd(tool.file, pageGraph(page));
 }
 
 console.log(`Applied JSON-LD schema to ${softwareTools.length + 1} tool pages.`);

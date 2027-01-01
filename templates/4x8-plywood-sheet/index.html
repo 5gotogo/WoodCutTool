@@ -44,7 +44,32 @@
 </head>
 <body>
   <!-- breadcrumb:start -->
-
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Home",
+      "item": "https://woodcuttool.com/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Templates",
+      "item": "https://woodcuttool.com/templates/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "4x8 Plywood Cut List",
+      "item": "https://woodcuttool.com/templates/4x8-plywood-sheet/"
+    }
+  ]
+}
+</script>
   <!-- breadcrumb:end -->
   <a class="skip-link" href="#main">Skip to content</a>
   <div data-site-header></div>
@@ -53,7 +78,7 @@
       <p class="breadcrumb"><a href="/">Home</a> / Templates / 4x8 Plywood</p>
       <p class="eyebrow">Plywood cutting template</p>
       <h1>4x8 Plywood Cut List Template</h1>
-      <p class="lead">Use this 4x8 plywood cut list as a practical starting point for cabinet panels, shelving, furniture parts, and DIY sheet goods. The template gives you a repeatable way to think about sheet size, kerf, grain direction, part grouping, and waste before you generate a finished cutting plan.</p><!-- panel-list:start --><section id="use-cut-list" data-cut-handoff data-scenario="none"><p class="eyebrow">Edit → Calculate → Export</p><h2>Make this list fit your project</h2><p>Review the material groups, thickness and orientation before calculating. Your edited list stays in this browser.</p><button class="button" type="button" data-send-cut-list>Customize and calculate this list</button><p role="status" data-handoff-status></p><noscript>Enable JavaScript to transfer the list, or use the visible parts table.</noscript><script type="application/json" data-handoff-payload>{"version":1,"unit":"in","scenario":"none","groups":[{"id":"stock-75","material":"Plywood","thickness":0.75,"sheetLength":96,"sheetWidth":48,"kerf":0.125,"trim":0,"price":0,"allowRotate":false}],"parts":[{"label":"Cabinet side A","length":23,"width":34,"qty":1,"group":"stock-75","allowRotate":false},{"label":"Cabinet side B","length":23,"width":34,"qty":1,"group":"stock-75","allowRotate":false},{"label":"Shelf 1","length":30,"width":12,"qty":1,"group":"stock-75","allowRotate":false},{"label":"Shelf 2","length":30,"width":12,"qty":1,"group":"stock-75","allowRotate":false},{"label":"Shelf 3","length":30,"width":12,"qty":1,"group":"stock-75","allowRotate":false},{"label":"Shelf 4","length":30,"width":12,"qty":1,"group":"stock-75","allowRotate":false},{"label":"Back panel","length":36,"width":24,"qty":1,"group":"stock-75","allowRotate":false}],"exclusions":["Check the sample dimensions and grain before cutting. Rotation starts locked. Review sheet sizes, edge trim and joinery."]}</script></section><style data-page-styles="/assets/cut-handoff.css">[data-cut-handoff] { scroll-margin-top: 86px; padding: 18px; margin: 20px 0; border: 1px solid #b7cabc; border-radius: 10px; background: #f0f6ef; }
+      <p class="lead">Use this 4x8 plywood cut list as a practical starting point for cabinet panels, shelving, furniture parts, and DIY sheet goods. The template gives you a repeatable way to think about sheet size, kerf, grain direction, part grouping, and waste before you generate a finished cutting plan.</p><!-- panel-list:start --><section id="use-cut-list" data-cut-handoff data-scenario="none"><p class="eyebrow">Edit → Calculate → Export</p><h2>Make this list fit your project</h2><p>Review the material groups, thickness and orientation before calculating. Your edited list stays in this browser.</p><button class="button" type="button" data-send-cut-list>Customize and calculate this list</button><p role="status" data-handoff-status></p><noscript>Enable JavaScript to transfer the list, or use the visible parts table.</noscript><script type="application/json" data-handoff-payload>{"version":1,"unit":"in","scenario":"none","groups":[{"id":"stock-75","material":"Plywood","thickness":0.75,"sheetLength":96,"sheetWidth":48,"kerf":0.125,"trim":0,"price":0,"allowRotate":false}],"parts":[{"label":"Cabinet side A","length":23,"width":34,"qty":1,"group":"stock-75","allowRotate":false},{"label":"Cabinet side B","length":23,"width":34,"qty":1,"group":"stock-75","allowRotate":false},{"label":"Shelf 1","length":30,"width":12,"qty":1,"group":"stock-75","allowRotate":false},{"label":"Shelf 2","length":30,"width":12,"qty":1,"group":"stock-75","allowRotate":false},{"label":"Shelf 3","length":30,"width":12,"qty":1,"group":"stock-75","allowRotate":false},{"label":"Back panel","length":36,"width":24,"qty":1,"group":"stock-75","allowRotate":false},{"label":"Shelf 4","length":30,"width":12,"qty":1,"group":"stock-75","allowRotate":false}],"exclusions":["Check the sample dimensions and grain before cutting. Rotation starts locked. Review sheet sizes, edge trim and joinery."]}</script></section><style data-page-styles="/assets/cut-handoff.css">[data-cut-handoff] { scroll-margin-top: 86px; padding: 18px; margin: 20px 0; border: 1px solid #b7cabc; border-radius: 10px; background: #f0f6ef; }
 [data-cut-handoff] .button { white-space: normal; min-height: 44px; }
 [data-cut-handoff] h2 { margin-top: 0; }
 [data-cut-handoff] [role=status]:empty { display: none; }
@@ -79,36 +104,37 @@
       </section>
 
       <section>
-        <h2>Default Cutting Layout Example</h2>
-        <p>This sample sheet cutting plan example is not a universal answer; it is a model for how to reason about a 4x8 sheet. Large parts go first, repeated shelves stay grouped, and the final offcut remains rectangular enough to save.</p>
+        <h2>Do these seven panels fit on one 4x8 sheet?</h2>
+        <p>With the dimensions below, the calculator places six parts on the first sheet and the last shelf on a second sheet. All seven use the same 3/4-inch stock in this example. Read each pair as length along the 96-inch axis × width across the 48-inch axis. Rotation is locked.</p>
         <pre><code>4x8 plywood sheet: 48 in x 96 in
 Kerf allowance: 1/8 in between cuts
 Grain direction: lengthwise
 
-+------------------------------------------------+
-| Cabinet side A 23 x 34 | Cabinet side B 23 x 34|
-|------------------------+-----------------------|
-| Shelf 1 30 x 12        | Shelf 2 30 x 12       |
-|------------------------+-----------------------|
-| Shelf 3 30 x 12        | Shelf 4 30 x 12       |
-|------------------------+-----------------------|
-| Back panel 36 x 24     | Useful offcut         |
-|                        | label and save        |
-+------------------------------------------------+
+First sheet
+| Cabinet side A 23 x 34 |
+| Cabinet side B 23 x 34 |
+| Shelf 1 30 x 12        |
+| Shelf 2 30 x 12        |
+| Shelf 3 30 x 12        |
+| Back panel 36 x 24     |
+
+Second sheet or matching offcut
+| Shelf 4 30 x 12        |
 
 Review before cutting:
 - Do cabinet sides need matching grain?
 - Is the kerf included between every part?
 - Can the offcut be reused for cleats, stretchers, or jigs?
 - Does the cut sequence keep the sheet stable?</code></pre>
+        <p>The parts cover 3,868 of 4,608 square inches, but area alone misses a tight row. A 24-inch back beside two 12-inch shelves needs 48-1/4 inches with two kerfs. If the design permits a 23-inch back, edit just that width and recalculate. All seven rectangles now fit on one sheet in the preview. Keep the specified back size when the assembly requires it.</p>
         <p>If you are new to this workflow, read the full guide on <a href="/guides/how-to-cut-plywood-efficiently/">how to cut plywood efficiently</a> before cutting expensive panels.</p>
       </section>
 
       <section>
-        <h2>Generate Your Own Optimized Cut List</h2>
+        <h2>Save a project in the CutList app</h2>
         <p>A static plywood cutting template is useful for planning, but real projects change quickly. Part sizes, material thickness, kerf, rotation rules, and grain direction all affect the final layout. The CutList optimizer turns those inputs into a visual plywood layout generator so you can test the plan before the first cut.</p>
         <p>Use CutList when you need to enter sheet dimensions, add repeated parts, set quantities, account for saw kerf, and compare how the parts fit on one or more sheets. It is built for the moment when a paper sketch stops being enough.</p>
-        <p><a class="button" href="/apps/cutlist/">Generate your own optimized cut list</a></p>
+        <p><a class="button" href="/apps/cutlist/">See CutList app features and subscription</a></p>
       </section>
 
       <section>
@@ -136,9 +162,9 @@ Review before cutting:
       </section>
 
       <section>
-        <h2>Open CutList Optimizer</h2>
-        <p>When your parts list is ready, move from this template into CutList and generate a project-specific sheet layout. You will get a clearer cutting plan than a rough sketch and a better chance of reducing plywood waste before you buy or cut material.</p>
-        <p><a class="button" href="/cutlist/">Open CutList Optimizer</a></p>
+        <h2>Check your own plywood layout</h2>
+        <p>Use the editable sample above to transfer these seven parts or start with your own dimensions in the <a href="/plywood-cut-calculator/">free plywood cut calculator</a>. Check the stock thickness, grain and edge trim before comparing layouts.</p>
+        <p><a class="button" href="#use-cut-list">Review and load the sample parts</a></p>
       </section>
     <section class="conversion-cta conversion-cta-template" data-conversion-cta data-conversion-source="template-detail">
     <div class="conversion-cta-copy">
@@ -160,32 +186,7 @@ Review before cutting:
   </section>
 </article>
   </main>
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "BreadcrumbList",
-  "itemListElement": [
-    {
-      "@type": "ListItem",
-      "position": 1,
-      "name": "Home",
-      "item": "https://woodcuttool.com/"
-    },
-    {
-      "@type": "ListItem",
-      "position": 2,
-      "name": "Templates",
-      "item": "https://woodcuttool.com/templates/"
-    },
-    {
-      "@type": "ListItem",
-      "position": 3,
-      "name": "4x8 Plywood Cut List",
-      "item": "https://woodcuttool.com/templates/4x8-plywood-sheet/"
-    }
-  ]
-}
-</script>
+
 
 
   <div data-site-footer></div>

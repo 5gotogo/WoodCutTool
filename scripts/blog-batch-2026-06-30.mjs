@@ -1,3 +1,4 @@
+import { handlingGuide } from "./content/plywood-guides.mjs";
 // 50-article high-SEO blog batch (2026-06-30). Imported and pushed into the
 // articles array by build-blog-content.mjs. Each entry follows the existing
 // article schema (slug, category, title, description, kicker, readTime, accent,
@@ -973,54 +974,7 @@ export const blogBatch20260630 = [
       ]
     }
   },
-  {
-    slug: "plywood-sheet-weight-and-safe-handling",
-    category: "CutList",
-    title: "Plywood Sheet Weight and Safe Handling for Solo Builders",
-    description: "How much a 4x8 sheet of plywood weighs by thickness and type, why weight matters for solo handling and breakdown, and how to plan cuts to manage heavy sheets.",
-    kicker: "Handling",
-    readTime: "8 min",
-    accent: "cutlist",
-    sections: [
-      ["Weight Is A Planning Factor, Not A Footnote", "A full sheet of plywood is heavy and awkward, and underestimating its weight is how people strain backs, drop sheets, and make unsafe cuts. A 3/4 inch 4x8 sheet can weigh well over 50 pounds, and denser sheets more. Knowing the weight before you handle a sheet lets you plan the breakdown so you never wrestle a full panel alone."],
-      ["Weight Varies By Thickness And Type", "Thickness is the biggest factor: a 1/4 inch sheet is light, a 3/4 inch sheet is heavy, and the jump between them is large. Type matters too, MDF and MDF-core plywood are notably heavier than veneer-core plywood of the same size, and treated or denser hardwood plywood adds more. A 3/4 inch MDF sheet is a serious lift."],
-      ["Why It Affects Cut Strategy", "If a full sheet is too heavy to handle safely on a table saw alone, the right move is to break it down first with a track saw or circular saw while it is supported flat. Planning a breakdown sequence that turns the heavy full sheet into manageable pieces early is both safer and more accurate than forcing the whole panel across a saw."],
-      ["Solo Versus Two-Person Handling", "Some sheets are reasonable to handle solo with good technique; others really need two people or a panel cart. Deciding this before the lumberyard, and before the cut, prevents the dangerous moment of realizing mid-lift that a sheet is too much. If you work alone, plan first cuts that reduce sheet size quickly."],
-      ["Transport And Storage Limits", "Weight also governs how many sheets your vehicle can carry and how you store them. A stack of 3/4 inch sheets adds up fast. Knowing the per-sheet weight helps you plan trips and avoid overloading, and it informs how you lean or rack sheets so a heavy stack does not become a hazard."],
-      ["Let The Sheet Count Inform The Plan", "A cut list tells you how many sheets a project needs, and multiplying by the per-sheet weight tells you what you are about to move. The CutList app gives you the sheet count, and knowing the weight per sheet turns that into a realistic handling and transport plan, so the project is safe from the lumberyard to the saw."]
-    ],
-    checklist: ["Estimate sheet weight before handling.", "Account for thickness and material type.", "Break heavy sheets down while supported flat.", "Decide solo vs two-person handling in advance.", "Use the sheet count to plan transport weight."],
-    deepDive: {
-      figureTitle: "Plywood weight drives handling",
-      figureCaption: "Heavier sheets call for breakdown before sawing and sometimes a second person; knowing the weight up front keeps handling safe.",
-      figureStats: [
-        ["50+ lb", "Typical 3/4 in 4x8 sheet"],
-        ["Heavier", "MDF and MDF-core sheets"],
-        ["Lighter", "1/4 in and veneer core"]
-      ],
-      comparisonTitle: "Handling by sheet weight",
-      comparisonColumns: ["Sheet", "Relative weight", "Handling", "Cut strategy"],
-      comparisonRows: [
-        ["1/4 in plywood", "Light", "Solo OK", "Standard"],
-        ["3/4 in veneer core", "Heavy", "Care or two people", "Break down first"],
-        ["3/4 in MDF/MDF-core", "Heaviest", "Two people/cart", "Break down first"],
-        ["Stack of sheets", "Adds up fast", "Plan trips", "Limit per load"]
-      ],
-      faqs: [
-        ["How much does a 4x8 sheet of plywood weigh?", "A 3/4 inch sheet commonly weighs over 50 pounds, with thinner sheets lighter and MDF or MDF-core sheets notably heavier."],
-        ["What makes one plywood sheet heavier than another?", "Thickness most of all, then material type. MDF and MDF-core plywood are heavier than veneer-core plywood of the same size."],
-        ["Why does weight affect how I cut plywood?", "If a full sheet is too heavy to handle safely on a saw, breaking it down first while it is supported flat is safer and more accurate."],
-        ["Can I handle a full sheet by myself?", "Some thinner sheets, yes, with good technique. Heavy 3/4 inch or MDF sheets often need two people or a panel cart. Decide before lifting."],
-        ["How does weight affect transport?", "It limits how many sheets your vehicle can carry safely. Knowing per-sheet weight helps you plan trips and avoid overloading."],
-        ["How do I plan handling for a project?", "Use the cut list sheet count and multiply by per-sheet weight to know what you will move, then plan breakdown and transport accordingly."]
-      ],
-      sources: [
-        ["CutList app for iPhone", "/apps/cutlist/", "Gives the sheet count so you can plan handling and transport weight."],
-        ["How many sheets of plywood do I need", "/learn/how-many-sheets-of-plywood-do-i-need/", "Internal guide to estimating sheet count for a project."],
-        ["Track saw vs table saw for sheet goods", "/compare/track-saw-vs-table-saw-sheet-goods/", "Internal comparison covering safe breakdown of heavy sheets."]
-      ]
-    }
-  },
+  handlingGuide,
   {
     slug: "grain-matching-plywood-cabinet-doors",
     category: "CutList",

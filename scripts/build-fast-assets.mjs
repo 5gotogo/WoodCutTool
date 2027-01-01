@@ -27,7 +27,7 @@ const entries = {
   "board-foot": ["initBoardFoot", "setupRows", "appCta"],
   "conversion-fraction": ["initConversionCalculators"],
   "cost-estimator": ["initCostEstimator", "costEstimatorPresets"],
-  "cut-list": ["initCutList", "setupRows", "getRows", "summarizeParts", "optimizeLinearCuts", "renderLinearPlan", "cutColors", "appCta"],
+  "cut-list": ["initCutList", "setupRows", "getRows", "summarizeParts", "optimizeLinearCuts", "renderLinearPlan", "cutColors"],
   "drill-bit": ["initDrillBitFinder", "nearestDrillSize"],
   "fraction": ["initFractionCalculator", "appCta"],
   "inch-mm": ["initInchMmConverter"],

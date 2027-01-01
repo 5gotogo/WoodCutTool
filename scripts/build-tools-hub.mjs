@@ -125,6 +125,8 @@ const html = `<!doctype html>
       ${card("Cabinet Studio", "Design in live 3D, explode the assembly, check clearances, compare options, and export grain-aware sheet layouts and cut lists.", "/cabinet-studio/", "Open the design studio")}
       ${card("Plywood Cut Calculator", "Plan sheet layouts, parts, kerf, sheet count, layout preview, and estimated waste.", "/plywood-cut-calculator/")}
       ${card("Cut List Calculator", "Turn board inventory and part dimensions into a practical linear cutting plan.", "/cut-list-calculator/")}
+      ${card("Linear Cut List Optimizer", "Compare two board lengths, offcuts and purchase costs for one cut list.", "/cutlist/")}
+      ${card("Wood Weight Calculator", "Estimate plywood sheet and lumber weight from density or weight per area, in lb and kg.", "/wood-weight-calculator/")}
       ${card("Cut List Component Library", "Calculate reusable cabinet components, add them to one browser-local project, and export a merged CSV or JSON cut list.", "/tools/components/", "Build component cut lists")}
       ${constructionCard("cabinet-cut-list-calculator")}
       ${constructionCard("drawer-box-calculator")}
@@ -186,6 +188,7 @@ const woodworkingGroups = [
   { eyebrow: "Cut & Layout", title: "Cut and layout tools", description: "Turn stock and project dimensions into cut plans, sheet layouts, kerf checks, and waste estimates.", cards: [
     { name: "Plywood Cut Calculator", description: "Plan parts, kerf, sheet count, layout, and waste.", href: "/plywood-cut-calculator/" },
     { name: "Cut List Calculator", description: "Optimize linear board cuts and review waste.", href: "/cut-list-calculator/" },
+    { name: "Linear Cut List Optimizer", description: "Compare board lengths and prices with one cut list.", href: "/cutlist/" },
     { name: "Sheet Defect Mapper", description: "Mark damage and find clean rectangles for a required blank.", href: "/sheet-defect-mapper/" },
     { name: "Kerf Calculator", description: "Estimate saw-cut material loss and remaining stock.", href: "/kerf-calculator/" }
   ] },
@@ -215,6 +218,7 @@ const woodworkingGroups = [
   ] },
   { eyebrow: "Wood & Materials", title: "Wood and material tools", description: "Estimate lumber volume, weight, sheet goods, costs, and material properties.", cards: [
     { name: "Board Foot Calculator", description: "Estimate lumber volume, waste, cost, and weight.", href: "/board-foot-calculator/" },
+    { name: "Wood Weight Calculator", description: "Estimate sheet and board weight in pounds and kilograms.", href: "/wood-weight-calculator/" },
     { name: "Lumber Calculator", description: "Estimate board feet, linear feet, waste, and cost.", href: "/lumber-calculator/" },
     { name: "Material & Cost Planning", description: "Estimate project panel allowances and costs, then continue with a checked CutList plan.", href: "/estimating/" },
     { name: "Material Cost Calculator", description: "Build a project material and labor budget.", href: "/material-cost-calculator/" },

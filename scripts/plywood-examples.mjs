@@ -83,6 +83,10 @@ export const presets = `<div class="home-cut-presets" aria-label="Sample cut lis
   <button type="button" data-example='${payload(metric)}'>Six metric panels</button>
   <button type="button" data-example="">Start blank</button>
 </div>`;
+// Keep the static guide on the same geometry and numbering as the live planner.
+export const cabinetDiagram = layoutMarkup(calculateProject(cabinet, pack), 'in')
+  .replace('<svg ', '<svg style="display:block;width:100%;height:auto;background:#e5e0d2;border:1px solid #938b79" ')
+  .replace('class="home-cut-legend"', 'style="list-style:none;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:.35rem"');
 export const startingLayout = layoutMarkup(calculateProject(metric, pack), 'mm');
 export const mixedButton = `<button type="button" class="button secondary" data-cost-example='${payload(mixedCabinet)}' disabled>Review the two-material example</button>`;
 

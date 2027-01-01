@@ -1,3 +1,6 @@
+import { comparisonCases } from "./content/comparison-cases.mjs";
+import { comparisonNotes, comparisonSources } from "./content/comparison-notes.mjs";
+import { panelWeights, panelOptions, panelWeightChart } from "./panel-weights.mjs";
 import assert from "node:assert/strict";
 import { readFileSync } from "node:fs";
 import { resolve } from "node:path";
@@ -45,6 +48,10 @@ for (const route of routes) {
   const html = page(route);
   assert.equal(sitemapRoute(html, route, origin), route);
   graph.set(route, links(html, route));
+  if (graph.get(route).has("/cutlist/")) {
+    const main = html.match(/<main\b[^>]*>([\s\S]*?)<\/main>/i)?.[1] ?? "";
+    assert.doesNotMatch(main, /href="\/cutlist\/"[^>]*>\s*(?:CutList app|Plan the sheet cut list|Open CutList Optimizer|online CutList calculator)\s*</i, route);
+  }
 }
 const queue = ["/"], distance = new Map([["/", 0]]);
 for (const path of queue) for (const child of graph.get(path)) {
@@ -76,6 +83,59 @@ for (const path of ["/blog/archive/", "/glossary/", "/tools/", "/learn/"]) {
   assert.match(html, /<template data-reading-controls>/);
   assert.match(html, /<div id="reading-groups"><details\b/);
 }
+
+// The static comparison, reference chart and interactive tools must use
+// the same fact or calculation. Catch a stale preset before it is published.
+const comparisonIndex = page("/compare/");
+const caseTitles = new Set();
+for (const [slug, [group, title, example, takeaway, q, a, second, reply]] of Object.entries(comparisonCases)) {
+  const path = `/compare/${slug}/`;
+  const html = page(path);
+  assert(routes.has(path) && graph.get("/compare/").has(path), path);
+  assert(!caseTitles.has(title), title);
+  caseTitles.add(title);
+  assert(comparisonNotes[group] && comparisonSources[slug], path);
+  assert(html.includes('id="comparison-table"') && html.includes('id="worked-example"'), path);
+  assert.doesNotMatch(html, /<meter\b|class="comparison-rating|high-intent searches/);
+  for (const text of [title, example, takeaway, q, a, second, reply]) {
+    assert(text && html.includes(text.replaceAll("&", "&amp;").replaceAll('"', "&quot;")), path + " missing " + text);
+  }
+}
+for (const path of routes) {
+  if (/^\/compare\/[^/]+\/$/.test(path) && page(path).includes('class="comparison-page"')) {
+    assert(comparisonCases[path.split("/")[2]], "Missing example for " + path);
+  }
+}
+for (const [, id] of comparisonIndex.matchAll(/href="#(topic-[^"]+)"/g)) assert(comparisonIndex.includes(`id="${id}"`));
+const weights = page("/wood-weight-calculator/");
+const chart = page("/blog/how-much-does-a-sheet-of-plywood-weigh/");
+assert(chart.includes(panelWeightChart()));
+assert.equal(panelOptions(weights), weights);
+assert.equal(new Set(panelWeights.map(row => row.id)).size, 11);
+assert.equal(panelWeights.find(row => row.label === "15/32").pounds, "44.8");
+assert.equal(panelWeights.find(row => row.label === "1-1/8").pounds, "108.8");
+for (const route of ["/cutlist/", "/wood-weight-calculator/"]) assert(graph.get("/tools/").has(route), route);
+const linear = vm.runInNewContext(calculator("summarizeParts", "optimizeLinearCuts") + "\noptimizeLinearCuts");
+const cuts = [{ length: 32, width: 7.25, qty: 2 }, { length: 24, width: 7.25, qty: 3 }];
+for (const [length, count, left] of [[96, 2, 55.375], [144, 1, 7.375]]) {
+  const plan = linear(cuts, length, 8, 0.125);
+  assert.deepEqual([plan.boards.length, plan.usedLength, plan.kerfLoss, plan.wasteLength], [count, 136, 0.625, left]);
+  assert.equal(plan.rejected.length, 0);
+}
+// Worked examples in the wood cutting calculator guide.
+const extraRail = length => [...cuts, { length, width: 7.25, qty: 1 }];
+for (const stock of [96, 144]) assert.equal(linear(extraRail(36), stock, 8, 0.125).boards.length, 2);
+const balanced = linear(extraRail(40), 96, 8, 0.125);
+assert.deepEqual(Array.from(balanced.boards, board => Array.from(board.cuts, cut => cut.length)),
+  [[40, 24, 24], [32, 32, 24]]);
+assert(balanced.boards.every(board => board.remaining === 7.625 && board.kerf === 0.375));
+const partial = linear([...extraRail(40), { length: 105, width: 7.25, qty: 1 }], 96, 8, 0.125);
+assert.equal(partial.rejected.length, 1);
+assert.equal(partial.boards.flatMap(board => board.cuts).length, 6);
+assert.equal(linear(cuts, 32, 8, 0.125).rejected.length, 2);
+assert.equal(linear(cuts, 96, 7, 0.125).rejected.length, 5);
+assert.equal(linear([{ length: 0.1, width: 1, qty: 3 }], 0.3, 1, 0).boards.length, 1);
+console.log(`Checked ${caseTitles.size} comparison examples, ${panelWeights.length} panel presets and two stock lengths.`);
 
 // The data sent to the planner must agree with each published example.
 const pack = vm.runInNewContext(calculator("summarizeParts", "packSheets") + "\npackSheets");

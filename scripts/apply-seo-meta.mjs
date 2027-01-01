@@ -8,6 +8,7 @@
 import { readFileSync, writeFileSync } from "node:fs";
 import { dirname, join, resolve } from "node:path";
 import { fileURLToPath } from "node:url";
+import { syncArticleFaq } from "./visible-questions.mjs";
 import { ogTags, breadcrumbJsonLd } from "./seo-meta.mjs";
 
 const root = resolve(dirname(fileURLToPath(import.meta.url)), "..");
@@ -71,8 +72,8 @@ const pages = {
     bc: [["Home", "/"], ["Tools", "/tools/"], ["Sheet Calculator", "/sheet-calculator/"]]
   },
   "wood-weight-calculator/index.html": {
-    title: "Wood Weight Calculator: Lumber & Plywood in lb/kg",
-    desc: "Calculate lumber, plywood, and MDF weight in pounds and kilograms. Use actual dimensions and density, with a worked 4 × 8 sheet example.",
+    title: "Wood & Plywood Weight Calculator | Sheets and Lumber",
+    desc: "Calculate plywood sheet or lumber weight in lb and kg. Enter inches or mm, use density or weight per area, or start from a 4×8 plywood example.",
     bc: [["Home", "/"], ["Tools", "/tools/"], ["Wood Weight Calculator", "/wood-weight-calculator/"]]
   },
   "conversion/index.html": {
@@ -126,14 +127,14 @@ const pages = {
     bc: [["Home", "/"], ["Tools", "/tools/"], ["QuiltFit Calculator", "/quiltfit/"]]
   },
   "cutlist/index.html": {
-    title: "Plywood Cutting Calculator & CutList Optimizer (Free)",
-    desc: "Free plywood cutting calculator and CutList optimizer. Enter sheet size, parts, quantities, and kerf to plan cuts, sheets required, and waste in seconds.",
+    title: "Linear Cut List Optimizer: Compare Board Lengths & Cost",
+    desc: "Compare two stock lengths for the same cut list. See board counts, kerf, offcuts and optional prices, then draw the cuts for either length.",
     // The WebPage graph owns the linked breadcrumb on this page.
   },
   "compare/best-plywood-tools/index.html": {
-    title: "Best Plywood Cutting Calculator Tools (2026 Compared)",
-    desc: "Compare the best plywood cutting calculator tools for 2026: CutList optimizer, manual planning, generic calculators, and spreadsheets — pros and cons.",
-    type: "article",
+    title: "Plywood Cutting Tools Compared: Calculator, App or Excel?",
+    desc: "Test a seven-part cabinet in a free plywood layout tool. Compare sheet count and cost with a spreadsheet, paper plan or CutList subscription.",
+    type: "article", modified: "2027-01-01",
     bc: [["Home", "/"], ["Compare", "/compare/"], ["Best Plywood Tools", "/compare/best-plywood-tools/"]]
   },
   "compare/track-saw-vs-table-saw-sheet-goods/index.html": {
@@ -191,10 +192,10 @@ const pages = {
     bc: [["Home", "/"], ["Compare", "/compare/"], ["Best Way to Create a Wood Cut List", "/compare/best-way-to-create-a-wood-cut-list/"]]
   },
   "guides/how-to-cut-plywood-efficiently/index.html": {
-    title: "How to Cut Plywood Efficiently & Cut Waste 30%+",
-    desc: "Learn how to cut plywood efficiently: a sheet layout method, kerf planning, grain checks, and cut sequence that can cut waste 30% or more on real jobs.",
-    type: "article",
-    bc: [["Home", "/"], ["Guides", "/guides/how-to-cut-plywood-efficiently/"], ["How to Cut Plywood Efficiently", "/guides/how-to-cut-plywood-efficiently/"]]
+    title: "How to Cut Plywood Efficiently: A 4×8 Sheet Layout",
+    desc: "Plan a 4×8 plywood sheet with a scaled seven-part layout. Check the kerf, grain and offcuts, then see what changes when the back uses thinner stock.",
+    type: "article", modified: "2027-01-01",
+    bc: [["Home", "/"], ["How to Cut Plywood Efficiently", "/guides/how-to-cut-plywood-efficiently/"]]
   },
   "templates/index.html": {
     title: "Free Plywood Cut List Templates by Project | WoodCutTool",
@@ -256,10 +257,12 @@ const pages = {
   // Hand-written woodworking blog posts (not produced by build-blog-content).
   "blog/how-to-optimize-material-layout/index.html": {
     type: "article",
+    modified: "2027-01-01",
     bc: [["Home", "/"], ["Blogs", "/blog/"], ["How to Optimize Material Layout", "/blog/how-to-optimize-material-layout/"]]
   },
   "blog/wood-cutting-calculator-guide/index.html": {
     type: "article",
+    modified: "2027-01-01",
     bc: [["Home", "/"], ["Blogs", "/blog/"], ["Wood Cutting Calculator Guide", "/blog/wood-cutting-calculator-guide/"]]
   }
 };
@@ -351,6 +354,9 @@ for (const [file, cfg] of Object.entries(pages)) {
 
   // 4. BlogPosting schema for hand-written articles (idempotent).
   if (type === "article") {
+    if (file.startsWith("compare/") || file.startsWith("guides/")) {
+      html = syncArticleFaq(html, file);
+    }
     const url = canonical;
     const schema = {
       "@context": "https://schema.org",
@@ -361,7 +367,7 @@ for (const [file, cfg] of Object.entries(pages)) {
       mainEntityOfPage: url,
       image: "https://woodcuttool.com/assets/og/woodcuttool-og.png",
       datePublished: "2026-01-01",
-      dateModified: "2026-06-23",
+      dateModified: cfg.modified ?? "2026-06-23",
       inLanguage: "en",
       author: { "@type": "Organization", name: "WoodCutTool Editorial Team", url: "https://woodcuttool.com/about/" },
       publisher: {

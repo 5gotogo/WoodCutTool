@@ -34,7 +34,7 @@ const map = {
   "stair-stringer-calculator/index.html": [
     ["stair-stringer-calculator-inputs-explained", "Stair stringer inputs"],
     ["stair-rise-run-comfort-guide", "Stair rise and run"],
-    ["stair-headroom-measurement-checklist", "Stair headroom measurements"]
+    ["stair-headroom-measurement-checklist", "Stair headroom"]
   ],
   "tile-calculator/index.html": [
     ["tile-calculator-inputs-explained", "Tile quantities and boxes"],

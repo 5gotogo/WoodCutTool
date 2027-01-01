@@ -5,8 +5,8 @@
     "hashVersion": 3
   },
   "/tools/": {
-    "lastmod": "2026-12-29",
-    "hash": "4cd37b85d85873d19c904956fa3ff89ce3b71d4a813401fd1d38107923134fe0",
+    "lastmod": "2027-01-01",
+    "hash": "c7710c6e961712ca0d9f9d0aac3cad30350ae1cd7695f94929e4f9b984fa5cf7",
     "hashVersion": 3
   },
   "/tools/components/": {
@@ -195,8 +195,8 @@
     "hashVersion": 3
   },
   "/apps/cutlist/": {
-    "lastmod": "2026-12-29",
-    "hash": "51d2eaf732bc671225009cdae49263750ea36f595d1a0fbe5257ff384e270e84",
+    "lastmod": "2027-01-01",
+    "hash": "6d83f3e5eee5579615131635dbb6e21604853f1da6f6397d608823e1c63f73d8",
     "hashVersion": 3
   },
   "/apps/quiltfit/": {
@@ -205,8 +205,8 @@
     "hashVersion": 3
   },
   "/cutlist/": {
-    "lastmod": "2026-07-23",
-    "hash": "f3a419a135c01a96ff4d64628f686ab5e786036f6c6f86330e94c553c465b3f8",
+    "lastmod": "2027-01-01",
+    "hash": "836b00b6aa615505369111dd70045133c5f949d60baaa57c6a0810321d9b1c87",
     "hashVersion": 3
   },
   "/quiltfit/": {
@@ -215,8 +215,8 @@
     "hashVersion": 3
   },
   "/tile-calculator/": {
-    "lastmod": "2026-12-27",
-    "hash": "0dd886b719fdb90dd2afb91b5b8562710437c168489ef25b6608cf3f5a808f50",
+    "lastmod": "2027-01-01",
+    "hash": "96d158ce766e5af760c8a436a38f4cb7bebbd3e27628ed52513a1f27a8597ca7",
     "hashVersion": 3
   },
   "/stringer/": {
@@ -225,33 +225,33 @@
     "hashVersion": 3
   },
   "/cut-list-calculator/": {
-    "lastmod": "2026-12-27",
-    "hash": "9115c50a21436add60e3c75d1aecdf0172077909574f58eff7f5a2a766719481",
+    "lastmod": "2027-01-01",
+    "hash": "470a24c419279770a4bb4f8503d98c8e5355997e97fbd30d5ddeda1794d73df8",
     "hashVersion": 3
   },
   "/plywood-cut-calculator/": {
-    "lastmod": "2026-12-29",
-    "hash": "f36eac5b6112dbc3fe57a3f6aadb8dbef802aa77c285c84d5352a4875a56f585",
+    "lastmod": "2027-01-01",
+    "hash": "ea9bad893abda4684d0305527940eee040335356046e98f3a82087892f1e5d2e",
     "hashVersion": 3
   },
   "/stair-stringer-calculator/": {
-    "lastmod": "2026-12-27",
-    "hash": "004fd6d825567029316c68c3af331637d1fcd17433394bddf737ec9efc06bb98",
+    "lastmod": "2027-01-01",
+    "hash": "ff63c1a238d56424c7e3873a2e22c18380c005e090c2c7dd3dfef786c1b5c7a7",
     "hashVersion": 3
   },
   "/board-foot-calculator/": {
-    "lastmod": "2026-07-23",
-    "hash": "9ce4b75e46f863b98d84d3a294695a18ece40fa8f172dfc258003642fe8e2f49",
+    "lastmod": "2027-01-01",
+    "hash": "d9384468f76edf40e2b2ea5167346ee1a925737193ba15de9766ffe5a87c5a4c",
     "hashVersion": 3
   },
   "/wood-waste-calculator/": {
-    "lastmod": "2026-12-23",
-    "hash": "f609f21a2a3797d06855aae3d2c93e46c69ca96de934d4e6a1d27fe496d0aae0",
+    "lastmod": "2027-01-01",
+    "hash": "0f06b26867324059fb930f15a525919cae99bdfaa27d23cf4b9452de314eb411",
     "hashVersion": 3
   },
   "/kerf-calculator/": {
-    "lastmod": "2026-12-23",
-    "hash": "3553c532559c1512f3318b816515afc5ae6cac21a2ac42719e3669f1626e4502",
+    "lastmod": "2027-01-01",
+    "hash": "7a7d6c716e5a1cf138fb249b90db249d37d2343a8e6834ce774a672a00cf8695",
     "hashVersion": 3
   },
   "/blog/": {
@@ -1285,8 +1285,8 @@
     "hashVersion": 3
   },
   "/blog/archive/": {
-    "lastmod": "2026-12-29",
-    "hash": "2b319fffe064dcb3218aa1b60980dd0a3d7fe3a645e131b4f93572685b44fbbb",
+    "lastmod": "2027-01-01",
+    "hash": "0cca4600857a1e41178fcea0b7b97ef906fa87eb4c938d7f30b3b7580b9804dd",
     "hashVersion": 3
   },
   "/blog/arm-laptops-developer-workflows/": {
@@ -1345,8 +1345,8 @@
     "hashVersion": 3
   },
   "/blog/baltic-birch-vs-cabinet-grade-plywood/": {
-    "lastmod": "2026-09-08",
-    "hash": "719c358bc2974c5aed359f4ce705dfae8f28ceecce67bac5ff126f4ba7adb535",
+    "lastmod": "2027-01-01",
+    "hash": "b29924b897c5bb5823264fd556b758e0e42e5da22cbf78083868baedb7f12634",
     "hashVersion": 3
   },
   "/blog/baltic-birch-vs-cabinet-plywood-for-drawers/": {
@@ -1870,8 +1870,8 @@
     "hashVersion": 3
   },
   "/blog/common-plywood-cutting-mistakes/": {
-    "lastmod": "2026-09-08",
-    "hash": "94840bfd331e4e9eab1d57ada917f2e2446d672ce25ac30688bfead5f9b16ee5",
+    "lastmod": "2027-01-01",
+    "hash": "a30331a8b7ab79f826c5f1d23a2ac32e4db462732ff0f4b62ed3fb9ea3725035",
     "hashVersion": 3
   },
   "/blog/common-wood-species-and-uses/": {
@@ -2330,8 +2330,8 @@
     "hashVersion": 3
   },
   "/blog/diy-floating-shelves-cut-list/": {
-    "lastmod": "2026-09-08",
-    "hash": "278143ff67188b3e84dbd31b749c1066e501404115c00dd48313f5700f238e09",
+    "lastmod": "2027-01-01",
+    "hash": "67f9aee48260d229b4ef69663216c057c57995a3b8230e632c3bf5cae4ca4a8e",
     "hashVersion": 3
   },
   "/blog/diy-floating-shelves-plywood-cut-list/": {
@@ -2420,8 +2420,8 @@
     "hashVersion": 3
   },
   "/blog/edge-banding-plywood-cut-list-allowance/": {
-    "lastmod": "2026-09-08",
-    "hash": "5af74fa5252ced8d1cc1b93016c650b9b8f7ba85c5ed6f7e02e710a2323549d3",
+    "lastmod": "2027-01-01",
+    "hash": "6ef70d29596c04f4c5db7fd12191ae8787b70216282535fb97c98e74cc893985",
     "hashVersion": 3
   },
   "/blog/edge-banding-plywood-edges-guide/": {
@@ -2770,13 +2770,13 @@
     "hashVersion": 3
   },
   "/blog/grain-matching-cabinet-doors-guide/": {
-    "lastmod": "2026-10-26",
-    "hash": "15802fc59624863b04e21464ce17320d633f79165c55a3a443e0e09b6c12a74e",
+    "lastmod": "2027-01-01",
+    "hash": "f62841e121c69ca0efca9ee4c5b971065954b3a18f45257beec5c32d86473de8",
     "hashVersion": 3
   },
   "/blog/grain-matching-plywood-cabinet-doors/": {
-    "lastmod": "2026-09-08",
-    "hash": "9d00392a494c6a127a75ead449f9db4ea724659da0a65d95457de9ec7d2b57e9",
+    "lastmod": "2027-01-01",
+    "hash": "a95e61cefc5d9a9d78fd81d1393ab16b8db6ee58fb7d351d75dfb5f7a271bcb7",
     "hashVersion": 3
   },
   "/blog/grounding-exercises-app-daily-calm/": {
@@ -2910,18 +2910,18 @@
     "hashVersion": 3
   },
   "/blog/how-much-does-a-sheet-of-plywood-weigh/": {
-    "lastmod": "2026-09-08",
-    "hash": "1f1b5f18f12c1147ecfc14ed32de3b79aebacc41ba0dfef01d390f3b44c345b6",
+    "lastmod": "2027-01-01",
+    "hash": "36b3cbf093a3fd511f42f46ec7622cdadc94394b3fc3a1db7dcee62931cf1365",
     "hashVersion": 3
   },
   "/blog/how-thick-plywood-for-shelves/": {
-    "lastmod": "2026-12-29",
-    "hash": "d2e725f4299939ce5cc01f29eef1f7467f76ab6e2092c93d816cb9e4ffa8d2fe",
+    "lastmod": "2027-01-01",
+    "hash": "8d6bb1ebea28e084053152af8cdf88351517da0b5b8e13f277b48805de69cbde",
     "hashVersion": 3
   },
   "/blog/how-to-avoid-tearout-cutting-plywood/": {
-    "lastmod": "2026-09-08",
-    "hash": "8757fee50a004eb71e64b339579acf61ec82ed7ad294a84f5289179fa5c60ef9",
+    "lastmod": "2027-01-01",
+    "hash": "d3d27f9e9bb523044004325de72b8a2da9caab10df1cf4178bca8498c28c08c8",
     "hashVersion": 3
   },
   "/blog/how-to-back-up-cabinet-supplier-contacts/": {
@@ -2930,8 +2930,8 @@
     "hashVersion": 3
   },
   "/blog/how-to-batch-cut-repeated-parts/": {
-    "lastmod": "2026-12-29",
-    "hash": "bec9e279179879bc486a6abcdb15c57e83b64fe12301470be1a5aad6e137689c",
+    "lastmod": "2027-01-01",
+    "hash": "aab2e130d3df915ac03ce5a24cd1477fa3297f8202a294273747e2b3b52216bb",
     "hashVersion": 3
   },
   "/blog/how-to-build-stairs-for-a-shed-or-porch/": {
@@ -3035,8 +3035,8 @@
     "hashVersion": 3
   },
   "/blog/how-to-optimize-material-layout/": {
-    "lastmod": "2026-07-23",
-    "hash": "2d335f4b9db62bfe8ff94e2250f3666e6b48c500dbb5abeeda349d7a988775cf",
+    "lastmod": "2027-01-01",
+    "hash": "41e6141bf1bd674f8410b77b160de092d0cb78fa02a5d0a455518511b092067f",
     "hashVersion": 3
   },
   "/blog/how-to-organize-workshop-hardware-inventory/": {
@@ -3050,8 +3050,8 @@
     "hashVersion": 3
   },
   "/blog/how-to-plan-a-plywood-project/": {
-    "lastmod": "2026-09-08",
-    "hash": "5b94cbd51905e11e41937c25cfe1ffbaf839105ec219d6ebdb5f00e5073914d5",
+    "lastmod": "2027-01-01",
+    "hash": "d4af77602e65cb0ac4b2a70ded3cd950855317daaa1f74f59774694684c3585b",
     "hashVersion": 3
   },
   "/blog/how-to-plan-cabinet-cutouts-for-plumbing/": {
@@ -3075,8 +3075,8 @@
     "hashVersion": 3
   },
   "/blog/how-to-prevent-tearout-cutting-plywood/": {
-    "lastmod": "2026-09-08",
-    "hash": "beb72b32a0425b44a255ac6c0025a41ea3c507160b5bad62af2af897cb376b8c",
+    "lastmod": "2027-01-01",
+    "hash": "dc57a3f4445994da4e64461881a7e7c18188e8722a2e35c05c88a5935ff646a3",
     "hashVersion": 3
   },
   "/blog/how-to-price-custom-cabinets/": {
@@ -3440,8 +3440,8 @@
     "hashVersion": 3
   },
   "/blog/mdf-sheet-calculator-painted-built-ins/": {
-    "lastmod": "2026-12-23",
-    "hash": "725c71fc4a0e1512ccecc5fc67c721cd31ee4fb7142f916bfca6fbc80b3148a6",
+    "lastmod": "2027-01-01",
+    "hash": "03da6243e1f39c982a971afa465b6f727c6c4b613847c04410ae8e115bf4e96e",
     "hashVersion": 3
   },
   "/blog/mdf-vs-particle-board-cabinets/": {
@@ -3450,8 +3450,8 @@
     "hashVersion": 3
   },
   "/blog/mdf-vs-plywood-for-cut-projects/": {
-    "lastmod": "2026-09-08",
-    "hash": "28a51113064e67620deaf50165e41bfae3e0ddf19dae86097bcf74a24bfbe0db",
+    "lastmod": "2027-01-01",
+    "hash": "d521ba9317308b571e5a0438f117952059aada7e1fa21d1bd53e9c7bc310bdba",
     "hashVersion": 3
   },
   "/blog/mdf-vs-plywood-for-painted-cabinets/": {
@@ -3495,8 +3495,8 @@
     "hashVersion": 3
   },
   "/blog/melamine-sheet-calculator-closet-project/": {
-    "lastmod": "2026-12-23",
-    "hash": "15bd240d6adf1478e2cef659df8e92a395500294cb36ccdd0097a83967c1433f",
+    "lastmod": "2027-01-01",
+    "hash": "5e01be724ea3cc9e1292f7a577e338e574f1ce079cb4faec3c609ba473f11174",
     "hashVersion": 3
   },
   "/blog/melamine-vs-laminate-for-cabinets/": {
@@ -3675,8 +3675,8 @@
     "hashVersion": 3
   },
   "/blog/nominal-vs-actual-lumber-sizes/": {
-    "lastmod": "2026-09-08",
-    "hash": "61cc6dbbe8a09d95c37c4f34af988518779b6699e818c4e0396a9d0352c17b37",
+    "lastmod": "2027-01-01",
+    "hash": "c91735887ac2c4de3cbb187f584c4b360d33817cfb0d38d40bc4808dfd0e2ed1",
     "hashVersion": 3
   },
   "/blog/ntp-time-sync-vs-phone-clock-why-it-drifts/": {
@@ -4115,8 +4115,8 @@
     "hashVersion": 3
   },
   "/blog/plywood-cutting-calculator-circular-saw/": {
-    "lastmod": "2026-12-23",
-    "hash": "a4b9a1d111ce912f946f4c351e3c386b7dbbb2e5e84055da3ea4436428b36b31",
+    "lastmod": "2027-01-01",
+    "hash": "424e390ddefb41f879b2ee598e3f3d2b1cc47888c9b4c88733fe86b6f12c71f9",
     "hashVersion": 3
   },
   "/blog/plywood-cutting-calculator-cost-savings/": {
@@ -4190,13 +4190,13 @@
     "hashVersion": 3
   },
   "/blog/plywood-grades-explained-for-cabinets/": {
-    "lastmod": "2026-09-08",
-    "hash": "c840668e2f95978e741685f53025f7f9a70dc08568bb7e82259e58c1c0841da7",
+    "lastmod": "2027-01-01",
+    "hash": "936867e731ccaeccee85f86d1078b2df15609ff5afd7e460139c44bcafbf6596",
     "hashVersion": 3
   },
   "/blog/plywood-grades-explained-for-woodworkers/": {
-    "lastmod": "2026-09-08",
-    "hash": "06e0663feac385172d1ca0d9a6cfedbbc44b97609571db2897aecccce75058f0",
+    "lastmod": "2027-01-01",
+    "hash": "42624f6a8e82c1dee88bb7b1d3c46e450f71c078bfc4e51c64d5098be8bb2220",
     "hashVersion": 3
   },
   "/blog/plywood-grades-for-cabinets-explained/": {
@@ -4370,13 +4370,13 @@
     "hashVersion": 3
   },
   "/blog/plywood-sheet-weight-and-safe-handling/": {
-    "lastmod": "2026-09-08",
-    "hash": "77519bac2ff4a1007b084787e901b58b740821bf04a3afd622b59274e4413012",
+    "lastmod": "2027-01-01",
+    "hash": "c71a005d0a7b4e8b13a6b9ae1374fa5e0a1a8b8d7f34bcc1889783649ac6f0de",
     "hashVersion": 3
   },
   "/blog/plywood-shelf-span-and-sag-guide/": {
-    "lastmod": "2026-09-08",
-    "hash": "6e6d08b595db638c0628dd6ffdcf3b40509c317adcb70bee9c871d7139f15856",
+    "lastmod": "2027-01-01",
+    "hash": "89b04b2fa61ecf6d2c44d2f1542e5bda26d349138d45d8d8f123b78e2f319024",
     "hashVersion": 3
   },
   "/blog/plywood-storage-and-flattening-tips/": {
@@ -4405,8 +4405,8 @@
     "hashVersion": 3
   },
   "/blog/plywood-thickness-chart-guide/": {
-    "lastmod": "2026-09-08",
-    "hash": "b9cd9e3a807561bb17fa377a8d4114c857aed88bf1a938bc8d2549e2e9abb155",
+    "lastmod": "2027-01-01",
+    "hash": "b95817eee213d783b7b5f1fffb60891d5a84d2f7c082d0e385a4fa8d6362d9c0",
     "hashVersion": 3
   },
   "/blog/plywood-thickness-groups-one-project/": {
@@ -4415,8 +4415,8 @@
     "hashVersion": 3
   },
   "/blog/plywood-thickness-guide-for-projects/": {
-    "lastmod": "2026-09-08",
-    "hash": "207f99fe14b6e7e40d27ac4e4fdd1afb575e4be669556ad4caccebac733f0534",
+    "lastmod": "2027-01-01",
+    "hash": "5eeae6ae3a6351964d43a0dd7056ab8db050ca05179a7bac6b359ef66ba179bf",
     "hashVersion": 3
   },
   "/blog/plywood-thickness-tolerance-cabinet-joinery/": {
@@ -4440,13 +4440,13 @@
     "hashVersion": 3
   },
   "/blog/plywood-weight-calculator-transport-handling/": {
-    "lastmod": "2026-12-23",
-    "hash": "717230aebe2b46b1b9e5878c73675f69ed9e845cbfed95829bc16f3988ab0e39",
+    "lastmod": "2027-01-01",
+    "hash": "e6099802b94b7b13f9fc6e119d2651262c220b62dca1bdcd8b68e48e61903376",
     "hashVersion": 3
   },
   "/blog/plywood-workbench-build-cut-list/": {
-    "lastmod": "2026-12-29",
-    "hash": "51404ffd03051e8046b312212efad8d9991f2944779974605ec903f7f816735b",
+    "lastmod": "2027-01-01",
+    "hash": "4a2e0035e44ddf44ccd25e3cab55168bbfce0403580c7b959d1c11ddcf062d28",
     "hashVersion": 3
   },
   "/blog/plywood-workbench-material-calculator/": {
@@ -4855,8 +4855,8 @@
     "hashVersion": 3
   },
   "/blog/reading-a-cut-diagram-at-the-saw/": {
-    "lastmod": "2026-09-08",
-    "hash": "bed1b2a3d53cebeed82166e429acd6ad29e0e461a27b9616c9f8a3545b8177da",
+    "lastmod": "2027-01-01",
+    "hash": "0d21d23431085f5ebbe9c00af82eefa5786e706ae23e168856fcaf0c11cf589b",
     "hashVersion": 3
   },
   "/blog/reading-a-cut-list-diagram-for-beginners/": {
@@ -5025,8 +5025,8 @@
     "hashVersion": 3
   },
   "/blog/saw-blade-selection-for-clean-plywood-cuts/": {
-    "lastmod": "2026-09-08",
-    "hash": "c558ead46b073fa9c6a4069c2716498ec1bd7bdc7a768efbc95e346d82d7b9ce",
+    "lastmod": "2027-01-01",
+    "hash": "d25ab29869a428f46dc9d2696db1e783ae3c6475edbe975b74092b0559f04ca4",
     "hashVersion": 3
   },
   "/blog/saw-kerf-waste-by-cut-count/": {
@@ -5110,8 +5110,8 @@
     "hashVersion": 3
   },
   "/blog/sheet-goods-calculator-mixed-thickness-project/": {
-    "lastmod": "2026-12-23",
-    "hash": "d1898d021ef1e135d6632f134a08bfab7b99663940775f45f67e994bc55de4bd",
+    "lastmod": "2027-01-01",
+    "hash": "ed483bcbd71969a08decf66b7ccbada77634c340b0b3b2a2ab8752cc6232718a",
     "hashVersion": 3
   },
   "/blog/sheet-goods-cart-capacity-and-width/": {
@@ -5120,8 +5120,8 @@
     "hashVersion": 3
   },
   "/blog/sheet-goods-cost-comparison-plywood-mdf-osb/": {
-    "lastmod": "2026-09-08",
-    "hash": "61ff3adfe75716d20422906dca1fa7285874139f95a05c56fe6f14ade4028cc3",
+    "lastmod": "2027-01-01",
+    "hash": "448e4d2b0e5b073aa06ae40933a4fddce6fc3d10bc0381e4c037b822443e4083",
     "hashVersion": 3
   },
   "/blog/sheet-goods-cut-plan-for-retail-display-stand/": {
@@ -5145,8 +5145,8 @@
     "hashVersion": 3
   },
   "/blog/sheet-goods-vs-solid-wood-projects/": {
-    "lastmod": "2026-09-08",
-    "hash": "b030e5f8c3a9c4a937c70bf2a5176a9dd4732bebbf7bd331af523a18ffb8bc4f",
+    "lastmod": "2027-01-01",
+    "hash": "99530b30e2edb4de69248f81bd4b3300bd197513834a37f8a2c3d38b08b1d32d",
     "hashVersion": 3
   },
   "/blog/sheet-layout-for-utility-room-cabinets/": {
@@ -6110,8 +6110,8 @@
     "hashVersion": 3
   },
   "/blog/wood-cutting-calculator-guide/": {
-    "lastmod": "2026-07-23",
-    "hash": "6fffcdbae0931acc5a568a32bf9124743b55f3b225222732a8698e68f05a3279",
+    "lastmod": "2027-01-01",
+    "hash": "a1d2cbfe5ff9905faa9f5c3e57a9c7a02fbec8634867c4e9553249042ac42096",
     "hashVersion": 3
   },
   "/blog/wood-density-panel-mass-research/": {
@@ -6850,43 +6850,43 @@
     "hashVersion": 3
   },
   "/compare/": {
-    "lastmod": "2026-10-10",
-    "hash": "884dd648f0b3a239750b98fe76fa05877d9a07f63116c0b4162ffa235c90cfbe",
+    "lastmod": "2027-01-01",
+    "hash": "f5e214c98ff1c3225e126b84ad886d9e12f0c5e811657e4493f471fc83ebe612",
     "hashVersion": 3
   },
   "/compare/2x4-vs-2x6/": {
-    "lastmod": "2026-12-23",
-    "hash": "e4c059d485544313cd17cdd746ecab7d3d1507229b6427c15aa3ff4c50d6622b",
+    "lastmod": "2027-01-01",
+    "hash": "f8be1a23b42f7c0b06262f52262d26b306682c4f52da2a4fde3f923af65c1fa8",
     "hashVersion": 3
   },
   "/compare/acx-vs-bcx-plywood/": {
-    "lastmod": "2026-12-23",
-    "hash": "dd90e910907bdbef9f41dfdcab98598346d53d5e71fba06c797a19b3d493c29d",
+    "lastmod": "2027-01-01",
+    "hash": "cfab3ac0e59e114ecdf68790821234060877de554756a534273eb7d6c9115df4",
     "hashVersion": 3
   },
   "/compare/applied-vs-captured-cabinet-backs/": {
-    "lastmod": "2026-12-23",
-    "hash": "14aa2582e8cb9692072775000b49713541c3c04faab56b6481cc8b07f471c927",
+    "lastmod": "2027-01-01",
+    "hash": "d9d4046c8558f8aba1f7c522484b024512ee33c7d437b701b8328717951d226d",
     "hashVersion": 3
   },
   "/compare/baltic-birch-vs-cabinet-grade-plywood/": {
-    "lastmod": "2026-12-23",
-    "hash": "0f2eda2f945a413cc6dc6042aab88947a77c6aec1cb87cae02756e36f326c1c9",
+    "lastmod": "2027-01-01",
+    "hash": "29bc45c94cdcd9d00de0609d4bece6433c8323a65565c236608bb954d0074d65",
     "hashVersion": 3
   },
   "/compare/baltic-birch-vs-plywood/": {
-    "lastmod": "2026-12-23",
-    "hash": "6d52839eaeeafe4255be5b352c25c00051671aaff01bb2a1a48497b701733081",
+    "lastmod": "2027-01-01",
+    "hash": "5a462634074c6521a38d79243a80251a76cd3df3833aec7b48e19a3b3e20b945",
     "hashVersion": 3
   },
   "/compare/batch-cutting-vs-part-by-part-cutting/": {
-    "lastmod": "2026-12-23",
-    "hash": "9b252d365f4302a8fcbfbc01ce2abed6ad3e5997e0804d97842dac48e05794f7",
+    "lastmod": "2027-01-01",
+    "hash": "421d938b6336afede7059cebaca2a953356cdcffb31fc2ac980b055aabbda99a",
     "hashVersion": 3
   },
   "/compare/best-plywood-tools/": {
-    "lastmod": "2026-10-10",
-    "hash": "3f14ff899c947628db2fd2a993c5934cd49b2bb1a6a81e1e91889ffcd0d70cda",
+    "lastmod": "2027-01-01",
+    "hash": "28fa2ea485708c3da66850d4159eddb7300d68fe1c0ef2bc28fcbbb1f3e20d8f",
     "hashVersion": 3
   },
   "/compare/best-way-to-create-a-wood-cut-list/": {
@@ -6895,13 +6895,13 @@
     "hashVersion": 3
   },
   "/compare/birch-vs-maple/": {
-    "lastmod": "2026-12-23",
-    "hash": "0127b5a9ef3caf9e668489c9df79e00be53f2a175b3e7b43b34f30519290cdef",
+    "lastmod": "2027-01-01",
+    "hash": "1d13474a17c0e39992af4d472ed8a97c59d9012845572c2dafa0e5f0c4b81111",
     "hashVersion": 3
   },
   "/compare/board-foot-calculator-vs-wood-waste-calculator/": {
-    "lastmod": "2026-12-23",
-    "hash": "76501d963a3e803ec5e7a68bf0db709bb4283e037910e9a34e33819a368053e4",
+    "lastmod": "2027-01-01",
+    "hash": "7adf6b6f8a98762893e00bc3746644f9d6593f1e505de78b3801039507a48f49",
     "hashVersion": 3
   },
   "/compare/board-foot-vs-linear-foot-calculator/": {
@@ -6910,33 +6910,33 @@
     "hashVersion": 3
   },
   "/compare/brad-nailer-vs-finish-nailer/": {
-    "lastmod": "2026-12-23",
-    "hash": "8f5e6e68856412cf49a39096c9c3334b7dde669cad92e52d44089191f20f9462",
+    "lastmod": "2027-01-01",
+    "hash": "111ede61488d9a1d3474c26f5b7f6bcc7c2824698c68ded97ed6864aca4825e1",
     "hashVersion": 3
   },
   "/compare/cedar-fence-vs-vinyl-fence/": {
-    "lastmod": "2026-12-23",
-    "hash": "f3df4815ed42122a2baf51b3955ea6949df954af774d3ada28794302066db9f8",
+    "lastmod": "2027-01-01",
+    "hash": "240c94f7d0d9dafacf98e7dd1ec31f13e971a44dcb87d520ae286c5bb54b3a5f",
     "hashVersion": 3
   },
   "/compare/circular-saw-vs-table-saw/": {
-    "lastmod": "2026-12-23",
-    "hash": "8403c5dfbad06701214f3140b0986c719a1811f720cec66ef530e7eaf5366244",
+    "lastmod": "2027-01-01",
+    "hash": "4c1c67f4884f328cf63126d1d71217c53bdfcc5ef0b62c5e88ec9ee1fede9156",
     "hashVersion": 3
   },
   "/compare/composite-deck-vs-wood-deck/": {
-    "lastmod": "2026-12-23",
-    "hash": "2b078d3f4a5e7a5e71498b3ae8f4d8ffaf0e7aac258300560267edd84ac1345f",
+    "lastmod": "2027-01-01",
+    "hash": "48e5f97a9a4f93cc68e1c1a538c90a7a825113e77facd7bd99bbae5277b2060f",
     "hashVersion": 3
   },
   "/compare/concrete-footing-vs-deck-blocks/": {
-    "lastmod": "2026-12-23",
-    "hash": "a0a3fdb591123bdde0f12e8130f24da41db29de26a5ad968aca210a646ed2f25",
+    "lastmod": "2027-01-01",
+    "hash": "1b7593528247e2c82494adf1840a84446885c9dc257413d3369082191e40aa5d",
     "hashVersion": 3
   },
   "/compare/corded-vs-cordless-circular-saw/": {
-    "lastmod": "2026-12-23",
-    "hash": "7156a56f045626f6c336716222641f9f3bc1e0b7a7a09b9c1722a35de218af12",
+    "lastmod": "2027-01-01",
+    "hash": "da6a3cfe15d4f6c59127a604948b457c5a95c29b8673b0e52fc16978c0e21665",
     "hashVersion": 3
   },
   "/compare/cut-list-app-vs-spreadsheet/": {
@@ -6950,18 +6950,18 @@
     "hashVersion": 3
   },
   "/compare/cut-list-template-vs-cut-list-calculator/": {
-    "lastmod": "2026-12-23",
-    "hash": "5c0044d9e2d846bbeae6beafc2a4502017e85f8f4e4a6238cae28c53445efc23",
+    "lastmod": "2027-01-01",
+    "hash": "365b817e517d307d3a3507f69b0cc01060631f109059f19e26e284b31459f67c",
     "hashVersion": 3
   },
   "/compare/cutlist-vs-cut-optimizer/": {
-    "lastmod": "2026-12-23",
-    "hash": "77cc3457d5720d2da9dc0d89cf151a2a767fd712a0687e18cf249904e608b415",
+    "lastmod": "2027-01-01",
+    "hash": "f2911af28067b242584972b50f75367a4530e4c38e62952697af6c2e8556abb8",
     "hashVersion": 3
   },
   "/compare/cutlist-vs-cutlist-plus/": {
-    "lastmod": "2026-12-23",
-    "hash": "89061d284327792dd7a9598d6310ce7e218394dfa870487b2ac3348c174e3c72",
+    "lastmod": "2027-01-01",
+    "hash": "4a51a9380d33c6283a1ff02256de0b0cd54291a02cd68cbe0bb3e554f3db81ee",
     "hashVersion": 3
   },
   "/compare/cutlist-vs-excel-for-woodworking/": {
@@ -6970,133 +6970,133 @@
     "hashVersion": 3
   },
   "/compare/cutlist-vs-maxcut/": {
-    "lastmod": "2026-12-23",
-    "hash": "148b9cc99feacebb4dd02a1855fdeebf3be1c5ecaafeb4e72fa3564f1faa9d53",
+    "lastmod": "2027-01-01",
+    "hash": "e175e03439c4642eca6b9a909802badacc298c278886ffa62ce855f4a68b1f89",
     "hashVersion": 3
   },
   "/compare/cutlist-vs-paper-cutting-diagram/": {
-    "lastmod": "2026-12-23",
-    "hash": "d9c1dbca9238cdf5471eb58a2ec5a2fcfb418d0207f6a8dec9e7dc55cf12b600",
+    "lastmod": "2027-01-01",
+    "hash": "096d8081d32e21791305375a7cac748fb20a6e82c30ee6549cec98fc28dd7ecc",
     "hashVersion": 3
   },
   "/compare/cutlist-vs-sketchup/": {
-    "lastmod": "2026-12-23",
-    "hash": "737704e0e469d93490009c2100431b8213d3e3e2264957e5a623bec93551babd",
+    "lastmod": "2027-01-01",
+    "hash": "a57abf9fe834d99e34f5c0f15f6dad1502ff0cc9f6bfa5559b2043c87b18d005",
     "hashVersion": 3
   },
   "/compare/deck-screws-vs-wood-screws/": {
-    "lastmod": "2026-12-23",
-    "hash": "0085c223661cc67372c538ea5dc1c965693694ef199afc8c42f524c5df0aaa21",
+    "lastmod": "2027-01-01",
+    "hash": "e9ff3d4265322e54f0ad5e627740b05e68c67a9c8ca9aa194b1fe905d8d9275b",
     "hashVersion": 3
   },
   "/compare/deck-stain-vs-paint/": {
-    "lastmod": "2026-12-23",
-    "hash": "0f7b6189fb89c8ca80c2848c1a40a103abbfa3f2da88e1077aa0b9346e6996be",
+    "lastmod": "2027-01-01",
+    "hash": "06728488b9625ed9df0162e53af8bada99e1c9cec6625fe51c19b45bbdac54c8",
     "hashVersion": 3
   },
   "/compare/drawer-box-dovetail-vs-rabbet/": {
-    "lastmod": "2026-12-23",
-    "hash": "621e4c3614b4c07cfc635be5e0be7a1866ecb42d74009f566160c78cb87affaf",
+    "lastmod": "2027-01-01",
+    "hash": "8603c1a4dc6e660f5ac1e396bb4eb614b9cae0de89eda40ba7b142f65c6ed4a0",
     "hashVersion": 3
   },
   "/compare/drawer-slides-side-mount-vs-undermount/": {
-    "lastmod": "2026-12-23",
-    "hash": "918a61a2a96c8331de5f8bb84eae0adc89720c5f5b27e29aa9e6442b22692ee9",
+    "lastmod": "2027-01-01",
+    "hash": "4f6828ef09f388aa6ae23abe43b3498cb5a65a2c9ebb8b317f5c56c89cee1c18",
     "hashVersion": 3
   },
   "/compare/face-frame-vs-frameless-cabinets/": {
-    "lastmod": "2026-12-23",
-    "hash": "101dd63bd248ed83c3a978b4c071b7a10dc4bf463e2f4e15f2db84b5518d3cda",
+    "lastmod": "2027-01-01",
+    "hash": "5f62d1b0cc5b37c01273ae49b510efff7146004f7a3a6e763b273269dbb324fa",
     "hashVersion": 3
   },
   "/compare/gravel-vs-concrete-shed-foundation/": {
-    "lastmod": "2026-12-23",
-    "hash": "67f929b43339342795ee02fcc1d1323b228706c80f0fb7d16a1ccd78f4c0a73b",
+    "lastmod": "2027-01-01",
+    "hash": "f07cf45e22ca9d527bd1cc1fb826fc4b2cb1a47e848eafa75e4436a44e6850c4",
     "hashVersion": 3
   },
   "/compare/hardwood-plywood-vs-softwood-plywood/": {
-    "lastmod": "2026-12-23",
-    "hash": "dfc9b5c4af6c383d4f85981cd788d8bc8c316426c5614a619c73336fde29c936",
+    "lastmod": "2027-01-01",
+    "hash": "0a9f7113f3b30fb430c651be428a39e443fea61b45643db5b9b5ee467d7e07a3",
     "hashVersion": 3
   },
   "/compare/hardwood-vs-softwood/": {
-    "lastmod": "2026-12-23",
-    "hash": "ba5f4291a124a69e4dddea3bf29aa6f431a25bd4922eee253ff15b4c641ba72c",
+    "lastmod": "2027-01-01",
+    "hash": "08bcaa91b7d302e83019c7b78545735769fcb28728dc4d8e7176d27240316dbd",
     "hashVersion": 3
   },
   "/compare/inset-vs-overlay-cabinet-doors/": {
-    "lastmod": "2026-12-23",
-    "hash": "756ef140389da60dc17a570dd6f9f6a2cd92d7fabefb84ce3cd0ffbadc43d37f",
+    "lastmod": "2027-01-01",
+    "hash": "96de505856d6972cb91652e0a56614ac2857bb9d9012f7940ec2517d4bfda7be",
     "hashVersion": 3
   },
   "/compare/jelly-roll-vs-layer-cake-quilt-planning/": {
-    "lastmod": "2026-12-23",
-    "hash": "c99ad480cb6c0752e768579184ec10238285ceb9d5f7c589a342eb8cdecb5fc9",
+    "lastmod": "2027-01-01",
+    "hash": "d4a487442637090b57ec0318fb7d52a3fe9dd52c66199b56538c4d2f107bf5d7",
     "hashVersion": 3
   },
   "/compare/jigsaw-vs-circular-saw-for-plywood/": {
-    "lastmod": "2026-12-23",
-    "hash": "26f0fc9a4364246fa9dd68c6e26ff7a254c42f27c9fd804f3a93f60ca2032dbb",
+    "lastmod": "2027-01-01",
+    "hash": "f50225476680eb79462ad88f68797456d585cdf71aae03259b5689b777f8e723",
     "hashVersion": 3
   },
   "/compare/jointer-vs-planer/": {
-    "lastmod": "2026-12-23",
-    "hash": "d00de6faa443595b19bfad4a768b237e161cf6d7d12d60bbb0f63ba2265de027",
+    "lastmod": "2027-01-01",
+    "hash": "6abe29e53976cf1747c9b1e43e4c27e8df008769cb58e1f162c4533a58aaca42",
     "hashVersion": 3
   },
   "/compare/joist-tape-vs-no-tape/": {
-    "lastmod": "2026-12-23",
-    "hash": "52e12200ed861ce279f79801bfc8c03a4b308f0cdb999322344eb69991db2775",
+    "lastmod": "2027-01-01",
+    "hash": "3aa299ef71c3e3d25c60dab0633ae75878e316c0354a98e56b74f2ace3d607f5",
     "hashVersion": 3
   },
   "/compare/large-format-tile-vs-standard-tile/": {
-    "lastmod": "2026-12-23",
-    "hash": "9d740b0e6a72283b11906b4dec56821d13a627c7aa1c17388fff9d1be83b723b",
+    "lastmod": "2027-01-01",
+    "hash": "31f17ab916c1ac9a1066a1caa0687c34283701f59ada15a7a0af1dbbdf28c86e",
     "hashVersion": 3
   },
   "/compare/mdf-vs-particle-board/": {
-    "lastmod": "2026-12-23",
-    "hash": "8f14a4c708a1aded82fdd9d022fd6705a9773e70072991b61c5268eed77fe59e",
+    "lastmod": "2027-01-01",
+    "hash": "3e6e8080c9c4a2fd59e20dd097d97b6c1829d4493c25b346b26447a3c8ab76b5",
     "hashVersion": 3
   },
   "/compare/mdf-vs-plywood-for-painted-cabinets/": {
-    "lastmod": "2026-12-23",
-    "hash": "5edd5e2ed7f2abc69fb20d2850346ab999d76d67176288291671ba93fc2b345a",
+    "lastmod": "2027-01-01",
+    "hash": "72dc91eee9fd805826679e0ef02d3fd63c0e9f3d3b9c3f2811eb6cebca11b4e2",
     "hashVersion": 3
   },
   "/compare/melamine-vs-plywood-for-cabinets/": {
-    "lastmod": "2026-12-23",
-    "hash": "0ecc25b04a102b4c64d2d77c94645e58d64a74c8dad9e345a977b74abaf4a0d0",
+    "lastmod": "2027-01-01",
+    "hash": "034cbdc43d3490770df5ba551598b0ba5406ae77594d11f5cfcb27973867bceb",
     "hashVersion": 3
   },
   "/compare/metric-vs-imperial-cut-list-calculator/": {
-    "lastmod": "2026-12-23",
-    "hash": "7b098b672c603a45dbad209b7c428e9228ccf9141e9f12538dd4fb04c0eb5dbe",
+    "lastmod": "2027-01-01",
+    "hash": "c28a6040bf869cd7159a7b86a427aa33975a1610d535db4c7d627082fc864dee",
     "hashVersion": 3
   },
   "/compare/miter-saw-vs-table-saw-for-crosscuts/": {
-    "lastmod": "2026-12-23",
-    "hash": "fc1f5c19c81a4a7edba4b8476e14a5c82eb35776daacba3e6c46dac1f3353613",
+    "lastmod": "2027-01-01",
+    "hash": "e268223e1dc2a8452c3fffc7727e862a0131977a0b56d62efd8ed5d5cebfe2d9",
     "hashVersion": 3
   },
   "/compare/nails-vs-screws/": {
-    "lastmod": "2026-12-23",
-    "hash": "29847f09f44e22ef6be911b4aa0b75491d93adadd5e1556645185fb0ccaa5f87",
+    "lastmod": "2027-01-01",
+    "hash": "38606e0e370f168c35c1174a3ca7c0c20f778dd4965c25a8530d3515bcb20c2f",
     "hashVersion": 3
   },
   "/compare/oak-vs-maple/": {
-    "lastmod": "2026-12-23",
-    "hash": "ff9abbde3cc5b226cdec651f445f05a920e07abd84102d0aefc3f5c915061f07",
+    "lastmod": "2027-01-01",
+    "hash": "ab1ce57db561a1c1a5fc9fb753471e7848fa5d266828e479cf83fcd9c72cc26a",
     "hashVersion": 3
   },
   "/compare/open-riser-vs-closed-riser-stairs/": {
-    "lastmod": "2026-12-23",
-    "hash": "f1e4bdfaa727999c91980de6a056b110efa7dda54fea0eb42588dbff206dea5b",
+    "lastmod": "2027-01-01",
+    "hash": "67a53e4009573bc0af628c0eb4ceed4ec7e79e3487b1d15b680beadd55b18e5a",
     "hashVersion": 3
   },
   "/compare/pine-vs-cedar/": {
-    "lastmod": "2026-12-23",
-    "hash": "27b4746cf35669f18a2e2914cab17bd2588a704288fd33161f9d76ee19d79dbb",
+    "lastmod": "2027-01-01",
+    "hash": "33e06b47c42fa4b3aebaa2fd740d225ac7c888a017a5d4509c426d6de23a7f98",
     "hashVersion": 3
   },
   "/compare/plywood-calculator-vs-cut-list-calculator/": {
@@ -7105,83 +7105,83 @@
     "hashVersion": 3
   },
   "/compare/plywood-calculator-vs-wood-waste-calculator/": {
-    "lastmod": "2026-12-23",
-    "hash": "3d287c4b6cb2da64872d77a2024b0138cae015de59321797ff6b35b8181aee2c",
+    "lastmod": "2027-01-01",
+    "hash": "b44843ab913ae68b0e7c88c1a93847fca9f453cecb6e8a9cc254441b34f8e411",
     "hashVersion": 3
   },
   "/compare/plywood-vs-mdf/": {
-    "lastmod": "2026-12-23",
-    "hash": "35e7c24d3f017d49a08871f7b9aeed2cf426320233b211658fc7825de94f60e0",
+    "lastmod": "2027-01-01",
+    "hash": "b3802552db234ad93e1470346f553aea9c4b4641a72deffd1a43c7ffa05a0331",
     "hashVersion": 3
   },
   "/compare/plywood-vs-osb/": {
-    "lastmod": "2026-12-23",
-    "hash": "239e2be68820d63515a29e0c01add5028881425921776ed1710795dbf6a6b02d",
+    "lastmod": "2027-01-01",
+    "hash": "55c0dfdb272d640510a9eed1010f83dc3dd6dfed5d14824e059c5de128f85b26",
     "hashVersion": 3
   },
   "/compare/pocket-hole-vs-biscuit-joint/": {
-    "lastmod": "2026-12-23",
-    "hash": "379515274d30d63a0befa0470998e2774cedf4c79e2032580b45f4a7e399dbe0",
+    "lastmod": "2027-01-01",
+    "hash": "d1500bb571aeedc43bc9ab07f28360b58acb7f7c983fd0a173ce64864f5c922d",
     "hashVersion": 3
   },
   "/compare/pocket-hole-vs-dowels/": {
-    "lastmod": "2026-12-23",
-    "hash": "0097f6e5d80fe28bf42e41ac8263fe3e6700693c8a7a700a525349275ec534b5",
+    "lastmod": "2027-01-01",
+    "hash": "272e2eafb3500d8cfd16394acc1fcd9dcca4b254fd8ec46ffe2c9cba946feeae",
     "hashVersion": 3
   },
   "/compare/pocket-hole-vs-mortise-and-tenon/": {
-    "lastmod": "2026-12-23",
-    "hash": "73011dca5a620e46f0ded77154a5f3a876c9aa094211036b3053710569850c76",
+    "lastmod": "2027-01-01",
+    "hash": "3ca0f94d8075facf586c5612c31130921bbae43a5f4e153789f13612bb938365",
     "hashVersion": 3
   },
   "/compare/pocket-screws-vs-confirmat-screws/": {
-    "lastmod": "2026-12-23",
-    "hash": "41532eb7f43a47fa092d339277af13ea1b88cccad12277547a7c30bd0e671534",
+    "lastmod": "2027-01-01",
+    "hash": "c4935f083f0906004fef09aacc783818f7103c5a3cc1faa1f7a2b9d2c2d26000",
     "hashVersion": 3
   },
   "/compare/porcelain-vs-ceramic-tile/": {
-    "lastmod": "2026-12-23",
-    "hash": "e6dc73f19140ae04a05bb4ccc7ebda213eef212b89b5f4dda1aea85f38a04d13",
+    "lastmod": "2027-01-01",
+    "hash": "470f81e8108261ebc4c78f1ef3e52d652518ff99cc4426f3d5a791a9ad17d772",
     "hashVersion": 3
   },
   "/compare/prefinished-plywood-vs-raw-plywood/": {
-    "lastmod": "2026-12-23",
-    "hash": "54f4034f735c707c5c965a57fedbd80488576e8ffdbd49e133ca3dfd56ebd49d",
+    "lastmod": "2027-01-01",
+    "hash": "9779cb51adbcbb21c4b386c77ffd017cb20153089e97d36b3953b93496e9224d",
     "hashVersion": 3
   },
   "/compare/pressure-treated-vs-cedar/": {
-    "lastmod": "2026-12-23",
-    "hash": "5caea772a51dda1e486f767c7a3d4d7961d9ea664cd365c217c3964b2fa4e978",
+    "lastmod": "2027-01-01",
+    "hash": "bf992613a76295ccded8373032630f8bdebe3a0d9cb0ddcea3c9998a3c993d2d",
     "hashVersion": 3
   },
   "/compare/quiltfit-vs-graph-paper-for-quilt-planning/": {
-    "lastmod": "2026-12-23",
-    "hash": "31c912e105467277db33b3b4c937e15498c413f1a159c20310978edbca948709",
+    "lastmod": "2027-01-01",
+    "hash": "419c0b63c77f8e1a6fa6de65ece2916e9f162d8ee919aa6bd5f7736898c3d301",
     "hashVersion": 3
   },
   "/compare/router-vs-planer/": {
-    "lastmod": "2026-12-23",
-    "hash": "f5fd0ef30487670aca5a1ffe2ac318d5ab0d1f4e90dc13920a750f2ba8dbac69",
+    "lastmod": "2027-01-01",
+    "hash": "ec9d8fda4089255826e4c42343159e5672bb97978041293f3a5991349d401fd0",
     "hashVersion": 3
   },
   "/compare/router-vs-table-saw-for-dados/": {
-    "lastmod": "2026-12-23",
-    "hash": "e1338f453f872b79efdca41144edef25466325bd8afc6a71e83f39990fe14496",
+    "lastmod": "2027-01-01",
+    "hash": "485e5709d54a4c1cbdbeec509642bcac8355823516a49717c3b81aec3197a0d4",
     "hashVersion": 3
   },
   "/compare/solid-wood-vs-plywood-for-shelves/": {
-    "lastmod": "2026-12-23",
-    "hash": "6c28fe5d29b537ef0b9bb38e856ab565d1c0acc30ec461ea8ed8d46496bf48a4",
+    "lastmod": "2027-01-01",
+    "hash": "02e1d963b4f8b39bd65986fd660340a2e119b4bb6d5790892683ea57c58343f3",
     "hashVersion": 3
   },
   "/compare/solid-wood-vs-plywood/": {
-    "lastmod": "2026-12-23",
-    "hash": "e84bd9e374679dc341094239377983c393d78c5401d78976dc11a3bcf9815244",
+    "lastmod": "2027-01-01",
+    "hash": "3d675fae5516ef3d78e445bbfd023eb4ad9b1393b4bdf8e56cce078ff4426556",
     "hashVersion": 3
   },
   "/compare/stair-calculator-vs-stair-chart/": {
-    "lastmod": "2026-12-23",
-    "hash": "91cb169365e43ea3eff043c19dd0b3397cf3fbb5f2cf4e1fbaaf282a4cb056db",
+    "lastmod": "2027-01-01",
+    "hash": "745ddc3ef4956b45c4598f655f30d428fc306ce25bc8c9b8552e0a2e55d8d305",
     "hashVersion": 3
   },
   "/compare/stair-stringer-calculator-vs-manual-layout/": {
@@ -7190,38 +7190,38 @@
     "hashVersion": 3
   },
   "/compare/straight-lay-vs-diagonal-tile/": {
-    "lastmod": "2026-12-23",
-    "hash": "24bb2fb54ba5fa079f24e2eea729e333b58f40e70ca24b1882653287852edcd3",
+    "lastmod": "2027-01-01",
+    "hash": "c2f0de50be26036b3474c3973ebac2dce1bc5aacae7a2885f5005e3a7d450c73",
     "hashVersion": 3
   },
   "/compare/table-saw-vs-track-saw-for-cabinet-parts/": {
-    "lastmod": "2026-12-23",
-    "hash": "85d9f02d9fc970dd84df31a696f2919415355972e45100f5401beeb6f47e8d01",
+    "lastmod": "2027-01-01",
+    "hash": "ec3a4a40d3d71721a3a10e452ce9423e41536ee4dc659ae6b99ec6535c847dda",
     "hashVersion": 3
   },
   "/compare/track-saw-vs-circular-saw/": {
-    "lastmod": "2026-12-23",
-    "hash": "048a9fbd75145a12f4549151cb9ba571ac1f9f2cca0c49571e575182c1517f92",
+    "lastmod": "2027-01-01",
+    "hash": "839dcbf384c0fdf6feb647c275f1e7b901a504b35a27f326fb0f4ca4e50fd4c7",
     "hashVersion": 3
   },
   "/compare/track-saw-vs-panel-saw/": {
-    "lastmod": "2026-12-23",
-    "hash": "4702354017c0375d29214acb9eb0a278eb3e5016b4597aba7bd26317019a5a7c",
+    "lastmod": "2027-01-01",
+    "hash": "a28a5ac6b5e2a0125d51bf3937450db80d34fdcee92bae446814b3f6d5062689",
     "hashVersion": 3
   },
   "/compare/track-saw-vs-table-saw-sheet-goods/": {
-    "lastmod": "2026-10-10",
-    "hash": "2ba910d25a8099c3861937e1efdf386e8e7a837bbdd487176a49745aec5953af",
+    "lastmod": "2027-01-01",
+    "hash": "c458d519364baf84276e7b915b4340f5932add90b780fc0f4e0f00ca9c9572ef",
     "hashVersion": 3
   },
   "/compare/wideback-vs-pieced-quilt-backing/": {
-    "lastmod": "2026-12-23",
-    "hash": "fd8bc1ee2623934cee7fc64e3b61acd4b627bf24b62de723934a20ad536c3963",
+    "lastmod": "2027-01-01",
+    "hash": "673d58d75a3b03be9e63394bb31403b528a99b90e72e09c1e5e21cb0180c5584",
     "hashVersion": 3
   },
   "/compare/wood-treads-vs-composite-deck-stair-treads/": {
-    "lastmod": "2026-12-23",
-    "hash": "c8999f64090df4bcfebce2c526e76afcfca8e550ad0f8056c2867d2096ff8185",
+    "lastmod": "2027-01-01",
+    "hash": "6f091f1b485771fa22e21146b086918dcb509d7828f3481b41cb856ba1b985f1",
     "hashVersion": 3
   },
   "/compare/woodworking-calculator-vs-paper-plans/": {
@@ -7265,8 +7265,8 @@
     "hashVersion": 3
   },
   "/door-installation/": {
-    "lastmod": "2026-11-04",
-    "hash": "fbf0f047c6221db9d145236582ed2742d55f92ff3a7c43bbca4b2284bba171f9",
+    "lastmod": "2027-01-01",
+    "hash": "d8fed3f25cea99a44ca2f8ad534bed7c8a94c79ea7e14c7a30156dabceda8d81",
     "hashVersion": 3
   },
   "/door-installation/back-face-handing/": {
@@ -7390,8 +7390,8 @@
     "hashVersion": 3
   },
   "/drill-bit-finder/": {
-    "lastmod": "2026-07-23",
-    "hash": "15be988eb5527384196ee90a538f7054fab49cdd15742a595f613c6d63485cab",
+    "lastmod": "2027-01-01",
+    "hash": "f3d9580b99f849bd0cc5519599cce2edf2ec0cc63a1b4752014200dc2d708d2c",
     "hashVersion": 3
   },
   "/drop-ceiling-tile-calculator/": {
@@ -7870,8 +7870,8 @@
     "hashVersion": 3
   },
   "/fraction-calculator/": {
-    "lastmod": "2026-07-23",
-    "hash": "f249b4e50903ca94911ff4db102b7f313dac30a78cb072ab97aea9bc376fbd7b",
+    "lastmod": "2027-01-01",
+    "hash": "64c95ac6eee41dbad109dbca4388fbebae5c3091cac8171b05d82870118ddced",
     "hashVersion": 3
   },
   "/furniture-anatomy/beds/chinese-rattan-couch/": {
@@ -9735,8 +9735,8 @@
     "hashVersion": 3
   },
   "/guides/how-to-cut-plywood-efficiently/": {
-    "lastmod": "2026-07-23",
-    "hash": "e056fbb1b3ab541b84bd793db6ec783ad762e3f12b183625206fb160cd99da1f",
+    "lastmod": "2027-01-01",
+    "hash": "41f0096191ccc3b5f83560edbb7f85e84476567c6fc1c3d5bcfc3ffce3b13057",
     "hashVersion": 3
   },
   "/guides/knitting-gauge-to-stitch-count/": {
@@ -9755,133 +9755,133 @@
     "hashVersion": 3
   },
   "/inch-mm-converter/": {
-    "lastmod": "2026-07-23",
-    "hash": "a9cfb36bc0245e9c878de1caa60626a40920475329980eaa7776dd8b9db19107",
+    "lastmod": "2027-01-01",
+    "hash": "bb0aa10145e6eb0feed10d9faeaa820d7507ee7fabf4144b853496e71a8702ee",
     "hashVersion": 3
   },
   "/joinery-lab/": {
-    "lastmod": "2026-12-01",
-    "hash": "9fa69a18dbbae98aa89ff4e5cb29d647c64f48ab68799a75771b1fc4617692ef",
+    "lastmod": "2027-01-01",
+    "hash": "aa72ddc97000e5c22af1bdd63e3983863bbf7c6fb262572b2336eb0b367ef6d6",
     "hashVersion": 3
   },
   "/joinery-lab/blind-mortise-ends-and-corners/": {
-    "lastmod": "2026-10-23",
-    "hash": "ee6d11b62321b3429920ed1e1f869fa28208fdaeb4a92a2ce76a7202b754f520",
+    "lastmod": "2027-01-01",
+    "hash": "e0702927cf048725b23456814e4ed0c4d73a947870cbd93ab100899ca3263933",
     "hashVersion": 3
   },
   "/joinery-lab/box-joint-count-and-remainder/": {
-    "lastmod": "2026-10-23",
-    "hash": "800ed30e40495604f2f9a08d6236243c93f45d2891d7796cc542baa4c1a9a00f",
+    "lastmod": "2027-01-01",
+    "hash": "c47b87e0db500fcee131b8a930b79f2c78f67e1e63114ad46f29c11bd99b98a8",
     "hashVersion": 3
   },
   "/joinery-lab/box-joint-depth-unequal-panels/": {
-    "lastmod": "2026-10-23",
-    "hash": "ca0538ccc5e402c9e985d9b64ea63cea62275a8246097c98797d3ac88305ea74",
+    "lastmod": "2027-01-01",
+    "hash": "13782bf2047bb273337923f1ab8bcd60d95c8418598c1e3cedb2a647ebc0c467",
     "hashVersion": 3
   },
   "/joinery-lab/box-joint-fit-and-four-corners/": {
-    "lastmod": "2026-10-23",
-    "hash": "fdba77b03d05ec2df76b8afd5bc66821258087222e442401ff94a394c1d07eda",
+    "lastmod": "2027-01-01",
+    "hash": "0c23258e110decd38edd0bca3b2608600c4705537de43d534eed35cb30801492",
     "hashVersion": 3
   },
   "/joinery-lab/box-joint-planner/": {
-    "lastmod": "2026-10-23",
-    "hash": "353433d23eeca1b655da2aa99121c0326b73a7b448b31f2e0cdd921ed85ce8a5",
+    "lastmod": "2027-01-01",
+    "hash": "578d87aa0e73193c77cc97d56878b1c8646d950ef1a4ec3ca77c59521d1820e8",
     "hashVersion": 3
   },
   "/joinery-lab/centered-tenon-shoulder-layout/": {
-    "lastmod": "2026-10-23",
-    "hash": "e4e397c900a97199c6b8f999bbceeb8e3696401619e07c5f3a68eec94bf9d0e4",
+    "lastmod": "2027-01-01",
+    "hash": "c356c659fea3b889e62560e004f49ea2177902777547aa62284442bf68be4d3f",
     "hashVersion": 3
   },
   "/joinery-lab/dado-groove-planner/": {
-    "lastmod": "2026-10-23",
-    "hash": "a597f29fd619e589e8484d3fa489ee46ba101a360f069fa3b0ec238ed42b2e7b",
+    "lastmod": "2027-01-01",
+    "hash": "b8af049b84182879d178aae280429c40cc29490c1565442fa2f65da9d193df07",
     "hashVersion": 3
   },
   "/joinery-lab/diagnose-a-rocking-half-lap/": {
-    "lastmod": "2026-10-23",
-    "hash": "b51ccd1db76dcff9c6c8727f6d5d2e554fb3a06d86b83c55d5f4bdd43c467dfb",
+    "lastmod": "2027-01-01",
+    "hash": "e3363ba0bac85d95891e520a9325009b4f9fcfce7a0679614cae1decc9a1dde6",
     "hashVersion": 3
   },
   "/joinery-lab/dowel-bore-depth-and-tip/": {
-    "lastmod": "2026-10-23",
-    "hash": "0e54144abce9e04e3f38045f59db6758fe4d5126e0f6167b412f202f8155a093",
+    "lastmod": "2027-01-01",
+    "hash": "816be2ebf9aaf65e802512a506d20f3415905e45cac1b61b1d258b609dcee411",
     "hashVersion": 3
   },
   "/joinery-lab/dowel-row-planner/": {
-    "lastmod": "2026-10-23",
-    "hash": "7645a4892e620b9182f36280262d4079a4270ab496b911914cfdeb5f403771f4",
+    "lastmod": "2027-01-01",
+    "hash": "1f0a6bce059ce2473c8dd02881970177b03555a6383c52660a5fed0be0fcb064",
     "hashVersion": 3
   },
   "/joinery-lab/dowel-row-spacing-and-drift/": {
-    "lastmod": "2026-10-23",
-    "hash": "f8bbeadd6371852015ddc75bcb64a9104341e12dd25bfd5a9270b9936d609520",
+    "lastmod": "2027-01-01",
+    "hash": "631e817ae5e60e567a15c8905aa7ad5a5ac01b7633d879b53c5c982c2df6da1c",
     "hashVersion": 3
   },
   "/joinery-lab/fit-a-back-panel-seat/": {
-    "lastmod": "2026-11-20",
-    "hash": "bfd9a66a9a258f569ac6f620f1529f6f9d0962f1f7b041fb4435352e2e999be5",
+    "lastmod": "2027-01-01",
+    "hash": "97ac1aed0bf8273035a5ced51f0f93c70abbcc46ce7acf779ad02ca7550af641",
     "hashVersion": 3
   },
   "/joinery-lab/half-lap-planner/": {
-    "lastmod": "2026-10-23",
-    "hash": "f84cd5543609937bded26160b19c58b0e40b046500a4f300210004522b39d4af",
+    "lastmod": "2027-01-01",
+    "hash": "d5f6f905fa60ff4c8321158821886bcf9f542e13c4e7c771909ae732ecac1968",
     "hashVersion": 3
   },
   "/joinery-lab/map-corresponding-dowel-faces/": {
-    "lastmod": "2026-10-23",
-    "hash": "5bbd3afd2bea603f74dde8758066ff40bf2490029726743c7c03b38f996eb90a",
+    "lastmod": "2027-01-01",
+    "hash": "8f60edff70bc46b8ac3f6bae8e02627d57e0d1c4b559058443580c0b38d549c1",
     "hashVersion": 3
   },
   "/joinery-lab/measure-plywood-for-a-dado/": {
-    "lastmod": "2026-10-23",
-    "hash": "ee149887a04dd66c78b87700500783dd78a0c56a544082becfcb29c6520cafae",
+    "lastmod": "2027-01-01",
+    "hash": "e617ebaed9eef556a35575927e72dfd5a3762aea0cc336749af861b45afdb68c",
     "hashVersion": 3
   },
   "/joinery-lab/mortise-tenon-planner/": {
-    "lastmod": "2026-10-23",
-    "hash": "1cd04c2a6df7df16a66b650ea79f1f0c8069e2e57ae7eb3fb6fe37c04f6c7eea",
+    "lastmod": "2027-01-01",
+    "hash": "0a71c782c5477567ba29c3d5f7901fa09eb93b0a457d13d0580eca4e83857d6d",
     "hashVersion": 3
   },
   "/joinery-lab/opposing-dado-datums/": {
-    "lastmod": "2026-10-23",
-    "hash": "be4c863b7df8d7186d3bb78932cb75d18e9e7bea838fee210f1a3ae5f67c1b75",
+    "lastmod": "2027-01-01",
+    "hash": "e7383201219e2d3162bbdf4a46067be84a482ddd616f1f374c4c9ce7c8653da9",
     "hashVersion": 3
   },
   "/joinery-lab/rabbet-assembly-and-finish/": {
-    "lastmod": "2026-11-20",
-    "hash": "01baa0add1f8cd01db284c0555d6bb9b6ce6ed3e03fff0aba809118092fd4cae",
+    "lastmod": "2027-01-01",
+    "hash": "1e4b4e7c8a659d9bab2435d1cc7368d5eef365d233144326619c96895a36cc2f",
     "hashVersion": 3
   },
   "/joinery-lab/rabbet-rebate-planner/": {
-    "lastmod": "2026-11-20",
-    "hash": "5178fc7156c7b36b9dfe0d4509b5ae5890570571f16a8be8d199ed3a902d6cd7",
+    "lastmod": "2027-01-01",
+    "hash": "eca4d8dd3fdd9cdef99ce10e1b615440e1900882c0941acd3d94ddd3fcf09ef9",
     "hashVersion": 3
   },
   "/joinery-lab/rabbet-shoulder-and-case-size/": {
-    "lastmod": "2026-11-20",
-    "hash": "53b1c46a4f3027ee9b964151d9cc2903e1605704c16d1b01e49c9993bab527d3",
+    "lastmod": "2027-01-01",
+    "hash": "56c4d786cde11681272ea4c385b35a63aea590f4ad89fa727125d2083b0adf92",
     "hashVersion": 3
   },
   "/joinery-lab/repeatable-lap-shoulders/": {
-    "lastmod": "2026-10-23",
-    "hash": "367ac7f8dfd38f674cb0b87ae1d1e240e60dc4126f77f45dcf68220a67401067",
+    "lastmod": "2027-01-01",
+    "hash": "c47a0e71bdba70a5b6c3dca629a9933b62a1109e8daca3745dcf4542a67b3ef0",
     "hashVersion": 3
   },
   "/joinery-lab/tenon-fit-coupon-record/": {
-    "lastmod": "2026-10-23",
-    "hash": "f8ef679064b362d28548a8f13f94ff8a41e97dc41f382ab238ae951a82633830",
+    "lastmod": "2027-01-01",
+    "hash": "31824c1ff954ba52cc26e8de25514ff22e3467a55d854af82880a7e1342c7940",
     "hashVersion": 3
   },
   "/joinery-lab/through-versus-stopped-housings/": {
-    "lastmod": "2026-10-23",
-    "hash": "24aa143feb488bd35f6bd757191c7b3d51e93851b860ab1c467fa3d70e4acd35",
+    "lastmod": "2027-01-01",
+    "hash": "55837b33e7120d39d07518a644bd35258c54aa8ba788d1fc60cd073d6dede3b0",
     "hashVersion": 3
   },
   "/joinery-lab/unequal-stock-half-laps/": {
-    "lastmod": "2026-10-23",
-    "hash": "ee3d90f3b43ec9d2db254efc5d1daf6c6f0a4b1644b1559bf910c13a68931855",
+    "lastmod": "2027-01-01",
+    "hash": "60154e9d4b8ec37cfb8b1e006eb5ad3d2909a3da7994f56f276d6a115aa57af3",
     "hashVersion": 3
   },
   "/joist-span-calculator/": {
@@ -11310,13 +11310,13 @@
     "hashVersion": 3
   },
   "/lumber-calculator/": {
-    "lastmod": "2026-07-23",
-    "hash": "00e3c890a5d731d096b28fc8b50d3760e7191e6faea793e481c3c5d72da0df07",
+    "lastmod": "2027-01-01",
+    "hash": "de1d579471c6cabe3a0762dd6ec8e5e945d5f36f2f56c8bec17d740c279b8664",
     "hashVersion": 3
   },
   "/material-cost-calculator/": {
-    "lastmod": "2026-12-23",
-    "hash": "2624c430fce02762dedb1a1d58361b84c8a0dacf4dd5977ce4d55ab8c04f1bd2",
+    "lastmod": "2027-01-01",
+    "hash": "29e2c7d24477ab538f17592bda72224e33d8989f655103f1fd2fb4715695c5ae",
     "hashVersion": 3
   },
   "/material-library/": {
@@ -11325,8 +11325,8 @@
     "hashVersion": 3
   },
   "/material-list-generator/": {
-    "lastmod": "2026-07-23",
-    "hash": "c7ebe0c15bc45f052d94f90362ac9af025dfb7bc1ddbca579775e5b05b7baa21",
+    "lastmod": "2027-01-01",
+    "hash": "0ac93d3410ffdbb31c38b080645a8c04b5014199e90ccd0cb8f566952a3a0354",
     "hashVersion": 3
   },
   "/offcut-planner/": {
@@ -11585,8 +11585,8 @@
     "hashVersion": 3
   },
   "/screw-size-finder/": {
-    "lastmod": "2026-07-23",
-    "hash": "0e30b3c83b4d02de0ab8650dc5cba3dba3c9a4e6bbdfa7d892238e8c120c3e28",
+    "lastmod": "2027-01-01",
+    "hash": "20d01848c56364c2bdec200395d382625f2b7d287046f65174c3aece893e22d7",
     "hashVersion": 3
   },
   "/segmented-ring-calculator/": {
@@ -11595,8 +11595,8 @@
     "hashVersion": 3
   },
   "/sheet-calculator/": {
-    "lastmod": "2026-12-23",
-    "hash": "ef7db7e0686b8f00af462fa5b77c365e0d745e33fd96646bd383617ed07003d7",
+    "lastmod": "2027-01-01",
+    "hash": "fadeef186525fc80467b8d639f9c7d235d6313612115afa6939bc488ddfd3959",
     "hashVersion": 3
   },
   "/sheet-defect-mapper/": {
@@ -11755,8 +11755,8 @@
     "hashVersion": 3
   },
   "/templates/4x8-plywood-sheet/": {
-    "lastmod": "2026-12-23",
-    "hash": "002c053f9ab499b09b1f3cf9975a7e74a59b118c58448c97dc468b5b0fa23960",
+    "lastmod": "2027-01-01",
+    "hash": "c28a39ddd89cbad6cd99782dddc1318c0e9bea462b12144162a9ce4b455616d7",
     "hashVersion": 3
   },
   "/templates/appliance-garage-cut-list/": {
@@ -11800,8 +11800,8 @@
     "hashVersion": 3
   },
   "/templates/bookcase-cut-list/": {
-    "lastmod": "2026-12-23",
-    "hash": "974529d05624c2f1fa28813c170c06e92da52733b24053e9cfe9efdd8a0f9ea8",
+    "lastmod": "2027-01-01",
+    "hash": "a573fa4d0b5e78a4e7d477d826d6d08d83d5918808127bb1298e0533309cfdf5",
     "hashVersion": 3
   },
   "/templates/bookshelf-cut-list/": {
@@ -11840,8 +11840,8 @@
     "hashVersion": 3
   },
   "/templates/closet-shelving-cut-list/": {
-    "lastmod": "2026-12-23",
-    "hash": "9852aa9ea600c246a8369ec636e71a4fff196fe6f426fde049f05ad0f7a26fad",
+    "lastmod": "2027-01-01",
+    "hash": "e7d73384037713fa6de302c5dcf3523796b759161065ad7f326b641b7d914567",
     "hashVersion": 3
   },
   "/templates/closet-tower-cut-list/": {
@@ -11925,8 +11925,8 @@
     "hashVersion": 3
   },
   "/templates/drawer-box-cut-list/": {
-    "lastmod": "2026-12-23",
-    "hash": "cc0b2e8b5953ab08020163e80cac38bcfbf79424fd600d3f249bacb719723df1",
+    "lastmod": "2027-01-01",
+    "hash": "80a607c8f1185e438a3913f8f40588303442ed4fb7e99481a807fd2bdb38f65c",
     "hashVersion": 3
   },
   "/templates/drill-press-stand-cut-list/": {
@@ -11985,8 +11985,8 @@
     "hashVersion": 3
   },
   "/templates/garage-shelving-cut-list/": {
-    "lastmod": "2026-12-19",
-    "hash": "176f75009955cc6caf79488596f2c5ed60f0a9be35130fd1be9d4550056a596e",
+    "lastmod": "2027-01-01",
+    "hash": "0844310af3d6b5d66d15f72ae3e82ababa9579683380eeec17face17e56fb18f",
     "hashVersion": 3
   },
   "/templates/garage-sports-gear-locker-cut-list/": {
@@ -12005,8 +12005,8 @@
     "hashVersion": 3
   },
   "/templates/kitchen-cabinet-cut-list/": {
-    "lastmod": "2026-12-23",
-    "hash": "f53862d2236932d17b8310403e5e17562744a5a0b2b7451f4b799b60c6d5a85e",
+    "lastmod": "2027-01-01",
+    "hash": "f6dd7840b14b6ca847e8360de0256b44751c15eb65f895151c9e0bf9ad3b111b",
     "hashVersion": 3
   },
   "/templates/kitchen-island-cut-list/": {
@@ -12350,8 +12350,8 @@
     "hashVersion": 3
   },
   "/templates/workbench-cut-list/": {
-    "lastmod": "2026-12-23",
-    "hash": "35f07ac64a65f3e56d87a39b7347ee9be6eb32c86b6c43c670739bbc345d1692",
+    "lastmod": "2027-01-01",
+    "hash": "a07a77f5e18f7bb8f5de3e187d9cd169b7c1e5c88c66cd8d752d67805e7d4531",
     "hashVersion": 3
   },
   "/timber-industry/chain-of-custody-and-recovered-wood/": {
@@ -12505,8 +12505,8 @@
     "hashVersion": 3
   },
   "/tools/woodworking/": {
-    "lastmod": "2026-12-27",
-    "hash": "335f089c2142908b0f6280369e3d99c9127e269bfd303887f8df91503877e045",
+    "lastmod": "2027-01-01",
+    "hash": "9cb45811547edbf90ecf9024d0924058a7e4764ead76fa7454d4164a94766844",
     "hashVersion": 3
   },
   "/troubleshooting/adjustable-shelves-are-not-level/": {
@@ -13335,8 +13335,8 @@
     "hashVersion": 3
   },
   "/wood-weight-calculator/": {
-    "lastmod": "2026-09-21",
-    "hash": "b9d9e26faa453c8131d4a2c91af3371c5bef2ad6bc24dfa12a9d77446febf2ed",
+    "lastmod": "2027-01-01",
+    "hash": "2c9e04b7b821017afde91634e6132c19bd93931789f9c0fffe2388d9dddab526",
     "hashVersion": 3
   },
   "/wood/": {

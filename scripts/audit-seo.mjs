@@ -92,7 +92,39 @@ function* duplicateJsonKeys(json) {
   }
 }
 
-function auditJsonLd(html, file, issues) {
+function normalizedCopy(html) {
+  return decodeTitleText(html.replace(/<[^>]*>/g, " "))
+    .replace(/&nbsp;|&#160;/gi, " ").replace(/\s+/g, " ").replace(/ +([.,?!])/g, "$1").trim();
+}
+
+// Only HTML in the rendered document can serve as a static link target.
+// Ignore examples in scripts, templates and commented-out markup.
+const targetsByRoute = new Map();
+const fragmentLinks = [];
+function auditMarkup(html, file, issues) {
+  const markup = html.replace(/<!--[\s\S]*?-->|<(head|script|style|template)\b[^>]*>[\s\S]*?<\/\1>/gi, " ");
+  const ids = new Set();
+  for (const [, id] of markup.matchAll(/\sid=["']([^"']+)["']/g)) {
+    if (ids.has(id)) issues.push(["duplicate element id", file, id]);
+    ids.add(id);
+  }
+  const path = routeFromFile(file);
+  targetsByRoute.set(path, ids);
+  const main = markup.match(/<main\b[^>]*>([\s\S]*?)<\/main>/i)?.[1] ?? "";
+  for (const [tag] of main.matchAll(/<a\b[^>]*>/gi)) {
+    const href = getAttribute(tag, "href");
+    if (!href.includes("#")) continue;
+    try {
+      const url = new URL(href, `https://${siteHost}${path}`);
+      if (url.hostname === siteHost && url.hash) fragmentLinks.push([file, url.pathname, decodeURIComponent(url.hash.slice(1))]);
+    } catch {
+      issues.push(["invalid fragment link", file, href]);
+    }
+  }
+  return { ids, visible: normalizedCopy(markup) };
+}
+
+function auditJsonLd(html, file, issues, { ids, visible }) {
   const seen = new Set();
   const canonical = (_, value) => value && typeof value === "object" && !Array.isArray(value)
     ? Object.fromEntries(Object.entries(value).sort(([a], [b]) => a.localeCompare(b))) : value;
@@ -106,6 +138,26 @@ function auditJsonLd(html, file, issues) {
       const parsed = JSON.parse(json);
       const nodes = Array.isArray(parsed) ? parsed : parsed?.["@graph"] || [parsed];
       for (const node of nodes) {
+        if (node?.["@type"] === "FAQPage") {
+          if (!Array.isArray(node.mainEntity) || !node.mainEntity.length) issues.push(["empty FAQ", location]);
+          for (const q of node.mainEntity || []) {
+            const fields = [q.name, q.acceptedAnswer?.text];
+            if (fields.some(value => !value?.trim() || !visible.includes(normalizedCopy(value)))) {
+              issues.push(["FAQ differs from visible copy", location, q.name]);
+            }
+          }
+        }
+        if (node?.["@type"] === "HowTo") {
+          for (const step of node.step || []) {
+            if (!step.url) continue;
+            const url = new URL(step.url, `https://${siteHost}${routeFromFile(file)}`);
+            if (url.hostname !== siteHost || url.pathname !== routeFromFile(file) || !url.hash) continue;
+            if (!ids.has(decodeURIComponent(url.hash.slice(1)))) issues.push(["missing step anchor", location, url.hash]);
+            if (step.text && !visible.includes(normalizedCopy(step.text))) {
+              issues.push(["step differs from visible copy", location, step.name]);
+            }
+          }
+        }
         const key = JSON.stringify(node, canonical);
         if (seen.has(key)) issues.push(["duplicate jsonld object", location, node?.["@type"]]);
         seen.add(key);
@@ -184,14 +236,14 @@ const canonicalsByFile = new Map();
 
 for (const file of files) {
   const html = readFileSync(join(root, file), "utf8");
-  const jsonLdCount = auditJsonLd(html, file, issues);
+  const markup = auditMarkup(html, file, issues);
+  const jsonLdCount = auditJsonLd(html, file, issues, markup);
   if (hasNoindex(html)) continue;
 
   const title = firstMatch(html, /<title>([^<]*)<\/title>/i);
   const description = metaContent(html, "description");
   // Check reader-facing text and page descriptions, leaving schema and editorial metadata intact.
-  const visible = html.replace(/<(script|style)\b[^>]*>[\s\S]*?<\/\1>/gi, " ").replace(/<[^>]+>/g, " ").replace(/\s+/g, " ");
-  const internal = (visible + " " + description).match(/\b(?:target keywords|research-style SEO|SEO landing page|search intent|cluster maintenance rule|before adding another URL|why this title uses|SEO guide|for SEO|keyword variants|answer-first search results|high-intent query|canonical component page|canonical tool|thin pages|subscription funnel)\b/i);
+  const internal = (markup.visible + " " + description).match(/\b(?:target keywords|research-style SEO|SEO landing page|search intent|cluster maintenance rule|before adding another URL|why this title uses|SEO guide|for SEO|keyword variants|answer-first search results|high-intent (?:query|searches)|canonical component page|canonical tool|thin pages|subscription funnel)\b/i);
   if (internal) issues.push(["editorial instructions in public copy", file, internal[0]]);
   const canonical = linkHref(html, "canonical");
   const h1s = h1Texts(html);
@@ -264,6 +316,11 @@ for (const file of files) {
     if (!/"license"\s*:\s*"https:\/\/creativecommons\.org\/licenses\//i.test(html)) issues.push(["dataset missing license", file]);
     if (!/href=["'][^"']+\.csv["']/i.test(html)) issues.push(["dataset missing visible csv link", file]);
   }
+}
+
+for (const [source, path, id] of fragmentLinks) {
+  const ids = targetsByRoute.get(path);
+  if (ids && !ids.has(id)) issues.push(["missing internal anchor", source, path + "#" + id]);
 }
 
 for (const [title, titleFiles] of titles) {

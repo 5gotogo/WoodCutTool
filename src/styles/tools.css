@@ -335,6 +335,18 @@ form > .button,
   background: linear-gradient(90deg, var(--accent), var(--accent-3));
 }
 
+/* Keep the scrolling cut strips inside the result column. */
+.linear-cut-page .tool-layout > *,
+.linear-cut-page fieldset,
+.linear-cut-page .cut-board-card {
+  min-inline-size: 0;
+  overflow-wrap: anywhere;
+}
+
+.linear-cut-page .cut-visuals {
+  grid-template-columns: minmax(0, 1fr);
+}
+
 .cut-visuals {
   display: grid;
   gap: 14px;

@@ -1,3 +1,4 @@
+import { weightGuide, thicknessChartGuide, birchGuide } from "./content/plywood-guides.mjs";
 import { articles } from "./content/blog-articles.mjs";
 import { readingIndex } from "./reading-index.mjs";
 import { blogReadingGroups, topicId } from "./blog-reading-groups.mjs";
@@ -1726,45 +1727,7 @@ const woodworkingSeoBatch = [
       ]
     }
   },
-  {
-    slug: "baltic-birch-vs-cabinet-grade-plywood",
-    category: "CutList",
-    title: "Baltic Birch vs Cabinet-Grade Plywood: Which to Use",
-    description: "Baltic birch vs standard cabinet-grade plywood: core voids, ply count, strength, edges, and cost. See which plywood to choose for drawers, jigs, and cabinets.",
-    kicker: "Materials",
-    readTime: "9 min",
-    accent: "cutlist",
-    sections: [
-      ["What Makes Baltic Birch Different", "Baltic birch is built from many thin birch plies with no voids, glued into a stable, strong panel. Standard cabinet-grade plywood has fewer, thicker plies and may hide small voids in the core. The extra plies give Baltic birch cleaner edges, more screw-holding strength, and better stability, which is why it is prized for drawers and jigs."],
-      ["Edges Are the Big Difference", "Because Baltic birch has many void-free plies, its edges look clean and can be left exposed as a design feature, especially on drawer boxes. Standard plywood edges often show voids and need edge banding to look finished. If a project shows its edges, Baltic birch saves the banding step."],
-      ["Strength and Screw Holding", "More plies mean more glue lines and more cross-grain layers, giving Baltic birch better strength and screw retention, particularly on edges. That makes it the go-to for drawer boxes, shop fixtures, and jigs that take repeated stress. Standard plywood is fine for cabinet boxes and panels that are supported and not heavily fastened on edges."],
-      ["Sizes and Cost", "Baltic birch often comes in 5x5 foot sheets rather than 4x8, which changes cut-list planning, and it costs more than standard plywood. Cabinet-grade plywood in 4x8 sheets is cheaper and easier to source for large panels. Many shops use Baltic birch for drawers and jigs and standard plywood for cabinet carcasses."],
-      ["Choosing Between Them", "Use Baltic birch where edges show, strength matters, or precision counts: drawers, jigs, small boxes. Use cabinet-grade plywood for large carcass panels and anywhere edges will be banded or hidden. Splitting the two by role gives the best result for the money."]
-    ],
-    checklist: ["Choose Baltic birch where edges show.", "Use it for drawers, jigs, and high-stress parts.", "Use cabinet-grade plywood for large carcass panels.", "Remember Baltic birch is often 5x5, not 4x8.", "Band or hide standard plywood edges."],
-    deepDive: {
-      figureCaption: "",
-      comparisonTitle: "Baltic birch vs cabinet-grade plywood",
-      comparisonColumns: ["Factor", "Baltic birch", "Cabinet-grade", "Edge"],
-      comparisonRows: [
-        ["Core voids", "None", "Possible", "Baltic birch"],
-        ["Edge appearance", "Clean, show-ready", "Often banded", "Baltic birch"],
-        ["Screw holding", "Excellent", "Good", "Baltic birch"],
-        ["Large panels / cost", "5x5, pricier", "4x8, cheaper", "Cabinet-grade"]
-      ],
-      faqs: [
-        ["Is Baltic birch better than cabinet-grade plywood?", "For drawers, jigs, and exposed edges, yes. It has no voids, cleaner edges, and better screw holding. For large cheap panels, cabinet-grade is more practical."],
-        ["Why is Baltic birch used for drawers?", "Its many void-free plies give clean, strong edges that look good exposed and hold screws and joinery well under repeated drawer use."],
-        ["What size is Baltic birch plywood?", "It often comes in 5x5 foot sheets rather than the 4x8 of standard plywood, which affects cut-list planning."],
-        ["Is Baltic birch worth the extra cost?", "For high-stress or visible-edge parts, yes. For hidden carcass panels, standard cabinet-grade plywood is more cost-effective."],
-        ["Can I mix Baltic birch and standard plywood?", "Yes. Many shops use Baltic birch for drawers and jigs and cabinet-grade plywood for the carcass."]
-      ],
-      sources: [
-        ["WoodCutTool cut list calculator", "/cut-list-calculator/", "Plan drawer and box parts cut from Baltic birch."],
-        ["Templates: drawer box cut list", "/templates/drawer-box-cut-list/", "A starting drawer cut list that suits Baltic birch."]
-      ]
-    }
-  },
+  birchGuide,
   {
     slug: "how-thick-plywood-for-shelves",
     category: "CutList",
@@ -2545,45 +2508,7 @@ const woodworkingSeoBatch = [
       ]
     }
   },
-  {
-    slug: "how-much-does-a-sheet-of-plywood-weigh",
-    category: "CutList",
-    title: "How Much Does a Sheet of Plywood Weigh?",
-    description: "Plywood sheet weight by thickness and type: 1/4, 1/2, and 3/4 inch, hardwood vs softwood vs MDF. Plan handling, transport, and shelf loads.",
-    kicker: "Materials",
-    readTime: "7 min",
-    accent: "cutlist",
-    sections: [
-      ["Why Weight Matters", "Plywood weight affects how you transport, lift, and handle sheets, and how much a shelf or panel adds to a structure. A full 3/4-inch sheet is heavier than many expect, which is why breaking sheets down before fine work is safer and easier. Knowing rough weights helps plan handling and loads."],
-      ["Typical Sheet Weights", "Rough figures for a 4x8 sheet: 1/4-inch plywood around 22-25 lb, 1/2-inch around 40-50 lb, and 3/4-inch around 60-70 lb depending on species and core. These are approximate; actual weight varies with wood type, glue, and moisture. Treat them as planning estimates, not exact values."],
-      ["Type Changes the Number", "MDF is significantly heavier than plywood for the same thickness, a 3/4-inch MDF sheet can exceed 90 lb. Hardwood plywood is heavier than softwood. Particleboard is also heavy. If weight matters for transport or a wall cabinet's load, the panel type is as important as the thickness."],
-      ["Handling Heavy Sheets Safely", "A 60-70 lb sheet is awkward more than heavy; its size makes it hard to control. Break sheets down to manageable pieces early, get help or use a cart for full sheets, and support both sides when cutting. Planning the first breakdown cuts reduces the heavy, awkward handling."],
-      ["Weight in the Project Plan", "For wall-mounted cabinets and shelves, panel weight adds to the load on fasteners and walls. Heavier MDF doors, for instance, stress hinges more than plywood. Factor panel weight into both your handling plan and the structural side of the design."]
-    ],
-    checklist: ["Expect a 3/4-inch sheet around 60-70 lb.", "Remember MDF is much heavier than plywood.", "Break sheets down early for safer handling.", "Get help or a cart for full sheets.", "Factor panel weight into wall-mounted loads."],
-    deepDive: {
-      figureCaption: "",
-      comparisonTitle: "Approximate 4x8 sheet weight",
-      comparisonColumns: ["Material", "1/2 in", "3/4 in", "Note"],
-      comparisonRows: [
-        ["Softwood plywood", "~40 lb", "~60 lb", "Lightest"],
-        ["Hardwood plywood", "~45 lb", "~70 lb", "Heavier"],
-        ["MDF", "~60 lb", "~95 lb", "Heaviest"],
-        ["Particleboard", "~55 lb", "~85 lb", "Heavy"]
-      ],
-      faqs: [
-        ["How much does a 4x8 sheet of 3/4 plywood weigh?", "Roughly 60-70 lb depending on species and core. Hardwood plywood is heavier; softwood is lighter."],
-        ["Is MDF heavier than plywood?", "Yes, significantly. A 3/4-inch MDF sheet can exceed 90 lb, versus about 60-70 lb for plywood, which matters for doors and handling."],
-        ["How much does 1/2 inch plywood weigh?", "About 40-50 lb for a 4x8 sheet, varying with species, glue, and moisture content."],
-        ["Why does plywood weight matter?", "It affects transport, lifting, and the load panels add to shelves and wall cabinets. Heavier panels stress fasteners and walls more."],
-        ["How do I handle heavy plywood sheets safely?", "Break them down to smaller pieces early, get help or use a cart for full sheets, and support both sides of every cut."]
-      ],
-      sources: [
-        ["Compare: plywood vs MDF", "/compare/plywood-vs-mdf/", "Weight differences between panel types."],
-        ["Blog: plywood shelf span and sag guide", "/blog/plywood-shelf-span-and-sag-guide/", "How weight relates to shelf loads."]
-      ]
-    }
-  },
+  weightGuide,
   {
     slug: "diy-floating-shelves-cut-list",
     category: "CutList",
@@ -3496,45 +3421,7 @@ const woodworkingSeoBatch2 = [
       ]
     }
   },
-  {
-    slug: "plywood-thickness-chart-guide",
-    category: "CutList",
-    title: "Plywood Thickness Chart and What Each Is For",
-    description: "A plywood thickness guide: 1/4, 1/2, 3/4 inch and more, their actual sizes, and what each thickness is used for in cabinets, shelves, and backs.",
-    kicker: "Materials",
-    readTime: "7 min",
-    accent: "cutlist",
-    sections: [
-      ["Thickness Drives the Job", "Plywood comes in a range of thicknesses, each suited to different parts. Choosing the right one balances strength, weight, and cost. Knowing what each thickness is for, and that the actual size is less than nominal, lets you spec parts correctly and avoid both flimsy and over-built results."],
-      ["The Common Thicknesses", "The workhorses are 1/4, 1/2, and 3/4 inch (actually about 7/32, 15/32, and 23/32). Quarter-inch suits backs and panels, half-inch suits drawers and light shelves, three-quarter-inch is the default for carcasses, shelves, and structure. Thinner (1/8) and thicker (1, 1-1/8) sheets exist for special uses."],
-      ["What Each Is For", "1/4 inch: cabinet backs, drawer bottoms, panels. 1/2 inch: drawer sides, light shelves, smaller boxes. 3/4 inch: cabinet sides, tops, bottoms, shelves, most structure. The thicker the part's job, the thicker the plywood, with 3/4 inch covering the majority of furniture and cabinet structure."],
-      ["Mixing Thicknesses in One Project", "A typical cabinet uses 3/4-inch for the carcass and shelves, 1/2-inch for drawer boxes, and 1/4-inch for the back, three thicknesses in one piece. Plan the cut list by thickness so you order the right sheets of each and cut them in their own groups."],
-      ["Remember Actual vs Nominal", "Because plywood is undersized, joinery must use the actual thickness. A dado for a 3/4-inch shelf is cut to about 23/32. Measure your specific sheets, as thickness can vary slightly by source. A thickness chart gets you close; your calipers confirm the real number for joinery."]
-    ],
-    checklist: ["Match thickness to each part's job.", "Use 1/4 inch for backs and drawer bottoms.", "Use 1/2 inch for drawers and light shelves.", "Use 3/4 inch for carcasses and structure.", "Cut joinery to actual, not nominal, thickness."],
-    deepDive: {
-      figureCaption: "",
-      comparisonTitle: "Plywood thickness uses",
-      comparisonColumns: ["Nominal", "Actual", "Common use", "Note"],
-      comparisonRows: [
-        ["1/4 in", "~7/32", "Backs, bottoms, panels", "Light"],
-        ["1/2 in", "~15/32", "Drawers, light shelves", "Mid"],
-        ["3/4 in", "~23/32", "Carcass, shelves, structure", "Default"],
-        ["1 in+", "~ varies", "Workbench tops, heavy", "Special"]
-      ],
-      faqs: [
-        ["What plywood thicknesses are there?", "Common ones are 1/4, 1/2, and 3/4 inch (actually about 7/32, 15/32, 23/32), with thinner and thicker sheets for special uses."],
-        ["What thickness plywood for cabinet backs?", "1/4-inch plywood is standard for cabinet backs and drawer bottoms, set into a rabbet or groove to square and stiffen the box."],
-        ["What thickness for cabinet sides and shelves?", "3/4-inch plywood is the default for carcass sides, tops, bottoms, and shelves, giving the strength and screw holding structure needs."],
-        ["Can I use different thicknesses in one cabinet?", "Yes, and you usually should: 3/4-inch carcass, 1/2-inch drawers, 1/4-inch back, planned by thickness in the cut list."],
-        ["Why measure thickness for joinery?", "Plywood is undersized and varies slightly, so dados and grooves must match the actual thickness, around 23/32 for nominal 3/4-inch."]
-      ],
-      sources: [
-        ["Blog: how to read plywood dimensions", "/blog/how-to-read-plywood-dimensions/", "Nominal vs actual sizing."],
-        ["Blog: how thick plywood for shelves", "/blog/how-thick-plywood-for-shelves/", "Choosing shelf thickness."]
-      ]
-    }
-  },
+  thicknessChartGuide,
   {
     slug: "common-plywood-cutting-mistakes",
     category: "CutList",
@@ -5959,7 +5846,7 @@ function footer() {
   return `<div data-site-footer></div>`;
 }
 
-function head({ title, description, canonical, ogType = "website", jsonLd = "", preloadImage = "", runtime = "app" }) {
+function head({ title, description, canonical, ogType = "website", jsonLd = "", preloadImage = "", runtime = "app", compactTable = false }) {
   const runtimes = (Array.isArray(runtime) ? runtime : [runtime])
     .map((name) => `  <script defer src="/assets/${name}.js"></script>`)
     .join("\n");
@@ -5984,7 +5871,15 @@ function head({ title, description, canonical, ogType = "website", jsonLd = "", 
   <link rel="apple-touch-icon" sizes="180x180" href="/assets/icons/apple-touch-icon.png?v=rounded-mask-20260619">
   <link rel="manifest" href="/site.webmanifest?v=rounded-mask-20260619">
   <meta name="theme-color" content="#1e2a23">
-${preload}  <style>.mega-menu{display:none}</style>
+${preload}  <style>.mega-menu{display:none}${compactTable ? `
+  .blog-article .deep-compare-table {min-width:0;width:100%}
+  .blog-article .deep-compare-table :is(th,td) {padding:10px clamp(3px,1vw,12px);font-size:clamp(13px,3vw,16px);text-transform:none;letter-spacing:0;overflow-wrap:anywhere}
+  #weight-chart {scroll-margin-top:7rem;padding:clamp(10px,3vw,20px)}
+  #weight-chart a {text-decoration:underline;text-underline-offset:3px}
+  #weight-chart tbody a {display:block;padding:4px 0}
+  #weight-chart td {text-align:right;font-variant-numeric:tabular-nums}
+  #weight-chart thead th:not(:first-child) {text-align:right}
+  ` : ""}</style>
   <link rel="stylesheet" href="/assets/editorial.css">
   <script defer src="/assets/site-chrome.js"></script>
 ${runtimes}
@@ -6501,8 +6396,10 @@ function relatedArticles(article, count = 4) {
 
 function articlePage(article) {
   const related = relatedArticles(article);
-  const research = article.researchBrief || researchBriefs[article.slug] || fallbackResearchBrief(article);
-  const planningAction = article.slug === "best-glue-for-plywood-joints"
+  const research = article.action ? null : article.researchBrief || researchBriefs[article.slug] || fallbackResearchBrief(article);
+  const planningAction = article.action
+    ? `<p><a class="button" href="${escapeHtml(article.action[0])}">${escapeHtml(article.action[1])}</a></p>`
+    : article.slug === "best-glue-for-plywood-joints"
     ? '<p><a class="button" href="/glue-up/#planner">Time a glue-up rehearsal</a></p>'
     : article.slug === "plywood-thickness-actual-vs-nominal"
       ? '<p><a class="button" href="/cabinet-cut-list-calculator/">Check cabinet parts with your thickness</a></p>'
@@ -6520,6 +6417,7 @@ ${head({
     ogType: "article",
     jsonLd: blogPostingJsonLd(article),
     preloadImage: articleHeroImage(article),
+    compactTable: article.action && (article.opening || article.deepDive?.comparisonRows),
     runtime: "content-page"
   })}
 <body>
@@ -6540,10 +6438,10 @@ ${head({
         ${articleVisual(article)}
       </div>
       ${research ? `<section class="research-panel"><h2>Research Lens</h2><div class="research-grid"><div><strong>Question</strong><p>${escapeHtml(research.question)}</p></div><div><strong>Working Insight</strong><p>${escapeHtml(research.insight)}</p></div></div></section><section class="metric-panel"><h2>Decision Metrics</h2><div class="metric-pill-grid">${research.metrics.map((metric) => `<span>${escapeHtml(metric)}</span>`).join("")}</div></section>` : ""}
-      ${layoutPanel(article.slug)}${deepDiveFigure(article)}
+      ${article.opening || ""}${article.action ? deepComparison(article) : ""}${layoutPanel(article.slug)}${deepDiveFigure(article)}
       ${blogArticleSections(article)}${indexRecoveryPanel(article)}
       ${chartFigure(article)}
-      ${deepComparison(article)}
+      ${article.action ? "" : deepComparison(article)}
       <section class="article-checklist">
         <h2>Field Checklist</h2>
         <ul>${article.checklist.map((item) => `<li>${escapeHtml(item)}</li>`).join("")}</ul>
@@ -6551,7 +6449,7 @@ ${head({
       ${deepFaq(article)}
       ${deepSources(article)}
       ${cutlistApplicationPanel(article)}
-      ${relatedToolsAndGuides(article)}
+      ${article.action ? "" : relatedToolsAndGuides(article)}
       <section class="related-articles">
         <h2>Related Articles</h2>
         <p><a href="/blog/archive/">Browse the complete article archive</a></p>

@@ -202,10 +202,9 @@ for (const page of pages) {
 
   if (/^blog\/[^/]+\/index\.html$/.test(page.file)) {
     groups.blog.push({ ...page, inbound });
-    const legacyGuide = page.file === "blog/wood-cutting-calculator-guide/index.html" || page.file === "blog/how-to-optimize-material-layout/index.html";
-    const minimumInbound = legacyGuide ? 2 : 3;
+    const minimumInbound = 3;
     if (inbound < minimumInbound) issues.push(`${page.file} has only ${inbound} internal-link source page(s); expected at least ${minimumInbound}.`);
-    if (!legacyGuide && page.words < 500) issues.push(`${page.file} has only ${page.words} visible words; expected at least 500.`);
+    if (page.words < 500) issues.push(`${page.file} has only ${page.words} visible words; expected at least 500.`);
   }
 
   if (/^apps\/compare\/[^/]+\/index\.html$/.test(page.file)) {

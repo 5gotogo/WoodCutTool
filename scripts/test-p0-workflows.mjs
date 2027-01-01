@@ -3,7 +3,7 @@ import { importPanels } from '../assets/plywood-import.js';
 import { readFileSync, readdirSync } from 'node:fs';
 import vm from 'node:vm';
 import { validateProject, sheetHandoff, componentHandoff, convertProject, calculateProject, cutListCsv } from '../assets/cut-handoff-model.js';
-import { metric, cabinet, mixedCabinet, startingLayout, runs, bookshelf, shelfCsv } from './plywood-examples.mjs';
+import { metric, cabinet, mixedCabinet, cabinetDiagram, startingLayout, runs, bookshelf, shelfCsv } from './plywood-examples.mjs';
 import { layoutMarkup } from '../assets/home-layout.js';
 import { sheetCostSummary } from '../assets/plywood-workflow.js';
 import { pilotProjects } from './cut-handoff-data.mjs';
@@ -29,6 +29,10 @@ assert.equal(calculateProject(convertProject(cabinet, 'mm'), pack).sheets, 1);
 const twoStocks = calculateProject(mixedCabinet, pack);
 assert.equal(twoStocks.sheets, 2);
 assert.deepEqual(sheetCostSummary(twoStocks), { status: 'priced', amount: 97 });
+const efficiencyGuide = readFileSync(new URL('../guides/how-to-cut-plywood-efficiently/index.html', import.meta.url), 'utf8');
+assert(efficiencyGuide.includes(cabinetDiagram));
+assert(efficiencyGuide.includes((100 - panelLayout.groups[0].plan.wastePercent).toFixed(1) + '%'));
+assert(efficiencyGuide.includes('$' + sheetCostSummary(twoStocks).amount));
 const trial = structuredClone(mixedCabinet);
 trial.groups[1].price = 0;
 assert.equal(sheetCostSummary(calculateProject(trial, pack)).status, 'missing');
@@ -129,6 +133,13 @@ for (const [route, expectedPayload] of handoffPages) {
   const payload = validateProject(JSON.parse(match[1]));
   assert.deepEqual(payload, expectedPayload);
 }
+// Sheet counts described next to the editable template links, by material group.
+const templateSheets = new Map([
+  ['workbench-cut-list', [2]], ['drawer-box-cut-list', [1, 1]],
+  ['bookcase-cut-list', [2, 1]], ['garage-shelving-cut-list', [3]],
+  ['4x8-plywood-sheet', [2]], ['closet-shelving-cut-list', [2]],
+  ['kitchen-cabinet-cut-list', [1, 1]]
+]);
 // Check the actual published handoffs, including hand-authored templates.
 for (const section of ['examples', 'templates']) {
   const root = new URL('../' + section + '/', import.meta.url);
@@ -149,6 +160,16 @@ for (const section of ['examples', 'templates']) {
     if (section === 'examples') {
       const download = importPanels(readFileSync(new URL('data/'+route+'.csv',root),'utf8'),'mm');
       assert.deepEqual(shape(download),shape(input),route);
+    }
+    if (section === 'templates' && templateSheets.has(route)) {
+      assert.ok(result.complete, route);
+      assert.deepEqual(result.groups.map(group => group.plan.sheets.length), templateSheets.get(route), route);
+      assert.ok(page.includes('href="#use-cut-list"') && page.includes('href="/plywood-cut-calculator/"'), route);
+      if (route === '4x8-plywood-sheet') {
+        const smallerBack = structuredClone(input);
+        smallerBack.parts.find(part => part.label === 'Back panel').width = 23;
+        assert.equal(calculateProject(smallerBack, pack).sheets, 1);
+      }
     }
     if (section === 'templates' && route === 'drawer-box-cut-list') assert.deepEqual(input.groups.map(g=>g.thickness),[.5,.25]);
   }

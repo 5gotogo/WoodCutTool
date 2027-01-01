@@ -1,3 +1,4 @@
+import { projectGuide } from "./plywood-guides.mjs";
 export const articles = [
   {
     slug: "plywood-waste-cost-benchmark-manual-vs-optimizer",
@@ -590,52 +591,7 @@ export const articles = [
     ],
     checklist: ["Confirm the tile is rated for floor or wall use.", "Use a center line on floors, a level line on walls.", "Put wall cuts at corners and edges, not eye level.", "Use a higher waste allowance for cut-heavy walls.", "Estimate floor and walls as separate surfaces."]
   },
-  {
-    slug: "plywood-thickness-guide-for-projects",
-    category: "CutList",
-    title: "Plywood Thickness Guide: Which to Use and Where",
-    description: "A practical plywood thickness guide for shelves, cabinets, backs, and drawers, with real nominal-versus-actual sizes and where each thickness belongs.",
-    kicker: "Material guide",
-    readTime: "9 min",
-    accent: "cutlist",
-    sections: [
-      ["Nominal Thickness Is Not Actual Thickness", "The single most common plywood surprise is that a sheet sold as 3/4 inch usually measures closer to 23/32 inch, and 1/2 inch is often nearer 15/32 inch. Sanded and hardwood plywood are milled slightly under their nominal label. If you cut a dado for a nominal 3/4 inch shelf, the real panel rattles loose. Measure the actual sheet before sizing joints, grooves, and rabbets."],
-      ["Where Each Thickness Belongs", "Thicker is not always better; it is heavier, more expensive, and harder to handle. 3/4 inch is the workhorse for cabinet sides, shelves that span, and structural panels. 1/2 inch suits drawer sides, small cabinet parts, and lighter shelves. 1/4 inch is for cabinet backs, drawer bottoms, and panels that float in a frame. Matching thickness to load is what keeps a project both strong and affordable."],
-      ["Span and Sag Decide Shelf Thickness", "A shelf's thickness must match its span and load. A 3/4 inch plywood shelf carrying books should not span much past 30 to 36 inches without support or a stiffening edge, or it will sag over time. Doubling the front edge or adding a center support lets a thinner shelf carry more. Decide the span first, then the thickness, not the other way around."],
-      ["Thickness Changes Your Sheet Count And Weight", "Mixing thicknesses in one project means buying more than one sheet type, and that changes both cost and the cut list. A full sheet of 3/4 inch hardwood plywood can weigh over 70 pounds, which matters when one person breaks it down. Plan thinner material for parts that allow it, both to save weight and to keep the budget sensible."],
-      ["Confirm Joints Against The Real Panel", "Every joint that captures a panel — a dado, groove, or rabbet — should be sized to the measured plywood, not the label. Cut a test groove in scrap and confirm the fit before running the real parts. Then enter your true thicknesses into the cut list so the layout and any joinery allowances reflect what you actually bought."]
-    ],
-    chart: {
-      title: "Nominal vs actual plywood thickness (inches)",
-      caption: "Hardwood and sanded plywood usually run under their nominal label. Size joints to the actual measurement, not the name on the tag.",
-      unit: "",
-      bars: [["1/4 nom", 0.25], ["1/4 actual", 0.21], ["1/2 nom", 0.5], ["1/2 actual", 0.47], ["3/4 nom", 0.75], ["3/4 actual", 0.72]]
-    },
-    deepDive: {
-      figureTitle: "Where each thickness lands in a cabinet",
-      figureCaption: "Structural sides and spanning shelves use 3/4 inch; backs and drawer bottoms use 1/4 inch.",
-      figureStats: [["23/32 in", "Typical actual size of 3/4 in plywood"], ["30-36 in", "Practical 3/4 in shelf span before sag"], ["~70 lb", "Weight of a 3/4 in hardwood sheet"]],
-      comparisonTitle: "Thickness to job match",
-      comparisonColumns: ["Thickness", "Best use", "Avoid for", "Note"],
-      comparisonRows: [
-        ["1/4 inch", "Backs, drawer bottoms, panels", "Shelves and structure", "Floats in grooves, very light"],
-        ["1/2 inch", "Drawer sides, small parts, light shelves", "Long spans, heavy load", "Good weight-to-strength balance"],
-        ["3/4 inch", "Sides, structural shelves, tops", "Lightweight panels", "Standard cabinet carcass thickness"],
-        ["1-1/8 inch", "Workbench tops, stair treads", "General cabinetry", "Heavy and stiff, special order"]
-      ],
-      faqs: [
-        ["Why is my 3/4 inch plywood thinner than 3/4 inch?", "Hardwood and sanded plywood are milled slightly under nominal, so 3/4 inch often measures about 23/32 inch. Size joints to the real measurement."],
-        ["How far can a 3/4 inch plywood shelf span?", "Roughly 30 to 36 inches for books before noticeable sag. Add a stiffening edge or center support for longer spans."],
-        ["Can I use 1/4 inch plywood for shelves?", "Only for very light loads in a supported frame. For real shelving, use 1/2 or 3/4 inch."],
-        ["Does thickness affect how many sheets I buy?", "Yes. Mixing thicknesses means separate sheet types, which changes cost, weight, and the cut list."]
-      ],
-      sources: [
-        ["APA - The Engineered Wood Association: Plywood", "https://www.apawood.org/plywood", "Industry association covering plywood performance, grades, and nominal versus actual panel thickness."],
-        ["WoodCutTool plywood cut calculator", "/plywood-cut-calculator/", "Enter your real measured thickness to plan an accurate sheet layout."]
-      ]
-    },
-    checklist: ["Measure actual thickness before sizing joints.", "Match thickness to load and span.", "Use 1/4 inch for backs, 3/4 inch for structure.", "Plan weight when one person handles sheets.", "Test-fit grooves in scrap first."]
-  },
+  projectGuide,
   {
     slug: "sheet-goods-cost-comparison-plywood-mdf-osb",
     category: "CutList",
